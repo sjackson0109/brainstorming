@@ -1,153 +1,92 @@
-# ISO Standards Compliance Brainstorming Skill
+# ISO Management System Standards
 
-## Purpose
+> **Load when:** choosing, scoping, integrating or planning certification to ISO management system standards (quality, environment, information security, privacy, continuity, AI, health and safety, anti-bribery), or planning a transition to a new edition.
+> **Not for:** security control catalogues (→ `cis-controls.md`), product security evaluation (→ `common-criteria.md`), US defence supply chain (→ `cmmc-cybersecurity.md`), EU AI Act obligations (→ `eu-ai-act-compliance.md`), GDPR duties (→ `gdpr-compliance-frameworks.md`), quality testing practice (→ `quality-assurance.md`), ESG reporting (→ `sustainability-frameworks.md`).
+> **Boundary:** not certification or legal advice. Editions and transition dates change; tell the user to confirm them with their certification body (CB) or accreditation body before committing to a plan.
 
-The ISO Standards Compliance Brainstorming Skill specialises in international standards implementation, quality management systems, and systematic compliance frameworks aligned with International organisation for Standardisation (ISO) requirements. This skill empowers strategic thinking through comprehensive standards assessment, management system design, and the creation of robust compliance frameworks ensuring certification readiness while enhancing organisational performance and stakeholder confidence.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time and skip any the user has already answered.
 
-### ISO Standards Assessment and Gap Analysis
-- **Multi-Standard Compliance Assessment**: Evaluate compliance requirements across relevant ISO standards including quality management, environmental management, information security, and industry-specific standards
-- **Gap Analysis and Compliance Roadmap**: Conduct comprehensive gap analysis identifying deficiencies and creating detailed compliance roadmaps with implementation priorities
-- **Risk-Based Standards Implementation**: Apply risk-based approaches to standards compliance prioritising high-impact requirements and addressing critical vulnerabilities
+1. **Who is asking for it?** A customer contract, tender pre-qualification, regulator, insurer or the board. The answer decides the standard, and whether a certificate is needed at all.
+2. **Certificate, or conformance?** Accredited third-party certification, a customer (second-party) audit, or self-declared alignment. Each costs different amounts and is trusted differently.
+3. **What scope?** Which legal entities, sites, products or services and processes. A scope that is too narrow can be useless to the buyer who asked for it.
+4. **What do you already run?** Existing certificates and their editions, other frameworks (SOC 2, NIST CSF, Cyber Essentials) and how mature the documentation is.
+5. **What is the deadline?** A tender date, a contract renewal or a transition deadline. A first certification usually takes months: system build, then a full cycle of internal audit and management review before stage 2.
+6. **Size and jurisdiction?** Headcount, sites and countries affect audit days, CB choice and which national accreditation body (UKAS, ANAB, DAkkS and so on) matters to the customer.
 
-### Management Systems Design and Implementation
-- **Integrated Management System (IMS) Development**: Design integrated management systems addressing multiple ISO standards simultaneously for efficiency and consistency
-- **Documentation and Process Design**: Create comprehensive documentation including policies, procedures, work instructions, and forms meeting ISO requirements
-- **Process Improvement and Performance Management**: Implement process improvement methodologies aligning with standards requirements while enhancing operational effectiveness
+## Frameworks and tools
 
-### Audit Preparation and Continuous Improvement
-- **Internal Audit and Self-Assessment**: Implement internal audit programmes and self-assessment processes ensuring ongoing compliance and continuous improvement
-- **Certification Preparation and Management**: Prepare for external certification audits including documentation review, witness audits, and corrective action management
-- **Non-Conformity Management and Improvement**: Create systematic non-conformity management processes including root cause analysis and preventive action implementation
+### Standard chooser (status as checked December 2026; re-verify)
 
-## Implementation Framework
+| Need | Standard and current edition | Certifiable? | Edition notes |
+|---|---|---|---|
+| Quality | ISO 9001:2026 | Yes | Published 16 Sep 2026. Three-year transition from 9001:2015, ending 30 Sep 2029 per ISO/TC 176. Accreditation bodies set the date after which only 2026 initial certificates are issued (around March 2028; UKAS and ISO dates differ slightly). Adds emphasis on quality culture and ethical behaviour (5.1, 7.3), separates risks from opportunities in 6.1, and adds an informative Annex A |
+| Environment | ISO 14001:2026 | Yes | Published April 2026. About three-year transition (to around April/May 2029; sources differ, so check the CB). A targeted revision that keeps the HS |
+| Information security | ISO/IEC 27001:2022 + Amd 1:2024 | Yes | The transition from the 2013 edition ended 31 Oct 2025, so 2013 certificates are no longer valid. Annex A has 93 controls in four themes; guidance is in ISO/IEC 27002:2022. No new 27001 edition has been announced |
+| Privacy | ISO/IEC 27701:2025 | Yes | Standalone since Oct 2025, so it no longer needs a 27001 certificate underneath. Transition rules from the 2019 edition were still being set by IAF and accreditation bodies; check |
+| Business continuity | ISO 22301:2019 + Amd 1:2024 | Yes | Revision is at committee-draft stage; expect a new edition, but not before 2027 |
+| AI management | ISO/IEC 42001:2023 | Yes | No ISO amendment yet. Adopted as EN ISO/IEC 42001:2026 in Europe with unchanged text. Accredited certification is emerging; check that the CB is accredited for 42001 specifically. Pair with ISO/IEC 42005:2025 (AI impact assessment) |
+| Health and safety | ISO 45001:2018 + Amd 1:2024 | Yes | Revision at DIS stage; publication expected 2027 (not settled) |
+| Anti-bribery | ISO 37001:2025 | Yes | Second edition, Feb 2025, adds anti-bribery culture and conflicts of interest. UKAS transition deadline 28 Feb 2027; other accreditation bodies may differ |
+| Energy | ISO 50001:2018 + Amd 1:2024 | Yes | |
+| IT service management | ISO/IEC 20000-1:2018 | Yes | Check for revision status before planning |
+| Risk management | ISO 31000:2018 | **No** (guidelines) | Use to shape risk method across all MSS |
+| Social responsibility | ISO 26000:2010 | **No** (guidance) | Any "ISO 26000 certificate" is a red flag |
 
-### ISO Standards Compliance Development Process
+### Harmonized Structure (HS): build one system, not six
+Most current management system standards (MSS) follow the HS in Annex SL of the ISO/IEC Directives, Part 1 (called the High-Level Structure before 2021). The February 2024 climate amendments added the same text to clause 4.1 and a note to 4.2 across many MSS: "The organization shall determine whether climate change is a relevant issue."
 
-**Phase 1: Standards Requirements and Organisational Assessment (120 minutes)**
-- Identify applicable ISO standards based on industry requirements, customer expectations, and regulatory obligations
-- Conduct comprehensive current state assessment including existing processes, documentation, and compliance levels
-- Perform detailed gap analysis comparing current practices with ISO standards requirements across all applicable standards
-- Create compliance strategy and implementation roadmap including timeline, resource requirements, and certification objectives
+| Clause | Shared core | Where standards diverge |
+|---|---|---|
+| 4 Context | Issues, interested parties, scope, the MS itself | 27001 scope must reflect interfaces and dependencies |
+| 5 Leadership | Commitment, policy, roles | 9001:2026 adds quality culture and ethics |
+| 6 Planning | Risks and opportunities, objectives, planning changes | 27001 6.1.3 risk treatment and Statement of Applicability (SoA); 14001 aspects and compliance obligations; 42001 AI impact assessment |
+| 7 Support | Resources, competence, awareness, communication, documented information | |
+| 8 Operation | Operational planning and control | Each discipline's specific requirements |
+| 9 Performance evaluation | Monitoring, internal audit, management review | |
+| 10 Improvement | Nonconformity, corrective action, continual improvement | |
 
-**Phase 2: Management System Design and Documentation (150 minutes)**
-- Design integrated management system architecture addressing multiple ISO standards efficiently and consistently
-- Develop comprehensive documentation including quality manual, procedures, work instructions, and supporting forms
-- Implement training and awareness programmes ensuring organisational understanding of standards requirements and compliance responsibilities
-- Create performance measurement and monitoring systems tracking compliance effectiveness and management system performance
+Use this as an integration map: one policy set, one internal audit programme, one management review, with discipline annexes.
 
-**Phase 3: Implementation and Audit Readiness (90 minutes)**
-- Implement management system processes including operational procedures, monitoring activities, and continuous improvement mechanisms
-- Conduct internal audits and management reviews ensuring system effectiveness and compliance demonstration
-- Prepare for external certification audits including documentation readiness, employee training, and process validation
-- Establish continuous improvement culture ensuring ongoing compliance and management system enhancement
+### Certification versus conformance
+- **Accredited certification:** CB accredited to ISO/IEC 17021-1 by a national body that signs the IAF MLA. Verify in IAF CertSearch or the accreditation body's directory. Buyers and regulators usually expect this.
+- **Unaccredited certification:** cheap and fast, and often rejected by procurement teams. Check before the user pays.
+- **Second-party audit or self-declaration:** fine when a customer only wants evidence of a working system.
+- **Cycle:** stage 1 (documentation and readiness), then stage 2 (implementation), certificate, annual surveillance audits, and recertification in year three. Transitions are usually done at a surveillance or recertification audit with extra audit time.
 
-### ISO Standards Categories and Applications
+### Version-specific traps to correct
+- No "quality manual" or "preventive action" requirement since ISO 9001:2015. Risk-based thinking replaced preventive action, and "documented information" replaced manuals and procedures.
+- The ISO/IEC 27001 SoA must list all 93 Annex A controls, with justification for including or excluding each, and link them to the risk treatment plan.
+- ISO does not certify anyone. CBs do, and ISO itself publishes no certificates or logos for certified organisations.
 
-**Quality and Performance Standards**
-- **ISO 9001 Quality Management**: Implement quality management systems focusing on customer satisfaction, process approach, and continuous improvement
-- **ISO 14001 Environmental Management**: Create environmental management systems addressing environmental impact reduction and regulatory compliance
-- **ISO 45001 Occupational Health and Safety**: Design health and safety management systems protecting employee well-being and ensuring regulatory compliance
+## Idea-generation moves
 
-**Information Security and Technology Standards**
-- **ISO 27001 Information Security Management**: Implement information security management systems protecting confidentiality, integrity, and availability of information
-- **ISO 20000 IT Service Management**: Create IT service management systems ensuring reliable and efficient IT service delivery
-- **ISO 22301 Business Continuity Management**: Design business continuity management systems ensuring organisational resilience and risk management
+- **"Start from the buyer's sentence."** Quote the tender or contract clause and design the smallest certificate scope that satisfies it, then ask what a slightly wider scope would unlock.
+- **"One system, many certificates."** Map existing processes to HS clauses 4–10 before writing anything new. Gaps are usually in clause 6 discipline specifics and clause 9 evidence.
+- **"Transition as a free review."** Use the 9001:2026 or 14001:2026 transition to remove documents nobody reads.
+- **"Reuse the risk register."** One method based on ISO 31000, with filters for each discipline (information security, environmental aspects, OH&S hazards, AI impacts).
+- **"Control once, map many."** Map 27001 Annex A to SOC 2, NIST CSF 2.0 and Cyber Essentials so one control produces evidence for every framework.
 
-**Industry-Specific and Specialised Standards**
-- **ISO 13485 Medical Device Quality**: Implement medical device quality management systems meeting regulatory and industry-specific requirements
-- **ISO 26000 Social Responsibility**: Apply social responsibility guidance addressing ethical operations and stakeholder engagement
-- **ISO 50001 Energy Management**: Create energy management systems improving energy performance and reducing environmental impact
+## Challenge and pitfalls
 
-## Industry Applications
+- **Certificate-chasing.** A certificate without management review and corrective action decays into an audit-season project. Ask who reads the management review output.
+- **Scope gaming.** A 27001 scope that leaves out the product the customer buys will fail procurement due diligence.
+- **Over-documenting.** Few documents are mandatory. Write procedures only where competence alone will not deliver consistent results.
+- **Stale editions.** Old consultancy templates cite 9001:2008 concepts or 27001:2013 Annex A (114 controls). Check the edition on every template.
+- **Missed transition deadlines.** Certificates still on an old edition after the deadline are withdrawn, and recovery means a new initial certification.
+- **Assuming 42001 means AI Act compliance.** It can support EU AI Act work, but it is not a harmonised standard under the Act. Flag this, and check its current status in the Official Journal.
+- **Red-team question:** "If the CB auditor pulled one random process tomorrow, could the person doing it explain the objective, the risk and the evidence?"
 
-### Manufacturing and Production
-- **Manufacturing Quality and Process Control**: Implement ISO 9001 and industry-specific standards ensuring product quality and customer satisfaction
-- **Environmental Management and Compliance**: Apply ISO 14001 and environmental standards addressing manufacturing environmental impact and sustainability
-- **Health and Safety in Manufacturing**: Implement ISO 45001 ensuring workplace safety and regulatory compliance in manufacturing environments
+## Output shapes
 
-### Technology and Information Services
-- **IT Service Management and Quality**: Apply ISO 20000 and service management standards ensuring reliable and high-quality IT service delivery
-- **Information Security and Risk Management**: Implement ISO 27001 protecting customer data and ensuring cybersecurity compliance
-- **Software Development and Quality Assurance**: Use software quality standards ensuring reliable software development and deployment processes
+- **Standard selection matrix:** driver (customer, regulator, risk) × candidate standard × certifiable? × effort × value.
+- **Scope statement draft:** entities, sites, products and services, exclusions with justification. For 27001, also interfaces and dependencies.
+- **HS integration map:** clause 4–10 × standard, showing shared and discipline-specific processes and owners.
+- **Gap assessment table:** clause, requirement, current evidence, gap, action, owner, due date.
+- **Certification or transition timeline:** build, internal audit, management review, stage 1, stage 2, surveillance, with transition deadlines marked as hard stops.
+- **Control crosswalk:** 27001 Annex A ↔ SOC 2 / NIST CSF 2.0 / CIS Controls v8.1.
 
-### Healthcare and Life Sciences
-- **Medical Device Quality and Safety**: Implement ISO 13485 ensuring medical device safety, efficacy, and regulatory compliance
-- **Healthcare Quality Management**: Apply healthcare-specific ISO standards ensuring patient safety and service quality
-- **Clinical Research and Data Integrity**: Implement standards ensuring clinical research quality and data integrity
+## Related references
 
-### Financial Services
-- **Information Security and Data Protection**: Apply ISO 27001 and security standards protecting financial data and ensuring regulatory compliance
-- **Risk Management and Business Continuity**: Implement risk management and business continuity standards ensuring operational resilience
-- **Quality Management and Customer Service**: Use quality management standards enhancing customer service and operational effectiveness
-
-## Technology Integration
-
-### Standards Management and Compliance Platforms
-- **Standards Management Software**: Use comprehensive standards management platforms including MetricStream, Thomson Reuters, and specialist compliance tools
-- **Document Management and Version Control**: Implement robust document management systems supporting ISO documentation requirements and version control
-- **Audit Management and Tracking Systems**: Use audit management platforms tracking internal audits, external audits, and corrective action management
-
-### Process Management and Monitoring
-- **Business Process Management (BPM)**: Implement BPM systems supporting process standardisation and ISO compliance monitoring
-- **Quality Management Systems (QMS)**: Use integrated QMS platforms supporting multiple ISO standards and quality management processes
-- **Risk Management and Compliance Monitoring**: Deploy risk management systems supporting risk-based approaches to standards compliance
-
-### Training and Competency Management
-- **Learning Management Systems (LMS)**: Use LMS platforms delivering ISO standards training and tracking competency development
-- **Competency Management and Skills Tracking**: Implement systems tracking employee competency and training requirements for standards compliance
-- **Awareness and Communication Platforms**: Create communication platforms ensuring organisational awareness of standards requirements and compliance responsibilities
-
-## Performance Measurement
-
-### Compliance Achievement and Maintenance
-- **Standards Compliance Rate**: Track compliance achievement across different ISO standards and management system requirements
-- **Certification Status and Maintenance**: Monitor certification status including initial certification, surveillance audits, and renewal activities
-- **Non-Conformity and Corrective Action Management**: Track non-conformity rates and corrective action effectiveness across standards implementation
-
-### Management System Effectiveness
-- **Process Performance and Quality Metrics**: Monitor process performance indicators demonstrating management system effectiveness and continuous improvement
-- **Customer Satisfaction and Stakeholder Confidence**: Track customer satisfaction and stakeholder confidence resulting from standards compliance
-- **Risk Management and Incident Reduction**: Measure risk management effectiveness including incident reduction and risk mitigation success
-
-### Organisational Capability and Culture
-- **Employee Competency and Training Completion**: Monitor employee training completion and competency development supporting standards compliance
-- **Management System Maturity**: Assess management system maturity and integration across different standards and operational areas
-- **Continuous Improvement Culture**: Evaluate continuous improvement culture and employee engagement in standards compliance and improvement activities
-
-## Success Factors
-
-### Leadership Commitment and Governance
-- **Senior Management Leadership**: Ensure strong senior management commitment and leadership in standards implementation and compliance maintenance
-- **Clear Governance Structure**: Establish clear governance structure with defined roles and responsibilities for standards compliance
-- **Resource Commitment and Investment**: Provide adequate resources including funding, personnel, and infrastructure supporting standards implementation
-
-### Process Integration and Systematic Approach
-- **Integrated Management Systems**: Design integrated management systems addressing multiple standards efficiently and avoiding duplication
-- **Process-Based Approach**: Apply process-based approaches aligning standards requirements with operational processes and business objectives
-- **Risk-Based Thinking**: Implement risk-based thinking throughout management systems addressing uncertainties and opportunities
-
-### Cultural Change and Continuous Improvement
-- **Compliance Culture Development**: Develop organisational culture supporting standards compliance and continuous improvement
-- **Training and Competency Development**: Invest in comprehensive training and competency development ensuring organisational capability
-- **Stakeholder Engagement**: Engage stakeholders including employees, customers, and suppliers in standards implementation and compliance
-
-## Advanced Features
-
-### AI-Enhanced Standards Compliance and Monitoring
-- **Automated Compliance Monitoring**: Use AI for automated compliance monitoring including process monitoring and anomaly detection
-- **Predictive Compliance Analytics**: Implement predictive analytics identifying potential compliance issues and enabling proactive intervention
-- **Machine Learning Audit Support**: Use machine learning for audit preparation including evidence gathering and compliance assessment
-
-### Digital Transformation and Standards Integration
-- **Digital ISO Management Systems**: Implement fully digital management systems supporting paperless operations and real-time compliance monitoring
-- **IoT and Sensor-Based Monitoring**: Use IoT technology for real-time process monitoring and automatic compliance data collection
-- **Blockchain for Audit Trail and Transparency**: Apply blockchain technology for immutable audit trails and enhanced transparency
-
-### Advanced Standards Integration and Innovation
-- **Multi-Standard Certification Strategies**: Develop sophisticated strategies for managing multiple standards certifications efficiently and cost-effectively
-- **Standards-Based Innovation**: Use standards as innovation drivers identifying improvement opportunities and competitive advantages
-- **International and Sector-Specific Standards**: Implement advanced standards including sector-specific requirements and emerging international standards
-
-The ISO Standards Compliance Brainstorming Skill represents essential capability for achieving international recognition and operational excellence through systematic standards implementation. Through comprehensive application of standards compliance frameworks and management system methodologies, this skill enhances organisational credibility while improving operational performance and stakeholder confidence in organisational capabilities and commitment to excellence.
+`quality-assurance.md` · `cis-controls.md` · `gdpr-compliance-frameworks.md` · `eu-ai-act-compliance.md` · `risk-management-frameworks.md`

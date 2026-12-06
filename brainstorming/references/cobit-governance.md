@@ -1,307 +1,85 @@
-# COBIT Governance - Brainstorming Skill
+# COBIT and I&T Governance
 
-## Purpose
-Develop comprehensive IT governance strategies using COBIT (Control Objectives for Information and Related Technologies) framework to align IT investments with business objectives, manage risks, and optimise resource utilisation.
+> **Load when:** designing or assessing enterprise governance of information and technology (I&T) with COBIT. This covers tailoring a governance system, prioritising objectives, setting capability targets, mapping COBIT to other frameworks, and planning a move from COBIT 2019 to COBIT 7.
+> **Not for:** board and corporate governance in general (→ `governance-frameworks.md`), internal control over financial reporting (→ `coso-framework.md`), enterprise risk methods (→ `risk-management-frameworks.md`), ISO certification (→ `iso-standards-compliance.md`), security control catalogues (→ `cis-controls.md`).
+> **Boundary:** COBIT is a framework, not a certifiable standard, so organisations cannot be "COBIT certified" (individuals can hold COBIT certificates). For audit opinions or regulatory submissions, involve a qualified assessor.
 
-## Core Capabilities
+## Version status (flag to the user)
 
-### COBIT Framework Integration
-- **Governance vs. Management**: Clear distinction and integration between IT governance and management activities
-- **Business-IT Alignment**: Systematic alignment of IT strategy with business goals and objectives
-- **Value Creation**:  maximising business value from IT investments and initiatives
-- **Risk optimisation**: Balancing IT risks with business opportunities and requirements
+- **COBIT 7** launched in November 2026 on a web platform (ISACA's earlier date was October 2026; it slipped). ISACA says it keeps **5 domains and 40 objectives**. It adds a three-tier assessment (Board-Level, High-Level, Detailed) and cuts the design workflow from four steps to three. It adds two design factors (Organizational Health Context; Information/Data Management Strategies) and AI risk scenarios in the I&T risk profile factor.
+- **COBIT 2019** is still widely used and is the basis of most existing assessments. ISACA says COBIT 2019 access sunsets on 31 Dec 2027. The last day to buy COBIT 2019 Foundation and Design & Implementation exams is 30 Jun 2027.
+- The structures below are **COBIT 2019** unless marked. Tell the user to check COBIT 7 materials for changes to principles, components and capability scales; these were not confirmed at the time of writing. COBIT 5 (5 principles, 37 processes, ISO/IEC 15504 capability scale) is retired. Do not use its terms.
 
-### COBIT 2019 Framework Structure
+## Opening questions
 
-#### Organisation Context
-```
-Governance System Components:
-- Governance Framework: Structures, principles, and processes
-- Governance Components: Organizational structures, people, and culture
-- Design Factors: Enterprise strategy, business environment, and compliance
-- Information and Technology: I&T resources and capabilities
-- Application Areas: Specific domains requiring focused governance
-```
+Ask one at a time and skip any the user has already answered.
 
-#### Governance Principles
-- **Meeting Stakeholder Needs**: Align IT services with stakeholder requirements
-- **Covering the Enterprise End-to-End**: Comprehensive governance across all IT functions
-- **Applying Integrated Framework**: Holistic approach to governance and management
-- **Enabling Holistic Approach**: Integration with other frameworks and standards
-- **Separating Governance from Management**: Clear role definition and accountability
+1. **What triggered this?** An audit finding, a regulator (DORA, banking supervisors), a board request, a merger, an AI programme or a cost review. The trigger decides which objectives come first.
+2. **Design, assess or map?** Designing a tailored governance system, assessing current capability, or mapping COBIT to frameworks already in use.
+3. **Which version are you on?** COBIT 5, 2019 or 7, and whether there is a deadline or certificate concern.
+4. **How big and how regulated are you?** Enterprise size is a design factor, and a 50-person firm needs a small subset of objectives.
+5. **What already exists?** ITIL 4, ISO/IEC 27001, ISO/IEC 38500, NIST CSF 2.0, COSO, an enterprise risk register. COBIT should sit above these, not replace them.
+6. **Who owns I&T governance?** Board committee, CIO, CRO. Without a sponsor at the EDM level the design stays on paper.
 
-### Governance Objectives Framework
+## Frameworks and tools
 
-#### Governance Objectives (EDM)
-**EDM01 - Ensure Governance Framework Setting and Maintenance**
-- Governance framework establishment and continuous improvement
-- Stakeholder communication and engagement strategies
-- Decision-making processes and accountability structures
-- Performance measurement and monitoring systems
+### Principles (COBIT 2019)
+- **Six governance-system principles:** provide stakeholder value; holistic approach; dynamic governance system; governance distinct from management; tailored to enterprise needs; end-to-end governance system.
+- **Three governance-framework principles:** based on a conceptual model; open and flexible; aligned to major standards.
 
-**EDM02 - Ensure Benefits Delivery**
-- Business value realization from IT investments
-- Portfolio optimisation and benefit tracking
-- ROI measurement and value demonstration
-- Stakeholder value creation and communication
+### 40 governance and management objectives
 
-**EDM03 - Ensure Risk Optimisation**
-- IT risk appetite definition and communication
-- Risk governance framework implementation
-- Risk monitoring and reporting processes
-- Risk-based decision making integration
+| Domain | IDs | Use in a session |
+|---|---|---|
+| Evaluate, Direct and Monitor (governance) | EDM01–EDM05 | Board-level: framework setting, benefits, risk optimisation (EDM03), resources, stakeholder engagement |
+| Align, Plan and Organise | APO01–APO14 | Strategy, architecture, innovation, portfolio, budget, people, relationships, service agreements, vendors (APO10), quality, risk (APO12), security (APO13), data (APO14) |
+| Build, Acquire and Implement | BAI01–BAI11 | Programmes, requirements, solutions, availability, organisational change, IT changes (BAI06), assets, configuration, projects (BAI11) |
+| Deliver, Service and Support | DSS01–DSS06 | Operations, requests and incidents (DSS02), problems, continuity (DSS04), security services (DSS05), business process controls |
+| Monitor, Evaluate and Assess | MEA01–MEA04 | Performance, internal control (MEA02), external compliance (MEA03), assurance (MEA04) |
 
-**EDM04 - Ensure Resource Optimisation**
-- IT resource allocation and utilisation optimisation
-- Investment prioritisation and portfolio management
-- Capability development and resource planning
-- Performance monitoring and improvement
+### Seven components of the governance system (COBIT 2019)
+Processes; organisational structures; principles, policies and procedures; information; culture, ethics and behaviour; people, skills and competencies; services, infrastructure and applications. For each priority objective, ask which component is the weakest. It is often culture or skills, not process.
 
-**EDM05 - Ensure Stakeholder Engagement**
-- Stakeholder identification and analysis
-- Communication strategy and engagement planning
-- Feedback collection and integration processes
-- Relationship management and satisfaction monitoring
+### Design factors: the tailoring engine
+COBIT 2019 has **11**: enterprise strategy; enterprise goals; risk profile; I&T-related issues; threat landscape; compliance requirements; role of IT; sourcing model for IT; IT implementation methods; technology adoption strategy; enterprise size. COBIT 7 adds the two named above.
+How to apply: score each factor for the organisation, use the ISACA design toolkit (spreadsheet in 2019, web platform in 7) to get objective importance scores, then refine. The COBIT 2019 steps were: understand context and strategy, determine initial scope, refine scope, resolve conflicts and conclude design. Use the goals cascade (stakeholder drivers → enterprise goals EG01–EG13 → alignment goals AG01–AG13 → objectives) to justify each priority.
 
-### Management Objectives Integration
+### Focus areas (COBIT 2019 published guides)
+Small and medium enterprises, information security, I&T risk, DevOps. They apply variants of the core model to a context, so use them instead of inventing a custom subset.
 
-#### Align, Plan and Organise (APO)
-- **Strategic Planning**: IT strategy development and business alignment
-- **Architecture Management**: Enterprise and solution architecture governance
-- **Innovation Management**: Technology innovation and digital transformation
-- **Portfolio Management**: Project and service portfolio optimisation
+### Capability and maturity (COBIT 2019, CMMI-based)
+Process **capability levels 0–5** (0 incomplete, 1 initial, 2 managed, 3 defined, 4 quantitative, 5 optimising) apply to process activities within an objective. **Maturity levels** apply to focus areas. Set a *target* level for each priority objective from the design, not "level 3 everywhere". COBIT 7 adds a three-tier assessment model; check how its scale relates before mixing results.
 
-#### Build, Acquire and Implement (BAI)
-- **Program Management**: IT program and project governance
-- **Requirements Management**: Business requirements and solution design
-- **Solution Delivery**: System development and implementation governance
-- **Availability Management**: Service availability and capacity planning
+### Mapping to neighbours
+ISO/IEC 38500 (board-level principles) ↔ EDM. ITIL 4 ↔ DSS and BAI06. ISO/IEC 27001:2022 ↔ APO13, DSS05. COSO 2013 ↔ MEA02. NIST CSF 2.0 Govern function ↔ EDM and APO12. EU DORA ICT risk framework ↔ APO12, DSS04, BAI06, APO10.
 
-#### Deliver, Service and Support (DSS)
-- **Operations Management**: IT service delivery and operations
-- **Service Desk**: User support and service management
-- **Incident Management**: Problem resolution and service restoration
-- **Data Management**: Information governance and data quality
+## Idea-generation moves
 
-#### Monitor, Evaluate and Assess (MEA)
-- **Performance Monitoring**: KPI tracking and performance assessment
-- **Compliance Management**: Regulatory and policy compliance monitoring
-- **Internal Audit**: Independent assurance and control evaluation
-- **Risk Assessment**: Continuous risk monitoring and evaluation
+- **"Design factors first, objectives second."** Refuse to pick objectives until the 11 (or 13) factors are scored. This stops the 40-objective boil-the-ocean plan.
+- **"Top ten, not forty."** Ask which ten objectives would most change the board's next decision, and park the rest with a review date.
+- **"Who sits in EDM?"** Name the governance body for each EDM objective. A blank cell is the finding.
+- **"Component sweep."** For one priority objective, walk all seven components and ask which one would fail first under audit.
+- **"AI through the cascade."** Trace an AI initiative from enterprise goal to APO12, APO14 and BAI03, and see where accountability breaks.
 
-### Strategic Implementation Approach
+## Challenge and pitfalls
 
-#### Governance Design Process
-```
-Design Methodology:
-1. Understand Enterprise Context
-   - Business strategy and objectives analysis
-   - Stakeholder requirements identification
-   - Risk landscape assessment
-   - Technology environment evaluation
+- **Teaching COBIT 5 as current.** Five principles, 37 processes and ISO/IEC 15504 levels are out of date. Correct them early.
+- **Capability inflation.** A target of level 4–5 everywhere is cost without benefit. Targets must trace to design-factor scores.
+- **Framework stacking.** COBIT is an umbrella. Duplicating ITIL or ISO 27001 content inside COBIT documents creates two sources of truth.
+- **Governance mistaken for management.** If EDM decisions are made by the CIO's team alone, principle 4 is broken.
+- **Small organisation overkill.** Use the SME focus area, or a lighter approach, before adopting the full model.
+- **Version timing.** Starting a big COBIT 2019 programme in 2027 without a COBIT 7 bridge plan creates rework.
+- **Red-team question:** "Which board decision in the last year would have been different if this governance system had existed?"
 
-2. Define Governance System
-   - Governance structure design
-   - Role and responsibility assignment
-   - Decision rights allocation
-   - Performance measurement definition
+## Output shapes
 
-3. Implement Governance Processes
-   - Process design and documentation
-   - Tool selection and implementation
-   - Training and capability development
-   - Change management execution
+- **Design-factor worksheet:** factor, assessed value, rationale, effect on objectives.
+- **Objective priority heatmap:** 40 objectives × importance score × current versus target capability.
+- **Governance RACI:** EDM and key APO objectives × board, executive committee, CIO, CRO, CISO, business owners.
+- **Component gap table:** priority objective × seven components → gap and action.
+- **Framework crosswalk:** COBIT objective ↔ ISO/IEC 27001 / ITIL 4 / NIST CSF 2.0 / DORA articles.
+- **COBIT 2019 → 7 bridge plan:** what carries over, what to re-assess, and certificate timing.
 
-4. Monitor and Improve
-   - Performance monitoring and evaluation
-   - Continuous improvement implementation
-   - Stakeholder feedback integration
-   - Framework evolution and adaptation
-```
+## Related references
 
-#### Maturity Assessment and Improvement
-- **Current State Assessment**: Evaluate existing governance maturity
-- **Target State Definition**: Define desired governance capability level
-- **Gap Analysis**: Identify improvement opportunities and priorities
-- **Roadmap Development**: Create implementation plan and timeline
-
-### Business Value Realization
-
-#### Value Creation Framework
-- **Business Case Development**: Justify IT investments with clear business value
-- **Benefit Identification**: Define measurable benefits and success criteria
-- **Value Tracking**: Monitor and report on value realization progress
-- **Stakeholder Communication**: Regular communication of achieved benefits
-
-#### Investment Optimisation
-- **Portfolio Prioritisation**: Align IT investments with strategic priorities
-- **Resource Allocation**:  optimise distribution of IT resources and capabilities
-- **Cost Management**: Control and optimise IT spending and investments
-- **ROI Measurement**: Quantify return on IT investments and initiatives
-
-### Risk Management Integration
-
-#### IT Risk Governance
-- **Risk Strategy**: Define IT risk appetite and tolerance levels
-- **Risk Framework**: Integrate IT risk management with enterprise risk management
-- **Risk Monitoring**: Continuous monitoring and reporting of IT risks
-- **Risk Response**: Systematic approach to risk mitigation and response
-
-#### Compliance and Control
-- **Regulatory Compliance**: Ensure adherence to relevant laws and regulations
-- **Internal Controls**: Implement and monitor IT controls and processes
-- **Audit Management**: Support internal and external audit activities
-- **Policy Management**: Develop and maintain IT policies and standards
-
-### Organisational Structure and Roles
-
-#### Governance Bodies
-- **Board of Directors**: Ultimate accountability for IT governance
-- **IT Steering Committee**: Strategic IT decision making and oversight
-- **Architecture Review Board**: Technical architecture governance and standards
-- **Risk Committee**: IT risk oversight and management
-
-#### Role Definitions
-- **Chief Information Officer**: Senior IT leadership and strategy
-- **IT Governance Officer**: Governance framework implementation and monitoring
-- **Enterprise Architect**: Architecture standards and technology direction
-- **Risk Manager**: IT risk assessment and mitigation coordination
-
-### Performance Measurement and Monitoring
-
-#### Key Performance Indicators (KPIs)
-```
-Governance KPIs:
-- Stakeholder Satisfaction: Stakeholder feedback and engagement scores
-- Value Realization: Business value delivered from IT investments
-- Risk Position: IT risk exposure and mitigation effectiveness
-- Resource optimisation: IT resource utilisation and efficiency
-- Compliance Level: Adherence to policies and regulatory requirements
-```
-
-#### Balanced Scorecard Approach
-- **Financial Perspective**: Cost management and value delivery
-- **Stakeholder Perspective**: User satisfaction and business alignment
-- **Process Perspective**: Efficiency and effectiveness of IT processes
-- **Learning and Growth**: IT capability development and innovation
-
-### Industry-Specific Applications
-
-#### Financial Services
-- **Regulatory Compliance**: Banking and financial regulations (Basel, Solvency, etc.)
-- **Risk Management**: Credit, operational, and market risk IT governance
-- **Customer Data Protection**: Privacy and data governance requirements
-- **Digital Transformation**: Fintech innovation and legacy modernization
-
-#### Healthcare
-- **Patient Data Protection**: HIPAA compliance and healthcare data governance
-- **Clinical Systems**: Electronic health record and clinical system governance
-- **Medical Device Integration**: Connected device security and management
-- **Research and Development**: Clinical research IT governance and compliance
-
-#### Manufacturing
-- **Operational Technology**: IT/OT integration and governance
-- **Supply Chain Systems**: Supplier and logistics system governance
-- **Quality Management**: Manufacturing quality system IT governance
-- **Industry 4.0**: Smart manufacturing and IoT governance
-
-### Technology Integration
-
-#### Digital Transformation Governance
-- **Cloud Governance**: Multi-cloud strategy and governance framework
-- **Data Governance**: Enterprise data management and analytics governance
-- **AI and Analytics**: Artificial intelligence and machine learning governance
-- **Cybersecurity**: Information security governance and risk management
-
-#### Emerging Technology Management
-- **Innovation Pipeline**: Emerging technology evaluation and adoption
-- **Technology Standards**: Architecture standards and technology choices
-- **Vendor Management**: Strategic vendor relationship governance
-- **Technology Debt**: Legacy system management and modernization
-
-### Implementation Methodology
-
-#### Phased Implementation Approach
-**Phase 1: Foundation**
-- Governance framework establishment
-- Key stakeholder engagement and buy-in
-- Basic performance measurement implementation
-- Essential policies and procedures development
-
-**Phase 2: Enhancement**
-- Advanced governance processes implementation
-- Comprehensive performance monitoring
-- Risk management integration
-- Stakeholder engagement optimisation
-
-**Phase 3: optimisation**
-- Continuous improvement processes
-- Advanced analytics and reporting
-- Integrated governance and management
-- Strategic value realization
-
-#### Change Management
-- **Stakeholder Communication**: Clear communication of governance benefits and changes
-- **Training and Education**: Governance awareness and capability development
-- **Cultural Change**: Embedding governance mindset and behaviours
-- **Success Recognition**: Celebrating governance achievements and improvements
-
-### Success Metrics and Assessment
-
-#### Governance Maturity Levels
-```
-Maturity Assessment:
-Level 0: Incomplete - Ad hoc, undefined processes
-Level 1: Performed - Basic governance processes in place
-Level 2: Managed - Documented and managed processes
-Level 3: Established - standardised and integrated processes
-Level 4: Predictable - Measured and controlled processes
-Level 5: optimised - Continuously improving processes
-```
-
-#### Business Impact Measurement
-- **Value Delivery**: Measurable business benefits from IT governance
-- **Risk Reduction**: Decreased IT-related risks and incidents
-- **Efficiency Gains**: Improved IT operational efficiency and effectiveness
-- **Stakeholder Satisfaction**: Enhanced stakeholder confidence and trust
-
-### Integration with Other Frameworks
-
-#### Framework Alignment
-- **ITIL**: IT service management process integration
-- **ISO 27001**: Information security management alignment
-- **PMI**: Project management methodology integration
-- **TOGAF**: Enterprise architecture framework alignment
-
-#### Standards and Regulations
-- **Sarbanes-Oxley**: Financial reporting and internal control compliance
-- **GDPR**: Data protection and privacy governance
-- **Industry Standards**: Sector-specific regulatory requirements
-- **International Standards**: Global governance and control frameworks
-
-### Future Evolution and Adaptation
-
-#### Governance Trends
-- **Agile Governance**: Adaptive and responsive governance models
-- **DevOps Integration**: Development and operations governance alignment
-- **Digital Business**: Digital-first governance strategies
-- **Ecosystem Governance**: Extended enterprise and partner governance
-
-#### Continuous Improvement
-- **Feedback Integration**: Stakeholder feedback and lessons learned incorporation
-- **Benchmark Analysis**: Industry best practice adoption and adaptation
-- **Innovation Integration**: Emerging technology and methodology adoption
-- **Strategic Evolution**: Governance model evolution with business strategy
-
-### Success Factors
-- **Executive Commitment**: Strong leadership support and engagement
-- **Stakeholder Alignment**: Clear understanding and agreement on governance objectives
-- **Process Integration**: Seamless integration with existing business processes
-- **Measurement Focus**: Data-driven decision making and continuous improvement
-- **Cultural Embedding**: Governance mindset integration throughout the organisation
-
-## Advanced Features
-- **AI-Powered Governance Analytics**: Machine learning for governance performance analysis and prediction
-- **Automated Compliance Monitoring**: Real-time monitoring and reporting of governance compliance
-- **Dynamic Risk Assessment**: Continuous risk evaluation and adaptive governance responses
-- **Predictive Value Modelling**: Advanced analytics for IT investment value prediction
+`governance-frameworks.md` · `coso-framework.md` · `risk-management-frameworks.md` · `iso-standards-compliance.md` · `dora-resilience.md`

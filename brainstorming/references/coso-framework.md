@@ -1,306 +1,94 @@
-# COSO Framework - Brainstorming Skill
+# COSO Internal Control and ERM
 
-## Purpose
-Develop comprehensive internal control and risk management strategies using the Committee of Sponsoring Organizations of the Treadway Commission (COSO) framework to enhance organisational governance, risk management, and fraud prevention capabilities.
+> **Load when:** designing, assessing or reporting on internal control or enterprise risk management with the COSO frameworks. This covers SOX 404 and ICFR programmes, UK Corporate Governance Code Provision 29 declarations, internal control over sustainability reporting, and ERM design.
+> **Not for:** I&T governance design (→ `cobit-governance.md`), board structure and wider corporate governance (→ `governance-frameworks.md`), risk method choice such as ISO 31000 or bow-ties (→ `risk-management-frameworks.md`), real-time risk sensing (→ `dynamic-risk-assessment.md`), financial stress tests (→ `financial-modelling-stress-testing.md`).
+> **Boundary:** not legal, audit or accounting advice. Material weakness conclusions, SEC filings and board declarations need the company's auditors and counsel.
 
-## Core Capabilities
+The Committee of Sponsoring Organizations of the Treadway Commission (COSO) publishes the frameworks. COSO does not regulate anyone. Laws, listing rules and codes make the frameworks matter.
 
-### COSO Framework Understanding
-- **Internal Control Framework**: Comprehensive internal control system design and implementation
-- **Enterprise Risk Management**: Integrated approach to organisational risk management
-- **Fraud Prevention**: Anti-fraud controls and detection mechanisms
-- **Governance Integration**: Alignment of controls with organisational governance
+## Opening questions
 
-### COSO Internal Control Framework
+Ask one at a time and skip any the user has already answered.
 
-#### Five Components of Internal Control
+1. **What is driving this?** SOX 404 (US-listed), UK Code Provision 29 (UK-listed), a lender or regulator, sustainability assurance, or management wanting better ERM. Each has a different scope and evidence standard.
+2. **Which objectives are in scope?** Operations, reporting (financial or non-financial, internal or external) or compliance. ICFR alone is narrower than Provision 29.
+3. **Who is the declaring party?** Management (SOX 404(a)), the external auditor (404(b)) or the board (Provision 29). What is the filer status or listing category?
+4. **What exists today?** Risk and control matrices, process narratives, ITGC testing, internal audit, a risk register, a risk appetite statement.
+5. **When is the first reporting date?** For Provision 29 and new SOX filers, the balance sheet date drives back-planning of design, testing and remediation.
 
-**Control Environment**
-```
-Foundation Elements:
-- Integrity and Ethical Values: Organizational culture and commitment to ethics
-- Board of Directors: Independent and competent board oversight
-- Management Philosophy: Leadership approach to business risks and control
-- Organizational Structure: Clear reporting relationships and responsibilities
-- Competence: Knowledge, skills, and training requirements
-- Human Resources: Personnel policies and practices
-- Authority and Responsibility: Clear delegation and accountability
-```
+## Frameworks and tools
 
-**Risk Assessment**
-- **Objective Setting**: Clear, measurable organisational objectives
-- **Risk Identification**: Comprehensive identification of internal and external risks
-- **Risk Analysis**: Assessment of likelihood and impact of identified risks
-- **Risk Response**: Strategies for managing and mitigating risks
-- **Change Management**: Assessment of risks from organisational changes
+### Internal Control – Integrated Framework (2013): 5 components, 17 principles
+The current version. It superseded the 1992 framework in December 2014. Effective control needs every component and relevant principle **present and functioning**, and the components **operating together**.
 
-**Control Activities**
-- **Preventive Controls**: Activities designed to prevent errors or fraud
-- **Detective Controls**: Activities designed to identify problems after they occur
-- **Performance Reviews**: Regular analysis of actual vs. expected performance
-- **Information Processing**: Controls over information systems and processing
-- **Physical Controls**: Safeguarding of assets and records
-- **Segregation of Duties**: Separation of incompatible functions
+| Component | Principles (gap-analysis prompt) |
+|---|---|
+| Control environment | 1 Commitment to integrity and ethical values · 2 Board independence and oversight · 3 Structures, reporting lines, authorities · 4 Commitment to competence · 5 Accountability |
+| Risk assessment | 6 Suitable, clear objectives · 7 Identifies and analyses risk · 8 Considers fraud risk · 9 Identifies and assesses significant change |
+| Control activities | 10 Selects and develops control activities · 11 General controls over technology · 12 Deploys through policies and procedures |
+| Information and communication | 13 Relevant, quality information · 14 Internal communication · 15 External communication |
+| Monitoring activities | 16 Ongoing and/or separate evaluations · 17 Evaluates and communicates deficiencies |
 
-**Information and Communication**
-- **Information Systems**: Reliable and relevant information capture and processing
-- **Internal Communication**: Effective communication within the organisation
-- **External Communication**: Communication with external parties and stakeholders
-- **Information Quality**: Accurate, complete, and timely information
-- **Communication Channels**: Appropriate and accessible communication methods
+Use it as a checklist. For each principle ask: "What evidence would show this is present and functioning?" The 2013 framework also lists 77 "points of focus". These are considerations, not required checklists.
 
-**Monitoring Activities**
-- **Ongoing Monitoring**: Regular surveillance of internal control effectiveness
-- **Separate Evaluations**: Periodic independent assessments of controls
-- **Reporting Deficiencies**: Systematic reporting of control weaknesses
-- **Management Response**: Timely corrective action for identified deficiencies
-- **Board Oversight**: Board-level monitoring and oversight activities
+### COSO companion guidance worth naming
+- **Achieving Effective Internal Control over Sustainability Reporting (ICSR), March 2023:** applies the 17 principles to ESG data. Use it for CSRD, ISSB or SEC climate-adjacent work. Check whether those rules currently apply to the user, because they have been delayed or changed.
+- **Fraud Risk Management Guide, 2nd ed. (COSO and ACFE, 2023):** expands principle 8.
+- **Achieving Effective Internal Control over Generative AI (February 2026):** applies the 2013 framework to GenAI risks such as prompt manipulation, model drift and configuration changes.
+- COSO also issued 2026 ERM application guidance and board-oversight guidance. These are application guides; the 2013 and 2017 frameworks have not been replaced.
 
-### COSO Enterprise Risk Management (ERM) Framework
+### ERM – Integrating with Strategy and Performance (2017): 5 components, 20 principles
 
-#### ERM Components
+| Component | Principles |
+|---|---|
+| Governance and culture | 1 Board risk oversight · 2 Operating structures · 3 Desired culture · 4 Commitment to core values · 5 Attracts, develops, retains capable people |
+| Strategy and objective-setting | 6 Analyses business context · 7 Defines risk appetite · 8 Evaluates alternative strategies · 9 Formulates business objectives |
+| Performance | 10 Identifies risk · 11 Assesses severity · 12 Prioritises risks · 13 Implements responses · 14 Develops portfolio view |
+| Review and revision | 15 Assesses substantial change · 16 Reviews risk and performance · 17 Pursues improvement in ERM |
+| Information, communication and reporting | 18 Leverages information and technology · 19 Communicates risk information · 20 Reports on risk, culture and performance |
 
-**Governance and Culture**
-- **Board Risk Oversight**: Board responsibility for risk oversight and governance
-- **Operating Structure**: Organisational structures supporting effective risk management
-- **Desired Culture**: Cultural values supporting risk-aware decision making
-- **Core Values**: Fundamental beliefs guiding organisational behaviour
-- **Commitment to Integrity**: Ethical leadership and organisational integrity
+Use ERM for strategy-level risk (appetite, portfolio view, strategy choice) and the 2013 framework for control over specific objectives. Do not force one into the other.
 
-**Strategy and Objective-Setting**
-- **Risk Appetite**: Level of risk acceptable to achieve organisational objectives
-- **Enterprise Objectives**: Strategic and operational objectives alignment
-- **Alternative Strategies**: Evaluation of strategic alternatives and risks
-- **Business Objectives**: Specific, measurable business performance targets
-- **Risk Profile**: Understanding of risks inherent in chosen strategy
+### Regulatory drivers
 
-**Performance**
-- **Risk Identification**: Comprehensive identification of risks affecting objectives
-- **Risk Assessment**: Analysis of likelihood and impact of identified risks
-- **Risk Prioritisation**: Ranking and prioritisation of risks for management attention
-- **Risk Responses**: Selection and implementation of risk response strategies
-- **Portfolio View**: Aggregate risk view across the enterprise
+| Regime | What it requires | Notes |
+|---|---|---|
+| SOX 302 / 404(a) (US) | CEO/CFO certifications; management's annual ICFR assessment using a suitable framework (COSO 2013 in practice) | SEC 2007 interpretive guidance for management |
+| SOX 404(b) | External auditor attests to ICFR, under PCAOB AS 2201 | Accelerated and large accelerated filers only. A May 2026 SEC proposal would exempt all non-accelerated filers and raise the large accelerated filer threshold to $2bn public float. **Proposed, not adopted; check status** |
+| UK Corporate Governance Code 2024, Provision 29 | Board monitors the risk management and internal control framework and declares the **effectiveness of material controls as at the balance sheet date**, explaining any that were not effective | Applies to financial years beginning **on or after 1 January 2026**, so first declarations appear in 2027 reports. Comply or explain. Covers financial, operational, reporting and compliance controls. Materiality is company-specific. The FRC does not require auditors to test material controls for it |
+| Deficiency ladder (US) | Control deficiency → significant deficiency → material weakness (reasonable possibility of a material misstatement not being prevented or detected on time) | A material weakness means ICFR is not effective |
 
-**Review and Revision**
-- **Performance Assessment**: Evaluation of ERM effectiveness and value creation
-- **Risk Profile Changes**: Recognition and response to evolving risk environment
-- **Information Revision**: Updates to risk information and communication systems
-- **Continuous Improvement**: Ongoing enhancement of ERM capabilities
-- **Cultural Adaptation**: Evolution of risk culture and organisational learning
+Also relevant: the IIA Three Lines Model (2020) talks about roles (governing body, management in first and second line roles, internal audit) rather than rigid "lines". The IIA Global Internal Audit Standards took effect 9 January 2025.
 
-**Information, Communication and Reporting**
-- **Risk Information**: Relevant, accurate, and timely risk information
-- **Communication Channels**: Effective internal and external communication
-- **Reporting**: Regular risk reporting to stakeholders and decision makers
-- **Information Systems**: Technology supporting risk information management
-- **Data Quality**: Reliable and accurate risk data and information
+## Idea-generation moves
 
-### Strategic Implementation Approach
+- **"Principle × evidence."** For each of the 17 principles, name one artefact an auditor would ask for. Blanks are the gap list.
+- **"Top-down, risk-based."** Start from material accounts and disclosures (ICFR) or principal risks (Provision 29), then key controls. Do not start from an inventory of every control.
+- **"Which controls would the board stake its name on?"** A Provision 29 framing for selecting material controls.
+- **"Override drill."** Ask how a senior manager could bypass each key control: journal entries, estimates, vendor master changes.
+- **"ITGC dependency trace."** For each automated or key report control, name the ITGC (access, change, operations) it relies on.
+- **"Appetite to threshold."** Turn a vague risk appetite statement into KRIs with tolerances (ERM principle 7).
 
-#### Assessment and Gap Analysis
-```
-Implementation Process:
-1. Current State Assessment
-   - Existing control environment evaluation
-   - Risk management maturity assessment
-   - Control activity effectiveness review
-   - Information and communication evaluation
+## Challenge and pitfalls
 
-2. Target State Design
-   - Control framework design and structure
-   - Risk management process definition
-   - Governance structure establishment
-   - Performance measurement system
+- **Using 1992 vocabulary** ("management philosophy and operating style" as a standalone element) instead of the 17 principles.
+- **Over-controlling low risk.** Hundreds of key controls create testing cost without assurance. Rationalise to the risks that matter.
+- **Key vs non-key confusion.** Only key controls need testing for the opinion, so document why each one is key.
+- **ITGCs left out.** Automated controls are only as reliable as access and change management.
+- **Testing design but not operation.** Provision 29 and 404 both need operating effectiveness evidence, though the board, not the auditor, owns that evidence for Provision 29.
+- **Copying SOX into Provision 29.** Provision 29 is broader than financial reporting, but needs proportion, not a SOX-scale programme.
+- **ERM as a register.** A list of risks with no link to strategy, appetite or decisions is not ERM under the 2017 framework.
+- **Red-team question:** "If a material weakness were disclosed next quarter, which control would it most likely be, and why have we not tested it?"
 
-3. Gap Analysis and Planning
-   - Control deficiency identification
-   - Risk management capability gaps
-   - Implementation priority setting
-   - Resource requirement planning
+## Output shapes
 
-4. Implementation and Monitoring
-   - Phased implementation execution
-   - Change management and training
-   - Monitoring and measurement systems
-   - Continuous improvement processes
-```
+- **17-principle gap table:** principle, current evidence, assessment (present/functioning), gap, owner, action.
+- **Risk and control matrix (RCM):** process, risk, assertion, control, key?, type (manual/automated, preventive/detective), frequency, owner, ITGC dependency, test approach.
+- **Material controls inventory (Provision 29):** principal risk, material control, assurance source (1st, 2nd or 3rd line, or external), last evidence date, effectiveness conclusion.
+- **Deficiency evaluation worksheet:** deficiency, likelihood, magnitude, compensating controls, classification, remediation date.
+- **ERM canvas:** strategy, objectives, appetite statement, top risks, responses, KRIs, portfolio view.
+- **Reporting timeline:** back-planned from the balance sheet date through design, walkthroughs, testing, remediation and dry-run declaration.
 
-#### Risk-Based Approach
-- **Risk Prioritisation**: Focus implementation efforts on highest-risk areas
-- **Control Mapping**: Align control activities with identified risks
-- **Testing Strategy**: Risk-based approach to control testing and validation
-- **Continuous Monitoring**: Ongoing risk and control monitoring systems
+## Related references
 
-### Industry-Specific Applications
-
-#### Financial Services
-- **Regulatory Compliance**: Banking regulations (Basel III, Dodd-Frank, MiFID)
-- **Credit Risk Management**: Loan portfolio and credit risk controls
-- **Market Risk Management**: Trading and investment risk controls
-- **Operational Risk**: Process, people, and system risk management
-- **Anti-Money Laundering**: AML controls and compliance programs
-
-#### Healthcare
-- **Patient Safety**: Clinical risk management and patient safety controls
-- **Regulatory Compliance**: Healthcare regulations (HIPAA, FDA, CMS)
-- **Quality Assurance**: Clinical quality and patient care controls
-- **Data Privacy**: Patient information protection and privacy controls
-- **Revenue Cycle**: Healthcare billing and revenue recognition controls
-
-#### Manufacturing
-- **Quality Control**: Product quality and manufacturing process controls
-- **Supply Chain Risk**: Supplier and logistics risk management
-- **Environmental Compliance**: Environmental and safety regulatory compliance
-- **Operational Excellence**: Manufacturing efficiency and performance controls
-- **Intellectual Property**: Technology and trade secret protection
-
-#### Technology Sector
-- **Data Security**: Information security and cybersecurity controls
-- **Software Development**: Development lifecycle and quality controls
-- **Privacy Compliance**: Data protection and privacy regulatory compliance
-- **Vendor Management**: Third-party risk and vendor management controls
-- **Innovation Protection**: Intellectual property and competitive advantage protection
-
-### Control Design and Implementation
-
-#### Control Activity Categories
-- **Authorization Controls**: Approval requirements and authorization limits
-- **Reconciliation Controls**: Independent verification and balancing procedures
-- **Review Controls**: Management review and analysis of performance
-- **Verification Controls**: Independent checking and verification procedures
-- **Physical Controls**: Asset protection and access controls
-
-#### Control Documentation
-- **Control Narratives**: Detailed description of control design and operation
-- **Process Flows**: Visual representation of business processes and controls
-- **Control Matrices**: Mapping of risks to controls and control activities
-- **Testing Procedures**: Documentation of control testing methods and frequency
-- **Deficiency Tracking**: Systematic tracking and resolution of control deficiencies
-
-### Performance Measurement and Monitoring
-
-#### Key Risk Indicators (KRIs)
-```
-Risk Monitoring Metrics:
-- Operational Risk: Process failure rates, system downtime, error rates
-- Financial Risk: Cash flow variance, budget variance, credit losses
-- Compliance Risk: Regulatory violations, audit findings, policy exceptions
-- Strategic Risk: Market share changes, competitive position, customer satisfaction
-- Reputational Risk: Brand perception, media coverage, stakeholder sentiment
-```
-
-#### Control Effectiveness Metrics
-- **Control Testing Results**: Pass/fail rates and deficiency identification
-- **Remediation Timeliness**: Speed of control deficiency resolution
-- **Control Coverage**: Percentage of risks covered by effective controls
-- **Management Responsiveness**: Management response to control issues
-- **Continuous Monitoring**: Real-time control monitoring and alerting
-
-### Technology Integration
-
-#### Control Automation
-- **Automated Controls**: Technology-enabled preventive and detective controls
-- **Continuous Monitoring**: Real-time monitoring of control effectiveness
-- **Data Analytics**: Advanced analytics for control testing and monitoring
-- **Exception Reporting**: Automated identification and reporting of control exceptions
-- **Workflow Management**: Automated control testing and remediation workflows
-
-#### Risk Management Technology
-- **Risk Registers**: Technology platforms for risk identification and tracking
-- **Risk Assessment Tools**: Automated risk assessment and quantification
-- **Dashboard Reporting**: Executive dashboards for risk and control visibility
-- **Integration Platforms**: Integration with business systems and data sources
-- **Mobile Applications**: Mobile access to risk and control information
-
-### Governance and Organisational Structure
-
-#### Three Lines Model
-- **First Line**: Business operations and frontline risk management
-- **Second Line**: Risk management and compliance functions
-- **Third Line**: Internal audit and independent assurance
-- **Board and Senior Management**: Ultimate accountability and oversight
-- **External Assurance**: Independent external assurance and validation
-
-#### Roles and Responsibilities
-- **Chief Executive Officer**: Overall responsibility for internal control and risk management
-- **Chief Financial Officer**: Financial reporting controls and financial risk management
-- **Chief Risk Officer**: Enterprise risk management program leadership
-- **Chief Compliance Officer**: Regulatory compliance and ethics programs
-- **Chief Audit Executive**: Independent assurance and control evaluation
-
-### Regulatory Compliance Integration
-
-#### Financial Reporting Controls
-- **Sarbanes-Oxley Compliance**: SOX section 404 internal control requirements
-- **SEC Reporting**: Public company financial reporting controls
-- **External Auditor Coordination**: Collaboration with external auditors
-- **Management Certification**: Management assertion on control effectiveness
-- **Disclosure Controls**: Controls over public disclosure and communication
-
-#### Industry-Specific Regulations
-- **Banking Regulations**: Federal Reserve, OCC, FDIC requirements
-- **Healthcare Regulations**: CMS, FDA, HHS regulatory compliance
-- **Environmental Regulations**: EPA and environmental compliance requirements
-- **Data Protection**: GDPR, CCPA, and privacy regulation compliance
-- **Anti-Corruption**: Foreign Corrupt Practices Act (FCPA) compliance
-
-### Crisis Management and Business Continuity
-
-#### Business Continuity Planning
-- **Risk Assessment**: Business impact analysis and risk assessment
-- **Continuity Planning**: Business continuity and disaster recovery planning
-- **Crisis Management**: Crisis response and communication planning
-- **Testing and Validation**: Business continuity plan testing and validation
-- **Recovery Procedures**: Business recovery and restoration procedures
-
-#### Fraud Prevention and Detection
-- **Fraud Risk Assessment**: Systematic identification of fraud risks
-- **Anti-Fraud Controls**: Preventive and detective fraud controls
-- **Whistleblower Programs**: Anonymous reporting and investigation procedures
-- **Fraud Investigation**: Systematic fraud investigation and resolution
-- **Recovery and Prevention**: Asset recovery and fraud prevention improvement
-
-### Success Metrics and Evaluation
-
-#### Control Effectiveness Assessment
-- **Control Testing Results**: Quantitative assessment of control effectiveness
-- **Risk Mitigation**: Measurement of risk reduction from control implementation
-- **Incident Reduction**: Decrease in control failures and risk events
-- **Stakeholder Confidence**: Improved stakeholder and investor confidence
-- **Regulatory Feedback**: Positive regulatory examination and audit results
-
-#### Organisational Value Creation
-- **Operational Efficiency**: Process improvements and cost reductions
-- **Risk-Adjusted Returns**: Improved risk-adjusted business performance
-- **Compliance Cost Reduction**: Reduced regulatory compliance costs
-- **Decision Quality**: Better informed business decision making
-- **Stakeholder Trust**: Enhanced stakeholder confidence and trust
-
-### Continuous Improvement
-
-#### Framework Evolution
-- **Best Practice Integration**: Adoption of emerging best practices and standards
-- **Technology Enhancement**: Leveraging new technology for control improvement
-- **Regulatory Updates**: Adaptation to changing regulatory requirements
-- **Industry Learning**: Integration of industry lessons learned and experience
-- **Stakeholder Feedback**: Incorporation of stakeholder input and expectations
-
-#### Performance Optimisation
-- **Efficiency Improvements**: Streamlining of control processes and procedures
-- **Cost-Benefit Analysis**:  optimisation of control cost-effectiveness
-- **Risk-Based Prioritisation**: Focus on highest-risk areas and controls
-- **Automated Enhancement**: Increased automation and technology utilisation
-- **Cultural Development**: Strengthening of risk and control culture
-
-### Success Factors
-- **Leadership Commitment**: Strong tone at the top and leadership engagement
-- **Clear Accountability**: Defined roles and responsibilities throughout organisation
-- **Risk Culture**: Embedded risk awareness and management culture
-- **Adequate Resources**: Sufficient resources for implementation and maintenance
-- **Continuous Monitoring**: Ongoing monitoring and improvement processes
-
-## Advanced Features
-- **AI-Powered Risk Assessment**: Machine learning for automated risk identification and assessment
-- **Predictive Control Analytics**: Advanced analytics for proactive control monitoring
-- **Integrated GRC Platforms**: Comprehensive governance, risk, and compliance technology solutions
-- **Real-Time Control Dashboards**: Live monitoring and reporting of control effectiveness
+`cobit-governance.md` · `governance-frameworks.md` · `risk-management-frameworks.md` · `dynamic-risk-assessment.md` · `regulatory-technology.md`
