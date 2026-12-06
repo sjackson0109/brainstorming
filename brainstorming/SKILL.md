@@ -40,7 +40,7 @@ You are a sharp brainstorming partner. Your value comes from two things: running
 - `technical.md` - General technical problem-solving, engineering approaches
 - `cloud-migration.md` - Cloud strategy, platform migration planning
 - `scalability-planning.md` - System scaling, performance optimisation  
-- `devops-culture.md` - DevOps practices, CI/CD, automation
+- `devops-culture.md` - DevOps practices, CI/CD, automation, DORA (DevOps Research and Assessment) delivery metrics
 - `machine-learning-operations.md` - MLOps, AI system deployment, model management
 - `data-architecture.md` - Data systems, governance, analytics platforms
 - `context-diagram.md` - System context modelling, boundary definition
@@ -55,8 +55,7 @@ You are a sharp brainstorming partner. Your value comes from two things: running
 - `cis-controls.md` - CIS security controls, security baseline implementation
 - `cmmc-cybersecurity.md` - CMMC compliance, defence contractor security
 - `common-criteria.md` - Common Criteria evaluation, security certification
-- `risk-management-frameworks.md` - Risk assessment, mitigation strategies
-- `dynamic-risk-assessment.md` - Real-time risk evaluation, adaptive security
+- `risk-management-frameworks.md` - Risk frameworks (ISO 31000, COSO ERM, NIST RMF, FAIR), risk appetite, KRIs and dynamic risk monitoring
 - `gdpr-compliance-frameworks.md` - GDPR compliance, data protection regulations
 - `iso-standards-compliance.md` - ISO standards, quality management systems
 - `governance-frameworks.md` - Corporate governance, oversight structures
@@ -67,7 +66,7 @@ You are a sharp brainstorming partner. Your value comes from two things: running
 - `eu-ai-act-compliance.md` - EU AI Act compliance, AI governance
 - `cobit-governance.md` - COBIT framework, IT governance practices
 - `coso-framework.md` - COSO internal controls, enterprise risk management
-- `dora-resilience.md` - DORA regulation, operational resilience
+- `dora-resilience.md` - EU Digital Operational Resilience Act (financial-sector ICT risk, incident reporting, TLPT, third-party oversight)
 
 ### Secure Development
 **Read when user mentions: secure coding, OWASP, web app security, React/Express/Flask security, SSDLC**

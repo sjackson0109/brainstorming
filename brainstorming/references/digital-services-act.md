@@ -1,153 +1,82 @@
-# Digital Services Act (DSA) Compliance Brainstorming Skill
+# Digital Services Act
 
-## Purpose
+> **Load when:** scoping or designing compliance with the EU Digital Services Act (Regulation (EU) 2022/2065) for an intermediary, hosting service, online platform, marketplace or search engine: notice-and-action, moderation and appeals, ad and recommender transparency, protection of minors, or VLOP/VLOSE systemic-risk work.
+> **Not for:** gatekeeper competition obligations (→ `digital-markets-act.md`), personal-data processing and consent (→ `gdpr-compliance-frameworks.md`), AI system classification (→ `eu-ai-act-compliance.md`), platform business models and growth (→ `platform-strategy.md`).
+> **Boundary:** a brainstorming aid, not legal advice. Service classification, VLOP designation challenges and enforcement responses need qualified EU counsel. Enforcement practice and guidance are moving fast: flag date-sensitivity and tell the user to check the Commission's DSA pages for current status.
 
-The Digital Services Act (DSA) Compliance Brainstorming Skill specialises in European content moderation frameworks, platform accountability implementation, and digital service safety strategy development. This skill empowers strategic thinking through systematic DSA requirement analysis, content governance framework design, and the creation of safe, transparent digital environments that comply with European Union digital services regulation.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time; each changes which tier of obligations applies.
 
-### Content Moderation and Safety Framework
-- **Illegal Content Detection and Removal**: Implement comprehensive systems for detecting, reviewing, and removing illegal content while ensuring due process and user rights
-- **Harmful Content Risk Management**: Develop risk assessment and mitigation strategies for potentially harmful content that may not be illegal but poses societal risks
-- **Community Standards and Guidelines**: Create clear, comprehensive community standards and content policies aligned with legal requirements and platform values
+1. **What does the service actually do with third-party content?** Pure transmission or caching, storing it (hosting), or storing **and disseminating it to the public** (online platform)? Is there a marketplace letting consumers contract with traders? A search engine?
+2. **How many EU users?** Average monthly active recipients in the EU (the figure online platforms must publish every six months under Art. 24(2)). Is it anywhere near **45 million**?
+3. **How big is the company?** Micro or small enterprise (Recommendation 2003/361/EC) is exempt from most online-platform and marketplace duties (Arts 19 and 29) unless designated a VLOP.
+4. **Is it established in the EU?** If not, it needs a legal representative (Art. 13). Which Member State's Digital Services Coordinator (DSC) is competent?
+5. **Are minors likely to use it?** Art. 28 applies to platforms "accessible to minors", read broadly in the Commission's July 2025 guidelines; terms of service alone do not take you out of scope.
+6. **Is the user the provider, or someone else?** A business user, advertiser, researcher, trusted flagger or rights-holder has different questions (how to file notices, get data access, contest decisions).
 
-### Platform Accountability and Transparency Implementation
-- **Algorithmic Transparency**: Provide transparency into content recommendation algorithms and automated content moderation systems
-- **Content Moderation Decision Transparency**: Create transparent content moderation processes with clear explanation of decisions and appeal mechanisms
-- **Risk Assessment and Mitigation**: Implement systematic risk assessment for platform impact on fundamental rights and democratic processes
+## Frameworks and tools
 
-### Digital Service Provider Compliance Framework
-- **Service Provider Classification**: Determine appropriate DSA classification (hosting service, online platform, very large online platform) and applicable obligations
-- **Due Diligence and Care Obligations**: Implement appropriate due diligence measures based on service type and risk profile
-- **Regulatory Reporting and Compliance**: Establish comprehensive reporting systems for regulatory compliance and transparency obligations
+### Key facts (verify current status)
+- Entered into force 16 Nov 2022; VLOP/VLOSE duties applied from four months after designation (first designations April 2023); **full application to all providers from 17 Feb 2024**.
+- Enforcement: DSCs for most providers; the **Commission** has exclusive powers over VLOP/VLOSE systemic obligations. Commission fines up to **6% of worldwide annual turnover**; up to 1% for incorrect or incomplete information; periodic penalties up to 5% of average daily worldwide turnover.
+- First non-compliance decision: **X fined €120m on 5 Dec 2025** (deceptive blue-checkmark design, ad repository, researcher data access).
+- Researcher data access delegated act under Art. 40 adopted July 2025, in force 29 Oct 2025. Art. 28 minors guidelines published 14 July 2025.
 
-## Implementation Framework
+### Tiered obligations (cumulative: each tier adds to the one above)
 
-### DSA Compliance Development Process
+| Tier | Who | Core articles |
+|---|---|---|
+| All intermediaries | Mere conduit, caching, hosting | Liability exemptions Arts 4–6; no general monitoring obligation Art. 8; act on authority orders Arts 9–10; points of contact Arts 11–12; legal representative Art. 13; clear T&Cs, incl. moderation tools and algorithmic decision-making, Art. 14; annual transparency report Art. 15 |
+| Hosting services | Cloud storage, web hosting, plus everything below | Notice-and-action mechanism Art. 16; statement of reasons for every restriction Art. 17 (submitted to the Commission's transparency database by platforms); notify suspected serious criminal offences threatening life or safety Art. 18 |
+| Online platforms | Social media, app stores, marketplaces, content-sharing (micro/small exempt per Art. 19) | Internal complaint handling Art. 20; out-of-court dispute settlement Art. 21; priority for **trusted flaggers** (designated by DSCs, not by the platform) Art. 22; measures against misuse Art. 23; transparency reporting and user numbers Art. 24; **no dark patterns** Art. 25; ad transparency, no ads profiled on special-category data Art. 26; recommender-system transparency Art. 27; protection of minors, no profiling-based ads to minors Art. 28 |
+| Marketplaces | Platforms letting consumers conclude contracts with traders (micro/small exempt per Art. 29) | Trader traceability (KYBC) Art. 30; compliance by design for trader information Art. 31; right to information about illegal products Art. 32 |
+| VLOPs and VLOSEs | ≥ 45m average monthly active EU recipients, designated by the Commission (Art. 33) | Annual systemic-risk assessment Art. 34 and mitigation Art. 35; crisis response Art. 36; annual independent audit Art. 37; at least one recommender option not based on profiling Art. 38; public ad repository Art. 39; data access for vetted researchers Art. 40; compliance function Art. 41; six-monthly transparency reports Art. 42; supervisory fee Art. 43 |
 
-**Phase 1: Service Classification and Requirement Assessment (90 minutes)**
-- Classify digital services according to DSA categories and determine applicable regulatory obligations
-- Assess current content moderation capabilities and identify gaps relative to DSA requirements
-- Map user base and service reach to determine very large online platform (VLOP) status and additional obligations
-- Conduct comprehensive risk assessment for platform impact on fundamental rights and democratic values
+### Systemic-risk assessment (Arts 34–35)
+Assess four risk categories: (1) dissemination of illegal content; (2) negative effects on fundamental rights; (3) civic discourse, electoral processes and public security; (4) gender-based violence, public health, minors, and physical and mental well-being. For each, consider design, recommender and ad systems, moderation, T&Cs enforcement and data practices. Run it at least annually and **before launching functionalities likely to have a critical impact**. Codes of conduct (Art. 45) and crisis protocols (Art. 48) feed into mitigation.
 
-**Phase 2: Compliance Framework Design and Policy Development (120 minutes)**
-- Design comprehensive content moderation framework addressing illegal content detection and harmful content risk management
-- Create content policies and community standards aligned with DSA requirements and fundamental rights protection
-- Develop transparency frameworks including algorithm explanation and content moderation decision documentation
-- Design user protection mechanisms including complaint handling and appeal processes
+### Notice-to-redress flow (any hosting provider and up)
+Notice received (Art. 16) → triage (trusted-flagger priority on platforms) → decision → statement of reasons (Art. 17) → internal complaint (Art. 20) → out-of-court body (Art. 21). Map each step to owner, SLA, tooling and log. Automated decisions still need statements of reason, and complaints must be decided by qualified staff, not solely by automated means.
 
-**Phase 3: Implementation and Continuous Monitoring (90 minutes)**
-- Implement technical and operational systems for DSA compliance including automated content detection and human review processes
-- Establish ongoing monitoring systems for platform risk assessment and content moderation effectiveness
-- Create user education and communication strategies regarding platform policies and user rights
-- Implement continuous improvement processes based on regulatory feedback and effectiveness assessment
+### Designation mechanics (Arts 24, 33)
+- Online platforms and search engines publish average monthly active EU recipients **every six months**; the Commission can request the methodology.
+- Designation follows the 45m threshold; obligations apply **four months after** notification of designation. Designation is revoked if the service stays below 45m for a full year.
+- Check the Commission's current VLOP/VLOSE list before assuming a competitor's status.
 
-### DSA Obligation Implementation Areas
+### Neighbouring regimes to check
+- **UK Online Safety Act 2023** (Ofcom): illegal-content duties enforceable from 17 March 2025, children's safety duties from 25 July 2025. Different concepts (risk assessments by harm type, age assurance); do not assume DSA compliance covers it.
+- **GDPR** for profiling, minors' data and ad targeting; **AVMSD** for video-sharing platforms; **Terrorist Content Online Regulation** (one-hour removal orders); **P2B Regulation** for business-user terms; **DMA** where the provider is also a gatekeeper.
 
-**Content Moderation and Illegal Content (Articles 14-16)**
-- **Notice and Action Procedures**: Implement systematic notice and takedown procedures for illegal content reporting and removal
-- **Content Moderation Automation**: Deploy automated systems for illegal content detection while ensuring human oversight and appeal rights
-- **Trusted Flagger Programme**: Create trusted flagger programmes for priority review of content reports from qualified entities
+## Idea-generation moves
 
-**Transparency and Algorithmic Accountability (Articles 23-27)**
-- **Terms of Service Clarity**: Provide clear, understandable terms of service explaining content policies and moderation practices
-- **Content Recommendation Transparency**: Explain content recommendation algorithms and provide user control over recommendation parameters
-- **Transparency Reports**: Publish comprehensive transparency reports detailing content moderation activities and platform governance
+- **"Classify each feature, not the company."** A product can be a hosting service in one feature and an online platform in another; scope by feature.
+- **"Follow one piece of content end to end."** Upload → recommendation → notice → takedown → complaint → reinstatement. Where does the audit trail break?
+- **"Design the statement of reasons first."** If you cannot explain a moderation decision in an Art. 17 statement, the policy or tooling is wrong.
+- **"Turn transparency into product."** Non-profiling feeds, ad-explanation panels and appeal status pages can be user-facing features, not just filings.
+- **"What would the Commission's RFI ask?"** Draft the request for information you would least like to receive, then answer it now.
+- **For non-providers:** use DSA rights as tools: structured notices, Art. 20 appeals, Art. 21 bodies, Art. 40 research access, complaints to the DSC.
 
-**User Protection and Rights (Articles 17-20)**
-- **Complaint and Appeal Systems**: Implement accessible complaint and appeal systems for content moderation decisions
-- **Out-of-Court Dispute Resolution**: Provide access to certified out-of-court dispute resolution for content-related disputes
-- **Account Suspension and Termination**: Ensure fair procedures for account suspension and termination decisions with appropriate appeal rights
+## Challenge and pitfalls
 
-## Industry Applications
+- **Treating "harmful" as "illegal".** Notice-and-action targets illegal content under EU or Member State law; lawful-but-harmful content is a T&Cs and (for VLOPs) systemic-risk question.
+- **Platforms creating their own "trusted flaggers".** Status is awarded by DSCs; you can run a priority programme, but it is not Art. 22.
+- **Missing statements of reason** for shadow-banning, demonetisation or downranking; Art. 17 covers visibility restrictions too.
+- **Dark patterns in consent, cancellation and recommender settings.** Art. 25 overlaps with UCPD and GDPR; check all three.
+- **Under-counting users** to stay below 45m. The Commission can designate on other information; methodology must be defensible.
+- **Age assurance as an afterthought.** Art. 28 guidelines expect proportionate measures built into design defaults.
+- **Statements of reason that only cite T&Cs.** Art. 17 needs facts, legal or contractual ground, whether automation was used, and redress options.
+- **Ad and influencer content.** Art. 26 labelling covers commercial communications users declare; build the declaration flow.
+- **Red-team question:** "If a journalist screenshot our appeals flow and moderation logs tomorrow, which DSA article would they say we breach?"
 
-### Social Media and Content Platforms
-- **Social Network Content Governance**: Implement comprehensive content moderation for social networking platforms addressing hate speech, misinformation, and illegal content
-- **User-Generated Content Management**: Create systems for moderating user-generated content including videos, images, and text-based posts
-- **Community Management**: Develop community management strategies ensuring platform safety while preserving freedom of expression
+## Output shapes
 
-### E-commerce and Marketplace Platforms
-- **Product Listing Compliance**: Ensure product listings comply with consumer protection laws and do not promote illegal goods or services
-- **Seller Verification and Due Diligence**: Implement seller verification processes and ongoing due diligence for marketplace vendors
-- **Consumer Protection Integration**: Integrate consumer protection measures into marketplace operations including dispute resolution and refund processes
+- **Applicability triage table:** feature → service type → tier → articles → owner → status.
+- **Obligations checklist** by tier, with evidence column (policy, process, log, report).
+- **Notice-to-redress swimlane** (Mermaid) with SLAs and statement-of-reasons triggers.
+- **Systemic-risk register (VLOPs):** risk category × system (recommender, ads, moderation) × likelihood/severity × mitigation × KPI × audit evidence.
+- **Transparency calendar:** Art. 15/24/42 reports, user-number publication, audit cycle, risk assessment, transparency-database submissions.
 
-### Search Engines and Information Services
-- **Search Result Transparency**: Provide transparency into search algorithm operation and factors affecting search result ranking
-- **Information Quality Safeguards**: Implement measures to address misinformation and promote authoritative information sources
-- **Advertising Transparency**: Ensure transparency in paid search results and advertising content placement
+## Related references
 
-### Cloud and Hosting Services
-- **Hosting Service Compliance**: Implement appropriate hosting service obligations including illegal content response procedures
-- **Customer Due Diligence**: Conduct appropriate due diligence on hosting service customers and usage patterns
-- **Abuse Prevention and Response**: Create systems for preventing and responding to hosting service abuse including illegal content hosting
-
-## Technology Integration
-
-### Automated Content Moderation Systems
-- **AI-Powered Content Analysis**: Implement artificial intelligence systems for automated detection of illegal and harmful content
-- **Machine Learning Model Training**: Train and continuously improve machine learning models for content classification and risk assessment
-- **Human-AI Collaboration Systems**: Create effective collaboration workflows between automated systems and human content moderators
-
-### Transparency and Reporting Technologies
-- **Algorithmic Transparency Tools**: Create tools providing users and researchers with insight into platform algorithms and decision-making processes
-- **Automated Reporting Systems**: Implement systems for generating required regulatory reports and transparency disclosures
-- **User Dashboard and Controls**: Provide user-friendly dashboards enabling users to understand and control their platform experience
-
-### Risk Assessment and Monitoring Platforms
-- **Platform Risk Assessment Tools**: Use sophisticated tools for assessing platform risks to fundamental rights and democratic processes
-- **Real-time Content Monitoring**: Implement real-time monitoring systems for detecting emerging content trends and potential risks
-- **External Audit Support Systems**: Create systems supporting external audits of platform risk assessment and mitigation measures
-
-## Performance Measurement
-
-### Content Moderation Effectiveness Metrics
-- **Illegal Content Detection and Removal Rate**: Monitor effectiveness in detecting and removing illegal content within required timeframes
-- **False Positive and Negative Rates**: Track accuracy of automated content moderation systems and continuous improvement
-- **Appeal Success Rate**: Monitor appeal procedure effectiveness and fairness of content moderation decisions
-
-### User Protection and Rights Metrics
-- **User Complaint Resolution Time**: Track time required to resolve user complaints and appeals regarding platform decisions
-- **User Satisfaction with Transparency**: Monitor user satisfaction with platform transparency and explanation of decisions
-- **Fundamental Rights Impact Assessment**: Assess platform impact on freedom of expression, privacy, and other fundamental rights
-
-### Regulatory Compliance Success
-- **DSA Compliance Rate**: Monitor compliance with all applicable DSA obligations and regulatory requirements
-- **Regulatory Response Quality**: Track quality and timeliness of responses to regulatory requests and investigations
-- **External Audit Performance**: Assess performance in external audits of platform risk assessment and compliance measures
-
-## Success Factors
-
-### Balanced Content Governance
-- **Fundamental Rights Protection**: Ensure content moderation decisions appropriately balance platform safety with freedom of expression and other fundamental rights
-- **Cultural Sensitivity**: Design content policies and moderation practices that are sensitive to cultural differences across European markets
-- **Proportionality in Enforcement**: Apply enforcement measures proportionate to content violations and user behaviour patterns
-
-### Technical Excellence and Innovation
-- **State-of-the-Art Technology**: Implement cutting-edge technology for content moderation while maintaining human oversight and accountability
-- **Continuous Technology Improvement**: Continuously improve content moderation technology based on effectiveness measurement and user feedback
-- **Interoperability and Standards**: Support development of industry standards and interoperability for content moderation and platform safety
-
-### Stakeholder Engagement and Collaboration
-- **Multi-Stakeholder Dialogue**: Engage with civil society, researchers, and other stakeholders in platform governance and policy development
-- **Industry Collaboration**: Participate in industry initiatives for sharing best practices and coordinating responses to platform safety challenges
-- **Academic and Research Collaboration**: Collaborate with academic researchers on platform safety research and evidence-based policy development
-
-## Advanced Features
-
-### Predictive Content Risk Assessment
-- **Emerging Risk Detection**: Use predictive analytics for detecting emerging content risks and platform safety challenges before they become widespread
-- **Viral Content Risk Modelling**: Model potential risks of content going viral and implement appropriate safeguards and interventions
-- **Cross-Platform Risk Analysis**: Analyse content risks across multiple platforms and coordinate appropriate responses
-
-### Adaptive Content Moderation
-- **Context-Sensitive Moderation**: Implement content moderation that adapts to cultural context, user community, and current events
-- **Dynamic Policy Adjustment**: Create systems for dynamically adjusting content policies based on emerging risks and platform usage patterns
-- **User Community-Driven Moderation**: Integrate user community input into content moderation while maintaining platform responsibility and oversight
-
-### International Regulatory Coordination
-- **Multi-Jurisdictional Compliance**: Coordinate DSA compliance with other international content regulation requirements including UK Online Safety Act
-- **Global Policy Harmonisation**: Participate in international efforts to harmonise content governance approaches across different jurisdictions
-- **Cross-Border Information Sharing**: Engage in appropriate cross-border information sharing for coordinated responses to illegal content and platform safety risks
-
-The Digital Services Act Compliance Brainstorming Skill represents critical capability for digital service providers operating in the European Union, enabling effective regulatory compliance while maintaining platform functionality and user rights protection. Through systematic application of DSA requirements and content governance frameworks, this skill ensures regulatory compliance while fostering safe, transparent digital environments.
+`digital-markets-act.md` · `gdpr-compliance-frameworks.md` · `eu-ai-act-compliance.md` · `platform-strategy.md` · `regulatory-technology.md`

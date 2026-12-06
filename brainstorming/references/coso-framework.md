@@ -1,7 +1,7 @@
 # COSO Internal Control and ERM
 
 > **Load when:** designing, assessing or reporting on internal control or enterprise risk management with the COSO frameworks. This covers SOX 404 and ICFR programmes, UK Corporate Governance Code Provision 29 declarations, internal control over sustainability reporting, and ERM design.
-> **Not for:** I&T governance design (→ `cobit-governance.md`), board structure and wider corporate governance (→ `governance-frameworks.md`), risk method choice such as ISO 31000 or bow-ties (→ `risk-management-frameworks.md`), real-time risk sensing (→ `dynamic-risk-assessment.md`), financial stress tests (→ `financial-modelling-stress-testing.md`).
+> **Not for:** I&T governance design (→ `cobit-governance.md`), board structure and wider corporate governance (→ `governance-frameworks.md`), risk method choice such as ISO 31000 or bow-ties (→ `risk-management-frameworks.md`), financial stress tests (→ `financial-modelling-stress-testing.md`).
 > **Boundary:** not legal, audit or accounting advice. Material weakness conclusions, SEC filings and board declarations need the company's auditors and counsel.
 
 The Committee of Sponsoring Organizations of the Treadway Commission (COSO) publishes the frameworks. COSO does not regulate anyone. Laws, listing rules and codes make the frameworks matter.
@@ -91,4 +91,4 @@ Also relevant: the IIA Three Lines Model (2020) talks about roles (governing bod
 
 ## Related references
 
-`cobit-governance.md` · `governance-frameworks.md` · `risk-management-frameworks.md` · `dynamic-risk-assessment.md` · `regulatory-technology.md`
+`cobit-governance.md` · `governance-frameworks.md` · `risk-management-frameworks.md` · `regulatory-technology.md`

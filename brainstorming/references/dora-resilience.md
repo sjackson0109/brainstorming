@@ -1,153 +1,85 @@
-# DORA Operational Resilience Brainstorming Skill
+# DORA: Digital Operational Resilience Act
 
-## Purpose
+> **Load when:** an EU financial entity, or an ICT provider serving one, is scoping, building or testing compliance with the Digital Operational Resilience Act (Regulation (EU) 2022/2554): ICT risk management, major-incident reporting, resilience testing and TLPT, ICT third-party risk and the register of information, or critical ICT third-party provider (CTPP) oversight.
+> **Not for:** DORA DevOps metrics (deployment frequency, lead time, change failure rate, time to restore) (→ `devops-culture.md`); generic incident handling (→ `incident-response-strategy.md`); generic supplier management (→ `vendor-management.md`); enterprise risk frameworks outside financial services (→ `risk-management-frameworks.md`).
+> **Boundary:** a brainstorming aid, not legal or supervisory advice. Scope, proportionality and reporting decisions need the entity's compliance function, qualified counsel and its competent authority. Technical standards and the Digital Omnibus are still moving: flag date-sensitivity.
 
-The DORA (Digital Operational Resilience Act) Operational Resilience Brainstorming Skill specialises in comprehensive ICT risk management, operational resilience framework implementation, and digital operational continuity. This skill empowers strategic thinking through systematic digital risk assessment, third-party risk management, and the development of robust operational resilience capabilities that ensure business continuity in the face of digital and cyber threats.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time.
 
-### ICT Risk Management Framework
-- **Comprehensive ICT Risk Assessment**: Systematically identify, assess, and manage information and communication technology risks across all business operations and services
-- **Risk-Based ICT Governance**: Implement ICT risk management governance frameworks that align with business strategy and regulatory requirements
-- **ICT Risk Monitoring and Reporting**: Create continuous monitoring systems for ICT risks with comprehensive reporting to senior management and regulators
+1. **What are you?** One of the 20 financial-entity types in Art. 2 (credit institution, payment or e-money institution, investment firm, CASP, insurer, fund manager, CCP, trading venue and so on), an **ICT third-party service provider** to them, or neither? Providers are not directly regulated unless designated as CTPPs, but inherit contractual duties.
+2. **How big and complex?** Art. 16 entities (e.g. small, non-interconnected investment firms, exempt payment institutions) use a **simplified ICT risk framework**; microenterprises get lighter treatment in several articles; proportionality (Art. 4) runs throughout.
+3. **Which functions are critical or important?** This drives contract clauses, testing depth and register entries.
+4. **Have you been designated for TLPT?** Competent authorities identify entities that must run threat-led penetration testing.
+5. **EU, UK or both?** UK firms face the PRA/FCA operational resilience rules and the UK critical third parties regime, which differ from DORA.
 
-### Operational Resilience Strategy Development
-- **Business Continuity and ICT**: Design business continuity frameworks that specifically address ICT service dependencies and digital operational requirements
-- **Critical Service Identification**: Systematically identify and classify critical and important functions dependent on ICT services
-- **Recovery and Continuity Planning**: Develop comprehensive recovery strategies ensuring continuity of critical business functions during ICT disruptions
+## Frameworks and tools
 
-### Third-Party ICT Risk Management
-- **ICT Third-Party Risk Assessment**: Implement comprehensive risk assessment processes for ICT service providers and technology vendors
-- **Supplier Concentration Risk Management**: Manage concentration risks arising from dependencies on critical ICT third-party service providers
-- **Contract and SLA Management**: Create robust contractual frameworks with ICT service providers including service level agreements and risk mitigation requirements
+### Key facts (verify current status)
+- Regulation (EU) 2022/2554 plus Directive (EU) 2022/2556 (amending sector directives). **Applies from 17 January 2025.** Lex specialis to NIS2 for in-scope financial entities.
+- Penalties for financial entities are set by **Member States** (Art. 50), so they vary; CTPPs face periodic penalty payments of up to **1% of average daily worldwide turnover**, for up to six months, imposed by the Lead Overseer.
+- **First CTPP list published 18 Nov 2025** by the ESAs (EBA, EIOPA, ESMA), drawing on registers of information; updated annually. Covers hyperscale cloud, data-centre, infrastructure and financial-sector technology providers.
+- **Digital Omnibus** (proposal, 19 Nov 2025): a single EU incident-reporting entry point covering NIS2, GDPR, DORA and others. Commentary indicates DORA's timelines would stay the same. Still a proposal at last check.
 
-## Implementation Framework
+### The five pillars
 
-### DORA Compliance Development Process
+| Pillar | Articles | Key deliverables |
+|---|---|---|
+| ICT risk management | Arts 5–16; RTS (EU) 2024/1774 | Management-body accountability (Art. 5); documented ICT risk management framework reviewed at least annually (Art. 6); asset and dependency identification, protection, detection, response and recovery, backup, learning and communication (Arts 8–14); digital operational resilience strategy |
+| ICT incident management, classification and reporting | Arts 17–23; RTS (EU) 2024/1772 (classification); RTS (EU) 2025/301 and ITS (EU) 2025/302 (reporting content, timelines and templates) | Incident process; classification against criteria (clients, duration, geography, data loss, critical services, economic impact); major-incident reporting; voluntary notification of significant cyber threats |
+| Digital operational resilience testing | Arts 24–27; RTS (EU) 2025/1190 (TLPT) | Risk-based testing programme; tests of systems supporting critical or important functions at least yearly; **TLPT at least every three years** for designated entities, aligned with TIBER-EU, on live production systems |
+| ICT third-party risk | Arts 28–30 (principles); Arts 31–44 (CTPP oversight); ITS (EU) 2024/2956 (register); RTS (EU) 2024/1773 (policy on ICT services supporting critical functions) | Third-party strategy and policy; **register of information** on all ICT contracts (Art. 28(3)); pre-contract due diligence; concentration-risk assessment (Art. 29); mandatory contract terms (Art. 30); exit strategies |
+| Information sharing | Art. 45 | Optional cyber-threat intelligence sharing arrangements, notified to the competent authority |
 
-**Phase 1: ICT Risk Assessment and Current State Analysis (90 minutes)**
-- Conduct comprehensive mapping of ICT systems, services, and dependencies supporting critical business functions
-- Assess current ICT risk management capabilities against DORA requirements and industry best practices
-- Identify critical ICT third-party services and assess concentration risks and systemic dependencies
-- Evaluate existing business continuity and disaster recovery capabilities for ICT dependencies
+### Major-incident reporting timelines (RTS (EU) 2025/301)
 
-**Phase 2: Operational Resilience Strategy Design (120 minutes)**
-- Design comprehensive ICT governance framework including risk management, third-party management, and incident management
-- Create operational resilience strategy addressing ICT service continuity and recovery requirements
-- Develop ICT risk appetite framework and risk tolerance levels aligned with business objectives
-- Design monitoring and testing frameworks for ongoing operational resilience validation
+| Report | Deadline |
+|---|---|
+| Initial notification | Within **4 hours of classification as major**, and no later than **24 hours after becoming aware** of the incident |
+| Intermediate report | Within **72 hours of the initial notification** (and updates as status changes) |
+| Final report | Within **one month** of the latest intermediate report |
 
-**Phase 3: Implementation and Compliance Validation (90 minutes)**
-- Implement ICT risk management controls and operational resilience capabilities according to DORA requirements
-- Establish ongoing monitoring, testing, and reporting systems for operational resilience and regulatory compliance
-- Create incident response and crisis management capabilities for ICT disruptions and cyber incidents
-- Develop continuous improvement processes for operational resilience enhancement based on testing and experience
+Deadlines falling on weekends or bank holidays have limited relief. Check national competent authority guidance and the ESAs' reporting instructions. Clients must be told without undue delay where their financial interests are affected.
 
-### DORA Pillar Integration Framework
+### Register of information
+Standard templates under ITS (EU) 2024/2956. First collection: competent authorities passed registers to the ESAs by **30 April 2025**, with earlier national deadlines (e.g. reference date 31 March 2025 in Luxembourg). Data quality (LEIs, function mapping, subcontractor chains) is a common weak point; the ESAs use the register to identify CTPPs.
 
-**ICT Risk Management (Pillar 1)**
-- **ICT Risk Identification and Assessment**: Systematic identification and assessment of ICT risks including cyber risks, operational risks, and technology risks
-- **ICT Risk Treatment and Mitigation**: Implementation of risk treatment strategies including preventive controls, detective controls, and corrective measures
-- **ICT Risk Monitoring and Review**: Continuous monitoring of ICT risk exposure and effectiveness of risk treatment measures
+### Contract terms (Art. 30)
+All ICT contracts: service description, data location, data protection and access, availability, incident assistance, cooperation with authorities, termination rights. Contracts supporting **critical or important functions** add: service levels with quantitative targets, notice periods, business-continuity and testing participation (including TLPT), unrestricted audit and access rights, exit strategies and transition periods. Subcontracting of critical functions has its own RTS (2025); check the final text.
 
-**ICT-Related Incident Management (Pillar 2)**
-- **Incident Detection and Classification**: Rapid detection and appropriate classification of ICT-related incidents including cyber attacks and system failures
-- **Incident Response and Communication**: Systematic incident response including internal coordination and regulatory notification requirements
-- **Incident Recovery and Learning**: Comprehensive incident recovery and post-incident learning for resilience improvement
+### UK parallels (not DORA)
+- **PRA/FCA operational resilience** (PRA SS1/21, FCA PS21/3): important business services, impact tolerances, mapping and scenario testing; firms had to be able to remain within tolerance by **31 March 2025**.
+- **UK critical third parties regime** (FSMA 2023): rules in force from 1 January 2025; HM Treasury designates CTPs. Check current designations.
 
-**Digital Operational Resilience Testing (Pillar 3)**
-- **Advanced Testing Programmes**: Implementation of sophisticated testing including penetration testing and red team exercises
-- **Scenario-Based Testing**: Testing based on severe but plausible scenarios including cyber attacks and system failures
-- **Third-Party Testing Coordination**: Coordination of testing activities involving critical ICT third-party service providers
+## Idea-generation moves
 
-## Industry Applications
+- **"Start from the function, not the system."** List critical or important functions, then map ICT assets, data, people and third parties behind each.
+- **"Run the clock."** Tabletop a major incident against the 4h / 24h / 72h / 1-month deadlines; who classifies, who signs off, who files?
+- **"Read your register as a supervisor would."** Sort by provider: where is concentration? Which critical function has no exit plan?
+- **"Ask the provider for its DORA pack."** Standard Art. 30 addendum, audit-pooling options, incident-notification SLAs, subcontractor list.
+- **"Treat TLPT as a threat-intelligence exercise."** Scenarios come from targeted threat intelligence on your institution, not a generic pentest scope.
+- **For ICT providers:** turn DORA readiness into a sales asset: pre-negotiated clauses, pooled audits, reporting support.
 
-### Banking and Financial Services
-- **Core Banking System Resilience**: Implement operational resilience for core banking systems ensuring continuous service delivery during ICT disruptions
-- **Payment System Continuity**: Design resilience frameworks for payment processing systems and real-time payment infrastructure
-- **Trading Platform Resilience**: Create operational resilience for trading platforms and market-making systems critical to financial market functioning
+## Challenge and pitfalls
 
-### Insurance Sector
-- **Claims Processing Continuity**: Ensure operational continuity of insurance claims processing systems during ICT disruptions
-- **Underwriting System Resilience**: Implement resilience frameworks for insurance underwriting and risk assessment systems
-- **Regulatory Reporting Continuity**: Maintain capability for regulatory reporting and compliance during operational disruptions
+- **Confusing DORA the regulation with DORA the DevOps metrics.** Check which the user means before going further.
+- **Treating DORA as an IT project.** Art. 5 makes the management body responsible; it must approve the framework and keep its ICT knowledge current.
+- **Register-of-information data quality:** missing LEIs, wrong function mapping, incomplete subcontractor chains. It feeds CTPP designation and supervision.
+- **Contracts missing Art. 30 terms**, especially audit rights and exit for hyperscalers and SaaS.
+- **Treating TLPT as an annual pentest.** It is intelligence-led, red-team style, on production, with supervisory oversight and attestation.
+- **Single-hyperscaler concentration** with no tested exit or substitution plan.
+- **Assuming CTPP designation shifts responsibility.** Financial entities stay fully responsible for their own compliance.
+- **Red-team question:** "If our largest cloud provider were unavailable for 48 hours, which critical function breaks first, and could we report it on time?"
 
-### Investment Management
-- **Portfolio Management System Resilience**: Ensure continuity of investment management and portfolio management systems
-- **Client Service Platform Continuity**: Maintain client service capabilities and investor communications during ICT disruptions
-- **Risk Management System Resilience**: Implement operational resilience for investment risk management and monitoring systems
+## Output shapes
 
-### FinTech and Digital Financial Services
-- **Digital Platform Resilience**: Create operational resilience for digital financial service platforms and mobile applications
-- **API and Integration Resilience**: Ensure resilience of API-based services and third-party financial service integrations
-- **Cloud Service Resilience**: Implement resilience frameworks for cloud-based financial services and infrastructure
+- **Five-pillar gap analysis:** pillar × requirement × current state × gap × owner × evidence.
+- **Resilience map:** critical or important function → ICT assets → third parties (and subcontractors) → RTO/RPO or impact tolerance → test status.
+- **Incident reporting runbook** (Mermaid flow): detection → classification → initial / intermediate / final reports with owners and clocks.
+- **Third-party register extract and concentration heatmap:** provider × functions supported × substitutability × exit readiness.
+- **Testing programme calendar:** vulnerability scans, scenario tests, BCP tests, TLPT cycle.
 
-## Technology Integration
+## Related references
 
-### Advanced Monitoring and Analytics
-- **Real-time ICT Risk Monitoring**: Implement comprehensive monitoring systems providing real-time visibility into ICT risk exposure and service health
-- **Predictive Analytics for Resilience**: Use machine learning and predictive analytics for anticipating potential ICT disruptions and service failures
-- **Integrated Risk Dashboards**: Create comprehensive dashboards providing executive and operational visibility into operational resilience status
-
-### Automated Testing and Validation
-- **Automated Resilience Testing**: Implement automated testing systems for ongoing validation of operational resilience capabilities
-- **Chaos Engineering**: Use chaos engineering principles for proactively testing system resilience and failure response capabilities
-- **Digital Twin Technology**: Create digital twins of critical ICT infrastructure for resilience testing and scenario analysis
-
-### Third-Party Risk Management Technology
-- **Vendor Risk Management Platforms**: Implement technology platforms for comprehensive third-party ICT risk assessment and monitoring
-- **Supply Chain Risk Analytics**: Use analytics for monitoring and managing ICT supply chain risks and concentration exposures
-- **Contract and SLA Monitoring**: Implement automated monitoring of ICT service provider performance and SLA compliance
-
-## Performance Measurement
-
-### DORA Compliance and Regulatory Metrics
-- **Regulatory Compliance Achievement**: Track achievement and maintenance of DORA regulatory requirements across all applicable areas
-- **Incident Reporting Compliance**: Monitor compliance with ICT incident reporting requirements including timeline and quality standards
-- **Testing Programme Effectiveness**: Measure effectiveness of digital operational resilience testing programmes and improvement implementation
-
-### Operational Resilience Performance
-- **Recovery Time Achievement**: Measure achievement of recovery time objectives (RTO) and recovery point objectives (RPO) for critical ICT services
-- **Service Availability**: Track availability and performance of critical ICT services supporting important business functions
-- **Third-Party Service Resilience**: Monitor resilience and performance of critical ICT third-party service providers
-
-### Business Impact and Value Protection
-- **Business Continuity Success**: Assess maintenance of critical business functions during ICT disruptions and operational incidents
-- **Financial Impact Mitigation**: Measure financial impact mitigation achieved through operational resilience capabilities
-- **Customer Service Continuity**: Track maintenance of customer service levels during operational disruptions and recovery processes
-
-## Success Factors
-
-### Comprehensive Risk Management Culture
-- **Risk-Aware Decision Making**: Foster organisational culture that consistently considers ICT and operational risks in strategic and operational decisions
-- **Cross-Functional Risk Integration**: Integrate ICT risk management across all business functions and operational processes
-- **Continuous Risk Monitoring**: Maintain ongoing awareness of evolving ICT risk landscape and emerging threats
-
-### Robust Third-Party Management
-- **Strategic Vendor Relationship Management**: Develop strategic relationships with critical ICT service providers including clear resilience requirements
-- **Diversification and Contingency Planning**: Maintain appropriate diversification of critical ICT services and backup provider relationships
-- **Active Third-Party Monitoring**: Continuously monitor third-party service provider risk exposure and performance
-
-### Testing and Improvement Excellence
-- **Regular Testing and Validation**: Maintain rigorous testing programmes validating operational resilience capabilities and identifying improvement opportunities
-- **Scenario Planning and Stress Testing**: Regularly conduct scenario-based testing including severe but plausible disruption scenarios
-- **Learning and Improvement Integration**: Systematically integrate testing results and incident experience into resilience capability improvement
-
-## Advanced Features
-
-### Predictive Operational Resilience
-- **Early Warning Systems**: Implement sophisticated early warning systems for potential ICT disruptions and operational resilience threats
-- **Predictive Failure Analysis**: Use advanced analytics for predicting potential system failures and proactive mitigation implementation
-- **Dynamic Risk Assessment**: Create systems for dynamic assessment of operational resilience based on changing threat landscape and business context
-
-### Adaptive Resilience Capabilities
-- **Self-Healing Systems**: Implement technology systems with self-healing capabilities that automatically recover from certain types of disruptions
-- **Dynamic Resource Allocation**: Create capabilities for dynamic allocation of ICT resources during disruptions to maintain critical service delivery
-- **Adaptive Recovery Strategies**: Develop recovery strategies that adapt based on specific disruption characteristics and available recovery resources
-
-### Ecosystem Resilience Integration
-- **Industry-Wide Resilience Collaboration**: Participate in industry collaboration for systemic operational resilience and shared threat intelligence
-- **Cross-Sector Dependency Management**: Manage operational resilience across cross-sector dependencies and critical infrastructure relationships
-- **Regulatory Coordination**: Maintain effective coordination with regulators on operational resilience requirements and systemic risk management
-
-The DORA Operational Resilience Brainstorming Skill represents critical capability for financial services organisations operating in the digital age, ensuring compliance with European regulatory requirements while building robust operational resilience that protects business continuity and customer service delivery. Through systematic application of operational resilience frameworks, this skill enhances organisational preparedness for digital disruptions while maintaining regulatory compliance and stakeholder confidence.
+`incident-response-strategy.md` · `vendor-management.md` · `risk-management-frameworks.md` · `crisis-management.md` · `devops-culture.md`
