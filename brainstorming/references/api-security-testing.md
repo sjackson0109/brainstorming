@@ -12,7 +12,7 @@ Ask one at a time and skip any the user has already answered.
 2. **What do you have?** OpenAPI/GraphQL schema, Postman collections, source code, test accounts for each role and tenant. The answer decides black-, grey- or white-box testing.
 3. **Who calls it?** Public clients, mobile apps, partners or internal services (east-west). Which identity provider, and which token type (JWT, opaque, mTLS, API key)?
 4. **What would hurt most?** Cross-tenant data access, financial transactions, PII exposure or abuse of a business flow (sign-up, voucher, booking). This sets test priorities.
-5. **What is the goal?** A point-in-time pentest, a compliance requirement (PCI DSS 4.0 req. 11.4, SOC 2, DORA TLPT) or continuous testing in CI.
+5. **What is the goal?** A point-in-time pentest, a compliance requirement (PCI DSS v4.0.1 req. 11.4, SOC 2, DORA TLPT) or continuous testing in CI.
 
 ## Frameworks and tools
 
@@ -36,7 +36,7 @@ Use it as a coverage checklist and map every planned test to an item.
 Build a grid of **endpoint × method × role/tenant → expected result**, then test every cell. Most critical API findings are authorisation failures that a scanner cannot see. Tools such as Burp Suite's Autorize and AuthMatrix extensions, or a scripted Postman/Newman run per role, make this repeatable.
 
 ### Methodology references
-- **OWASP WSTG** for the underlying web techniques, and **OWASP ASVS 4.0 / 5.0** (V4 access control, V13 API) for verification requirements.
+- **OWASP WSTG** for the underlying web techniques, and **OWASP ASVS 5.0** (May 2025) for verification requirements: V4 API and Web Service, V8 Authorization, V9 Self-contained Tokens, V10 OAuth and OIDC. (In ASVS 4.0.3 these were V4 Access Control and V13 API; do not mix the numbering.)
 - **PTES** or **NIST SP 800-115** for engagement structure: pre-engagement, recon, testing, reporting.
 - **GraphQL specifics:** introspection (and field suggestion when introspection is off), alias- and batching-based brute force, deeply nested queries.
 

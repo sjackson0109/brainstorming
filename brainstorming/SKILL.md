@@ -1,6 +1,6 @@
 ---
 name: brainstorming
-description: "Brainstorming partner and router to 149 domain playbooks (technology, cybersecurity, strategy, product, design, operations, people, finance, sustainability, compliance and thinking methods). Use whenever the user asks to brainstorm, ideate, explore options, think through a problem, stress-test an idea or plan, or asks for help with strategy, design or problem-solving in one of these domains, even if they do not say 'brainstorm'."
+description: "Brainstorming partner and router to 146 domain playbooks (technology, cybersecurity, strategy, product, design, operations, people, finance, sustainability, compliance and thinking methods). Use whenever the user asks to brainstorm, ideate, explore options, think through a problem, stress-test an idea or plan, or asks for help with strategy, design or problem-solving in one of these domains, even if they do not say 'brainstorm'."
 ---
 
 # Brainstorming
@@ -71,10 +71,7 @@ Regulatory files carry dated facts: say how current your information is and flag
 
 ### Secure Development
 **Read when user mentions: secure coding, OWASP, web app security, React/Express/Flask security, SSDLC**
-- `secure-web-development.md` - Secure SDLC, secure coding, OWASP Top 10 prevention
-- `react-security-architecture.md` - React/SPA and SSR front-end security
-- `express-security-architecture.md` - Node.js/Express back-end security
-- `flask-security-architecture.md` - Python/Flask back-end security
+- `secure-web-development.md` - Secure SDLC, OWASP Top 10:2025 and ASVS 5.0, threat modelling, supply chain, plus framework notes for Node/Express, Flask/Django/FastAPI and React/Next.js
 
 ### Offensive Security & Penetration Testing
 **Read when user mentions: pentest, penetration testing, security assessment, ethical hacking, social engineering, physical security**
