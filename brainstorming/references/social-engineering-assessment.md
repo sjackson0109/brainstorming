@@ -1,90 +1,89 @@
-# Social Engineering Assessment Brainstorming Skill
+# Social Engineering Assessment
 
-## Purpose
+> **Load when:** planning, scoping, running or improving an authorised social engineering programme: phishing simulations, vishing, smishing, pretexting, help-desk and MFA-reset testing, MFA-fatigue susceptibility, deepfake-payment controls, or measuring a security-reporting culture.
+> **Not for:** breaking into buildings, tailgating and badge testing (→ `physical-security-assessment.md`); full objective-led red-team campaigns (→ `red-team-operations-planning.md`); designing awareness training content (→ `training-and-development.md`); employee-monitoring compliance in general (→ `gdpr-compliance-frameworks.md`).
+> **Boundary:** authorised assessments only, with written sign-off from a senior sponsor, HR and legal (and works council or unions where they exist) and agreed rules of engagement before any pretext detail. Never impersonate real third parties (banks, regulators, police, named external brands) without their permission, never target people outside the client, and never collect real passwords beyond proving capture. Stay at methodology level: no ready-to-send lures or scripts for use against real people outside an authorised programme.
 
-The Social Engineering Assessment Brainstorming Skill specialises in comprehensive human factor security assessment strategy and psychological manipulation vulnerability analysis. This skill empowers strategic thinking through systematic social engineering attack simulation, human security awareness evaluation, and comprehensive assessment methodologies for organisational resilience against social manipulation attacks.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time; skip any already answered.
 
-### Social Engineering Assessment Framework
-- **Human Factor Security Analysis**: Comprehensive assessment of human vulnerabilities including psychological manipulation susceptibility and security awareness effectiveness
-- **Multi-Channel Attack Simulation**: Strategic social engineering testing across email phishing, voice (vishing), SMS (smishing), and physical social engineering vectors
-- **Organisational Culture Security Assessment**: Systematic analysis of organisational security culture and employee security behaviour patterns
+1. **Who has authorised this, and who knows?** Sponsor, HR, legal, data protection officer, works council; a small "trusted agent" group (including the help-desk manager and SOC lead) and a safe word to stop it.
+2. **What is the objective?** Measure reporting culture, test a specific control (help-desk identity verification, payment-change callback, MFA number matching), meet a requirement (TIBER/CBEST/DORA TLPT, PCI DSS), or train? Testing and training need different designs.
+3. **Which channels and which people?** Email, SMS, voice, collaboration tools (Teams, Slack), QR codes, video. Whole workforce or high-risk roles (finance, help desk, executives' assistants, admins). Who is excluded (people on leave, under investigation, or with known welfare concerns)?
+4. **What happens to the results?** Aggregate only, or named? Any link to discipline must be ruled out in writing; otherwise you are measuring fear, not behaviour.
+5. **Which jurisdictions?** Recording calls, monitoring employees and processing results are regulated differently across the UK, EU member states and US states.
 
-### Phishing and Email-Based Attack Assessment
-- **Advanced Phishing Campaign Simulation**: Strategic design and execution of realistic phishing campaigns including spear phishing and business email compromise scenarios
-- **Email Security Control Testing**: Comprehensive assessment of email security technologies and user response to sophisticated phishing attempts
-- **Credential Harvesting Assessment**: Strategic evaluation of employee susceptibility to credential harvesting attacks through simulated scenarios
+## Frameworks and tools
 
-### Voice and Physical Social Engineering Testing
-- **Voice Social Engineering (Vishing) Assessment**: Systematic testing of telephone-based social engineering including pretexting and information gathering attacks
-- **Physical Social Engineering**: Strategic assessment of physical security including tailgating, badge cloning, and unauthorised facility access
-- **Authority Exploitation Testing**: Comprehensive assessment of employee response to authority-based manipulation and social pressure tactics
+### Legal and ethics frame
+- **Unauthorised access:** using captured credentials can be an offence (UK Computer Misuse Act 1990, US CFAA) unless the system owner authorised it.
+- **Employee data (UK GDPR / EU GDPR):** identify a lawful basis (usually legitimate interests, with a balancing test), run a DPIA for large or intrusive programmes, tell staff in policy that simulated tests happen, minimise and time-limit results. The ICO's *Data protection and monitoring workers* guidance (Oct 2023) is the UK reference.
+- **Call recording:** UK business recording relies on the Investigatory Powers Act 2016 and the 2018 lawful-business-monitoring regulations plus UK GDPR; US federal law is one-party consent, but several states (e.g. California, Florida, Pennsylvania, Washington) require all-party consent. Take legal advice before recording vishing calls across borders.
+- **No-go pretexts:** bereavement, illness or health scares, pay cuts, redundancies, bonuses, disciplinary action, family emergencies, real disasters or security incidents, and anything playing on protected characteristics. Ask: "Would this be humiliating or distressing if the target found out?"
+- **Welfare:** debrief people promptly and kindly, offer support, never name or shame, and have an aftercare route for anyone upset.
+- **UK NCSC phishing guidance:** blaming users does not work, punitive simulations damage trust and reporting, and no training lets people spot every phish. Design controls that assume someone will click.
 
-## Implementation Framework
+### Programme design: test versus train
+| Purpose | Design choice |
+|---|---|
+| Measure reporting culture | Mid-difficulty lures, whole population, report rate as headline, no just-in-time training pop-up that hides the measurement |
+| Test a control (help desk, payment change, MFA) | Small number of targeted scenarios agreed with the process owner; success = the control held |
+| Train | Frequent, varied, low-stakes; immediate constructive feedback; no reporting to line managers |
+| Regulatory or red-team scenario | Threat-intelligence-led pretexts, trusted-agent oversight, results feed the wider test report |
 
-### Phase 1: Social Engineering Assessment Planning (70 minutes)
-- Develop comprehensive social engineering assessment strategy based on organisational risk profile and security culture analysis
-- Design realistic attack scenarios including multi-stage campaigns and sophisticated manipulation techniques
-- Establish assessment methodology including success metrics, employee protection protocols, and educational integration
+### Persuasion model: Cialdini's seven principles
+Reciprocity, commitment and consistency, social proof, authority, liking, scarcity and unity (added in *Influence, New and Expanded*, 2021). Use them to classify pretexts and to explain to staff why an attack worked, not to maximise distress.
 
-### Phase 2: Multi-Vector Social Engineering Execution (90 minutes)
-- Execute systematic phishing campaigns including baseline assessment and progressive sophistication testing
-- Perform voice and physical social engineering testing with appropriate safety controls and legal compliance
-- Conduct targeted spear phishing and business email compromise simulations against high-value targets
+### Technique classes and ATT&CK mapping (check IDs against current ATT&CK, v20 at Oct 2026)
+| Class | ATT&CK | Control under test |
+|---|---|---|
+| Credential phishing (email, QR, collaboration apps) | Phishing (T1566), Phishing for Information (T1598) | Mail filtering, phishing-resistant MFA, report button, SOC triage time |
+| Vishing / help-desk impersonation for password or MFA reset | Phishing for Information; Valid Accounts | Help-desk identity verification, out-of-band callback, manager approval |
+| MFA fatigue / push bombing | Multi-Factor Authentication Request Generation (T1621) | Number matching, push rate limits, user reporting of unexpected prompts |
+| Smishing | Phishing | Mobile reporting route, MDM controls |
+| Business email compromise / payment-change fraud, deepfake voice or video | Phishing; impersonation | Callback to a known number, dual authorisation, finance process |
 
-### Phase 3: Human Security Awareness Evaluation (75 minutes)
-- Analyse employee response patterns including susceptibility factors and security behaviour assessment
-- Evaluate security awareness training effectiveness through realistic attack simulation and response measurement
-- Develop organisational security culture improvement recommendations based on assessment results
+**Why help desks matter:** the 2025 attacks on Marks & Spencer and Co-op began with attackers impersonating staff to IT help desks to get passwords reset (widely attributed to Scattered Spider; attribution not fully settled). The Arup case (2024) lost about US$25m after a finance employee joined a video call with deepfaked colleagues. Test the process, not just the person.
 
-## Key Techniques and Methodologies
+**MFA:** CISA recommends phishing-resistant MFA (FIDO2/WebAuthn, PKI) and number matching as an interim mitigation for push fatigue (fact sheets, Oct 2022).
 
-### Social Engineering Testing Methodologies
-- **NIST Cybersecurity Framework Human Element Integration**: Systematic assessment approach incorporating human factors into cybersecurity framework implementation
-- **Psychological Influence Technique Analysis**: Strategic application of psychological principles including authority, scarcity, and social proof in security testing
-- **Realistic Attack Scenario Development**:Creation of believable social engineering scenarios based on current events and organisational context
+### Measurement that avoids a blame culture
+- **Lead metrics:** report rate, time to first report, time from first report to SOC action (e.g. purge from mailboxes), help-desk verification pass rate.
+- **Lag metrics:** credential-submission rate (not just clicks), repeat-susceptibility in aggregate.
+- **Normalise difficulty:** rate each lure with the **NIST Phish Scale** (TN 2276, Nov 2023) so a harder lure does not look like a worse workforce.
+- Report by team or role at a size that prevents identifying individuals.
 
-### Human Behaviour Analysis Techniques
-- **Susceptibility Factor Assessment**: Systematic analysis of individual and organisational factors contributing to social engineering vulnerability
-- **Security Culture Maturity Evaluation**: Comprehensive assessment of organisational security culture including leadership commitment and employee engagement
-- **Behavioural Security Metrics Development**: Strategic measurement of human security behaviour including baseline establishment and improvement tracking
+### Tooling to suggest (choose by context, never list them all)
+GoPhish (self-hosted simulations), the client's own platform (Microsoft Defender Attack simulation training, KnowBe4, Proofpoint), Evilginx-type adversary-in-the-middle frameworks only in tightly scoped tests of MFA resilience with sponsor approval, SET (Social-Engineer Toolkit) for lab demonstrations, OSINT tools (theHarvester, LinkedIn review) limited to business information.
 
-### Educational Integration and Awareness
-- **Just-in-Time Security Education**: Integration of social engineering assessment with immediate educational opportunities and teachable moments
-- **Personalised Security Awareness**: Development of targeted security awareness based on individual susceptibility patterns and role-specific risks
-- **Continuous Security Culture Development**: Long-term organisational security culture improvement through ongoing assessment and education integration
+## Idea-generation moves
 
-## Industry Applications
+- **"Attack the process, not the person."** For each high-value action (password reset, supplier bank-detail change, MFA re-enrolment), list who can trigger it and what proves identity.
+- **"Pretext grid."** Channel × pretext theme (IT update, delivery, invoice, HR policy, executive request) × target role × control under test; cut every cell on the no-go list.
+- **"What does the attacker already know?"** OSINT on org charts, job adverts, supplier names and press releases shows which pretexts are plausible; then fix the exposure.
+- **"Celebrate the reporter."** Design every campaign so the success story is someone reporting quickly.
+- **"Run the help-desk call as a tabletop first."** Walk the verification script with the team before testing it live.
+- **Test the escalation path.** When someone reports, does the SOC act, and does the reporter hear back?
 
-### Enterprise Social Engineering Assessment
-- **Financial Services Social Engineering**: Specialised assessment for banking and financial institutions including fraud prevention and customer protection
-- **Healthcare Social Engineering**: Patient data protection focused assessment with HIPAA compliance and medical environment considerations
-- **Critical Infrastructure Social Engineering**: Assessment for critical infrastructure sectors including utility and transportation system protection
+## Challenge and pitfalls
 
-### Government and Defence Applications
-- **Government Agency Social Engineering Assessment**: Public sector assessment including citizen data protection and classified information handling
-- **Military Social Engineering Testing**: Defence-focused assessment including operational security and mission protection considerations
-- **Intelligence Community Social Engineering**: Specialised assessment for intelligence agencies with counterintelligence and compartmentalization requirements
+- **Click rate as the headline.** It rewards easy lures and punishes curiosity; lead with report rate and response time.
+- **Gotcha campaigns.** Lures about bonuses or redundancies get high clicks and destroy trust; they are also a likely employment-relations and data-protection problem.
+- **Named league tables.** Individual shaming suppresses reporting and may breach data minimisation.
+- **Testing only email.** Real intrusions use phone, SMS, Teams and the help desk.
+- **No abort plan.** Agree a safe word, a stop mechanism and who calls it if a target escalates to police, media or distress.
+- **Capturing real credentials.** Prove capture without storing passwords; force resets afterwards.
+- **Red-team question:** "If someone phoned our help desk claiming to be a locked-out executive on a deadline, what exactly would stop them getting a reset?"
 
-### Technology and Corporate Environment
-- **Technology Company Social Engineering**: Intellectual property protection focused assessment including source code and research data protection
-- **Remote Work Environment Testing**: Assessment of distributed workforce vulnerabilities including home office security and virtual collaboration risks
-- **Third-Party and Vendor Assessment**: Social engineering testing of vendor relationships and supply chain human factor security
+## Output shapes
 
-## Success Metrics and Validation
+- **Rules of engagement and ethics checklist:** sponsor, trusted agents, legal basis, DPIA status, channels, exclusions, no-go list, data retention, abort and aftercare process.
+- **Campaign matrix:** channel × pretext × target group × control tested × success signal × Phish Scale rating.
+- **Help-desk verification test plan:** scenario × caller claim × expected verification step × observed outcome.
+- **Results dashboard:** report rate, time to report, SOC response time, submission rate, trend over campaigns, by team (aggregated).
+- **Control improvement roadmap:** process and technical fixes (phishing-resistant MFA, callback rules, report button) ranked above "more training".
 
-### Social Engineering Assessment Effectiveness
-- **Baseline Vulnerability Establishment**: Successful measurement of organisational baseline social engineering susceptibility across multiple attack vectors
-- **Realistic Attack Simulation**: Effective execution of believable social engineering scenarios that test actual employee response patterns
-- **Security Awareness Gap Identification**: Comprehensive identification of security awareness gaps and employee education needs
+## Related references
 
-### Human Security Behaviour Analysis
-- **Susceptibility Pattern Recognition**: Successful identification of individual and organisational patterns contributing to social engineering vulnerability
-- **Security Culture Maturity Assessment**: Effective evaluation of organisational security culture including leadership and employee engagement levels
-- **Behavioural Change Measurement**: Measurable improvement in employee security behaviour through targeted assessment and education
-
-### Organisational Security Enhancement
-- **Security Awareness Program Improvement**: Enhanced security awareness programs based on realistic assessment of employee vulnerabilities
-- **Human Factor Risk Reduction**: Demonstrable reduction in organisational risk through improved human factor security controls
-- **Incident Response Integration**: Improved incident response capabilities including human factor incident detection and response procedures
+`physical-security-assessment.md` · `red-team-operations-planning.md` · `training-and-development.md` · `gdpr-compliance-frameworks.md` · `security-operations-center.md`

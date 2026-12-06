@@ -24,6 +24,7 @@ A review of every reference skill in `brainstorming/references/`. Each file was 
 - Removed the stray "Congratulations! You have completed all 150 skills" conclusion from `systems-thinking.md`.
 - `api-security-testing.md` rewritten to the new template as the worked example.
 - **Cluster 1 (compliance and regulation): done.** These 15 files were rewritten to the template, with facts checked against current sources as of Dec 2026: `eu-ai-act-compliance`, `gdpr-compliance-frameworks`, `data-governance-act`, `digital-services-act`, `digital-markets-act`, `dora-resilience`, `cis-controls`, `cmmc-cybersecurity`, `common-criteria`, `iso-standards-compliance`, `cobit-governance`, `coso-framework`, `governance-frameworks`, `risk-management-frameworks` and `regulatory-technology`. `dynamic-risk-assessment.md` was merged into `risk-management-frameworks.md`. The Priority 1 table rows for these files are resolved.
+- **Cluster 2 (security): done.** 17 files were rewritten to the template, with authorisation and rules-of-engagement guidance and the legal frame in every offensive file, and versions checked as of Dec 2026. Three files were merged into `secure-web-development.md` (`express-security-architecture`, `flask-security-architecture`, `react-security-architecture`), and `adversary-simulation-infrastructure` was merged into `red-team-operations-planning.md`. `cybersecurity.md` is now the security hub. Wireless jamming advice was removed, and red-team success is now defined as detection gaps closed.
 
 ## Priority 1: accuracy and safety fixes
 
@@ -50,7 +51,7 @@ These are worth fixing before any wider rewrite.
 | Missing current versions | OWASP Top 10:2025, ASVS 5.0, CVSS 4.0, WCAG 2.2, NIST CSF 2.0, OWASP MASVS v2. |
 
 ### Coverage gaps found during cluster 1
-None of these has a reference file, but rewritten files already cite them. Candidates for new references: **NIS2**, the **EU Cyber Resilience Act**, **NIST CSF 2.0 / SP 800-171**, **SOC 2**, **FedRAMP**, **AML and financial crime**, and the **UK Online Safety Act**.
+None of these has a reference file, but rewritten files already cite them. Candidates for new references: **NIS2**, the **EU Cyber Resilience Act** (`vulnerability-management-strategy.md` currently carries its reporting duties), **NIST CSF 2.0 / SP 800-171**, **SOC 2**, **FedRAMP**, **AML and financial crime**, and the **UK Online Safety Act**.
 
 ## Priority 2: consolidation proposal (150 → about 115 files)
 
@@ -2668,7 +2669,7 @@ Scores are 1 (brochure, little to act on) to 5 (sharp, actionable, correct). The
   - CVSS version unspecified; v4.0 was released Nov 2023.
   - Omits the prioritisation inputs that now define good practice: **EPSS** (v4, 2025), **CISA KEV** catalogue (with BOD 22-01) and **SSVC**.
   - Omits NIST SP 800-40r4 (2022).
-  - Omits the **EU Cyber Resilience Act**, whose actively-exploited-vulnerability reporting obligations apply from 11 Sept 2026.
+  - Omits the **EU Cyber Resilience Act** (`vulnerability-management-strategy.md` currently carries its reporting duties), whose actively-exploited-vulnerability reporting obligations apply from 11 Sept 2026.
   - Names HIPAA as the only regulation (no NIS2, PCI DSS 4.0.1 req. 6.3/11.3, DORA).
 - **Issues:**
   - "Risk-based prioritisation" is asserted repeatedly with no method; CVSS-only prioritisation is the classic failure mode.

@@ -1,90 +1,94 @@
-# Incident Response Strategy Brainstorming Skill
+# Incident Response Strategy
 
-## Purpose
+> **Load when:** building or reviewing a cyber incident response capability: IR plan and governance, severity model, playbooks, tabletop exercises, regulatory notification, ransomware decision-making, or a post-incident review.
+> **Not for:** running the SOC's day-to-day detection and triage (→ `security-operations-center.md`); evidence handling and forensic method (→ `digital-forensics-analysis.md`); DORA major-incident classification and templates (→ `dora-resilience.md`); enterprise crisis structures beyond cyber (→ `crisis-management.md`); reputational messaging (→ `brand-crisis-management.md`).
+> **Boundary:** a brainstorming aid, not legal advice. Notification, sanctions and ransom-payment decisions need counsel and, where relevant, regulators and law enforcement. Reporting rules are moving fast: flag date-sensitivity.
 
-The Incident Response Strategy Brainstorming Skill specialises in comprehensive cybersecurity incident response planning, crisis management, and organisational resilience strategy. This skill empowers strategic thinking through systematic incident response framework development, crisis communication planning, and business continuity integration for effective cybersecurity incident management.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time and skip any already answered.
 
-### Incident Response Framework Development
-- **Strategic Incident Response Planning**: Comprehensive development of incident response strategies aligned with organisational risk tolerance and business objectives
-- **Incident Classification and Prioritisation**: Systematic framework for incident categorisation, severity assessment, and response prioritisation based on business impact
-- **Cross-Functional Response Coordination**: Strategic coordination framework integrating technical, legal, communications, and executive stakeholders in incident response
+1. **Are we planning or responding?** If an incident is live, switch to the "first hour" checklist below and keep brainstorming short.
+2. **Where are you regulated?** Jurisdictions, sector (financial, health, critical infrastructure, listed company) and whether you process personal data. This sets the reporting clocks.
+3. **Who decides?** Who can declare a major incident, isolate production, call in a retainer firm, notify a regulator, or authorise a ransom discussion? Name people and deputies.
+4. **What would hurt most?** Data theft and extortion, encryption of operations, OT/safety impact, a supplier or SaaS compromise. Playbook priorities follow.
+5. **What do you already have?** IR retainer, cyber insurance (and its panel-firm and notification conditions), out-of-band comms, offline backups, logging retention, last exercise date.
 
-### Crisis Management and Communication Strategy
-- **Crisis Communication Planning**: Comprehensive communication strategy for internal stakeholders, customers, regulators, and media during cybersecurity incidents
-- **Executive Crisis Management**: Strategic framework for executive decision-making during cybersecurity crisis including legal, financial, and reputational considerations
-- **Stakeholder Engagement Strategy**: Systematic approach to stakeholder communication including customer notification, vendor coordination, and regulatory reporting
+## Frameworks and tools
 
-### Business Continuity and Recovery Integration
-- **Business Impact Assessment Integration**: Strategic integration of cybersecurity incident response with business impact assessment and continuity planning
-- **Recovery Strategy Development**: Comprehensive recovery planning including system restoration, data recovery, and operational resilience strategies
-- **Post-Incident Organisational Learning**: Systematic framework for incident analysis, lessons learned integration, and continuous improvement processes
+### NIST SP 800-61 Rev. 3 (April 2025): the current model
+Rev. 3 supersedes Rev. 2's four-phase lifecycle (Preparation; Detection and Analysis; Containment, Eradication and Recovery; Post-Incident Activity). It is a **CSF 2.0 Community Profile**: incident response is spread across all six CSF 2.0 Functions.
 
-## Implementation Framework
+| CSF 2.0 Function | Role in IR | Brainstorm prompts |
+|---|---|---|
+| Govern (GV) | Policy, roles, risk appetite, supplier obligations | Who owns IR? Are supplier notification duties in contracts? |
+| Identify (ID) | Assets, risks and **Improvement (ID.IM)**, where lessons learned now sit | Is the asset inventory good enough to scope an incident? Do lessons become tracked actions? |
+| Protect (PR) | Preventive controls that shrink incidents | Which controls would have limited the last incident? |
+| Detect (DE) | Continuous monitoring, adverse-event analysis | What tells us, and how fast? |
+| Respond (RS) | Incident management, analysis, reporting and communication, mitigation | Who declares, who contains, who notifies? |
+| Recover (RC) | Recovery plan execution and communication | What is restored first, and how do we know it is clean? |
 
-### Phase 1: Incident Response Strategy Development (80 minutes)
-- Develop comprehensive incident response strategy aligned with organisational culture, risk profile, and business objectives
-- Establish incident response governance framework including roles, responsibilities, and decision-making authorities
-- Create incident response capability assessment and gap analysis including technical, procedural, and organisational readiness
+Use Rev. 3 to connect IR to the wider risk programme; keep operational playbooks for the hands-on steps. Complement with **ISO/IEC 27035** (Part 1:2023 principles and process; Part 2 planning and preparation; Part 3 ICT incident response operations; Part 4 (2024) multi-organisation coordination; check current editions) and the **NCSC CAF** where UK regulators use it.
 
-### Phase 2: Crisis Management and Communication Planning (75 minutes)
-- Design strategic crisis management framework including executive decision-making processes and escalation procedures
-- Develop comprehensive communication strategy including pre-approved messaging, stakeholder notification procedures, and media response protocols
-- Create legal and regulatory compliance framework for incident response including breach notification requirements and regulatory reporting
+### Severity model (build one, keep it short)
+Score on business impact, not technical noise: affected services and customers, data type and volume, safety or OT impact, regulatory trigger, attacker still present. Map each severity to who is paged, who leads (technical vs crisis lead), update cadence and whether legal and comms join. Classification must also feed each regulator's own threshold (e.g. NIS2 "significant", DORA "major", SEC "material").
 
-### Phase 3: Business Continuity Integration and Recovery Planning (85 minutes)
-- Integrate cybersecurity incident response with enterprise business continuity and disaster recovery planning
-- Develop strategic recovery prioritisation framework based on business criticality and operational dependencies
-- Create post-incident review and improvement processes including lessons learned integration and capability enhancement
+### Regulatory reporting clocks (verify before relying on any line)
 
-## Key Techniques and Methodologies
+| Regime | Trigger | Clock |
+|---|---|---|
+| EU/UK GDPR Art. 33–34 | Personal data breach | Supervisory authority within **72h** of awareness unless unlikely to pose a risk; individuals without undue delay if high risk. EU Digital Omnibus proposes high-risk-only and **96h**: still a proposal, check status |
+| NIS2 Art. 23 (EU) | Significant incident (essential and important entities) | Early warning **24h**; incident notification **72h**; final report **1 month** after notification. National transpositions differ in detail |
+| DORA (EU financial) | Major ICT-related incident | 4h after classification / 24h after awareness; 72h; 1 month. Detail in `dora-resilience.md` |
+| SEC Form 8-K Item 1.05 (US listed) | Incident determined **material** | **Four business days after the materiality determination** (not discovery); determine without unreasonable delay; limited national-security delay via the Attorney General. Industry petitions to rescind are pending: check |
+| UK NIS Regulations 2018 | NIS incident (OES, RDSPs) | 72h to competent authority. **Cyber Security and Resilience Bill** would move to a 24h initial and 72h full report, with NCSC notified at the same time; still in Parliament late 2026, Royal Assent expected 2027 |
+| US CIRCIA | Covered critical-infrastructure incidents; ransom payments | Statute: 72h for incidents, 24h for payments. **Not in force until CISA's final rule**; the rule slipped repeatedly and was at OMB review in late 2026 |
+| EU Cyber Resilience Act Art. 14 | Manufacturer: actively exploited vulnerability or severe incident in a product | From **11 Sept 2026**: 24h early warning, 72h notification, final report, via ENISA's Single Reporting Platform (see `vulnerability-management-strategy.md`) |
 
-### Incident Response Methodologies
-- **NIST Cybersecurity Framework Integration**: Strategic application of NIST incident response framework including preparation, detection, analysis, containment, eradication, and recovery
-- **Industry-Specific Response Standards**: Adaptation of incident response strategies to industry-specific requirements including financial services, healthcare, and critical infrastructure
-- **International Incident Response Standards**: Integration of global incident response standards including ISO 27035 and regional regulatory requirements
+Add sector rules (e.g. HIPAA, PCI DSS, telecoms, payments), contractual customer clauses and insurer notice conditions. A single incident often starts several clocks with different triggers.
 
-### Strategic Response Planning
-- **Scenario-Based Response Planning**: Development of incident response strategies based on realistic attack scenarios and threat intelligence
-- **Tabletop Exercise Integration**: Strategic use of tabletop exercises and crisis simulation for response plan validation and team preparation
-- **Response Capability Maturity Assessment**: Systematic evaluation of organisational incident response maturity and capability development planning
+### Ransomware decision points
+Decide these before an incident, in writing:
+- **Containment vs evidence:** isolate, do not wipe or rebuild before capturing what forensics needs.
+- **Backup integrity:** are backups offline or immutable, tested, and free of the attacker's persistence? How long would a full rebuild take?
+- **Data exfiltration:** paying does not make stolen data disappear; plan notification on the assumption it is out.
+- **Sanctions:** in the US, OFAC's updated advisory (21 Sept 2021) warns that facilitating payments to sanctioned persons risks civil penalties; licence applications face a presumption of denial; prompt reporting and cooperation with law enforcement are mitigating factors. In the UK, payments to designated persons may breach UK sanctions (OFSI).
+- **UK guidance:** NCSC with ABI, BIBA and IUA, *Guidance for organisations considering payment in ransomware incidents* (May 2024): don't rush, involve law enforcement, record the decision rationale. The UK government announced (Dec 2026) a payment ban for the public sector and CNI and a pre-notification regime for others; **not yet law**, check status.
+- **Legal privilege:** have counsel commission the forensic work where privilege matters; agree who writes what.
 
-### Crisis Leadership and Decision-Making
-- **Executive Crisis Decision Framework**: Strategic framework for executive decision-making during cybersecurity crisis including risk assessment and option evaluation
-- **Crisis Leadership Development**: Leadership capability development for effective crisis management and organisational resilience
-- **Multi-Stakeholder Coordination**:Strategic coordination of diverse stakeholder groups during complex cybersecurity incidents
+### Playbooks and exercises
+- **Playbooks** for the top scenarios: ransomware, business email compromise, cloud account takeover, SaaS or supplier compromise, insider data theft, DDoS, critical vulnerability under active exploitation. Each: triggers, decision owners, first actions, evidence to keep, comms, regulatory check.
+- **Tabletop exercises:** CISA Tabletop Exercise Packages (CTEPs) and NCSC **Exercise in a Box** give ready scenarios. Run separate executive and technical tabletops; test decisions (pay? disclose? shut down?) not just technical steps.
 
-## Industry Applications
+## Idea-generation moves
 
-### Enterprise Incident Response
-- **Financial Services Incident Response**: Specialised incident response planning for banking and financial institutions including regulatory compliance and customer protection
-- **Healthcare Incident Response**: Patient safety-focused incident response with HIPAA compliance and medical device security considerations
-- **Critical Infrastructure Incident Response**: Strategic response planning for critical infrastructure sectors including coordination with government agencies
+- **"Run every clock at once."** Take one scenario and lay GDPR, NIS2/NIS, SEC, contractual and insurer clocks on one timeline. Where do they collide?
+- **"Assume the email is down."** Out-of-band comms, contact lists on paper, alternative identity provider for responders.
+- **"The attacker is still watching."** Plan comms and containment as if the adversary reads your Teams and Slack.
+- **"Supplier first."** Rehearse an incident that starts at your MSP, payroll SaaS or CI/CD provider.
+- **"Inject the awkward fact."** Exercise injects: journalist calls, ransom deadline halves, backups found encrypted, regulator asks a question you cannot answer.
+- **"Who can say stop?"** Pre-authorise containment actions so responders do not wait for a board call at 3am.
 
-### Technology and Digital Services
-- **SaaS and Cloud Service Incident Response**: Incident response planning for software-as-a-service and cloud service providers including customer impact assessment
-- **Technology Company Incident Response**: Intellectual property protection focused incident response including source code and customer data protection
-- **E-commerce and Retail Incident Response**: Customer data protection focused incident response including payment system security and customer communication
+## Challenge and pitfalls
 
-### Government and Public Sector
-- **Government Agency Incident Response**: Public sector incident response including citizen data protection and public service continuity
-- **National Security Incident Response**: Strategic incident response for national security relevant cybersecurity incidents
-- **Educational Institution Incident Response**: Student and research data protection with academic freedom and research continuity considerations
+- **Plans nobody has exercised.** A plan untested in the last 12 months is a hypothesis.
+- **Confusing the IR lifecycle with CSF 2.0 Functions.** Rev. 3 is a risk-management profile, not a replacement runbook; you still need playbooks.
+- **Severity by alert count.** Severity must reflect business impact and regulatory triggers.
+- **Rebuild before evidence.** Destroys root cause and the basis for notification decisions (→ `digital-forensics-analysis.md`).
+- **Single clock thinking.** "We have 72 hours" ignores 24h early warnings and the SEC's materiality trigger.
+- **Insurance surprises:** panel-firm requirements, consent before costs, notification deadlines.
+- **Lessons learned without owners.** Track actions to closure under ID.IM.
+- **Red-team question:** "If the domain controllers and backups were encrypted on Friday night, who decides by Saturday morning whether to rebuild, negotiate or disclose, and what do they need in front of them?"
 
-## Success Metrics and Validation
+## Output shapes
 
-### Incident Response Effectiveness
-- **Response Time Optimisation**: Measured improvement in incident detection, response activation, and containment timeframes
-- **Business Impact Minimisation**: Effective reduction of business impact through rapid response and recovery capabilities
-- **Stakeholder Communication Effectiveness**: Successful management of stakeholder communication and relationship preservation during crisis
+- **IR governance RACI:** decision × role (incident lead, crisis lead, legal, DPO, comms, CISO, exec sponsor, retainer firm).
+- **Severity matrix:** level × criteria × who is engaged × update cadence × regulatory check.
+- **Regulatory clock map:** regime × trigger × deadline × owner × template location.
+- **Playbook set:** one page per scenario with decisions highlighted.
+- **Tabletop pack:** objectives, scenario, timed injects, decisions to test, observer checklist, after-action report template.
+- **Incident flow** (Mermaid): detect → triage → declare → contain → notify → eradicate → recover → review.
 
-### Organisational Resilience Enhancement
-- **Crisis Management Capability**: Demonstrated executive and organisational capability to manage cybersecurity crisis effectively
-- **Business Continuity Integration**: Seamless integration of cybersecurity incident response with business continuity and operational resilience
-- **Regulatory Compliance Achievement**: Full compliance with incident response regulatory requirements including timely notification and reporting
+## Related references
 
-### Continuous Improvement Outcomes
-- **Incident Response Maturity Advancement**: Measurable improvement in organisational incident response maturity and capability
-- **Lessons Learned Integration**: Effective integration of incident lessons learned into improved security controls and response capabilities
-- **Organisational Learning Culture**: Development of organisational culture that effectively learns from cybersecurity incidents and continuously improves resilience
+`security-operations-center.md` · `digital-forensics-analysis.md` · `dora-resilience.md` · `crisis-management.md` · `gdpr-compliance-frameworks.md`
