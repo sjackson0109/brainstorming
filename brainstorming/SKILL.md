@@ -1,6 +1,6 @@
 ---
 name: brainstorming
-description: "Brainstorming partner and router to 145 domain playbooks (technology, cybersecurity, strategy, product, design, operations, people, finance, sustainability, compliance and thinking methods). Use whenever the user asks to brainstorm, ideate, explore options, think through a problem, stress-test an idea or plan, or asks for help with strategy, design or problem-solving in one of these domains, even if they do not say 'brainstorm'."
+description: "Brainstorming partner and router to 144 domain playbooks (technology, cybersecurity, strategy, product, design, operations, people, finance, sustainability, compliance and thinking methods). Use whenever the user asks to brainstorm, ideate, explore options, think through a problem, stress-test an idea or plan, or asks for help with strategy, design or problem-solving in one of these domains, even if they do not say 'brainstorm'."
 ---
 
 # Brainstorming
@@ -97,10 +97,10 @@ Scope: planning and reasoning about *authorised* engagements (scoping, methodolo
 
 ### Business Strategy & Commercial Development
 **Read when user mentions: strategy, market analysis, competition, business development, partnerships**  
-- `strategic-planning.md` - Strategic frameworks, competitive analysis, planning processes
-- `strategic-foresight.md` - Future planning, scenario development, strategic anticipation
+- `strategic-planning.md` - Strategy formulation (Rumelt kernel, Playing to Win, Porter, VRIO), strategy vs plan, OKRs
+- `strategic-foresight.md` - Horizon scanning, trends and weak signals, 2x2 scenarios, Three Horizons, backcasting, signposts
 - `strategic-partnerships.md` - Alliance strategy, partnership development, collaboration
-- `blue-ocean-strategy.md` - Market creation, competitive differentiation, value innovation
+- `blue-ocean-strategy.md` - Value innovation: ERRC grid, Six Paths, strategy canvas, noncustomers
 - `commercial-strategy.md` - Commercial planning, market approach, revenue strategy
 - `commercial.md` - General commercial considerations, business model development
 - `market-entry-strategies.md` - New market development, market penetration approaches
@@ -178,7 +178,7 @@ Scope: planning and reasoning about *authorised* engagements (scoping, methodolo
 - `algorithmic-bias-detection.md` - AI bias assessment, fairness evaluation, algorithm auditing
 - `bayesian-strategy-updating.md` - Probabilistic strategy, evidence-based adaptation
 - `game-theory-applications.md` - Strategic interaction analysis, competitive dynamics
-- `automated-swot-analysis.md` - Automated strategic analysis, systematic SWOT evaluation  
+- `automated-swot-analysis.md` - Evidence-based SWOT and TOWS analysis
 - `automated-stakeholder-analysis.md` - Stakeholder mapping, relationship analysis
 - `scenario-modelling.md` - Scenario planning, future state modelling, alternative analysis
 - `hypothesis-testing.md` - Scientific method application, experimental validation
@@ -228,7 +228,6 @@ Scope: planning and reasoning about *authorised* engagements (scoping, methodolo
 - `dialectical-thinking.md` - Dialectical analysis, paradox resolution, opposing viewpoints
 - `biomimetic-strategy.md` - Nature-inspired solutions, biological pattern application
 - `ethical-decision-making.md` - Ethics frameworks, moral reasoning, value-based decisions
-- `trend-analysis.md` - Trend identification, pattern analysis, future indicators
 
 ### Personal & Productivity Enhancement
 **Read when user mentions: productivity, time management, personal effectiveness**

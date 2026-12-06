@@ -1,233 +1,99 @@
-# Blue Ocean Strategy - Brainstorming Skill
+# Blue Ocean Strategy
 
-## Purpose
-Develop systematic approaches to create uncontested market space and make competition irrelevant by simultaneously pursuing differentiation and low cost, moving beyond traditional competitive boundaries.
+> **Load when:** looking for uncontested market space by breaking the value-cost trade-off: redrawing a strategy canvas, running the Four Actions (ERRC) grid, exploring the Six Paths, mapping buyer utility, or converting noncustomers.
+> **Not for:** general strategy choices and industry analysis (→ `strategic-planning.md`), low-end or new-market disruption of incumbents (→ `disruptive-innovation.md`), detailed customer jobs, pains and gains (→ `value-proposition-design.md`), entering an existing market (→ `market-entry-strategies.md`), price-point research (→ `pricing-strategies.md`).
 
-## Core Capabilities
+## Opening questions
 
-### Blue Ocean Framework
-- **Value Innovation**: Create new value for buyers while reducing costs
-- **Strategy Canvas**: Visual representation of competitive factors and value propositions
-- **Four Actions Framework**: Eliminate, Reduce, Raise, Create framework for strategy formulation
-- **Six Paths to Blue Oceans**: Systematic exploration of new market opportunities
+Ask one at a time; skip any already answered.
 
-### Red Ocean vs. Blue Ocean Analysis
+1. **What does the industry compete on today?** List the 6–12 factors every player invests in. This becomes the strategy canvas.
+2. **Which of those factors do buyers not actually value, or value less than the industry assumes?** This is where Eliminate and Reduce come from.
+3. **Who buys the alternatives, not the substitutes?** People solving the same job a different way (cinema vs restaurant for a night out).
+4. **Who are the noncustomers, and why do they stay away?** Price, complexity, access, risk, or "not for people like me".
+5. **What cost structure must the new offer hit?** Value innovation requires a lower cost as well as higher buyer value.
+6. **Is the market contested because of structure or because of habit?** If the industry is regulated, scale-driven or network-locked, a blue ocean may be much harder to create.
 
-#### Current Market Assessment
-```
-Red Ocean Characteristics:
-- Intense competition in existing market space
-- Beat the competition mindset
-- Exploit existing demand
-- Value-cost trade-off
-- Align activities with strategic choice
+## Frameworks and tools
 
-Blue Ocean Opportunities:
-- Create uncontested market space
-- Make competition irrelevant
-- Create and capture new demand
-- Break value-cost trade-off
-- Align system of activities in pursuit of differentiation and low cost
-```
+Source: W. Chan Kim and Renée Mauborgne, *Blue Ocean Strategy* (2005; expanded edition 2015) and *Blue Ocean Shift* (2017).
 
-#### Market Space Exploration
-- **Industry Boundaries**: Look across alternative industries
-- **Strategic Groups**: Examine different strategic groups within industry
-- **Buyer Groups**: Focus on different buyer groups
-- **Complementary Offerings**: Explore complementary product and service offerings
-- **Functional vs. Emotional Appeal**: Balance functional and emotional value propositions
-- **Time Trends**: Participate in shaping external trends over time
+### Value innovation
+Pursue differentiation and low cost at the same time by changing which factors the offer competes on. Value innovation is not technology innovation and not just a premium offer. Test: does the idea raise buyer value **and** lower cost? If it does only one, it is a red-ocean improvement.
 
-### Value Innovation Process
+### Strategy canvas and value curve
+1. List the industry's competing factors (horizontal axis), including price.
+2. Score the main strategic groups and your offer on each factor (e.g. 1–5) from the **buyer's** viewpoint, not the firm's.
+3. Draw a value curve per player. Converging curves mean a red ocean.
+4. Draw the new curve after ERRC.
+A good new curve shows **focus** (it does not invest in everything), **divergence** (its shape differs from rivals'), and a **compelling tagline** (it can be said in one honest sentence). If you cannot write the tagline, the curve is not clear.
 
-#### Buyer Value Elements
-- **Price**: Cost considerations and value for money
-- **Convenience**: Ease of purchase, use, and maintenance
-- **Risk**: Reduction of financial, physical, and credibility risks
-- **Brand**: Image and reputation considerations
-- **Quality**: Product/service performance and reliability
-- **Customisation**: Personalisation and specific needs fulfillment
+### Four Actions framework and ERRC grid
 
-#### Cost Structure Innovation
-- **Operational Efficiency**: Streamline operations to reduce costs
-- **Resource optimisation**: More efficient use of existing resources
-- **Process Simplification**: Eliminate unnecessary complexity
-- **Technology Leverage**: Use technology to reduce operational costs
-- **Supply Chain Innovation**: New approaches to sourcing and distribution
-- **Organisational Design**: Structural changes to reduce overhead
+| Action | Question | Typical source |
+|---|---|---|
+| **Eliminate** | Which factors that the industry takes for granted should be removed? | Features kept because competitors have them |
+| **Reduce** | Which factors should be reduced well below the industry standard? | Over-served factors |
+| **Raise** | Which factors should be raised well above the industry standard? | Buyer pain points and compromises |
+| **Create** | Which factors should be created that the industry has never offered? | Alternatives, noncustomers, complements |
 
-### Systematic Blue Ocean Discovery
+Fill every quadrant. Eliminate and Reduce drive cost down; Raise and Create drive value up. A grid with only Raise and Create is a cost increase.
 
-#### Six Paths to Blue Ocean
+### Six Paths framework
+Look across conventional boundaries:
 
-**Path 1: Alternative Industries**
-- Look across substitute industries that compete for same buyer group
-- Identify alternatives that buyers consider when making purchase decisions
-- Study why buyers trade across alternatives
-- Develop bridges between alternative industries
+| Path | Red-ocean focus | Ask instead |
+|---|---|---|
+| 1. Alternative industries | Rivals in our industry | Why do buyers trade between alternatives that serve the same purpose? |
+| 2. Strategic groups | Our position within our group | Why do buyers move up or down between groups? |
+| 3. Chain of buyers | The usual buyer | What do purchasers, users and influencers each value? |
+| 4. Complementary offerings | Our product's boundary | What happens before, during and after use? |
+| 5. Functional–emotional orientation | The industry's usual appeal | Can we strip emotion from an emotional industry, or add it to a functional one? |
+| 6. Time | Adapting to trends | Which irreversible trend, with a clear trajectory, will change buyer value? |
 
-**Path 2: Strategic Groups**
-- Examine different strategic groups within same industry
-- Understand factors that influence buyer decisions between groups
-- Identify opportunity to capture essence of both groups
-- Create new strategic position that bridges groups
+### Buyer utility map
+Rows are six **utility levers**: customer productivity, simplicity, convenience, risk, fun and image, environmental friendliness. Columns are six **stages of the buyer experience cycle**: purchase, delivery, use, supplements, maintenance, disposal. Mark where the industry already competes and look for empty cells where the biggest blocks to utility sit.
 
-**Path 3: Chain of Buyers**
-- Challenge conventional definition of target buyer
-- Explore influencers, purchasers, and users in buying chain
-- Shift focus to previously overlooked buyer group
-- Create value for entire buying chain
+### Three tiers of noncustomers
+1. **Soon-to-be:** on the edge of the market, using the offer minimally while looking for something better.
+2. **Refusing:** consciously chose against the market, or cannot afford it.
+3. **Unexplored:** never thought of as possible customers.
+Look for what the tiers have in common, not how they differ; that commonality reveals a large latent demand.
 
-**Path 4: Complementary Products/Services**
-- Look beyond industry's product and service boundaries
-- Identify complementary products and services used with offering
-- Understand total solution buyers seek
-- Integrate complementary elements into core offering
+### Strategic sequence and execution
+- **Sequence:** buyer utility → strategic price (set it against the **price corridor of the mass**, including alternatives) → target cost → adoption hurdles (employees, partners, the public). Fail any step and rethink, do not push on.
+- **Pioneer–migrator–settler map:** plot the current portfolio. Too many settlers (me-too offers) means future growth is at risk.
+- **Execution hurdles:** cognitive, resource, motivational, political. Kim and Mauborgne propose **tipping-point leadership** and **fair process** (engagement, explanation, expectation clarity).
 
-**Path 5: Functional vs. Emotional Orientation**
-- Challenge industry's functional or emotional orientation
-- Add emotional appeal to functionally oriented industry
-- Strip away emotional elements to create functional focus
-- Find new balance between functional and emotional appeals
+## Idea-generation moves
 
-**Path 6: Time and Trends**
-- Look across time at trends affecting industry
-- Identify how trends will change value delivery
-- Understand how to shape trends to create new market space
-- Develop offerings that address future rather than current needs
+- **Reverse canvas.** Draw the industry's average value curve, then invert it: low where it is high, high where it is low. What business is that?
+- **Alternatives' best bits.** "What makes buyers choose the alternative industry instead? Can we take that and drop the rest?"
+- **Noncustomer interview.** "Why don't you use any of us?" Group answers by tier.
+- **Eliminate three.** Force the team to eliminate three factors the industry treats as essential.
+- **Experience-cycle walk.** Walk the buyer through disposal. Where do they swear?
+- **Tagline first.** Write the one-sentence tagline, then build the ERRC grid that makes it true.
 
-### Strategy Formulation Tools
+## Challenge and pitfalls
 
-#### Strategy Canvas Development
-```
-Strategy Canvas Components:
-- Competing Factors: Key variables on which industry competes
-- Offering Level: Degree to which offering delivers each factor
-- Value Curve: Line connecting offering levels across factors
-- Competitive Convergence: Areas where all players offer similar value
-- Differentiation Opportunities: Factors where new value can be created
-```
+- **Challenge the premise:** "Is there really no demand in the existing market, or is this an execution problem dressed as a search for a new market?"
+- **Wrong tool when:** the industry is driven by scale economies, network effects or regulation that make low-cost entry impossible; when buyers truly value the factors everyone competes on; or when the goal is to defend a strong position in a profitable red ocean. Use `strategic-planning.md` or `platform-strategy.md` instead.
+- **Survivorship and hindsight.** The classic cases (Cirque du Soleil, [yellow tail], NetJets) were selected after success. Ask what failed blue-ocean attempts looked like.
+- **Oceans turn red.** Imitation follows success. Evidence from Dutch retail (Burke, van Stel and Thurik, 2009 working paper; 2016 journal version) supports market creation but also finds competition eroding the gains over time. Ask what makes the new value curve hard to copy.
+- **Creating without eliminating.** Adding factors only increases cost.
+- **Seller's canvas.** Scoring factors as the firm sees them, not as buyers do, gives a flattering curve.
+- **Mistaking it for disruption.** Disruption (Christensen) starts with a worse-performing offer for over-served or non-consumers and climbs upmarket; blue ocean aims to make the existing competition irrelevant. They overlap but predict different incumbent responses.
+- **Red-team question:** "If our biggest competitor copied this value curve in 18 months, what would still make us the better choice?"
 
-#### Four Actions Framework Application
-- **Eliminate**: Which factors should be eliminated that industry takes for granted?
-- **Reduce**: Which factors should be reduced below industry standard?
-- **Raise**: Which factors should be raised above industry standard?
-- **Create**: Which factors should be created that industry has never offered?
+## Output shapes
 
-### Implementation Strategy
+- **Strategy canvas** (table or line chart) with current industry curves and the new curve.
+- **ERRC grid** with every quadrant filled and the cost and value effect of each item noted.
+- **Six Paths table** with the insight from each path and the resulting offer idea.
+- **Buyer utility map** (6 × 6) with the target cells highlighted.
+- **Noncustomer table:** tier, who they are, why they stay away, what would bring them in.
+- **Blue ocean one-pager:** tagline, value curve, strategic price, target cost, adoption hurdles and how each is handled.
 
-#### Blue Ocean Idea Generation
-- **Cross-Functional Teams**: Diverse perspectives on market opportunities
-- **Customer Journey Mapping**: Identify pain points and unmet needs
-- **Trend Analysis**: Anticipate future customer preferences and behaviours
-- **Technology Scouting**: Explore enabling technologies for new value propositions
-- **Ecosystem Mapping**: Understand broader context of customer solution needs
+## Related references
 
-#### Value Proposition Design
-- **Customer Jobs Analysis**: Understand what customers are trying to accomplish
-- **Pain Relief**: Address significant customer pain points
-- **Gain Creation**: Provide meaningful benefits that customers value
-- **Value Quantification**: Measure and communicate value creation
-- **Differentiation**: Ensure unique and hard-to-copy value proposition
-
-### Market Creation Strategies
-
-#### Demand Generation
-- **Non-Customer Analysis**: Three tiers of non-customers and conversion strategies
-- **Usage Barriers**: Remove obstacles that prevent broader adoption
-- **Price Barriers**: Make offerings accessible to price-sensitive segments
-- **Convenience Barriers**: Simplify access and usage
-- **Understanding Barriers**: Educate market about new solution benefits
-
-#### Category Creation
-- **New Category Definition**: Name and define new market category
-- **Standards Setting**: Establish new industry standards and best practices
-- **Education and Evangelism**: Build market awareness and understanding
-- **Ecosystem Development**: Create supporting infrastructure and partnerships
-- **Though Leadership**: Position as expert and pioneer in new market space
-
-### Industry-Specific Applications
-
-#### Technology Sector
-- **Platform Creation**: Build platforms that enable new ecosystems
-- **User Experience Innovation**: Redefine how users interact with technology
-- **Cost Democratisation**: Make advanced technology accessible to new segments
-- **Integration Solutions**: Connect previously separate technology domains
-
-#### Service Industries
-- **Service Model Innovation**: Create new ways to deliver value to customers
-- **Process Automation**: Use technology to improve service efficiency and quality
-- **Personalisation**: Mass customisation of service offerings
-- **Experience Design**: Create memorable and differentiated customer experiences
-
-#### Manufacturing
-- **Product-Service Hybrids**: Combine products with complementary services
-- **Customisation**: Mass customisation and personalisation capabilities
-- **Sustainability**: Environmental benefits as competitive advantage
-- **Supply Chain Innovation**: New ways to source, produce, and distribute
-
-### Performance Measurement
-
-#### Blue Ocean Success Metrics
-- **Market Size Creation**: Growth in total addressable market
-- **Customer Acquisition**: Rate of new customer adoption
-- **Price Premium**: Ability to command premium pricing
-- **Cost Efficiency**: Cost reduction relative to value delivered
-- **Competitive Insulation**: Time before competitors can effectively respond
-
-#### Innovation Tracking
-- **Value Innovation Rate**: Frequency of successful blue ocean strategy implementation
-- **Market Share Capture**: Speed and extent of market share acquisition
-- **Profitability**: Financial returns from blue ocean strategies
-- **Sustainability**: Long-term viability of created market positions
-
-### Risk Management
-
-#### Blue Ocean Risks
-- **Market Acceptance**: Risk that new value proposition won't resonate with customers
-- **Execution Capability**: Risk of inability to deliver on blue ocean promise
-- **Competitive Response**: Risk of rapid competitive copying
-- **Resource Requirements**: Risk of underestimating investment needed
-- **Timing**: Risk of being too early or too late to market
-
-#### Mitigation Strategies
-- **Market Testing**: Validate blue ocean opportunities before full commitment
-- **Phased Rollout**: Gradual market entry to test and refine approach
-- **Capability Building**: Develop necessary skills and resources
-- **Patent Protection**: Protect intellectual property where possible
-- **Speed to Market**: Move quickly to establish market position
-
-### Cultural and Organisational Requirements
-
-#### Blue Ocean Mindset
-- **Challenge Assumptions**: Question industry conventions and boundaries
-- **Customer-Centric Thinking**: Focus on customer value rather than competition
-- **Creative Problem-Solving**: Develop innovative solutions to market needs
-- **Risk Tolerance**: Accept uncertainty and experimentation
-- **Long-term Perspective**: Patient capital and strategic thinking
-
-#### Organisational Capabilities
-- **Cross-Functional Collaboration**: Break down silos for integrated strategy development
-- **Market Research**: Deep understanding of customer needs and behaviours
-- **Innovation Processes**: Systematic approaches to idea generation and testing
-- **Agile Execution**: Rapid iteration and adaptation based on market feedback
-- **Change Management**: Ability to transform organisation to deliver new value
-
-### Success Factors
-- **Clear Value Proposition**: Compelling and differentiated customer value
-- **Operational Excellence**: Ability to deliver promised value efficiently
-- **Market Timing**: Enter market when customers are ready for innovation
-- **Organisational Alignment**: All activities support blue ocean strategy
-- **Continuous Innovation**: Ongoing development of blue ocean opportunities
-
-### Global and Cultural Considerations
-- **Local Adaptation**: Modify blue ocean strategies for different markets
-- **Cultural Values**: Align value propositions with local cultural preferences
-- **Regulatory Environment**: Navigate different regulatory contexts
-- **Economic Conditions**: Adapt to varying economic development levels
-
-## Advanced Features
-- **AI-Powered Opportunity Detection**: Machine learning systems that identify potential blue ocean opportunities
-- **Predictive Market Modelling**: Forecast market response to blue ocean strategies
-- **Dynamic Strategy Canvas**: Real-time updates to competitive positioning and value delivery
-- **Global Blue Ocean Intelligence**: Worldwide monitoring of blue ocean strategy emergence and success
+`strategic-planning.md` · `disruptive-innovation.md` · `value-proposition-design.md` · `market-entry-strategies.md` · `pricing-strategies.md`
