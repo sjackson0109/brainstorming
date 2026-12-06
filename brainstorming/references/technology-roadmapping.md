@@ -92,7 +92,7 @@ The Technology Roadmapping Brainstorming Skill specialises in systematic technol
 ### Technology Intelligence and Analytics
 - **Patent and Technology Analytics**: Use patent platforms including PatSnap, Derwent Innovation, and Google Patents for technology intelligence
 - **Market and Technology Research**: Implement research platforms including Gartner, IDC, and Forrester for technology market analysis
-- **Competitive Intelligence and Monitoring**: Use intelligence platforms including Klenty, Crayon, and CB Insights for competitive technology tracking
+- **Competitive Intelligence and Monitoring**: Use intelligence platforms including Crayon, Klue and CB Insights for competitive technology tracking
 
 ### AI and Advanced Analytics for Roadmapping
 - **AI-Powered Technology Forecasting**: Use artificial intelligence for technology prediction including trend analysis, pattern recognition, and forecasting automation

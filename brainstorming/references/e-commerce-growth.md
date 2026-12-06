@@ -1,153 +1,105 @@
-# E-commerce Growth Brainstorming Skill
+# E-commerce Growth
 
-## Purpose
+> **Load when:** growing an online retail or D2C business: the growth model (traffic × conversion × AOV × retention), conversion-rate optimisation and experiment design, retention and customer lifetime value, marketplaces versus D2C, retail media, contribution-margin unit economics including returns, and the consumer-law limits on pricing, reviews and checkout design.
+> **Not for:** B2B go-to-market and sales motions (→ `commercial-strategy.md`), statistical depth on testing platforms (→ `ab-testing-integration.md`), setting price levels (→ `pricing-strategies.md`), revenue and yield management for perishable capacity (→ `yield-optimisation.md`), platform obligations of designated gatekeepers (→ `digital-markets-act.md`).
+> **Boundary:** consumer-law points below are dated summaries, not legal advice. Flag anything marked "proposal" or "expected" as still changing.
 
-The E-commerce Growth Brainstorming Skill specialises in digital commerce expansion, online market development, and sustainable e-commerce scaling. This skill empowers strategic thinking through systematic e-commerce opportunity identification, customer acquisition optimisation, and the creation of comprehensive growth frameworks that drive online revenue and market share expansion across multiple digital channels and platforms.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time and skip any the user has already answered.
 
-### Digital Commerce Strategy and Market Analysis
-- **E-commerce Market Opportunity Assessment**: Conduct comprehensive analysis of e-commerce market opportunities including market size, customer segments, and competitors
-- **Multi-Channel Commerce Strategy**: Design integrated commerce strategies spanning websites, marketplaces, social commerce, and mobile platforms
-- **Customer Journey Digital Optimisation**: Map and optimise digital customer journeys from awareness to retention across all touchpoints
+1. **What are your numbers for each term of the growth model?** Sessions, conversion rate, average order value, repeat rate and orders per customer per year, split new versus returning. Missing numbers are the first finding.
+2. **What is contribution margin per order after returns and marketing?** If unknown, growth may be destroying value.
+3. **Where do you sell?** Own site, marketplaces (Amazon, eBay, Zalando, TikTok Shop), wholesale, physical retail. What share of revenue and margin comes from each?
+4. **How many orders a week, and how much traffic?** This decides whether A/B tests can detect anything at all.
+5. **What is the category's purchase cycle and return rate?** Fashion, grocery and consumables need different retention strategies.
+6. **Which markets do you sell into?** UK, EU and US consumer rules differ on pricing displays, reviews and subscriptions.
 
-### Revenue Growth and Performance Optimisation
-- **Conversion Rate Optimisation**: Implement systematic conversion optimisation across product pages, checkout flows, and customer touchpoints
-- **Customer Lifetime Value Enhancement**: Design strategies for increasing customer lifetime value through retention, cross-selling, and upselling
-- **Average Order Value Optimisation**: Create tactics for increasing average order value through bundling, recommendations, and pricing strategies
+## Frameworks and tools
 
-### Technology Platform and Infrastructure Scaling
-- **E-commerce Platform Selection and Optimisation**: Evaluate and optimise e-commerce platforms for performance, scalability, and user experience
-- **Technology Stack Integration**: Design integrated technology solutions including CRM, inventory management, payment processing, and analytics
-- **Mobile Commerce Optimisation**: Implement mobile-first commerce strategies optimising for mobile user experience and performance
+### The growth model
+Revenue = sessions × conversion rate × AOV, and over time × repeat purchase. **How:** put the user's numbers in a table with plausible ranges for each lever, estimate the effort to move each by 10%, then work on the cheapest lever. Check interactions: discounts lift conversion but cut AOV and margin; paid traffic raises sessions but often lowers conversion.
 
-## Implementation Framework
+| Lever | Typical moves | Watch for |
+|---|---|---|
+| Traffic | SEO, paid search and social, affiliates, creators, marketplaces, email list growth | Paying for sales that would have happened anyway (brand search, retargeting) |
+| Conversion | Speed, search and navigation, product content, trust, checkout friction, payment options | Dark patterns; tests without power |
+| AOV | Bundles, free-shipping thresholds, cross-sell, ranges | Margin dilution; returns from over-ordering |
+| Retention | Onboarding flows, replenishment, subscriptions, loyalty, service | Discount dependence; subscription law |
 
-### E-commerce Growth Strategy Development Process
+### Contribution-margin unit economics
+Calculate per order, then per customer:
+- **CM1** = net revenue (after VAT, discounts and *expected returns*) − COGS.
+- **CM2** = CM1 − fulfilment, shipping, packaging, payment fees, marketplace fees, returns handling and write-offs.
+- **CM3** = CM2 − variable marketing (acquisition cost per order).
+Model returns explicitly: return rate × (reverse shipping + handling + unsaleable share × COGS + refunded outbound shipping). In fashion, returns can decide whether a category is viable. Track the marketing efficiency ratio (revenue ÷ total marketing spend) alongside platform ROAS, because platform-reported conversions overlap.
 
-**Phase 1: Market Research and Opportunity Analysis (120 minutes)**
-- Conduct comprehensive e-commerce market analysis including market size, growth rates, and competitive landscape evaluation
-- Analyse customer segments including demographics, preferences, behaviours, and purchasing patterns across different digital channels
-- Assess current e-commerce performance including traffic, conversion rates, customer acquisition costs, and revenue metrics
-- Identify growth opportunities including new markets, customer segments, products, and distribution channels
+### Customer lifetime value
+Base CLV on contribution margin, not revenue, and on observed cohorts. Build monthly cohort tables (orders and margin per customer by months since first order). For non-contractual repeat buying, probabilistic models such as BG/NBD with gamma-gamma (Fader and Hardie) beat simple averages. Use RFM (recency, frequency, monetary) segmentation for retention targeting. Compare CLV with acquisition cost by channel and by first product bought: the first product often predicts lifetime value.
 
-**Phase 2: Digital Commerce Platform and Experience Optimisation (150 minutes)**
-- Evaluate and optimise e-commerce platform capabilities including user experience, performance, and scalability requirements
-- Design integrated customer experience across multiple digital touchpoints including website, mobile app, and social commerce
-- Implement conversion optimisation strategies including A/B testing, user experience improvements, and checkout optimisation
-- Create content strategy and marketing automation systems supporting customer acquisition and retention
+### CRO and experiment design
+**How:** run each test as a design, not a tweak.
+1. **Hypothesis** tied to evidence: analytics, session recordings, user testing, surveys ("Because we saw X, changing Y will improve Z for segment S").
+2. **Primary metric** (usually conversion or revenue per visitor) and **guardrails** (AOV, return rate, margin, page speed).
+3. **Minimum detectable effect and sample size** before launch, from baseline rate, power (usually 80%) and significance level. If the site cannot reach the sample in about 2–4 weeks, test bigger changes or use other evidence.
+4. **Run whole weeks**, avoid peeking (or use a sequential method designed for it), check sample-ratio mismatch, and segment only on pre-registered splits.
+5. **Prioritise the backlog** with ICE (impact, confidence, ease) or PIE (potential, importance, ease); score confidence on evidence, not enthusiasm.
+6. **Measure incrementality** for marketing with holdout or geo tests, not last-click attribution.
 
-**Phase 3: Growth Execution and Performance Management (90 minutes)**
-- Implement customer acquisition strategies across multiple digital marketing channels including SEO, paid advertising, and social media
-- Create customer retention and loyalty programmes enhancing customer lifetime value and repeat purchase rates
-- Establish performance monitoring and analytics systems tracking key e-commerce metrics and growth indicators
-- Design scaling strategies for inventory management, fulfilment, and customer service supporting increased transaction volume
+### Marketplaces versus D2C
 
-### E-commerce Growth Dimensions and Applications
+| Factor | Marketplace | Own site (D2C) |
+|---|---|---|
+| Demand | Existing buyer traffic | Must be bought or built |
+| Fees | Referral and fulfilment fees, plus ads to stay visible | Payment and platform fees; acquisition costs |
+| Customer data | Limited | Full first-party relationship |
+| Control | Platform rules, buy-box and price parity pressure | Pricing, brand and experience |
+| Best for | Discovery, replenishment, long-tail reach | Brand, bundles, subscriptions, CLV |
 
-**Customer Acquisition and Traffic Generation**
-- **Search Engine Optimisation**: Implement comprehensive SEO strategies improving organic visibility and traffic quality
-- **Performance Marketing**: Create integrated paid advertising strategies across search, social media, and display channels
-- **Content Marketing and Social Commerce**: Develop content strategies and social commerce integration driving customer engagement and conversions
+Decide per product and market: hero products may belong on marketplaces for discovery, bundles and subscriptions on D2C. Check platform rules and, for gatekeepers, the EU Digital Markets Act limits on self-preferencing and parity clauses.
 
-**Conversion Optimisation and User Experience**
-- **Website and Mobile Optimisation**: Optimise website and mobile user experience for improved conversion rates and customer satisfaction
-- **Product Discovery and Merchandising**: Implement product discovery and merchandising strategies helping customers find and purchase products
-- **Checkout and Payment Optimisation**: Streamline checkout processes and payment options reducing abandonment and improving completion rates
+### Retail media
+Retailers sell ads on their own sites and with their customer data (Amazon Ads, Walmart Connect, Tesco via dunnhumby, Boots Media Group). For brands, treat it as a cost of visibility on that shelf; measure incremental sales, not attributed ROAS. For retailers with traffic, it is a high-margin revenue line, but too many sponsored results can damage search relevance and conversion.
 
-**Customer Retention and Loyalty**
-- **Customer Relationship Management**: Implement CRM strategies for customer segmentation, personalisation, and lifecycle management
-- **Email and Marketing Automation**: Create automated marketing sequences supporting customer retention and repeat purchases
-- **Loyalty Programme and Customer Experience**: Design loyalty programmes and customer experience improvements enhancing customer retention
+### Consumer-law constraints (dated; check before use)
+- **UK, DMCC Act 2024:** CMA direct enforcement of consumer law since 6 April 2025, with fines up to 10% of global turnover. Fake reviews and concealed incentivised reviews are banned in all circumstances (Schedule 20), and businesses that publish reviews must take proportionate steps to prevent and remove them (CMA208 guidance, April 2025). Invitations to purchase must show the total price including unavoidable fees (drip pricing). The CMA's first substantive fine under these powers, reported in April 2026, was for drip pricing. The subscription contracts regime was announced for January 2027, with secondary legislation still pending in late 2026; confirm status.
+- **EU price reductions:** Article 6a of the Price Indication Directive (inserted by the Omnibus Directive 2019/2161) requires a reduction announcement to show the prior price, being the lowest price in at least the previous 30 days. The CJEU ruled in *Aldi Süd* (C-330/23, 26 September 2024) that the advertised reduction must be calculated from that prior price.
+- **EU reviews and rankings:** since 28 May 2022 the Unfair Commercial Practices Directive requires traders to say whether and how they check reviews are genuine, and bans fake reviews and undisclosed paid ranking.
+- **EU Digital Fairness Act:** proposed by the Commission on 11 November 2026, covering dark patterns, drip pricing, personalised pricing and addictive design. It is a proposal only; flag it as subject to change.
+- **EU product and accessibility rules:** General Product Safety Regulation applies from 13 December 2024 (online-seller and marketplace duties); European Accessibility Act applies to e-commerce services from 28 June 2025.
+- **US:** the FTC Rule on Unfair or Deceptive Fees (effective 12 May 2025) covers only live-event tickets and short-term lodging; the FTC rule banning fake reviews and testimonials took effect in October 2024. State laws on fees and auto-renewal vary.
+- **Dynamic and personalised pricing:** lawful in principle but under scrutiny; it must not mislead (for example false urgency) and may need disclosure under EU rules.
 
-## Industry Applications
+## Idea-generation moves
 
-### Retail and Consumer Goods
-- **Fashion and Apparel E-commerce**: Develop fashion e-commerce strategies including visual merchandising, size guidance, and social commerce integration
-- **Home and Garden Retail**: Create home and garden e-commerce platforms with product visualisation, installation services, and local delivery
-- **Health and Beauty Commerce**: Implement health and beauty e-commerce including subscription models, personalisation, and expert consultation
+- **"Ten percent on each lever."** Which lever moves 10% most cheaply this quarter?
+- **"Second-order first."** Design the second purchase before buying more first purchases.
+- **"Kill the worst SKU."** Which products have negative CM2 after returns? Delist, reprice or move them to marketplaces.
+- **"Returns as a design problem."** Size guides, fit data, better photography and honest copy cut returns and lift margin.
+- **"Turn off a channel."** Run a holdout on brand search or retargeting to measure what is truly incremental.
+- **"Marketplace as a test bed."** Test demand for new products on a marketplace before stocking them on D2C.
 
-### B2B and Industrial Commerce
-- **Manufacturing and Industrial B2B**: Create B2B e-commerce platforms for industrial products including custom pricing, complex configurations, and account management
-- **Professional Services E-commerce**: Develop e-commerce solutions for professional services including appointment booking, consultation, and service delivery
-- **Technology and Software Commerce**: Implement technology product e-commerce including trial access, usage-based pricing, and technical support integration
+## Challenge and pitfalls
 
-### Food and Beverage Commerce
-- **Food Delivery and Takeaway**: Create food delivery platforms including restaurant partnerships, order management, and delivery logistics
-- **Grocery and Fresh Products**: Implement grocery e-commerce including fresh product management, delivery scheduling, and inventory rotation
-- **Specialty Food and Beverages**: Develop specialty food e-commerce including subscription models, educational content, and community building
+- **Challenge the premise.** Is this a growth problem or a margin problem? Growing revenue at negative CM3 accelerates losses.
+- **Discount addiction.** Frequent promotions train customers to wait and erode reference prices, and in the EU the 30-day prior-price rule limits how reductions can be advertised.
+- **Underpowered tests.** Low-traffic sites declaring winners from noise. Calculate sample size first.
+- **Attribution double counting.** Every ad platform claims the same sale; sum of platform ROAS exceeds reality.
+- **Returns ignored.** Revenue booked before returns makes free returns look free.
+- **Marketplace dependence.** Fee increases, account suspension and loss of customer data. Keep a D2C and email base.
+- **Dark patterns.** Fake scarcity, pre-ticked add-ons, hidden fees and hard cancellation create legal exposure in the UK and EU.
+- **Review gating.** Asking only happy customers for reviews, or suppressing negative ones, can be a banned practice.
+- **Red-team question:** "If paid acquisition costs rose 30% tomorrow, which customers and products would still be profitable?"
 
-### Subscription and Digital Commerce
-- **Subscription Commerce Models**: Create subscription-based e-commerce including recurring billing, customer lifecycle management, and retention optimisation
-- **Digital Products and Services**: Implement digital product e-commerce including content delivery, licensing management, and usage analytics
-- **Marketplace and Platform Commerce**: Develop marketplace platforms including seller management, transaction processing, and quality assurance
+## Output shapes
 
-## Technology Integration
+- **Growth model table:** lever × current value × target × effort × hypothesis.
+- **Contribution waterfall:** revenue → CM1 → CM2 → CM3 per order, by channel and category.
+- **Cohort retention chart:** margin per customer by months since first order.
+- **Experiment backlog:** hypothesis, evidence, metric, guardrails, MDE, sample size, ICE score.
+- **Channel matrix:** product × marketplace or D2C × margin × role.
+- **Compliance checklist:** pricing displays, reductions, reviews, subscriptions, product safety, accessibility, by market.
 
-### E-commerce Platform and Infrastructure
-- **Advanced E-commerce Platforms**: Utilise sophisticated e-commerce platforms supporting complex product catalogues, customisation, and integration capabilities
-- **Cloud Infrastructure Scaling**: Implement cloud infrastructure enabling automatic scaling for traffic spikes and global customer access
-- **API Integration and Microservices**: Create integrated e-commerce systems using APIs and microservices architecture for flexibility and scalability
+## Related references
 
-### Analytics and Performance Optimisation
-- **Advanced E-commerce Analytics**: Use comprehensive analytics platforms tracking customer behaviour, conversion funnels, and revenue attribution
-- **Machine Learning Personalisation**: Implement machine learning for product recommendations, dynamic pricing, and personalised customer experiences
-- **A/B Testing and Optimisation**: Create systematic A/B testing programmes for continuous conversion optimisation and user experience improvement
-
-### Customer Experience and Automation
-- **Chatbots and Customer Service**: Implement AI-powered chatbots and automated customer service improving customer support and reducing operational costs
-- **Marketing Automation and CRM**: Use advanced marketing automation and CRM systems for personalised customer communication and lifecycle management
-- **Inventory and Fulfilment Automation**: Implement automated inventory management and fulfilment systems supporting efficient order processing and delivery
-
-## Performance Measurement
-
-### Revenue Growth and Financial Performance
-- **Revenue Growth Rate**: Track e-commerce revenue growth including total revenue, growth rate trends, and revenue per customer
-- **Conversion Rate and Funnel Performance**: Monitor conversion rates across customer journey stages and optimise funnel performance
-- **Customer Acquisition Cost and ROI**: Measure customer acquisition costs across different channels and calculate return on marketing investment
-
-### Customer Experience and Satisfaction
-- **Customer Satisfaction and Net Promoter Score**: Track customer satisfaction metrics and Net Promoter Score indicating customer loyalty and advocacy
-- **User Experience Metrics**: Monitor user experience metrics including page load speed, mobile responsiveness, and user interface usability
-- **Customer Support Performance**: Measure customer support effectiveness including response times, resolution rates, and satisfaction scores
-
-### Operational Efficiency and Scalability
-- **Order Fulfilment and Delivery Performance**: Track order processing times, delivery performance, and customer delivery satisfaction
-- **Inventory Management Efficiency**: Monitor inventory turnover, stock availability, and inventory management costs
-- **Technology Performance and Reliability**: Assess technology platform performance including uptime, security, and system reliability
-
-## Success Factors
-
-### Customer-Centric Digital Experience
-- **Deep Customer Understanding**: Maintain comprehensive understanding of customer needs, preferences, and behaviours across different segments
-- **Seamless Omnichannel Experience**: Provide consistent customer experience across all digital touchpoints and channels
-- **Personalisation and Relevance**: Use customer data and analytics for creating personalised shopping experiences and relevant product recommendations
-
-### Technology and Analytics Excellence
-- **Robust Technology Infrastructure**: Maintain reliable, scalable technology infrastructure supporting growth and customer experience requirements
-- **Data-Driven Decision Making**: Use comprehensive analytics and performance data for informing all e-commerce strategy and operational decisions
-- **Continuous Optimisation Culture**: Implement culture of continuous improvement through systematic testing, analysis, and optimisation
-
-### Integrated Growth Strategy
-- **Multi-Channel Marketing Integration**: Coordinate marketing efforts across multiple digital channels for maximum reach and efficiency
-- **Product and Market Expansion**: Systematically expand product offerings and market reach based on customer needs and market opportunities
-- **Partnership and Ecosystem Development**: Build strategic partnerships with suppliers, technology providers, and distribution channels for enhanced growth
-
-## Advanced Features
-
-### AI-Powered E-commerce Intelligence
-- **Predictive Analytics for Demand Forecasting**: Use machine learning for predicting customer demand, seasonal trends, and inventory requirements
-- **Dynamic Pricing and Revenue Optimisation**: Implement AI-driven dynamic pricing strategies optimising revenue and margin across different products and customer segments
-- **Intelligent Product Recommendations**: Use advanced recommendation engines for cross-selling, upselling, and product discovery enhancement
-
-### Advanced Customer Personalisation
-- **Behavioural Targeting and Segmentation**: Implement sophisticated customer segmentation and targeting based on behavioural data and predictive analytics
-- **Real-Time Personalisation**: Create real-time personalisation systems adjusting content, pricing, and recommendations based on current customer behaviour
-- **Lifecycle Marketing Automation**: Implement advanced lifecycle marketing automation supporting customer journey optimisation from acquisition to advocacy
-
-### Global E-commerce Expansion
-- **International Market Expansion**: Develop strategies for expanding e-commerce operations into international markets including localisation and compliance
-- **Multi-Currency and Payment Integration**: Implement multi-currency pricing and diverse payment method integration supporting global customer base
-- **Cross-Border Logistics and Compliance**: Create cross-border logistics and compliance systems enabling efficient international order fulfilment
-
-The E-commerce Growth Brainstorming Skill represents essential capability for achieving sustainable success in digital commerce. Through systematic application of growth strategies and performance optimisation, this skill enhances revenue generation while building lasting customer relationships and competitive advantage in online markets.
+`commercial-strategy.md` · `ab-testing-integration.md` · `pricing-strategies.md` · `customer-experience.md` · `digital-markets-act.md`

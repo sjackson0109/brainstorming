@@ -1,7 +1,7 @@
 # Digital Markets Act
 
 > **Load when:** working out whether the EU Digital Markets Act (Regulation (EU) 2022/1925) applies, designing gatekeeper compliance, or, more often, finding opportunities for business users and rivals in DMA rights (alternative app stores, steering, interoperability, data access, choice screens).
-> **Not for:** content moderation, notice-and-action and platform transparency (→ `digital-services-act.md`), personal-data consent mechanics (→ `gdpr-compliance-frameworks.md`), platform business-model design without a regulatory angle (→ `platform-strategy.md`, `network-effect-analysis.md`).
+> **Not for:** content moderation, notice-and-action and platform transparency (→ `digital-services-act.md`), personal-data consent mechanics (→ `gdpr-compliance-frameworks.md`), platform business-model design without a regulatory angle (→ `platform-strategy.md`).
 > **Boundary:** a brainstorming aid, not legal advice. Designation, specification proceedings and complaints need qualified competition counsel. The DMA is being actively enforced and reviewed: flag date-sensitivity and tell the user to check the Commission's DMA site for current designations and decisions.
 
 ## Opening questions
@@ -92,4 +92,4 @@ Fines up to **10%** of worldwide turnover, **20%** for repeat infringement (Art.
 
 ## Related references
 
-`digital-services-act.md` · `platform-strategy.md` · `network-effect-analysis.md` · `gdpr-compliance-frameworks.md` · `competitive-intelligence.md`
+`digital-services-act.md` · `platform-strategy.md` · `gdpr-compliance-frameworks.md` · `competitive-intelligence.md`

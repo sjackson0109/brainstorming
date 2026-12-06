@@ -1,162 +1,114 @@
-# Market Entry Strategies
+# Market Entry and Growth Options
 
-## Purpose
-Market entry strategies provide systematic approaches for organisations to successfully enter new markets, whether geographical, demographic, or product-based. This brainstorming skill enables teams to analyse market opportunities, develop entry strategies, plan implementation approaches, and execute market penetration initiatives that establish sustainable competitive positions in target markets.
+> **Load when:** choosing where to grow next (Ansoff: penetrate, develop new markets, develop new products, diversify), entering a new country or customer segment, picking an entry mode, sizing a market, choosing a beachhead, or growing share in a market you already serve.
+> **Not for:** the go-to-market plan inside a chosen segment (ICP, positioning, sales motion, unit economics → `commercial-strategy.md`), price-setting (→ `pricing-strategies.md`), deal valuation and integration (→ `merger-and-acquisition-analysis.md`), partner selection and alliance design (→ `strategic-partnerships.md`), cultural adaptation of product and teams (→ `cultural-adaptation.md`).
+> **Boundary:** foreign investment screening, merger control and sector licensing decide what is possible and when. Treat regulatory points here as prompts to check with local counsel, and flag anything dated.
 
-## Core Capabilities
-- **Market Analysis and Assessment**: Conducting comprehensive market research, competitive analysis, and opportunity evaluation to identify viable entry points and success factors
-- **Entry Mode Selection**: Evaluating different market entry approaches including organic growth, partnerships, acquisitions, licensing, and direct investment strategies
-- **Strategic Planning**: Developing detailed market entry plans including resource requirements, timeline development, and risk mitigation strategies for successful market penetration
-- **Competitive Positioning**: Establishing differentiated market positions, value propositions, and competitive advantages that support market entry success and long-term sustainability
-- **Localisation Strategies**: Adapting products, services, and business models to meet local market needs, cultural preferences, and regulatory requirements
-- **Partnership Development**: Identifying and forming strategic partnerships, joint ventures, and local collaborations that accelerate market entry and reduce entry risks
-- **Go-to-Market Execution**: Implementing comprehensive launch strategies including marketing campaigns, sales channel development, and customer acquisition initiatives
-- **Performance Monitoring**: Tracking market entry performance, analysing success metrics, and optimising strategies based on market feedback and business results
+## Opening questions
 
-## Implementation Framework
+Ask one at a time and skip any the user has already answered.
 
-### Market Research and Analysis
-- **Market Opportunity Assessment**: Evaluate market size, growth potential, customer segments, and competitive landscape to identify attractive entry opportunities
-- **Customer Research**: Conduct primary and secondary research to understand target customer needs, preferences, behaviours, and purchasing patterns
-- **Competitive Analysis**: Analyse existing competitors, their strategies, market positions, strengths, and vulnerabilities to identify competitive advantages
-- **Regulatory Environment**: Research legal requirements, compliance obligations, industry regulations, and government policies affecting market entry
+1. **Which growth vector is this?** Same product to same customers (penetration), same product to new markets (market development), new product to existing customers (product development) or both new (diversification). Many "entry" questions are really penetration questions in disguise.
+2. **Why this market, and why now?** A pull (customer demand, a follower of an existing client, a regulatory opening) or a push (saturated home market, investor pressure)?
+3. **What must be local?** Product, legal entity, data residency, team, inventory, licences, language, payment methods. This drives the entry mode.
+4. **How much control do you need, and how much capital and time can you risk?** Control and risk move together.
+5. **What would make you exit, and what does exit cost?** Leases, staff, partner contracts and reputation.
+6. **Who already serves this market and how will they respond?** Incumbent retaliation can decide the outcome (→ `competitive-intelligence.md`).
 
-### Entry Strategy Development
-- **Entry Mode Evaluation**: Assess different entry approaches including greenfield investment, acquisitions, partnerships, licensing, and franchising options
-- **Resource Requirements**: Determine financial investment, human resources, technology needs, and operational capabilities required for successful market entry
-- **Risk Assessment**: Identify potential risks including market risks, competitive threats, regulatory challenges, and operational obstacles
-- **Strategic Objectives**: Define clear market entry goals, success metrics, timeline expectations, and performance benchmarks
+## Frameworks and tools
 
-### Market Positioning and Value Proposition
-- **Brand Positioning**: Develop compelling brand positioning that resonates with target customers and differentiates from existing competitors
-- **Value Proposition Design**: Create clear value propositions that address specific customer needs and demonstrate superior benefits compared to alternatives
-- **Product-Market Fit**: Ensure product or service offerings align with market demands and customer expectations through testing and validation
-- **Pricing Strategy**: Develop competitive pricing strategies that balance market penetration objectives with profitability requirements
+### Ansoff product-market matrix (Ansoff, 1957)
+**When:** framing any growth question. **How:** list candidate moves in all four cells, then score each 1–5 on attractiveness, ability to win and risk. Risk rises from penetration (lowest) to diversification (highest) because the firm knows less about the market, the product or both. Ask the user to justify moving away from the cell where their knowledge is greatest.
 
-### Implementation and Launch
-- **Go-to-Market Plan**: Design comprehensive launch strategies including marketing campaigns, sales channel development, and distribution networks
-- **Operational Setup**: Establish operational capabilities including facilities, supply chains, technology infrastructure, and support systems
-- **Team Building**: Recruit and train local talent, establish management structures, and develop organisational capabilities needed for market success
-- **Partnership Execution**: Implement partnership agreements, joint venture arrangements, and collaborative relationships that support market entry objectives
+| | Existing products | New products |
+|---|---|---|
+| **Existing markets** | Penetration | Product development |
+| **New markets** | Market development | Diversification (related or unrelated) |
 
-## Industry Applications
+### CAGE distance framework (Ghemawat, "Distance Still Matters", HBR 2001)
+**When:** comparing countries. **How:** rate each candidate market Low/Medium/High on four distances from home, for *this industry*:
 
-### Technology and Software
-- **International Expansion**: Software companies entering new geographic markets with localised products, region-specific features, and culturally adapted user experiences
-- **Platform Extension**: Technology platforms expanding into complementary markets, new user segments, or adjacent business models
-- **Emerging Technology Markets**: Companies introducing innovative technologies into established markets or creating entirely new market categories
+| Distance | Examples to check |
+|---|---|
+| Cultural | Language, norms, trust, religion, attitudes to foreign brands |
+| Administrative | Trade agreements, currency, legal system, colonial or political ties, sanctions, FDI screening |
+| Geographic | Physical distance, time zones, logistics, climate |
+| Economic | Income levels, cost of labour and inputs, infrastructure, purchasing power |
 
-### Retail and Consumer Goods
-- **Geographic Expansion**: Retail chains entering new cities, regions, or countries with adapted store formats, product assortments, and customer experiences
-- **Demographic Market Entry**: Brands targeting new customer segments, age groups, or lifestyle categories with tailored products and marketing approaches
-- **Digital Commerce Entry**: Traditional retailers expanding into e-commerce markets or digital-native brands entering physical retail spaces
+The weighting depends on the industry. Administrative distance dominates regulated sectors, geographic distance dominates heavy or perishable goods, and cultural distance dominates consumer and content products. A large but distant market can be worth less than a small near one.
 
-### Financial Services
-- **Banking Expansion**: Financial institutions entering new markets through digital platforms, branch networks, or partnership strategies with local providers
-- **Fintech Launch**: Financial technology companies expanding into new markets with compliant products and locally adapted service offerings
-- **Investment Services**: Wealth management and investment firms entering new markets with culturally appropriate investment products and service models
+### Internationalisation theories (use as lenses, not recipes)
+- **Uppsala model** (Johanson and Vahlne, 1977; updated 2009): firms commit gradually as they learn and as network position grows. Use it to argue for staged entry.
+- **Dunning's OLI (eclectic) paradigm:** invest abroad when you have **O**wnership advantages, the **L**ocation adds value, and **I**nternalising beats contracting. If internalisation advantages are weak, license or partner instead.
 
-### Healthcare and Pharmaceuticals
-- **Medical Device Markets**: Healthcare technology companies entering new geographic markets with regulatory-compliant products and local support networks
-- **Pharmaceutical Launch**: Drug manufacturers entering new markets through regulatory approval processes, local partnerships, and healthcare provider engagement
-- **Digital Health Expansion**: Telemedicine and health app providers expanding into new markets with locally compliant and culturally appropriate solutions
+### Entry-mode matrix
+Score candidate modes for this market on control, capital at risk, speed, local knowledge gained and reversibility.
 
-### Manufacturing and Industrial
-- **Industrial Market Entry**: Manufacturing companies entering new geographic markets through local production facilities, distribution partnerships, or direct sales
-- **B2B Market Expansion**: Industrial suppliers entering new industry verticals or customer segments with adapted product offerings and sales approaches
-- **Supply Chain Markets**: Logistics and supply chain companies expanding into new regions with locally adapted service offerings and operational capabilities
+| Mode | Control | Capital and risk | Speed | Use when |
+|---|---|---|---|---|
+| Export (direct, via agent or distributor) | Low–medium | Low | Fast | Testing demand; product needs little localisation |
+| Digital or cross-border direct | Medium | Low | Fast | Software, D2C goods; watch tax, consumer and data rules |
+| Licensing | Low | Low | Fast | IP is protectable and the licensee has distribution; risk of creating a competitor |
+| Franchising | Medium (brand standards) | Low for franchisor | Medium | Repeatable format; franchise disclosure laws vary by country |
+| Joint venture | Shared | Medium | Medium | Local partner holds licences, relationships or assets; plan governance and exit up front |
+| Acquisition | High | High | Fast | Speed and assets matter more than price; merger control and FDI screening apply |
+| Greenfield subsidiary | High | High | Slow | Control, culture and IP protection matter most |
 
-## Technology Integration
+Check JVs and acquisitions against merger control and foreign-investment rules early, for example the UK National Security and Investment Act 2021 (mandatory notification for specified sensitive sectors; the sector list has been under review since 2025) and the EU Foreign Subsidies Regulation (notification duties since October 2023). Partners who are competitors raise information-exchange limits under competition law. Confirm current thresholds with counsel.
 
-### Market Intelligence Platforms
-- **Market Research Tools**: Advanced analytics platforms for market sizing, competitive analysis, and customer insight gathering across different markets
-- **Competitive Monitoring**: AI-powered tools for tracking competitor activities, pricing changes, and market positioning in target markets
-- **Customer Analytics**: Advanced customer research platforms for understanding local preferences, behaviours, and purchasing patterns
+### Market sizing: TAM, SAM, SOM done bottom-up
+**How:** count buyers, do not take a share of an analyst number.
+1. **TAM:** number of accounts or buyers that have the problem × realistic annual spend on solving it.
+2. **SAM:** the part you can serve with today's product, channels, languages and licences.
+3. **SOM:** what you can win in 3 years given sales capacity, win rate and cycle length. Derive it from capacity (reps × deals per rep × deal size, or traffic × conversion), not from "1% of the market".
+Cross-check against a top-down figure. If they differ by more than about 3×, find out which assumption is wrong. Use ranges, not point estimates.
 
-### Entry Strategy Platforms
-- **Strategic Planning Software**: Digital platforms for developing market entry strategies, scenario planning, and risk assessment across different entry modes
-- **Financial Modelling Tools**: Advanced financial analysis platforms for evaluating entry options, investment requirements, and return projections
-- **Regulatory Intelligence**: Platforms for tracking regulatory requirements, compliance obligations, and legal considerations across different markets
+### Beachhead selection: Moore's *Crossing the Chasm* (1991) and Aulet's *Disciplined Entrepreneurship* (2013)
+**When:** a new product or new market where mainstream buyers want references from peers. **How:** pick one segment small enough to dominate, with a compelling reason to buy, a whole product you can deliver, reachable through one channel, and that word-of-mouth connects to the next segment (Moore's "bowling pin" sequence). Score candidate segments on those criteria and choose one; Aulet's steps of market segmentation, beachhead and end-user profile give a usable worksheet.
 
-### Implementation Tools
-- **Project Management Platforms**: Comprehensive project management tools for coordinating complex market entry initiatives across multiple teams and locations
-- **CRM and Sales Platforms**: Customer relationship management systems optimised for new market entry including lead management and sales tracking
-- **Marketing Automation**: Platforms for executing localised marketing campaigns, customer acquisition initiatives, and brand awareness campaigns
+### Penetration levers (existing products in existing markets)
+Brainstorm across each lever and estimate share gain per segment:
 
-### Performance Analytics
-- **Market Performance Dashboards**: Real-time tracking of market entry metrics including market share, customer acquisition, and revenue performance
-- **ROI Analysis Tools**: Advanced analytics for measuring return on investment from market entry initiatives and optimising resource allocation
-- **Business Intelligence**: Comprehensive business intelligence platforms for analysing market performance and identifying optimisation opportunities
+| Lever | Examples |
+|---|---|
+| Win new buyers in the category | Mental availability (being thought of in buying situations) and physical availability (easy to find and buy); Sharp, *How Brands Grow* (2010) argues growth comes mainly from more light buyers |
+| Increase usage and share of wallet | New use occasions, bundles, cross-sell, volume tiers |
+| Take share from rivals | Conquest offers, switching help, data migration, competitive positioning |
+| Reduce churn and win back | Onboarding, service fixes, win-back campaigns |
+| Remove friction | Distribution gaps, payment options, procurement frameworks |
+| Price | Penetration pricing only with a plan for margin recovery (→ `pricing-strategies.md`) |
 
-## Performance Measurement
+Model the likely competitor response before committing (→ `game-theory-applications.md`). In concentrated markets, aggressive pricing by a firm with market power can raise abuse-of-dominance questions, and buying rivals to gain share is a merger control matter.
 
-### Market Penetration Metrics
-- **Market Share Growth**: Percentage of target market captured, rate of market share increase, and position relative to competitors
-- **Customer Acquisition**: Number of new customers acquired, customer acquisition cost, and customer acquisition rate compared to targets
-- **Revenue Performance**: Revenue growth in new markets, revenue per customer, and contribution to overall business performance
+## Idea-generation moves
 
-### Strategic Success Indicators
-- **Brand Recognition**: Brand awareness levels, brand perception metrics, and brand equity development in target markets
-- **Competitive Position**: Market position relative to competitors, share of voice, and competitive advantage sustainability
-- **Partnership Effectiveness**: Performance of strategic partnerships, joint venture success, and local collaboration outcomes
+- **"Fill all four Ansoff cells."** Force at least two options per cell before choosing.
+- **"Follow a customer."** Which existing customer is already present in the target market and could be the first reference?
+- **"Cheapest test of demand."** What could prove demand in 90 days without an entity: distributor trial, marketplace listing, cross-border sales, a pilot with one partner?
+- **"Mode ladder."** Plan a staged route (export → distributor → JV → subsidiary) with decision triggers for each step.
+- **"Reverse CAGE."** Which market is *closest* on the distance that matters most for this industry, even if it is smaller?
+- **"Steal one buyer type."** Pick one competitor segment and write the specific offer that would move it.
 
-### Operational Excellence
-- **Implementation Speed**: Time to market entry, milestone achievement rates, and execution efficiency compared to plan
-- **Cost Management**: Actual investment versus budget, cost per market entry, and overall cost effectiveness of entry strategy
-- **Quality Delivery**: Product or service quality in new markets, customer satisfaction levels, and operational performance standards
+## Challenge and pitfalls
 
-### Financial Returns
-- **Return on Investment**: ROI from market entry investments, payback period achievement, and long-term profitability projections
-- **Profitability Timeline**: Time to profitability in new markets, margin development, and contribution to overall business profitability
-- **Growth Sustainability**: Long-term revenue growth rates, market position sustainability, and expansion potential within target markets
+- **Challenge the premise.** Is new-market entry needed, or is there unexploited penetration at home? Would an acquisition add anything that a partnership or export could not?
+- **Copy-paste playbook.** The home GTM rarely transfers. Check buyer behaviour, channels and payment habits.
+- **Top-down TAM fantasy.** "1% of a $10bn market" is not a plan.
+- **Regulatory time underestimated.** Licences, product certification and data localisation can take longer than the build.
+- **Partner becomes competitor.** Licensees and JV partners learn your playbook; protect IP and agree exit and non-compete terms (within competition law).
+- **Spreading too thin.** Entering several markets at once without the resources to win any.
+- **Entry versus penetration confused.** Aggressive "entry" tactics in a market you already serve are penetration and need a different metric (share and churn, not launch milestones).
+- **Red-team question:** "If the strongest local incumbent decided to crush this entry in year one, what would it do, and could we survive it?"
 
-## Success Factors
+## Output shapes
 
-### Strategic Foundation
-- **Clear Objectives**: Well-defined market entry goals, success criteria, and strategic alignment with overall business strategy
-- **Market Understanding**: Deep insights into target markets including customer needs, competitive dynamics, and local business environment
-- **Realistic Planning**: Achievable timeline expectations, appropriate resource allocation, and realistic performance projections
+- **Ansoff option grid:** moves per cell, scored on attractiveness, ability to win and risk.
+- **CAGE scorecard:** candidate markets × four distances, weighted for the industry.
+- **Entry-mode matrix:** modes × control, capital, speed, learning and reversibility, with a recommendation and triggers to move up the ladder.
+- **Bottom-up sizing sheet:** TAM/SAM/SOM with each assumption and a range.
+- **Beachhead scorecard:** segments × Moore's criteria, with the next bowling pin.
+- **Penetration lever table:** lever × segment × hypothesis × expected share gain × likely competitor response.
 
-### Execution Excellence
-- **Strong Leadership**: Experienced leadership team with international or new market experience and cultural sensitivity
-- **Local Expertise**: Access to local market knowledge, cultural understanding, and regulatory expertise through internal talent or external partnerships
-- **Adaptive Approach**: Flexibility to adjust strategies based on market feedback, competitive responses, and changing market conditions
+## Related references
 
-### Resource Commitment
-- **Adequate Investment**: Sufficient financial resources to support sustained market entry efforts and overcome initial challenges
-- **Operational Capability**: Strong operational foundations including technology infrastructure, supply chain capabilities, and customer support systems
-- **Talent Development**: Investment in local talent acquisition, employee training, and leadership development for new markets
-
-### Partnership Strategy
-- **Strategic Alliances**: Well-chosen partnerships that provide market access, local expertise, and reduced entry risks
-- **Stakeholder Engagement**: Effective engagement with local stakeholders including customers, suppliers, regulators, and community leaders
-- **Cultural Integration**: Successful cultural adaptation and integration that respects local customs while maintaining brand integrity
-
-## Advanced Features
-
-### AI-Enhanced Market Intelligence
-- **Predictive Market Analysis**: Machine learning models that predict market trends, customer behaviour, and competitive dynamics in target markets
-- **Real-time Competitive Monitoring**: AI-powered competitive intelligence that tracks competitor activities and market changes in real-time
-- **Customer Insight Analytics**: Advanced analytics for understanding local customer preferences, purchasing patterns, and market segment opportunities
-
-### Digital-First Entry Strategies
-- **Virtual Market Testing**: Digital platforms for testing market concepts, validating customer demand, and optimising offerings before physical entry
-- **Omnichannel Integration**: Seamless integration between digital and physical market entry strategies for maximum market coverage
-- **Social Commerce**: Leveraging social media platforms and digital communities for market entry and customer acquisition
-
-### Dynamic Strategy Optimisation
-- **Adaptive Strategy Management**: Real-time strategy adjustment capabilities based on market performance, competitive actions, and customer feedback
-- **Portfolio Optimisation**: AI-powered optimisation of market entry portfolio to maximise overall returns and minimise risks
-- **Scenario Planning**: Advanced scenario planning capabilities that help prepare for different market entry outcomes and competitive responses
-
-### Ecosystem Development
-- **Platform Strategy**: Development of platform-based business models that enable rapid scaling and network effects in new markets
-- **Innovation Ecosystems**: Creation of local innovation ecosystems that support continuous product development and market adaptation
-- **Community Building**: Strategies for building engaged customer communities and brand advocates that accelerate market penetration
-
-### Sustainability Integration
-- **Sustainable Entry Models**: Market entry strategies that prioritise environmental sustainability and social responsibility
-- **Local Impact Optimisation**: Approaches that maximise positive local economic and social impact while achieving business objectives
-- **Circular Economy Integration**: Market entry strategies that incorporate circular economy principles and resource optimisation
-
-This market entry strategies skill provides organisations with comprehensive capabilities to successfully enter new markets through systematic analysis, strategic planning, and effective execution while minimising risks and maximising the probability of sustainable market success.
+`commercial-strategy.md` · `cultural-adaptation.md` · `strategic-partnerships.md` · `merger-and-acquisition-analysis.md` · `game-theory-applications.md`

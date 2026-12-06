@@ -1,153 +1,117 @@
-# Strategic Partnerships Brainstorming Skill
+# Strategic Partnerships
 
-## Purpose
+> **Load when:** deciding whether to partner, choosing a partnership type (alliance, joint venture, channel/reseller, technology integration, co-development, ecosystem), selecting and scoring partners, designing governance, economics and exit terms, or checking competition-law limits on collaborating with a competitor.
+> **Not for:** buying a company or a stake for control (→ `merger-and-acquisition-analysis.md`), multi-sided platform and network-effect design (→ `platform-strategy.md`), supplier procurement and SLAs (→ `vendor-management.md`), entering a new country (→ `market-entry-strategies.md`), structuring the negotiation itself (→ `game-theory-applications.md`).
+> **Boundary:** collaboration with competitors, joint ventures and information exchange raise competition-law and merger-control questions. Flag them and recommend competition counsel before term sheets or data sharing; do not give a clearance view.
 
-The Strategic Partnerships Brainstorming Skill specialises in identifying, developing, and managing strategic alliances and collaborative relationships that drive mutual value creation, competitive advantage, and sustainable growth. This skill empowers strategic thinking through partnership strategy, alliance design, and the creation of comprehensive collaboration frameworks that leverage complementary strengths whilst achieving shared objectives and market success.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time and skip any the user has already answered.
 
-### Partnership Strategy and Opportunity Identification
-- **Strategic Partnership Assessment**: Evaluate partnership opportunities including strategic fit analysis, value creation potential, and competitive advantage assessment
-- **Partnership Ecosystem Mapping**: Map comprehensive partnership ecosystems including value chain partners, technology collaborators, and market access facilitators
-- **Collaboration Model Design**: Design partnership structures including joint ventures, strategic alliances, licensing agreements, and collaborative frameworks
+1. **What gap are you filling?** Capability, market access, customers, technology, capacity, credibility or cost. A vague "synergy" answer means there is no partnership thesis yet.
+2. **Why not build or buy?** If the capability is core and durable, owning it may beat sharing it. If speed and reversibility matter more, partnering wins.
+3. **What does the partner get, in their words?** If you cannot state their give/get, they will not prioritise the deal.
+4. **Is the partner also a competitor, now or plausibly?** This decides the competition-law track and how much you can share.
+5. **What ends it?** Success, failure, change of control, a deadline. Partnerships without an exit design end in disputes.
+6. **Who owns it on each side?** Alliances without a named senior owner and a working-level manager drift.
 
-### Partner Selection and Due Diligence
-- **Partner Evaluation and Selection**: Conduct comprehensive partner assessment including capability evaluation, cultural alignment, and strategic compatibility analysis
-- **Due Diligence and Risk Assessment**: Perform partnership due diligence including financial assessment, legal review, and risk evaluation
-- **Negotiation Strategy and Terms Development**: Develop partnership negotiations including value sharing mechanisms, governance structures, and performance frameworks
+## Frameworks and tools
 
-### Partnership Management and Value Optimisation
-- **Alliance Governance and Management**: Implement partnership governance including joint steering committees, operational coordination, and performance monitoring
-- **Value Creation and Optimisation**: Maximise partnership value including synergy realisation, capability enhancement, and market opportunity exploitation
-- **Relationship Management and Evolution**: Manage partnership evolution including relationship development, conflict resolution, and strategic adaptation
+### Choose the form: control versus commitment
 
-## Implementation Framework
+| Form | Commitment / reversibility | Control | Use when | Watch |
+|---|---|---|---|---|
+| Referral or co-marketing | Low / easy | Low | Testing fit, low-stakes reach | Little partner effort |
+| Channel / reseller / OEM | Low–medium | Contractual | Partner owns customers you cannot reach | Channel conflict, margin stacking, resale price rules |
+| Technology integration | Medium | Shared roadmap | Joint customers need the products to work together | Roadmap dependency, API access withdrawn |
+| Licensing | Medium | Contractual over IP | You have IP, they have market or manufacturing | Field-of-use, improvements, royalty audit |
+| Co-development (R&D) | Medium–high | Shared | Neither can develop alone at acceptable risk | Background versus foreground IP, exploitation rights |
+| Contractual alliance | Medium | Shared via governance | Broad multi-area collaboration | Scope creep, governance fatigue |
+| Equity stake / minority investment | High | Influence | Signal commitment, option on later acquisition | Information rights, merger-control triggers |
+| Joint venture (new entity) | Highest / hardest to undo | Shared ownership | Dedicated assets, long horizon, risk sharing | Deadlock, parent conflicts, exit valuation |
+| Ecosystem / partner programme | Many partners, low each | Rules you set | Scaling complements around your product | Programme bureaucracy, partner tiers without economics |
 
-### Strategic Partnership Development Process
+Rule: choose the **least committed form that still makes the partner invest**. Move up the table only when partners need to sink assets they cannot redeploy.
 
-**Phase 1: Partnership Strategy and Opportunity Analysis (120 minutes)**
-- Conduct strategic partnership assessment including business strategy alignment, partnership rationale, and value creation opportunity identification
-- Develop partnership strategy framework including partnership types, target partner profiles, and collaboration models
-- Implement ecosystem mapping including potential partner identification, competitive analysis, and market opportunity assessment
-- Create partnership business case including value proposition development, investment requirements, and expected return analysis
+### Value net and PARTS (Brandenburger and Nalebuff, *Co-opetition*, 1996)
+- Draw the **value net**: you at the centre; customers, suppliers, competitors, complementors around you. A complementor makes customers value your product more (or suppliers prefer to supply you). Most good partners are complementors; some are also competitors.
+- Change the game with **PARTS**: **P**layers (who to bring in or keep out), **A**dded values (what each player adds; your bargaining power is bounded by your added value), **R**ules (contracts, MFN clauses, exclusivity), **T**actics (shaping perceptions), **S**cope (linking or unlinking games).
+- How to use: for the proposed partner, compute each side's added value ("what is the pie with and without them?"). The split of value in the deal will drift towards added value, whatever the contract says at signing.
 
-**Phase 2: Partner Evaluation and Alliance Structuring (150 minutes)**
-- Execute comprehensive partner evaluation including capability assessment, cultural fit analysis, and strategic alignment evaluation
-- Conduct partnership due diligence including financial review, legal assessment, and operational compatibility analysis
-- Develop alliance structure including governance models, operational frameworks, and performance measurement systems
-- Create partnership agreements including legal frameworks, intellectual property arrangements, and risk allocation mechanisms
+### Give/get table
+For each party list: what they give (assets, people, IP, customers, brand), what they get, what it costs them to walk away. Imbalance today is fine; imbalance with no path to balance predicts failure.
 
-**Phase 3: Partnership Launch and Management Optimisation (90 minutes)**
-- Implement partnership launch including integration planning, team formation, and operational coordination establishment
-- Establish performance monitoring including KPI development, success measurement, and continuous improvement processes
-- Create partnership governance including joint management committees, escalation procedures, and strategic review cycles
-- Design relationship enhancement including communication protocols, conflict resolution mechanisms, and partnership evolution planning
+### Partner-fit scorecard
+Score 1–5 and weight before seeing candidates.
 
-### Strategic Partnership Categories and Applications
+| Dimension | Test |
+|---|---|
+| Strategic | Does the deal sit in their top priorities for the next 2–3 years? |
+| Capability | Can they do the specific thing, proven by references, not slides? |
+| Economic | Do both sides make money at realistic volumes? |
+| Operational | Systems, processes, decision speed compatible? |
+| Cultural | How do they handle conflict, risk and bad news? |
+| Competitive risk | Could they learn your capability and compete? (Hamel's "learning race") |
+| Exit risk | Who might acquire them, and would that be a problem? |
 
-**Technology and Innovation Partnerships**
-- **R&D and Innovation Alliances**: Technology partnerships including joint research, innovation collaboration, and technology transfer agreements
-- **Platform and Ecosystem Partnerships**: Platform alliances including ecosystem development, integration partnerships, and multi-sided market collaboration
-- **Digital Transformation Alliances**: Digital partnerships including technology implementation, digital capability development, and innovation acceleration
+Hard gates (a fail stops the deal): sanctions or integrity issues, an unacceptable competition-law profile, no executive sponsor.
 
-**Market Access and Distribution Partnerships**
-- **Channel and Distribution Alliances**: Market access partnerships including distribution agreements, channel partnerships, and go-to-market collaboration
-- **Geographic Expansion Partnerships**: International partnerships including market entry alliances, local partner collaboration, and cross-border expansion
-- **Customer Access and Co-Marketing**: Customer partnerships including co-marketing agreements, customer sharing, and joint customer development
+### Alliance governance
+- Three tiers: executive steering (strategy, disputes, quarterly), joint operating committee (plans, KPIs, monthly), working teams.
+- Each side names an **alliance manager**. Research on alliance capability (Kale, Dyer and Singh, 2002) links a dedicated alliance function to better alliance performance.
+- Write a **decision-rights table** (who decides pricing, roadmap, hiring, new markets) and an **escalation ladder** with time limits.
+- JV specifics: board composition, reserved matters, deadlock resolution (escalation, mediation, then buy-sell mechanisms such as Russian roulette or Texas shoot-out), funding obligations, transfer pricing with parents.
 
-**Operational and Supply Chain Partnerships**
-- **Supply Chain and Procurement Alliances**: Operational partnerships including supplier collaboration, procurement partnerships, and supply chain integration
-- **Manufacturing and Production Partnerships**: Production alliances including joint manufacturing, capacity sharing, and operational collaboration
-- **Service and Support Partnerships**: Service partnerships including customer support collaboration, service delivery alliances, and operational excellence sharing
+### Partner economics
+- Model the deal per unit of joint activity: revenue split, margin per side, partner's cost to sell or integrate, payback period for each.
+- Channel: make the partner's margin plus services attach exceed their cost of selling; otherwise they will not lead with you.
+- Licensing: upfront, milestones, royalty base and rate, minimums, audit rights.
+- JV: capital contributions, valuation of in-kind assets, dividend policy, who funds losses.
 
-## Industry Applications
+### Exit terms
+Term and renewal; termination for convenience (with notice) and for cause; **change of control** triggers; IP ownership and licence-back after exit; customer ownership and non-solicit; transition support; JV put/call options and valuation formula; wind-down of shared data.
 
-### Technology and Software
-- **Platform and API Partnerships**: Technology platform partnerships including API integration, marketplace partnerships, and developer ecosystem collaboration
-- **Software Integration and Compatibility**: Software partnerships including integration alliances, compatibility agreements, and joint solution development
-- **Cloud and Infrastructure Partnerships**: Cloud partnerships including infrastructure sharing, service integration, and hybrid cloud collaboration
+### Competition-law limits on collaboration
+- **EU:** Article 101 TFEU. The Horizontal Block Exemption Regulations (R&D BER 2023/1066 and Specialisation BER 2023/1067) applied from 1 July 2023 and run to 30 June 2035. The revised **Horizontal Guidelines** (2023) cover R&D, production, purchasing, commercialisation, information exchange, standardisation and a new chapter on **sustainability agreements**.
+- **Information exchange** (Guidelines chapter 6): no safe harbour. Even a single exchange of commercially sensitive information (future prices, volumes, costs, strategy) between competitors can infringe. Indirect exchange through a partner, platform, trade association or data vendor counts. Use **clean teams** and aggregated or historical data where exchange is genuinely needed.
+- Market-share safe harbours exist for some agreement types (for example, joint purchasing and commercialisation have a 15% combined-share soft safe harbour). Tell the user to check the current text, not to rely on the number.
+- **UK:** retained equivalents. The CMA's R&D and Specialisation block exemption orders (from 1 January 2023) and CMA horizontal guidance (2023).
+- **US:** Sherman Act section 1. The FTC and DOJ withdrew the 2000 Competitor Collaboration Guidelines in December 2024. Check whether replacement guidance has been issued.
+- A **full-function JV** can be a notifiable concentration under merger control (→ `merger-and-acquisition-analysis.md`).
+- Red lines: no price, market, customer or wage-fixing or no-poach agreements dressed as "partnership".
 
-### Healthcare and Life Sciences
-- **Research and Development Alliances**: Healthcare R&D partnerships including pharmaceutical collaboration, clinical trial partnerships, and medical device development
-- **Healthcare Delivery Partnerships**: Healthcare service partnerships including provider collaboration, integrated care delivery, and patient outcome improvement
-- **Digital Health and Technology Integration**: Digital health partnerships including health technology integration, data sharing, and care coordination
+## Idea-generation moves
 
-### Financial Services and Fintech
-- **Fintech and Banking Partnerships**: Financial services partnerships including banking-fintech collaboration, payment system integration, and digital financial services
-- **Investment and Capital Partnerships**: Investment partnerships including venture capital collaboration, private equity alliances, and strategic investment relationships
-- **Risk and Compliance Partnerships**: Risk management partnerships including compliance collaboration, risk sharing agreements, and regulatory partnership
+- **"Build, borrow, buy."** Lay out all three for the gap (Capron and Mitchell, *Build, Borrow, or Buy*, 2012). Partnering is "borrow". It suits a clear, contractable gap with low integration need.
+- **"Walk the value chain."** List players one step upstream, downstream and sideways (complementors). Each is a candidate partner type.
+- **"Who already sells to my customer?"** Channel and integration partners usually sit in the customer's existing buying journey.
+- **"Swap the pie for the slice."** Ask what you would give up to make the partner's get obviously larger than the alternative.
+- **"Pre-mortem the alliance."** It is three years on and the partnership failed. Write the post-mortem headline. Common answers: a sponsor left, the economics never worked for the partner, the partner acquired a competitor.
+- **"Smallest real test."** Define a 90-day joint pilot with one customer segment and one success metric before negotiating the master agreement.
+- **"Complementor not competitor."** Reframe a rival as a complementor in an adjacent game (PARTS scope) and see what joint action becomes possible.
 
-### Energy and Sustainability
-- **Renewable Energy and Clean Technology**: Energy partnerships including renewable energy development, clean technology collaboration, and sustainability initiatives
-- **Smart Grid and Energy Infrastructure**: Infrastructure partnerships including smart grid development, energy storage collaboration, and grid modernisation
-- **Environmental and Sustainability Alliances**: Environmental partnerships including carbon reduction collaboration, circular economy initiatives, and sustainable development
+## Challenge and pitfalls
 
-## Technology Integration
+- **Partnership as procrastination.** An MoU with no economics, owner or pilot is a press release, not a strategy.
+- **Asymmetric priority.** You are their 40th partner. Check where you sit in their partner programme tiers and their sales comp plans.
+- **Learning race.** The partner absorbs your capability faster than you absorb theirs, then competes (Hamel, 1991).
+- **Channel conflict.** Direct sales and partners chasing the same accounts. Write rules of engagement and deal registration up front.
+- **Governance fatigue.** Steering committees that only review slides. Each meeting needs decisions.
+- **IP fog.** Background, foreground and improvements left undefined until there is something valuable to fight over.
+- **Competition-law blind spots.** Sales teams sharing pipeline, pricing or roadmap with a competitor-partner. Run the information-exchange check before kick-off.
+- **No exit design.** Change of control in the partner is the commonest unplanned exit.
+- **Red-team question:** "If this partner were acquired by our largest competitor tomorrow, what would we lose, and what do the contract terms let us do?"
 
-### Partnership Management and Collaboration Platforms
-- **Partner Relationship Management (PRM)**: Use PRM platforms including Channeltivity, Partnerfleet, and Crossbeam for comprehensive partnership management
-- **Collaboration and Communication Tools**: Implement collaboration platforms including Slack, Microsoft Teams, and Zoom for partnership coordination and communication
-- **Project Management and Coordination**: Use project management tools including Asana, Monday.com, and Smartsheet for partnership project coordination
+## Output shapes
 
-### Data Integration and Analytics Platforms
-- **Partnership Analytics and Performance**: Use analytics platforms including Tableau, PowerBI, and custom analytics for partnership performance measurement
-- **Data Sharing and Integration**: Implement data sharing platforms including secure data exchange, API integration, and collaborative analytics
-- **AI-Enhanced Partnership Intelligence**: Use AI for partnership intelligence including partner matching, opportunity identification, and relationship optimisation
+- **Partner-type decision table:** gap, options across the form table, chosen form and why.
+- **Value net diagram** (Mermaid graph) with added-value notes per player.
+- **Give/get table** per party with walk-away cost.
+- **Weighted partner-fit scorecard** with hard gates.
+- **Governance pack:** tiers, decision-rights table, escalation ladder, KPI set.
+- **Term-sheet heads:** scope, exclusivity, economics, IP, data, governance, term, exit, competition-law safeguards.
+- **Pilot charter:** 90-day joint test, metric, owner on each side, go/no-go rule.
 
-### Legal and Contract Management
-- **Contract Lifecycle Management**: Use CLM platforms including Icertis, DocuSign, and ContractWorks for partnership agreement management
-- **Legal Compliance and Risk Management**: Implement legal platforms including compliance monitoring, risk assessment, and legal document management
-- **Intellectual Property and Innovation Management**: Use IP management systems including patent databases, innovation tracking, and intellectual property protection
+## Related references
 
-## Performance Measurement
-
-### Partnership Value and ROI Metrics
-- **Revenue Growth and Market Expansion**: Track partnership revenue including incremental revenue, market share growth, and customer acquisition through partnerships
-- **Cost Reduction and Efficiency Gains**: Measure cost benefits including operational cost reduction, shared resource utilisation, and efficiency improvements
-- **Innovation and Capability Enhancement**: Assess innovation impact including new product development, capability acquisition, and competitive advantage creation
-
-### Partnership Quality and Relationship Health
-- **Partner Satisfaction and Relationship Quality**: Monitor partner satisfaction including relationship health surveys, collaboration effectiveness, and mutual satisfaction assessment
-- **Partnership Governance and Performance**: Track governance effectiveness including decision-making efficiency, conflict resolution success, and operational coordination
-- **Strategic Alignment and Goal Achievement**: Measure strategic alignment including objective achievement, milestone completion, and mutual goal realisation
-
-### Market Position and Competitive Advantage
-- **Market Position and Competitive Strength**: Assess market impact including competitive positioning improvement, market leadership enhancement, and strategic advantage realisation
-- **Customer Value and Satisfaction**: Track customer benefits including enhanced value propositions, improved customer satisfaction, and expanded solution offerings
-- **Innovation and Future Opportunity**: Measure innovation outcomes including new opportunity identification, future capability development, and strategic option creation
-
-## Success Factors
-
-### Strategic Alignment and Clear Value Proposition
-- **Clear Strategic Rationale**: Ensure clear partnership rationale including strategic fit, value creation potential, and mutual benefit identification
-- **Aligned Objectives and Success Criteria**: Establish aligned objectives including shared goals, compatible success metrics, and mutual commitment
-- **Complementary Capabilities and Resources**: Leverage complementary strengths including capability gaps filling, resource sharing, and synergy maximisation
-
-### Strong Partnership Governance and Management
-- **Effective Governance Structure**: Implement strong governance including clear decision-making processes, accountability mechanisms, and strategic oversight
-- **Skilled Partnership Management**: Develop partnership management capabilities including relationship building skills, negotiation expertise, and conflict resolution
-- **Performance Monitoring and Continuous Improvement**: Establish performance management including regular reviews, improvement initiatives, and adaptive management
-
-### Trust, Communication and Cultural Alignment
-- **Trust Building and Relationship Development**: Build strong relationships including trust development, open communication, and mutual respect
-- **Cultural Compatibility and Integration**: Ensure cultural alignment including value compatibility, working style alignment, and cultural sensitivity
-- **Transparent Communication and Information Sharing**: Foster transparency including open communication, information sharing, and collaborative problem-solving
-
-## Advanced Features
-
-### AI-Enhanced Partnership Intelligence and Matching
-- **Machine Learning Partner Matching**: Use machine learning for partner identification including compatibility analysis, success prediction, and optimal partner selection
-- **Natural Language Partnership Analytics**: Implement NLP for partnership intelligence including contract analysis, communication insights, and relationship assessment
-- **Predictive Partnership Analytics**: Use predictive analytics for partnership success including performance forecasting, risk prediction, and opportunity identification
-
-### Blockchain and Smart Contract Partnerships
-- **Smart Contract Partnership Automation**: Implement smart contracts for partnership automation including automated payments, performance-based execution, and trust-minimised collaboration
-- **Blockchain Partnership Networks**: Create blockchain-based partnership networks including distributed collaboration, transparent performance tracking, and automated governance
-- **Decentralised Partnership Ecosystems**: Develop decentralised partnerships including peer-to-peer collaboration, distributed value creation, and autonomous partnership management
-
-### Ecosystem-Level Partnership Orchestration
-- **Multi-Party Partnership Ecosystems**: Create complex partnership ecosystems including multi-partner collaboration, ecosystem orchestration, and value network management
-- **Dynamic Partnership Networks**: Implement dynamic partnerships including flexible collaboration, adaptive alliance formation, and real-time partner reconfiguration
-- **Global Partnership Coordination**: Develop global partnership capabilities including international coordination, cross-border collaboration, and worldwide partnership management
-
-The Strategic Partnerships Brainstorming Skill represents fundamental capability for achieving sustainable competitive advantage through collaborative value creation. Through systematic application of partnership strategy and alliance management, this skill enables mutual benefit realisation whilst building strategic capabilities and market position that drive long-term success.
+`merger-and-acquisition-analysis.md` · `platform-strategy.md` · `vendor-management.md` · `game-theory-applications.md` · `market-entry-strategies.md`

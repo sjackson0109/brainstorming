@@ -1,153 +1,106 @@
-# Digital Strategy Brainstorming Skill
+# Digital Strategy
 
-## Purpose
+> **Load when:** setting or challenging an organisation's digital or AI strategy: deciding whether digital should change the business model or improve efficiency, building digital capabilities and a product operating model, prioritising a data, AI and GenAI use-case portfolio, sequencing legacy modernisation, or measuring the value of digital investment.
+> **Not for:** cloud migration planning (→ `cloud-migration.md`), data platform and modelling design (→ `data-architecture.md`), EU AI Act obligations (→ `eu-ai-act-compliance.md`), the people side of transformation (→ `change-management-psychology.md`), multi-sided platform design (→ `platform-strategy.md`), technology sequencing in detail (→ `technology-roadmapping.md`).
 
-The Digital Strategy Brainstorming Skill specialises in developing comprehensive digital transformation strategies that leverage technology to create competitive advantage, enhance customer experiences, and drive business growth. This skill empowers strategic thinking through digital capability assessment, technology roadmapping, and the creation of holistic frameworks that integrate digital technologies with business objectives whilst ensuring sustainable competitive positioning and value creation.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time and skip any the user has already answered.
 
-### Digital Transformation Assessment and Visioning
-- **Digital Maturity Assessment and Gap Analysis**: Evaluate current digital capabilities including technology assessment, digital readiness evaluation, and transformation opportunity identification
-- **Digital Vision and Strategy Development**: Create digital vision including strategic objectives, digital transformation goals, and value proposition articulation
-- **Digital Business Model Innovation**: Design digital business models including revenue model transformation, value creation mechanisms, and digital ecosystem development
+1. **What outcome must change, for whom?** Customer experience, cost to serve, speed to market, a new revenue stream, risk. "Become digital" is not an outcome.
+2. **Is this business-model change or efficiency?** Changing how you create and capture value needs different governance, funding and patience than automating today's model.
+3. **What is the binding constraint?** Legacy systems, data quality, skills, funding model, decision rights or culture. Strategy should attack the constraint, not the wish list.
+4. **What can competitors or new entrants do digitally that you cannot?** Name it specifically, such as onboarding in minutes or pricing in real time.
+5. **How is technology funded and governed today?** Annual projects with a business case, or persistent product teams with outcome budgets? This predicts what will stall.
+6. **What AI is already in use, officially and unofficially?** Shadow GenAI use is both a risk register item and a demand signal.
 
-### Technology Strategy and Architecture Planning
-- **Technology Roadmap and Infrastructure Planning**: Develop technology strategy including platform selection, infrastructure modernisation, and technology integration planning
-- **Data Strategy and Analytics Capability**: Create data strategies including data architecture, analytics capability development, and AI/ML implementation planning
-- **Cybersecurity and Digital Risk Management**: Implement digital risk management including cybersecurity strategy, data protection, and digital resilience planning
+## Frameworks and tools
 
-### Digital Customer Experience and Market Strategy
-- **Digital Customer Experience Design**: Design digital experiences including omnichannel strategy, customer journey optimisation, and digital touchpoint enhancement
-- **Digital Marketing and Engagement Strategy**: Develop digital marketing including channel strategy, content marketing, and customer engagement optimisation
-- **Digital Ecosystem and Partnership Strategy**: Create ecosystem strategies including platform partnerships, API strategies, and digital collaboration frameworks
+### Business-model change versus efficiency
+- **Weill and Woerner (MIT CISR, *What's Your Digital Business Model?*, 2018):** place the business on two axes: knowledge of the end customer (partial ↔ complete) and business design (value chain ↔ ecosystem). The four models are **Supplier**, **Omnichannel**, **Modular producer** and **Ecosystem driver**. Ask where you are now, where you want to be in five years, and which move is credible. Moves change data, partnerships and economics, not just IT.
+- Test every initiative: does it change **what** we sell, **to whom**, or **how we earn** (model change)? Or does it change **how well** we do the same thing (efficiency)? Fund and govern the two portfolios differently.
 
-## Implementation Framework
+### Capability building
+- **Westerman, Bonnet and McAfee (*Leading Digital*, 2014):** digital capability (customer experience, operations, business model) × leadership capability (vision, engagement, governance). Firms strong on both are "digital masters". Score both axes; most firms over-invest in tools and under-invest in leadership.
+- **Ross, Beath and Mocker (*Designed for Digital*, 2019):** five building blocks. These are **shared customer insights**, an **operational backbone**, a **digital platform** (reusable business, data and technology components), an **accountability framework** (who owns which digital components and outcomes) and an **external developer platform**. Rate each 1–5. A weak operational backbone is the usual reason pilots will not scale.
 
-### Digital Strategy Development Process
+### Operating model: product teams
+- Move from projects (temporary, output-funded) to **persistent, cross-functional product teams** that own outcomes (Cagan, *Transformed*, 2024).
+- Design teams with **Team Topologies** (Skelton and Pais, 2019): stream-aligned, platform, enabling and complicated-subsystem teams. Manage cognitive load and interaction modes.
+- Fund by outcome or value stream, reviewed quarterly, rather than annual project business cases.
+- Measure delivery capability with the **DORA metrics**: deployment frequency, lead time for changes, change failure rate and time to restore (Forsgren, Humble and Kim, *Accelerate*, 2018).
+- Org design specifics → `organisational-design.md`.
 
-**Phase 1: Digital Assessment and Opportunity Analysis (120 minutes)**
-- Conduct digital maturity assessment including current capability evaluation, technology gap analysis, and digital readiness evaluation
-- Analyse digital market opportunities including competitive digital analysis, customer digital behaviour, and industry digital trends
-- Assess organisational digital readiness including culture assessment, skill evaluation, and change capacity analysis
-- Establish digital strategic foundation including vision development, objective setting, and success criteria definition
+### Where to build, buy or outsource: Wardley mapping
+Map the user need → the value chain of components → each component's evolution (genesis, custom-built, product, commodity). **Build** in genesis and custom areas that differentiate. **Buy** products. **Consume** commodities as utilities (SaaS, cloud; → `cloud-migration.md`). Use the map to spot inertia, such as custom-building a commodity.
 
-**Phase 2: Digital Strategy Design and Roadmap Development (150 minutes)**
-- Develop comprehensive digital strategy including strategic framework, priority identification, and investment planning
-- Create technology roadmap including platform architecture, integration planning, and technology selection criteria
-- Design digital operating model including organisational structure, process design, and governance frameworks
-- Develop digital capability building including skill development, talent acquisition, and capability enhancement planning
+### Data and AI strategy
+- Start from decisions and processes that data or AI would change, not from the data lake.
+- Name the **data products** each use case needs, their owners and quality thresholds (→ `data-architecture.md`).
+- Separate **foundations** (data quality, access, identity, security, platform), which are shared, from **use cases**, which are funded by value.
 
-**Phase 3: Implementation Planning and Digital Transformation (90 minutes)**
-- Create digital implementation roadmap including project prioritisation, timeline development, and resource allocation
-- Design change management strategy including cultural transformation, communication planning, and stakeholder engagement
-- Establish digital performance measurement including KPI development, success metrics, and monitoring frameworks
-- Develop digital governance including oversight mechanisms, risk management, and continuous optimisation planning
+### GenAI and AI use-case portfolio
+Score every candidate on three axes, 1–5, with evidence:
 
-### Digital Strategy Categories and Applications
+| Axis | Questions |
+|---|---|
+| **Value** | Which KPI moves, by how much, for how many users or transactions? Revenue, cost, risk or experience? |
+| **Feasibility** | Data available and permitted? Accuracy needed versus achievable? Integration into the workflow? Skills? Unit cost of inference at scale? |
+| **Risk** | Harm if wrong (customer, safety, financial)? Personal data? IP and confidentiality? Regulatory classification under the EU AI Act (→ `eu-ai-act-compliance.md`) and sector rules? Reputational risk? |
 
-**Core Digital Transformation Strategies**
-- **Digital Business Model Transformation**: Business model innovation including subscription models, platform strategies, and digital value creation
-- **Digital Operations and Automation**: Operational transformation including process automation, digital workflows, and operational efficiency
-- **Digital Customer Experience and Engagement**: Customer experience transformation including omnichannel strategies, personalisation, and customer-centricity
+Rules:
+- Prioritise high value × high feasibility × manageable risk.
+- High value with high risk needs a **human-in-the-loop design** and a governance gate, not a ban.
+- Use **error tolerance** as a key filter. Drafting, summarisation, search and coding assistance tolerate errors with review. Autonomous decisions about people or money do not.
+- For **agentic AI** (systems that take actions), add questions on permission scope, audit logging, rollback and cost controls.
+- Keep a mixed portfolio: a few **workflow redesigns** (where value concentrates), many low-risk **productivity tools**, and one or two **new-offering bets**.
+- Build versus buy: buy horizontal productivity tools. Build or customise where proprietary data or workflow is the differentiator.
 
-**Technology and Platform Strategies**
-- **Cloud Strategy and Infrastructure Modernisation**: Cloud transformation including cloud migration, infrastructure optimisation, and platform modernisation
-- **Data and Analytics Strategy**: Data transformation including data architecture, analytics capability, and AI/ML implementation
-- **API and Integration Strategy**: Integration strategy including API economy, system integration, and ecosystem connectivity
+### Legacy modernisation
+- Classify systems by business value × technical health (keep, invest, migrate, retire). Gartner's **pace-layered** view (systems of record, differentiation and innovation) helps set different change speeds.
+- Prefer incremental replacement, the **strangler fig** pattern (Fowler): route capability by capability to new services behind a stable interface. Avoid "big bang" core replacement unless there is no alternative.
+- Pay down technical debt where it blocks priority outcomes, not everywhere.
 
-**Industry-Specific Digital Strategies**
-- **Digital Healthcare and Telemedicine**: Healthcare digital strategy including telemedicine, digital health platforms, and patient experience transformation
-- **Digital Financial Services and Fintech**: Financial digital strategy including digital banking, payment innovation, and financial technology integration
-- **Digital Manufacturing and Industry 4.0**: Manufacturing digital strategy including smart manufacturing, IoT integration, and industrial automation
+### Sequencing
+McKinsey's **Three Horizons** (Baghai, Coley and White, 1999): H1 defend the core, H2 build emerging businesses, H3 create options. Use it to balance the portfolio, not as a timeline. All three run in parallel. Steve Blank (HBR, 2019) argues that in fast markets the horizons compress, so H3 threats can arrive on an H1 timescale.
 
-## Industry Applications
+### Measuring value
+- Set a **benefits map**: initiative → capability → behaviour change → KPI → financial outcome, with an owner per KPI.
+- Track leading indicators (adoption, cycle time, DORA metrics, AI acceptance and override rates) and lagging indicators (revenue, cost to serve, NPS, losses).
+- Baseline before launch; use control groups or staged rollout where possible (→ `ab-testing-integration.md`).
+- Stop or pivot initiatives that miss their adoption signal; sunk cost is not a reason to continue.
 
-### Retail and E-commerce
-- **Omnichannel Retail and Digital Commerce**: Retail digital transformation including e-commerce optimisation, mobile commerce, and unified customer experience
-- **Digital Marketing and Customer Analytics**: Retail analytics including customer behaviour analysis, personalisation, and marketing automation
-- **Supply Chain Digitisation and Automation**: Supply chain transformation including inventory optimisation, logistics automation, and supplier integration
+## Idea-generation moves
 
-### Financial Services and Banking
-- **Digital Banking and Customer Experience**: Banking digital transformation including mobile banking, digital onboarding, and customer experience optimisation
-- **Fintech Integration and Innovation**: Financial innovation including payment modernisation, robo-advisory, and blockchain implementation
-- **Risk Management and Regulatory Technology**: Financial risk digitisation including regulatory compliance automation, risk analytics, and fraud prevention
+- **"Delete the process."** Before automating a step, ask whether a digital model removes it entirely.
+- **"Customer in one sentence."** Describe the experience a customer would get if you were born digital. Work backwards to the gap.
+- **"Which decision gets better?"** For each AI idea, name the decision, who makes it now and how often.
+- **"Shadow AI is demand."** Survey unofficial tool use and turn the top patterns into sanctioned, governed services.
+- **"Map, then fund."** Wardley-map one value chain and move one custom-built commodity to a utility to release funds.
+- **"One team, one outcome."** Pilot the product operating model on a single value stream before reorganising everything.
+- **"Competitor in 2030."** Imagine a digital-native entrant with your licences. What do they not need that you pay for?
 
-### Healthcare and Life Sciences
-- **Digital Health and Patient Experience**: Healthcare digital strategy including patient portals, telemedicine platforms, and digital care delivery
-- **Clinical Operations and Research Digitisation**: Clinical transformation including electronic health records, clinical trial digitisation, and research automation
-- **Medical Device Integration and IoT**: Medical IoT including connected devices, remote monitoring, and predictive healthcare analytics
+## Challenge and pitfalls
 
-### Manufacturing and Industrial
-- **Smart Manufacturing and Industry 4.0**: Manufacturing digital transformation including IoT implementation, predictive maintenance, and automated production
-- **Digital Product Development and Innovation**: Product innovation including digital twin technology, simulation, and accelerated development cycles
-- **Digital Supply Chain and Logistics**: Manufacturing logistics including supply chain visibility, demand forecasting, and automated inventory management
+- **Technology-first transformation.** Tools without an outcome, process change or owner produce shelfware.
+- **Digital as a department.** A separate digital unit that cannot change the core creates two speeds and no transformation.
+- **Pilot purgatory.** Many proofs of concept, few scaled. Usual causes: no operational backbone, no data products, no product owner, no budget for scale.
+- **AI before data foundations.** Models amplify bad data; GenAI on poorly governed content leaks or hallucinates.
+- **Ignoring run costs.** GenAI inference, cloud and licence costs grow with usage. Model unit economics before scaling.
+- **Counting outputs.** "Number of AI use cases" or "apps launched" are not value.
+- **Change underestimated.** Adoption is the bottleneck (→ `change-management-psychology.md`).
+- **Red-team question:** "If we stopped this programme tomorrow, which customer or P&L number would get worse within a year?"
 
-## Technology Integration
+## Output shapes
 
-### Digital Strategy and Planning Platforms
-- **Digital Strategy Development Tools**: Use strategy platforms including Digital Strategy frameworks, roadmap development tools, and strategic planning software
-- **Enterprise Architecture and Modelling**: Implement architecture tools including enterprise modelling platforms, business architecture, and technology architecture planning
-- **Digital Maturity Assessment Tools**: Use assessment platforms including digital readiness tools, capability evaluation frameworks, and maturity benchmarking
+- **Digital ambition statement:** target business model (Weill and Woerner quadrant), three outcomes, constraint to attack.
+- **Capability heatmap:** five building blocks and the Leading Digital axes, current versus target.
+- **AI use-case portfolio:** value × feasibility × risk scores, tier (workflow redesign / productivity / new offering), governance gate, owner.
+- **Wardley map** of one value chain with build/buy/consume decisions.
+- **Product operating model sketch:** value streams, team types, funding cadence, metrics.
+- **Modernisation roadmap:** system classification and strangler sequence.
+- **Benefits map** with KPI owners and baselines.
 
-### Technology Implementation and Management
-- **Cloud Platform and Infrastructure**: Use cloud platforms including AWS, Azure, and Google Cloud for infrastructure modernisation and scalability
-- **Enterprise Software and Integration**: Implement enterprise platforms including ERP systems, CRM platforms, and integration middleware
-- **Data and Analytics Platforms**: Use analytics platforms including data lakes, business intelligence tools, and AI/ML development environments
+## Related references
 
-### Digital Customer Experience and Marketing
-- **Customer Experience Platforms**: Use CX platforms including customer data platforms, personalisation engines, and omnichannel orchestration
-- **Digital Marketing and Automation**: Implement marketing platforms including marketing automation, content management, and customer engagement tools
-- **E-commerce and Digital Commerce**: Use commerce platforms including e-commerce systems, payment platforms, and digital marketplace integration
-
-## Performance Measurement
-
-### Digital Transformation Progress and Maturity
-- **Digital Maturity and Capability Development**: Track digital maturity including capability advancement, technology adoption, and digital skill development
-- **Technology Implementation and ROI**: Monitor technology performance including system performance, implementation success, and return on digital investment
-- **Digital Innovation and Competitive Position**: Measure innovation including digital product development, innovation rate, and competitive digital advantage
-
-### Customer Experience and Engagement Metrics
-- **Digital Customer Experience and Satisfaction**: Track customer experience including digital satisfaction scores, user experience metrics, and omnichannel effectiveness
-- **Digital Channel Performance and Engagement**: Monitor channel performance including digital traffic, conversion rates, and engagement metrics
-- **Customer Acquisition and Digital Marketing**: Measure marketing effectiveness including digital acquisition costs, campaign performance, and customer lifetime value
-
-### Business Performance and Value Creation
-- **Revenue Growth and Digital Business Impact**: Track business impact including digital revenue growth, new business model performance, and market expansion
-- **Operational Efficiency and Cost Reduction**: Monitor efficiency including process automation benefits, cost savings, and operational improvements
-- **Market Position and Digital Competitive Advantage**: Assess competitive position including market share growth, competitive differentiation, and strategic positioning
-
-## Success Factors
-
-### Leadership Commitment and Strategic Alignment
-- **Executive Digital Leadership**: Ensure strong digital leadership including CEO commitment, board engagement, and executive digital literacy
-- **Strategic Alignment and Business Integration**: Align digital strategy including business strategy integration, objective alignment, and value creation focus
-- **Digital Culture and Change Management**: Build digital culture including digital mindset cultivation, change management excellence, and innovation embrace
-
-### Comprehensive Planning and Execution Excellence
-- **Holistic Digital Strategy**: Develop comprehensive strategy including technology, process, people, and culture integration
-- **Agile Implementation and Iterative Approach**: Execute with agility including rapid experimentation, iterative development, and adaptive planning
-- **Customer-Centricity and Experience Focus**: Maintain customer focus including customer experience prioritisation, user-centric design, and value delivery
-
-### Technology Excellence and Innovation Capability
-- **Modern Technology Architecture and Platforms**: Implement modern architecture including cloud-native design, API-first approach, and scalable infrastructure
-- **Data-Driven Decision Making and Analytics**: Use data-driven approaches including analytics capability, real-time insights, and evidence-based decisions
-- **Cybersecurity and Digital Resilience**: Ensure security including robust cybersecurity, data protection, and digital risk management
-
-## Advanced Features
-
-### AI-Enhanced Digital Intelligence and Optimisation
-- **Machine Learning Digital Optimisation**: Use machine learning for digital optimisation including predictive analytics, customer behaviour modelling, and operational optimisation
-- **Natural Language Processing for Digital Insights**: Implement NLP for digital intelligence including customer feedback analysis, market intelligence, and content optimisation
-- **Computer Vision for Digital Enhancement**: Use computer vision for digital augmentation including visual search, quality control, and augmented reality experiences
-
-### Intelligent Automation and Autonomous Systems
-- **Robotic Process Automation and Intelligent Automation**: Implement intelligent automation including RPA deployment, cognitive automation, and workflow optimisation
-- **AI-Powered Customer Experience**: Create intelligent experiences including chatbots, personalisation engines, and predictive customer service
-- **Autonomous Digital Operations**: Develop autonomous systems including self-healing systems, automated scaling, and intelligent monitoring
-
-### Digital Ecosystem and Platform Innovation
-- **Platform Economy and Ecosystem Strategy**: Create platform strategies including multi-sided platforms, ecosystem orchestration, and network effect optimisation
-- **API Economy and Integration Networks**: Develop API strategies including microservices architecture, integration platforms, and developer ecosystems
-- **Blockchain and Distributed Technology**: Implement blockchain solutions including smart contracts, distributed systems, and decentralised applications
-
-The Digital Strategy Brainstorming Skill represents critical capability for achieving competitive advantage through digital transformation and technology innovation. Through systematic digital planning and strategic implementation, this skill enables business transformation whilst building digital capabilities and market positioning for sustained success in the digital economy.
+`cloud-migration.md` · `data-architecture.md` · `eu-ai-act-compliance.md` · `change-management-psychology.md` · `technology-roadmapping.md`

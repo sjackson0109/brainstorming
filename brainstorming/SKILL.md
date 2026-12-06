@@ -1,6 +1,6 @@
 ---
 name: brainstorming
-description: "Brainstorming partner and router to 143 domain playbooks (technology, cybersecurity, strategy, product, design, operations, people, finance, sustainability, compliance and thinking methods). Use whenever the user asks to brainstorm, ideate, explore options, think through a problem, stress-test an idea or plan, or asks for help with strategy, design or problem-solving in one of these domains, even if they do not say 'brainstorm'."
+description: "Brainstorming partner and router to 139 domain playbooks (technology, cybersecurity, strategy, product, design, operations, people, finance, sustainability, compliance and thinking methods). Use whenever the user asks to brainstorm, ideate, explore options, think through a problem, stress-test an idea or plan, or asks for help with strategy, design or problem-solving in one of these domains, even if they do not say 'brainstorm'."
 ---
 
 # Brainstorming
@@ -99,19 +99,15 @@ Scope: planning and reasoning about *authorised* engagements (scoping, methodolo
 **Read when user mentions: strategy, market analysis, competition, business development, partnerships**  
 - `strategic-planning.md` - Strategy formulation (Rumelt kernel, Playing to Win, Porter, VRIO), strategy vs plan, OKRs
 - `strategic-foresight.md` - Horizon scanning, trends and weak signals, 2x2 scenarios, Three Horizons, backcasting, signposts
-- `strategic-partnerships.md` - Alliance strategy, partnership development, collaboration
+- `strategic-partnerships.md` - Alliances, JVs, channel and technology partnerships, co-opetition (PARTS), partner fit, governance, competition-law limits
 - `blue-ocean-strategy.md` - Value innovation: ERRC grid, Six Paths, strategy canvas, noncustomers
-- `commercial-strategy.md` - Commercial planning, market approach, revenue strategy
-- `commercial.md` - General commercial considerations, business model development
-- `market-entry-strategies.md` - New market development, market penetration approaches
-- `market-penetration-strategy.md` - Market share growth, penetration tactics
-- `competitive-intelligence.md` - Market research, competitor analysis, intelligence gathering
-- `merger-and-acquisition-analysis.md` - M&A strategy, due diligence, integration planning
+- `commercial-strategy.md` - Go-to-market: segmentation and ICP, positioning (Dunford), sales motions, channels, pipeline maths, unit economics
+- `market-entry-strategies.md` - Growth options (Ansoff), new-market entry modes, CAGE distance, bottom-up market sizing, beachheads, penetration levers
+- `competitive-intelligence.md` - Legal and ethical CI: KITs, four corners, win/loss, ACH, war-gaming, battlecards
+- `merger-and-acquisition-analysis.md` - Build/borrow/buy, deal thesis, synergies, due diligence, integration, merger control and investment screening
 - `business-case-development.md` - Options appraisal, Five Case Model (Green Book), NPV/IRR pitfalls, optimism bias, benefits realisation
 - `business-operations.md` - Operational strategy, business process optimisation
 - `value-chain-analysis.md` - Porter value chain, cost and differentiation drivers, make/buy/partner, value networks, smile curve
-- `partnership-development.md` - Strategic partnerships, alliance management
-- `network-effect-analysis.md` - Network effects, platform dynamics, ecosystem strategy
 
 ### Product Development & Innovation
 **Read when user mentions: product strategy, innovation, development, lean startup, design thinking**
@@ -124,7 +120,7 @@ Scope: planning and reasoning about *authorised* engagements (scoping, methodolo
 - `lean-startup-methodology.md` - Startup validation, MVP development, iterative development
 - `design-thinking.md` - Creative problem-solving, human-centred innovation
 - `value-proposition-design.md` - Value proposition development, customer value creation
-- `platform-strategy.md` - Platform business models, ecosystem development
+- `platform-strategy.md` - Platform design, network effects, cold start, liquidity, take rates, multi-homing, platform regulation
 
 ### Design & User Experience
 **Read when user mentions: UI/UX, design, user research, interface, customer experience, usability, diagrams, visualisation**
@@ -188,8 +184,8 @@ Scope: planning and reasoning about *authorised* engagements (scoping, methodolo
 
 ### Digital Strategy & E-commerce
 **Read when user mentions: digital transformation, e-commerce, online strategy, digital platforms**
-- `digital-strategy.md` - Digital transformation, technology strategy, digital business models
-- `e-commerce-growth.md` - Online commerce strategy, digital marketplace, e-commerce optimisation
+- `digital-strategy.md` - Digital business models, operating model, data and GenAI use-case portfolio, legacy modernisation, value tracking
+- `e-commerce-growth.md` - E-commerce growth model, CRO and incrementality, retention/CLV, marketplace vs D2C, retail media, consumer law
 
 ### Sustainability & Environmental Strategy
 **Read when user mentions: sustainability, environment, green technology, clean tech, agriculture**
