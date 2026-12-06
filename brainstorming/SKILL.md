@@ -1,6 +1,6 @@
 ---
 name: brainstorming
-description: "Brainstorming partner and router to 150 domain playbooks (technology, cybersecurity, strategy, product, design, operations, people, finance, sustainability, compliance and thinking methods). Use whenever the user asks to brainstorm, ideate, explore options, think through a problem, stress-test an idea or plan, or asks for help with strategy, design or problem-solving in one of these domains, even if they do not say 'brainstorm'."
+description: "Brainstorming partner and router to 149 domain playbooks (technology, cybersecurity, strategy, product, design, operations, people, finance, sustainability, compliance and thinking methods). Use whenever the user asks to brainstorm, ideate, explore options, think through a problem, stress-test an idea or plan, or asks for help with strategy, design or problem-solving in one of these domains, even if they do not say 'brainstorm'."
 ---
 
 # Brainstorming
