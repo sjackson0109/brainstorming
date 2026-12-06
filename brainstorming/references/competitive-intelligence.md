@@ -1,4 +1,4 @@
-﻿# Competitive Intelligence Brainstorming Skill
+# Competitive Intelligence Brainstorming Skill
 
 ## Purpose
 
@@ -86,9 +86,9 @@ The Competitive Intelligence Brainstorming Skill specialises in comprehensive ma
 ## Technology Integration
 
 ### Artificial Intelligence and Analytics
-- **AI-Powered Intelligence Analysis**: Use machine learning for competitive pattern recognition, sentiment analysis, and predictive competitive modeling
+- **AI-Powered Intelligence Analysis**: Use machine learning for competitive pattern recognition, sentiment analysis, and predictive competitive modelling
 - **Natural Language Processing**: Implement automated analysis of competitive communications, research reports, and market intelligence
-- **Predictive Analytics**: Use statistical modeling for competitive scenario planning and strategic option assessment
+- **Predictive Analytics**: Use statistical modelling for competitive scenario planning and strategic option assessment
 
 ### Digital Intelligence Collection Platforms
 - **Web Scraping and Social Media Monitoring**: Implement automated collection of competitive information from digital sources
@@ -137,7 +137,7 @@ The Competitive Intelligence Brainstorming Skill specialises in comprehensive ma
 ## Advanced Features
 
 ### Predictive Competitive Intelligence
-- **Competitive Scenario Modeling**: Use advanced modeling techniques for predicting competitor strategic options and market evolution
+- **Competitive Scenario Modelling**: Use advanced modelling techniques for predicting competitor strategic options and market evolution
 - **Game Theory Application**: Apply game theory for understanding competitive interactions and strategic option analysis
 - **Market Simulation**: Create sophisticated simulations for testing competitive strategies and market responses
 

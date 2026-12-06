@@ -1,4 +1,4 @@
-﻿# Bayesian Strategy Updating - Brainstorming Skill
+# Bayesian Strategy Updating - Brainstorming Skill
 
 ## Purpose
 Develop systematic approaches to update strategic beliefs and decisions using Bayesian reasoning, enabling organisations to continuously refine strategies based on new evidence and changing probabilities.
@@ -114,7 +114,7 @@ Where:
 ### Technology Integration
 
 #### Analytics Platforms
-- **Bayesian Networks**: Software tools for complex probability modeling
+- **Bayesian Networks**: Software tools for complex probability modelling
 - **Monte Carlo Simulation**: Computational methods for probability estimation
 - **Machine Learning**: AI-powered pattern recognition for evidence identification
 - **Statistical Software**: Advanced tools for Bayesian analysis (R, Python, STAN)
@@ -125,7 +125,7 @@ Where:
 - **Data Quality Management**: Ensure evidence accuracy and reliability
 - **Privacy and Security**: Protect sensitive strategic information
 
-### Team and Organizational Integration
+### Team and Organisational Integration
 
 #### Bayesian Thinking Culture
 - **Training Programs**: Educate teams on Bayesian reasoning principles
@@ -157,9 +157,9 @@ Where:
 
 #### Meta-Strategy Learning
 - **Strategy Performance Patterns**: Learn which types of strategies work in which contexts
-- **Decision Process optimisation**: Improve the strategic decision-making process itself
+- **Decision Process Optimisation**: Improve the strategic decision-making process itself
 - **Environmental Adaptation**: Develop strategies that adapt to changing environments
-- **Organizational Learning**: Institutional improvement in strategic thinking
+- **Organisational Learning**: Institutional improvement in strategic thinking
 
 #### Predictive Strategy Models
 - **Future State Probabilities**: Predict likely future business environments
@@ -175,21 +175,21 @@ Where:
 - **Model Complexity**: Balance between realism and tractability
 - **Computational Requirements**: Resource needs for complex Bayesian models
 
-#### Organizational Challenges
+#### Organisational Challenges
 - **Cultural Resistance**: Overcoming intuition-based decision-making preferences
 - **Training Requirements**: Significant investment in Bayesian thinking education
-- **Change Management**: Adapting organizational processes for probabilistic thinking
+- **Change Management**: Adapting organisational processes for probabilistic thinking
 - **Communication Challenges**: Explaining uncertainty and probability to stakeholders
 
 ### Success Factors
 - **Clear Evidence Standards**: Well-defined criteria for what constitutes valid evidence
 - **Systematic Processes**: standardised methods for probability updates and decision-making
 - **Technology Support**: Appropriate tools and platforms for Bayesian analysis
-- **Organizational Commitment**: Leadership support and cultural alignment
+- **Organisational Commitment**: Leadership support and cultural alignment
 - **Continuous Improvement**: Regular refinement of models and processes
 
 ## Advanced Features
 - **AI-Enhanced Bayesian Models**: Machine learning augmented probability updates
-- **Real-Time Strategy optimisation**: Continuous strategy adjustment based on incoming evidence
+- **Real-Time Strategy Optimisation**: Continuous strategy adjustment based on incoming evidence
 - **Multi-Agent Bayesian Systems**: Coordinated probability updating across multiple strategic initiatives
 - **Quantum Bayesian Methods**: Advanced probability frameworks for complex strategic environments

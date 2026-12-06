@@ -25,7 +25,7 @@ A **marketplace** is a catalogue of plugins hosted in a Git repository. You add 
 Register the Brainstorming Skills marketplace with a single command. You only need to do this once per machine.
 
 ```shell
-/plugin marketplace add sjackson0109/claude-brainstorming
+/plugin marketplace add sjackson0109/brainstorming
 ```
 
 Claude Code will clone the repository, read the `.claude-plugin/marketplace.json` catalogue, and register it locally as `brainstorming-skills`. You can confirm it was added with:
@@ -60,7 +60,7 @@ Add the following to your project's `.claude/settings.json`:
     "brainstorming-skills": {
       "source": {
         "source": "github",
-        "repo": "sjackson0109/claude-brainstorming"
+        "repo": "sjackson0109/brainstorming"
       }
     }
   },
@@ -80,7 +80,7 @@ If you prefer not to use the marketplace, you can install the skill manually:
 
 1. Clone the repository:
    ```shell
-   git clone https://github.com/sjackson0109/claude-brainstorming.git
+   git clone https://github.com/sjackson0109/brainstorming.git
    ```
 
 2. In Claude, navigate to **Settings → Skills** and import the `brainstorming.skill` file from the cloned repository.
@@ -169,7 +169,7 @@ The Brainstorming Skill covers **150 specialised domains** across 16 categories:
 Run `/plugin marketplace list` to confirm it was registered. If it's missing, check that your Git credentials allow access and retry.
 
 **Plugin installation fails**
-Verify you have network access to GitHub and that your Git version is current. You can also clone the repo manually to test: `git clone https://github.com/sjackson0109/claude-brainstorming.git`
+Verify you have network access to GitHub and that your Git version is current. You can also clone the repo manually to test: `git clone https://github.com/sjackson0109/brainstorming.git`
 
 **Skill not activating in sessions**
 Restart Claude Code after installing the plugin. Skills activate in new sessions, not mid-session.
@@ -180,7 +180,7 @@ Increase the timeout via environment variable before running Claude Code:
 export CLAUDE_CODE_PLUGIN_GIT_TIMEOUT_MS=300000
 ```
 
-For additional help, [open an issue](https://github.com/sjackson0109/claude-brainstorming/issues) on the repository.
+For additional help, [open an issue](https://github.com/sjackson0109/brainstorming/issues) on the repository.
 
 ---
 
@@ -189,5 +189,5 @@ For additional help, [open an issue](https://github.com/sjackson0109/claude-brai
 - [Claude Code documentation](https://claude.ai/claude-code)
 - [Plugin marketplace docs](https://code.claude.com/docs/en/plugin-marketplaces)
 - [Full Documentation](docs/index.md) — user guide, quick reference, prompt examples
-- [GitHub Pages Site](https://sjackson0109.github.io/claude-brainstorming/) — landing page and interactive walkthrough
-- [GitHub Repository](https://github.com/sjackson0109/claude-brainstorming)
+- [GitHub Pages Site](https://sjackson0109.github.io/brainstorming/) — landing page and interactive walkthrough
+- [GitHub Repository](https://github.com/sjackson0109/brainstorming)

@@ -1,4 +1,4 @@
-﻿# Platform Strategy
+# Platform Strategy
 
 ## Purpose
 Platform strategy enables organisations to design, develop, and scale platform-based business models that connect multiple stakeholders and create value through network effects. This brainstorming skill empowers teams to conceptualise digital and physical platforms, orchestrate ecosystems, and build sustainable competitive advantages through multi-sided markets and collaborative value creation.

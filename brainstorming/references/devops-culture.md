@@ -1,4 +1,4 @@
-﻿# DevOps Culture and Implementation Brainstorming Skill
+# DevOps Culture and Implementation Brainstorming Skill
 
 ## Purpose
 

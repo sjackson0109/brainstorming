@@ -1,4 +1,4 @@
-﻿# E-commerce Growth Brainstorming Skill
+# E-commerce Growth Brainstorming Skill
 
 ## Purpose
 

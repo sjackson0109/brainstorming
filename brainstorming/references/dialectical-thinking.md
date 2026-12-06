@@ -1,4 +1,4 @@
-﻿# Dialectical Thinking Brainstorming Skill
+# Dialectical Thinking Brainstorming Skill
 
 ## Purpose
 
@@ -78,7 +78,7 @@ The Dialectical Thinking Brainstorming Skill specialises in paradox resolution, 
 - **Customer Service vs. Profitability**: Combine exceptional customer service with profitability and sustainable business performance
 
 ### Manufacturing and Operations
-- **Automation vs. Human Workforce**: Integrate automation and efficiency with workforce development and human-centered operations
+- **Automation vs. Human Workforce**: Integrate automation and efficiency with workforce development and human-centred operations
 - **Quality vs. Speed**: Balance production speed and efficiency with quality standards and customer satisfaction
 - **Flexibility vs. Efficiency**: Combine operational flexibility and customisation capability with efficiency and cost optimisation
 
@@ -142,7 +142,7 @@ The Dialectical Thinking Brainstorming Skill specialises in paradox resolution, 
 
 ### Predictive Paradox Management
 - **Paradox Emergence Prediction**: Use predictive analytics for anticipating when paradoxes are likely to emerge in strategic initiatives
-- **Resolution Outcome Modeling**: Model likely outcomes of different paradox resolution approaches before implementation
+- **Resolution Outcome Modelling**: Model likely outcomes of different paradox resolution approaches before implementation
 - **Stakeholder Response Prediction**: Predict stakeholder responses to different paradox management strategies
 
 ### Meta-Dialectical Capabilities

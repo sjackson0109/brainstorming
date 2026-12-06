@@ -1,9 +1,6 @@
-﻿---
-name: brainstorming-technical
-description: "Focused brainstorming for technical architecture and engineering. Activated by 'brainstorm architecture...', 'brainstorm infrastructure...', 'brainstorm system design...'. Handles system architecture, cloud planning, DevOps, and technical implementations."
----
-
 # Technical Architecture Brainstorming
+
+> Focused brainstorming for technical architecture and engineering. Activated by 'brainstorm architecture...', 'brainstorm infrastructure...', 'brainstorm system design...'. Handles system architecture, cloud planning, DevOps, and technical implementations.
 
 ## Activation
 

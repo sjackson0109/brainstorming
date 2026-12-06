@@ -1,7 +1,7 @@
-﻿# Algorithmic Bias Detection - Brainstorming Skill
+# Algorithmic Bias Detection - Brainstorming Skill
 
 ## Purpose
-Develop comprehensive approaches to identify, measure, mitigate, and prevent algorithmic bias in AI systems, machine learning models, and automated decision-making processes across organizational contexts.
+Develop comprehensive approaches to identify, measure, mitigate, and prevent algorithmic bias in AI systems, machine learning models, and automated decision-making processes across organisational contexts.
 
 ## Core Capabilities
 
@@ -16,7 +16,7 @@ Develop comprehensive approaches to identify, measure, mitigate, and prevent alg
 #### Historical Bias
 - **Training Data Legacy**: Identify inherited biases from historical data patterns
 - **Societal Prejudice Reflection**: recognise how AI systems amplify existing social biases
-- **Institutional Bias Perpetuation**: Address how organizational biases become embedded in algorithms
+- **Institutional Bias Perpetuation**: Address how organisational biases become embedded in algorithms
 - **Cultural Bias Integration**: Account for cultural assumptions in training data and model design
 
 #### Representation Bias
@@ -108,11 +108,11 @@ Common Fairness Metrics:
 - **Recidivism Prediction**: Balance public safety with individual fairness
 - **Evidence Analysis**: Prevent bias in automated evidence evaluation
 
-### Organizational Implementation
+### Organisational Implementation
 
 #### Governance Framework
 - **Bias Review Boards**: Cross-functional teams to oversee bias detection and mitigation
-- **Policy Development**: Organizational guidelines for fair AI development and deployment
+- **Policy Development**: Organisational guidelines for fair AI development and deployment
 - **Compliance Monitoring**: Regular audits and assessments of algorithmic systems
 - **Incident Response**: Procedures for addressing discovered bias issues
 
@@ -132,7 +132,7 @@ Common Fairness Metrics:
 
 #### Monitoring Systems
 - **Real-time Bias Monitoring**: Continuous assessment of deployed model fairness
-- **Dashboard Creation**: Visualization tools for bias metrics and trends
+- **Dashboard Creation**: Visualisation tools for bias metrics and trends
 - **Alerting Systems**: Automated notifications when bias thresholds are exceeded
 - **Historical Tracking**: Long-term monitoring of bias evolution and mitigation efforts
 

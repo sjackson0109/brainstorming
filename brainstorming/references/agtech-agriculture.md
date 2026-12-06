@@ -1,4 +1,4 @@
-﻿# AgTech Agriculture - Brainstorming Skill
+# AgTech Agriculture - Brainstorming Skill
 
 ## Purpose
 Develop innovative agricultural technology solutions through systematic brainstorming that integrates precision farming, sustainable agriculture, biotechnology, and digital transformation to address food security and sustainable farming challenges.
@@ -36,14 +36,14 @@ Develop innovative agricultural technology solutions through systematic brainsto
 #### Farm Management Systems
 - **Agricultural ERP**: Comprehensive farm operation management platforms
 - **Supply Chain Integration**: Seed-to-consumer traceability systems
-- **Financial Planning**: Crop insurance, futures trading, and financial modeling
+- **Financial Planning**: Crop insurance, futures trading, and financial modelling
 - **Labour Management**: Workforce scheduling and productivity optimisation
 
 #### Data Analytics
 - **Yield Prediction**: Machine learning models for harvest forecasting
 - **Market Intelligence**: Price prediction and demand forecasting
 - **Resource optimisation**: Fertilizer, water, and energy usage optimisation
-- **Risk Assessment**: Weather, pest, and market risk modeling
+- **Risk Assessment**: Weather, pest, and market risk modelling
 
 ### Innovation Areas
 
@@ -70,7 +70,7 @@ Develop innovative agricultural technology solutions through systematic brainsto
 #### AI and Machine Learning
 - **Computer Vision**: Crop disease and pest identification
 - **Predictive Analytics**: Weather, yield, and market forecasting
-- **optimisation Algorithms**: Resource allocation and farm planning
+- **Optimisation Algorithms**: Resource allocation and farm planning
 - **Natural Language Processing**: Agricultural knowledge extraction and sharing
 
 ### Sustainability Focus
@@ -162,6 +162,6 @@ Develop innovative agricultural technology solutions through systematic brainsto
 
 ## Advanced Features
 - **AI-Powered Breeding**: Machine learning-accelerated crop development
-- **Climate Modeling**: Predictive climate adaptation strategies
+- **Climate Modelling**: Predictive climate adaptation strategies
 - **Blockchain Traceability**: Immutable supply chain tracking
 - **Edge Computing**: Real-time processing in remote agricultural settings

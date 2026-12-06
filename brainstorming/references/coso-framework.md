@@ -1,15 +1,15 @@
-﻿# COSO Framework - Brainstorming Skill
+# COSO Framework - Brainstorming Skill
 
 ## Purpose
-Develop comprehensive internal control and risk management strategies using the Committee of Sponsoring organisations (COSO) framework to enhance organizational governance, risk management, and fraud prevention capabilities.
+Develop comprehensive internal control and risk management strategies using the Committee of Sponsoring organisations (COSO) framework to enhance organisational governance, risk management, and fraud prevention capabilities.
 
 ## Core Capabilities
 
 ### COSO Framework Understanding
 - **Internal Control Framework**: Comprehensive internal control system design and implementation
-- **Enterprise Risk Management**: Integrated approach to organizational risk management
+- **Enterprise Risk Management**: Integrated approach to organisational risk management
 - **Fraud Prevention**: Anti-fraud controls and detection mechanisms
-- **Governance Integration**: Alignment of controls with organizational governance
+- **Governance Integration**: Alignment of controls with organisational governance
 
 ### COSO Internal Control Framework
 
@@ -28,11 +28,11 @@ Foundation Elements:
 ```
 
 **Risk Assessment**
-- **Objective Setting**: Clear, measurable organizational objectives
+- **Objective Setting**: Clear, measurable organisational objectives
 - **Risk Identification**: Comprehensive identification of internal and external risks
 - **Risk Analysis**: Assessment of likelihood and impact of identified risks
 - **Risk Response**: Strategies for managing and mitigating risks
-- **Change Management**: Assessment of risks from organizational changes
+- **Change Management**: Assessment of risks from organisational changes
 
 **Control Activities**
 - **Preventive Controls**: Activities designed to prevent errors or fraud
@@ -62,13 +62,13 @@ Foundation Elements:
 
 **Governance and Culture**
 - **Board Risk Oversight**: Board responsibility for risk oversight and governance
-- **Operating Structure**: Organizational structures supporting effective risk management
+- **Operating Structure**: Organisational structures supporting effective risk management
 - **Desired Culture**: Cultural values supporting risk-aware decision making
-- **Core Values**: Fundamental beliefs guiding organizational behaviour
-- **Commitment to Integrity**: Ethical leadership and organizational integrity
+- **Core Values**: Fundamental beliefs guiding organisational behaviour
+- **Commitment to Integrity**: Ethical leadership and organisational integrity
 
 **Strategy and Objective-Setting**
-- **Risk Appetite**: Level of risk acceptable to achieve organizational objectives
+- **Risk Appetite**: Level of risk acceptable to achieve organisational objectives
 - **Enterprise Objectives**: Strategic and operational objectives alignment
 - **Alternative Strategies**: Evaluation of strategic alternatives and risks
 - **Business Objectives**: Specific, measurable business performance targets
@@ -77,7 +77,7 @@ Foundation Elements:
 **Performance**
 - **Risk Identification**: Comprehensive identification of risks affecting objectives
 - **Risk Assessment**: Analysis of likelihood and impact of identified risks
-- **Risk Prioritization**: Ranking and prioritization of risks for management attention
+- **Risk Prioritisation**: Ranking and prioritisation of risks for management attention
 - **Risk Responses**: Selection and implementation of risk response strategies
 - **Portfolio View**: Aggregate risk view across the enterprise
 
@@ -86,7 +86,7 @@ Foundation Elements:
 - **Risk Profile Changes**: Recognition and response to evolving risk environment
 - **Information Revision**: Updates to risk information and communication systems
 - **Continuous Improvement**: Ongoing enhancement of ERM capabilities
-- **Cultural Adaptation**: Evolution of risk culture and organizational learning
+- **Cultural Adaptation**: Evolution of risk culture and organisational learning
 
 **Information, Communication and Reporting**
 - **Risk Information**: Relevant, accurate, and timely risk information
@@ -126,7 +126,7 @@ Implementation Process:
 ```
 
 #### Risk-Based Approach
-- **Risk Prioritization**: Focus implementation efforts on highest-risk areas
+- **Risk Prioritisation**: Focus implementation efforts on highest-risk areas
 - **Control Mapping**: Align control activities with identified risks
 - **Testing Strategy**: Risk-based approach to control testing and validation
 - **Continuous Monitoring**: Ongoing risk and control monitoring systems
@@ -212,7 +212,7 @@ Risk Monitoring Metrics:
 - **Integration Platforms**: Integration with business systems and data sources
 - **Mobile Applications**: Mobile access to risk and control information
 
-### Governance and Organizational Structure
+### Governance and Organisational Structure
 
 #### Three Lines Model
 - **First Line**: Business operations and frontline risk management
@@ -269,7 +269,7 @@ Risk Monitoring Metrics:
 - **Stakeholder Confidence**: Improved stakeholder and investor confidence
 - **Regulatory Feedback**: Positive regulatory examination and audit results
 
-#### Organizational Value Creation
+#### Organisational Value Creation
 - **Operational Efficiency**: Process improvements and cost reductions
 - **Risk-Adjusted Returns**: Improved risk-adjusted business performance
 - **Compliance Cost Reduction**: Reduced regulatory compliance costs
@@ -288,7 +288,7 @@ Risk Monitoring Metrics:
 #### Performance optimisation
 - **Efficiency Improvements**: Streamlining of control processes and procedures
 - **Cost-Benefit Analysis**: optimisation of control cost-effectiveness
-- **Risk-Based Prioritization**: Focus on highest-risk areas and controls
+- **Risk-Based Prioritisation**: Focus on highest-risk areas and controls
 - **Automated Enhancement**: Increased automation and technology utilisation
 - **Cultural Development**: Strengthening of risk and control culture
 

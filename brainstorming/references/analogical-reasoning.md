@@ -1,4 +1,4 @@
-﻿# Analogical Reasoning System - Brainstorming Skill
+# Analogical Reasoning System - Brainstorming Skill
 
 ## Purpose
 Develop systematic approaches to leverage analogical thinking for problem-solving, strategy development, and innovation by identifying structural similarities across different domains and contexts.
@@ -49,7 +49,7 @@ Selection Criteria:
 - **Biological Systems**: Apply ecosystem dynamics to business competition
 - **Military Strategy**: Transfer warfare tactics to competitive business situations
 - **Sports Analogies**: Apply team dynamics and coaching principles to management
-- **Engineering Systems**: Use engineering principles for organizational design
+- **Engineering Systems**: Use engineering principles for organisational design
 
 #### Innovation and Design
 - **Nature-Inspired Innovation**: Biomimicry for technological breakthroughs
@@ -61,7 +61,7 @@ Selection Criteria:
 - **Medical Analogies**: Apply diagnostic thinking to business problem identification
 - **Scientific Method**: Transfer experimental approaches to business testing
 - **Legal Reasoning**: Apply case-based reasoning to business decisions
-- **Educational Models**: Transfer learning principles to organizational development
+- **Educational Models**: Transfer learning principles to organisational development
 
 ### Technology-Enabled Analogical Reasoning
 
@@ -99,7 +99,7 @@ Selection Criteria:
 - **User Interface**: Apply cognitive psychology principles to interface design
 - **Security Systems**: Transfer immune system principles to cybersecurity
 
-#### Organizational Design
+#### Organisational Design
 - **Biological organisations**: Apply organism structures to company organisation
 - **Social Networks**: Transfer social dynamics to workplace collaboration
 - **Economic Systems**: Apply market mechanisms to internal resource allocation
@@ -137,7 +137,7 @@ Selection Criteria:
 - **Diverse Expertise**: Include team members from different domains and backgrounds
 - **Structured Brainstorming**: Use formal processes for analogical idea generation
 - **Cross-Pollination**: Encourage knowledge sharing between different specialties
-- **Analogical Databases**: Build organizational libraries of useful analogies
+- **Analogical Databases**: Build organisational libraries of useful analogies
 
 ### Common Pitfalls and Mitigation
 

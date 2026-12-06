@@ -1,4 +1,4 @@
-﻿# Risk Management Frameworks Brainstorming Skill
+# Risk Management Frameworks Brainstorming Skill
 
 ## Purpose
 

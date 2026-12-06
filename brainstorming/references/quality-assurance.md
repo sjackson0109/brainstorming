@@ -1,4 +1,4 @@
-﻿# Quality Assurance Brainstorming Skill
+# Quality Assurance Brainstorming Skill
 
 ## Purpose
 
@@ -27,7 +27,7 @@ The Quality Assurance Brainstorming Skill specialises in systematic quality mana
 
 **Phase 1: Quality Assessment and Framework Design (120 minutes)**
 - Conduct current quality state assessment including process analysis, defect analysis, and customer satisfaction evaluation
-- Design quality management framework including quality standards, policies, and organizational structure
+- Design quality management framework including quality standards, policies, and organisational structure
 - Establish quality objectives including measurable targets, success criteria, and improvement goals
 - Create quality planning framework including resource allocation, training requirements, and implementation timeline
 

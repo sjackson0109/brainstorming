@@ -52,14 +52,14 @@ The Mobile Application Penetration Testing Brainstorming Skill specialises in co
 
 ### Mobile Security Vulnerability Assessment
 - **Authentication and Session Management**: Mobile-specific authentication flow testing including biometric authentication and token management
-- **Data Storage and Cryptography': Systematic analysis of mobile application cryptographic implementations and secure storage mechanisms
+- **Data Storage and Cryptography**: Systematic analysis of mobile application cryptographic implementations and secure storage mechanisms
 - **Application Logic and Business Flow**: Mobile workflow testing including offline functionality and synchronisation security
 
 ## Industry Applications
 
 ### Enterprise Mobile Security
 - **Corporate Mobile Application Testing**: Security assessment of internal mobile applications including BYOD and enterprise mobility management integration
-- **Mobile Banking and Financial Services**: Specialized testing of financial mobile applications with regulatory compliance and transaction security focus
+- **Mobile Banking and Financial Services**: Specialised testing of financial mobile applications with regulatory compliance and transaction security focus
 - **Healthcare Mobile Applications**: HIPAA-compliant mobile application testing with patient data protection and medical device integration security
 
 ### Consumer Mobile Application Security

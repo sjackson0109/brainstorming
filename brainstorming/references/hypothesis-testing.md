@@ -1,4 +1,4 @@
-﻿# Data-Driven Hypothesis Testing Brainstorming Skill
+# Data-Driven Hypothesis Testing Brainstorming Skill
 
 ## Purpose
 
@@ -148,6 +148,6 @@ The Data-Driven Hypothesis Testing Brainstorming Skill specialises in systematic
 ### Meta-Analysis and Knowledge Integration
 - **Cross-Experiment Meta-Analysis**: Conduct meta-analyses across multiple experiments for broader pattern recognition and knowledge synthesis
 - **External Research Integration**: Integrate external research and industry benchmarks into hypothesis testing and validation processes
-- **Predictive Hypothesis Testing**: Use predictive modeling for anticipating likely hypothesis testing outcomes and optimising experimental design
+- **Predictive Hypothesis Testing**: Use predictive modelling for anticipating likely hypothesis testing outcomes and optimising experimental design
 
 The Data-Driven Hypothesis Testing Brainstorming Skill represents fundamental capability for evidence-based decision making, enabling organisations to replace assumptions with validated insights and improve strategic decision quality through systematic scientific methodology. Through rigorous application of statistical testing and experimental design, this skill enhances organisational learning and decision-making effectiveness.

@@ -1,4 +1,4 @@
-﻿# Employee Engagement Brainstorming Skill
+# Employee Engagement Brainstorming Skill
 
 ## Purpose
 
@@ -9,7 +9,7 @@ The Employee Engagement Brainstorming Skill specialises in creating strategies a
 ### Employee Engagement Assessment and Analytics
 - **Engagement Measurement and Survey Design**: Implement comprehensive engagement assessment including survey development, pulse surveys, and engagement index creation
 - **Employee Experience Journey Mapping**: Map employee experiences including onboarding journeys, career progression, and lifecycle touchpoint analysis
-- **Engagement Driver Analysis and Correlation**: Analyse engagement drivers including factor identification, correlation analysis, and predictive engagement modeling
+- **Engagement Driver Analysis and Correlation**: Analyse engagement drivers including factor identification, correlation analysis, and predictive engagement modelling
 
 ### Engagement Strategy and Program Development
 - **Holistic Engagement Strategy Design**: Develop engagement strategies including strategic framework, initiative prioritisation, and value proposition creation
@@ -35,7 +35,7 @@ The Employee Engagement Brainstorming Skill specialises in creating strategies a
 - Develop comprehensive engagement strategy including initiative design, program planning, and intervention development
 - Create recognition and reward systems including achievement recognition, career advancement, and benefit optimisation
 - Design communication and feedback systems including dialogue mechanisms, transparency enhancement, and listening systems
-- Implement leadership engagement including manager effectiveness, leadership development, and engagement modeling
+- Implement leadership engagement including manager effectiveness, leadership development, and engagement modelling
 
 **Phase 3: Implementation and Continuous Enhancement (90 minutes)**
 - Execute engagement initiatives including program launch, manager training, and employee communication
@@ -111,20 +111,20 @@ The Employee Engagement Brainstorming Skill specialises in creating strategies a
 - **Absenteeism and Productivity Metrics**: Monitor productivity including attendance rates, productivity indicators, and performance enhancement
 - **Internal Mobility and Career Progression**: Assess development including promotion rates, internal movement, and career advancement success
 
-### Cultural and Organizational Health
-- **Organizational Culture and Values Alignment**: Measure culture including value alignment, cultural strength, and culture evolution
+### Cultural and Organisational Health
+- **Organisational Culture and Values Alignment**: Measure culture including value alignment, cultural strength, and culture evolution
 - **Psychological Safety and Trust Indicators**: Track safety including psychological safety scores, trust levels, and open communication metrics
 - **Innovation and Initiative Participation**: Monitor innovation including employee-driven initiatives, suggestion implementation, and creative contribution
 
 ## Success Factors
 
-### Leadership Commitment and Modeling
-- **Visible Leadership Engagement**: Ensure leadership commitment including visible participation, authentic engagement, and consistent modeling
+### Leadership Commitment and Modelling
+- **Visible Leadership Engagement**: Ensure leadership commitment including visible participation, authentic engagement, and consistent modelling
 - **Manager Effectiveness and Support**: Develop manager capability including engagement training, coaching skills, and supportive management practices
 - **Executive Communication and Transparency**: Maintain transparency including open communication, honest feedback, and accessible leadership
 
 ### Authentic and Meaningful Programs
-- **Authentic Recognition and Appreciation**: Provide genuine recognition including meaningful appreciation, personalized acknowledgment, and authentic celebration
+- **Authentic Recognition and Appreciation**: Provide genuine recognition including meaningful appreciation, personalised acknowledgment, and authentic celebration
 - **Purpose-Driven Work and Impact**: Connect purpose including mission alignment, impact visibility, and meaningful work emphasis
 - **Employee Voice and Input Integration**: Listen authentically including feedback integration, suggestion implementation, and employee influence
 
@@ -135,19 +135,19 @@ The Employee Engagement Brainstorming Skill specialises in creating strategies a
 
 ## Advanced Features
 
-### AI-Enhanced Engagement Intelligence and Personalization
+### AI-Enhanced Engagement Intelligence and Personalisation
 - **Machine Learning Engagement Prediction**: Use machine learning for engagement prediction including turnover risk assessment, engagement forecasting, and intervention recommendation
-- **Natural Language Processing for Feedback Analysis**: Implement NLP for engagement analysis including sentiment analysis, feedback categorization, and insight generation
-- **Personalized Engagement Recommendations**: Create personalized engagement including individual development plans, customised recognition, and tailored career paths
+- **Natural Language Processing for Feedback Analysis**: Implement NLP for engagement analysis including sentiment analysis, feedback categorisation, and insight generation
+- **Personalised Engagement Recommendations**: Create personalised engagement including individual development plans, customised recognition, and tailored career paths
 
 ### Predictive Engagement Analytics and Intervention
-- **Predictive Turnover and Risk Modeling**: Implement predictive analytics for retention including flight risk identification, intervention timing, and retention optimisation
+- **Predictive Turnover and Risk Modelling**: Implement predictive analytics for retention including flight risk identification, intervention timing, and retention optimisation
 - **Real-Time Engagement Monitoring**: Create real-time monitoring including continuous engagement tracking, immediate feedback, and proactive intervention
-- **Intelligent Engagement optimisation**: Develop intelligent optimisation including automated recognition, smart career recommendations, and adaptive program delivery
+- **Intelligent Engagement Optimisation**: Develop intelligent optimisation including automated recognition, smart career recommendations, and adaptive program delivery
 
 ### Integrated Employee Experience Ecosystems
-- **Cross-Functional Engagement Integration**: Create integrated experiences including HR integration, management alignment, and organizational coherence
+- **Cross-Functional Engagement Integration**: Create integrated experiences including HR integration, management alignment, and organisational coherence
 - **Global Engagement Coordination**: Develop global capabilities including multi-cultural engagement, international coordination, and worldwide consistency
 - **Ecosystem Partner Engagement**: Implement ecosystem engagement including contractor engagement, partner involvement, and extended workforce inclusion
 
-The Employee Engagement Brainstorming Skill represents essential capability for building high-performing organisations through human capital optimisation. Through systematic engagement enhancement and authentic employee experience creation, this skill enables organizational excellence whilst building sustainable competitive advantage through engaged, motivated, and committed workforce.
+The Employee Engagement Brainstorming Skill represents essential capability for building high-performing organisations through human capital optimisation. Through systematic engagement enhancement and authentic employee experience creation, this skill enables organisational excellence whilst building sustainable competitive advantage through engaged, motivated, and committed workforce.

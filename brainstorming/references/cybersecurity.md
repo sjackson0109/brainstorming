@@ -1,8 +1,8 @@
-﻿# Cybersecurity Brainstorming Skill
+# Cybersecurity Brainstorming Skill
 
 ## Purpose
 
-The Cybersecurity Brainstorming Skill specialises in comprehensive security strategy development, threat landscape analysis, and resilient security architecture design. This skill empowers strategic thinking through systematic security risk assessment, threat modeling, and the development of robust cybersecurity frameworks that protect organisational assets while enabling business objectives.
+The Cybersecurity Brainstorming Skill specialises in comprehensive security strategy development, threat landscape analysis, and resilient security architecture design. This skill empowers strategic thinking through systematic security risk assessment, threat modelling, and the development of robust cybersecurity frameworks that protect organisational assets while enabling business objectives.
 
 ## Core Capabilities
 
@@ -11,9 +11,9 @@ The Cybersecurity Brainstorming Skill specialises in comprehensive security stra
 - **Risk-Based Security Strategy**: Develop security strategies that balance risk exposure with business requirements and resource constraints
 - **Vulnerability Assessment and Management**: Create comprehensive vulnerability identification, prioritisation, and remediation frameworks
 
-### Security Architecture and Defense Strategy
+### Security Architecture and Defence Strategy
 - **Zero Trust Security Design**: Implement comprehensive Zero Trust security architectures that assume no implicit trust and verify everything
-- **Defense in Depth Strategy**: Design layered security controls spanning network, endpoint, application, and data protection
+- **Defence in Depth Strategy**: Design layered security controls spanning network, endpoint, application, and data protection
 - **Incident Response and Recovery Planning**: Develop comprehensive incident response capabilities including detection, containment, eradication, and recovery
 
 ### Security Governance and Compliance Framework
@@ -27,7 +27,7 @@ The Cybersecurity Brainstorming Skill specialises in comprehensive security stra
 
 **Phase 1: Security Assessment and Baseline (90 minutes)**
 - Conduct comprehensive security posture assessment including technical, operational, and governance evaluation
-- Perform threat modeling and risk assessment specific to organisational context and industry threat landscape
+- Perform threat modelling and risk assessment specific to organisational context and industry threat landscape
 - Evaluate current security controls and capabilities against industry standards and best practices
 - Assess regulatory and compliance requirements affecting cybersecurity strategy
 
@@ -91,7 +91,7 @@ The Cybersecurity Brainstorming Skill specialises in comprehensive security stra
 
 ### Artificial Intelligence and Machine Learning Security
 - **AI-Powered Threat Detection**: Use machine learning for advanced threat detection and anomaly identification
-- **Behavioral Analytics**: Implement user and entity behavioral analytics (UEBA) for detecting insider threats and advanced attacks
+- **Behavioural Analytics**: Implement user and entity behavioural analytics (UEBA) for detecting insider threats and advanced attacks
 - **Automated Security Analysis**: Use AI for automated security log analysis and incident triage
 
 ### Cloud and Infrastructure Security Tools
@@ -136,7 +136,7 @@ The Cybersecurity Brainstorming Skill specialises in comprehensive security stra
 ## Advanced Features
 
 ### Predictive Security Analytics
-- **Threat Prediction and Modeling**: Use predictive analytics for anticipating likely attack vectors and threat scenarios
+- **Threat Prediction and Modelling**: Use predictive analytics for anticipating likely attack vectors and threat scenarios
 - **Risk Scenario Planning**: Create comprehensive security scenario planning for different threat and risk scenarios
 - **Security Investment Optimisation**: Use analytics for optimising security investment allocation based on risk and threat predictions
 

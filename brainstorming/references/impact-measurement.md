@@ -1,4 +1,4 @@
-﻿# Impact Measurement Brainstorming Skill
+# Impact Measurement Brainstorming Skill
 
 ## Purpose
 

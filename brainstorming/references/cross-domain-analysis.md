@@ -1,4 +1,4 @@
-﻿# Cross-Domain Impact Analysis Brainstorming Skill
+# Cross-Domain Impact Analysis Brainstorming Skill
 
 ## Purpose
 
@@ -8,7 +8,7 @@ The Cross-Domain Impact Analysis Brainstorming Skill specialises in comprehensiv
 
 ### Systems-Level Impact Mapping
 - **Multi-Domain Connection Analysis**: Systematically identify relationships and dependencies across different business functions, industry sectors, and knowledge domains
-- **Cascading Effect Modeling**: Analyse how changes in one domain create cascading impacts across multiple interconnected areas
+- **Cascading Effect Modelling**: Analyse how changes in one domain create cascading impacts across multiple interconnected areas
 - **Non-linear Relationship Recognition**: Identify complex, non-obvious relationships where small changes can create significant cross-domain effects
 
 ### Interdisciplinary Impact Assessment Framework
@@ -31,7 +31,7 @@ The Cross-Domain Impact Analysis Brainstorming Skill specialises in comprehensiv
 - Create comprehensive stakeholder mapping across multiple domains and interest groups
 - Assess information availability and analytical requirements for each domain
 
-**Phase 2: Impact Modeling and Consequence Analysis (120 minutes)**
+**Phase 2: Impact Modelling and Consequence Analysis (120 minutes)**
 - Model potential impacts across identified domains using systematic analytical frameworks
 - Analyse cascading effects and second-order consequences across domain boundaries
 - Evaluate feedback loops and systemic interactions between different domains
@@ -84,8 +84,8 @@ The Cross-Domain Impact Analysis Brainstorming Skill specialises in comprehensiv
 
 ## Technology Integration
 
-### Systems Modeling and Simulation
-- **Complex Systems Modeling**: Use sophisticated modeling tools for understanding non-linear relationships and emergent behaviours
+### Systems Modelling and Simulation
+- **Complex Systems Modelling**: Use sophisticated modelling tools for understanding non-linear relationships and emergent behaviours
 - **Simulation and Scenario Testing**: Implement simulation capabilities for testing cross-domain impact hypotheses
 - **Network Analysis Tools**: Use network analysis for visualising and analysing complex relationship structures
 
@@ -96,7 +96,7 @@ The Cross-Domain Impact Analysis Brainstorming Skill specialises in comprehensiv
 
 ### Collaborative Analysis Platforms
 - **Multi-disciplinary Collaboration Tools**: Create platforms supporting collaboration across different expertise domains and knowledge areas
-- **Shared Modeling Environments**: Implement tools enabling collaborative development of cross-domain models and analysis
+- **Shared Modelling Environments**: Implement tools enabling collaborative development of cross-domain models and analysis
 - **Knowledge Integration Systems**: Create systems for integrating insights from different analytical approaches and domain perspectives
 
 ## Performance Measurement
@@ -140,8 +140,8 @@ The Cross-Domain Impact Analysis Brainstorming Skill specialises in comprehensiv
 - **Context-Sensitive Analysis**: Adapt cross-domain analysis approaches based on specific decision contexts and strategic priorities
 - **Real-time Impact Monitoring**: Create systems for monitoring cross-domain impacts in real-time as strategies are implemented
 
-### Predictive Cross-Domain Modeling
-- **Anticipatory Impact Analysis**: Use predictive modeling for anticipating future cross-domain relationships and impact patterns
+### Predictive Cross-Domain Modelling
+- **Anticipatory Impact Analysis**: Use predictive modelling for anticipating future cross-domain relationships and impact patterns
 - **Scenario-based Cross-Domain Planning**: Implement scenario planning approaches incorporating cross-domain impact considerations
 - **Early Warning Systems**: Create alert systems for detecting emerging cross-domain risks and opportunities
 

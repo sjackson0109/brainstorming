@@ -1,8 +1,8 @@
-﻿# Human-centred Design Brainstorming Skill
+# Human-Centred Design Brainstorming Skill
 
 ## Purpose
 
-The Human-centred Design Brainstorming Skill specialises in user-focused design methodology, empathy-driven innovation, and systematic understanding of human needs and behaviours. This skill empowers strategic thinking through human-centered research, participatory design processes, and the creation of solutions that prioritise user experience, accessibility, and meaningful human interaction across products, services, and systems.
+The Human-centred Design Brainstorming Skill specialises in user-focused design methodology, empathy-driven innovation, and systematic understanding of human needs and behaviours. This skill empowers strategic thinking through human-centred research, participatory design processes, and the creation of solutions that prioritise user experience, accessibility, and meaningful human interaction across products, services, and systems.
 
 ## Core Capabilities
 
@@ -14,7 +14,7 @@ The Human-centred Design Brainstorming Skill specialises in user-focused design 
 ### Participatory Design and Co-creation
 - **Co-design and Participatory Methods**: Implement co-design sessions and participatory workshops engaging users directly in solution development and validation
 - **Stakeholder Engagement and Community Involvement**: Create inclusive design processes involving diverse stakeholders and community members in design decision-making
-- **Design Thinking Facilitation**: Facilitate design thinking workshops and human-centered innovation sessions generating user-focused solutions
+- **Design Thinking Facilitation**: Facilitate design thinking workshops and human-centred innovation sessions generating user-focused solutions
 
 ### Experience Design and Usability Optimisation
 - **User Experience (UX) Design and Architecture**: Design intuitive user experiences including information architecture, interaction design, and usability optimisation
@@ -23,9 +23,9 @@ The Human-centred Design Brainstorming Skill specialises in user-focused design 
 
 ## Implementation Framework
 
-### Human-centred Design Process
+### Human-Centred Design Process
 
-**Phase 1: Human-centred Research and Insight Generation (120 minutes)**
+**Phase 1: Human-Centred Research and Insight Generation (120 minutes)**
 - Conduct user research using multiple methods including interviews, surveys, observations, and contextual inquiry
 - Analyse user data identifying patterns, needs, and design opportunities including unmet needs and pain points
 - Create user personas and empathy maps representing different user segments and their characteristics
@@ -34,7 +34,7 @@ The Human-centred Design Brainstorming Skill specialises in user-focused design 
 **Phase 2: Ideation and Co-creation (90 minutes)**
 - Facilitate ideation sessions focused on addressing identified user needs and improving user experience
 - Engage users and stakeholders in co-design activities generating solutions collaboratively
-- Use human-centered design tools including storyboarding, scenario planning, and experience prototyping
+- Use human-centred design tools including storyboarding, scenario planning, and experience prototyping
 - Prioritise design concepts based on user value, feasibility, and alignment with human needs
 
 **Phase 3: Prototyping and Validation (90 minutes)**
@@ -43,7 +43,7 @@ The Human-centred Design Brainstorming Skill specialises in user-focused design 
 - Iterate design solutions based on user feedback and usability testing results
 - Validate design solutions against user needs and accessibility requirements
 
-### Human-centred Design Dimensions and Applications
+### Human-Centred Design Dimensions and Applications
 
 **User Research and Understanding**
 - **Qualitative Research and Ethnography**: Conduct in-depth qualitative research understanding user motivations, behaviours, and cultural contexts
@@ -63,7 +63,7 @@ The Human-centred Design Brainstorming Skill specialises in user-focused design 
 ## Industry Applications
 
 ### Healthcare and Medical Devices
-- **Patient-centred Healthcare Design**: Design healthcare services and systems prioritising patient experience, comfort, and understanding
+- **Patient-Centred Healthcare Design**: Design healthcare services and systems prioritising patient experience, comfort, and understanding
 - **Medical Device Usability**: Create medical devices and interfaces optimised for healthcare provider usability and patient safety
 - **Health Information and Communication**: Design health information systems and communication strategies supporting patient understanding and engagement
 
@@ -78,7 +78,7 @@ The Human-centred Design Brainstorming Skill specialises in user-focused design 
 - **Accessible Learning Materials**: Design inclusive learning materials accommodating diverse learning needs and disabilities
 
 ### Public Services and Government
-- **Citizen-centred Service Design**: Design government services prioritising citizen needs, accessibility, and ease of use
+- **Citizen-Centred Service Design**: Design government services prioritising citizen needs, accessibility, and ease of use
 - **Public Space and Infrastructure Design**: Create public spaces and infrastructure supporting community well-being and inclusive access
 - **Policy and System Design**: Design policies and systems considering human impact and citizen experience
 
@@ -112,7 +112,7 @@ The Human-centred Design Brainstorming Skill specialises in user-focused design 
 - **Iterative Design and Improvement**: Track design iteration cycles and improvement resulting from user feedback and testing
 
 ### Business Impact and Value
-- **User Adoption and Engagement**: Measure user adoption rates and engagement levels resulting from human-centered design implementation
+- **User Adoption and Engagement**: Measure user adoption rates and engagement levels resulting from human-centred design implementation
 - **Customer Retention and Loyalty**: Track customer retention improvements and loyalty building resulting from improved user experience
 - **Business Performance and ROI**: Assess business performance improvements including revenue, cost reduction, and operational efficiency
 
@@ -131,11 +131,11 @@ The Human-centred Design Brainstorming Skill specialises in user-focused design 
 ### Design and Technical Skills
 - **Advanced Design and Prototyping Capabilities**: Maintain strong design skills including visual design, interaction design, and prototyping
 - **Research Methodology and Analysis**: Develop expertise in user research methodologies and qualitative/quantitative data analysis
-- **Technology Integration and Innovation**: Understand technology capabilities and constraints enabling innovative human-centered solutions
+- **Technology Integration and Innovation**: Understand technology capabilities and constraints enabling innovative human-centred solutions
 
 ## Advanced Features
 
-### AI-Enhanced Human-centred Design
+### AI-Enhanced Human-Centred Design
 - **Automated User Research and Insight Generation**: Use AI for analysing user behaviour patterns and generating insights from large user datasets
 - **Personalised User Experience Design**: Implement AI-driven personalisation creating adaptive user experiences based on individual user needs
 - **Predictive User Experience Analytics**: Use machine learning for predicting user needs and optimising experience design proactively

@@ -1,4 +1,4 @@
-﻿# Green Technology Assessment Brainstorming Skill
+# Green Technology Assessment Brainstorming Skill
 
 ## Purpose
 
@@ -121,7 +121,7 @@ The Green Technology Assessment Brainstorming Skill specialises in sustainable t
 ### Technical and Scientific Expertise
 - **Environmental Science and Engineering Knowledge**: Maintain strong environmental science and engineering expertise supporting accurate environmental impact assessment
 - **Technology Assessment and Innovation Capabilities**: Develop capabilities in technology assessment including feasibility analysis and innovation management
-- **Data Analysis and Modeling Skills**: Build strong analytical capabilities including LCA modeling, environmental data analysis, and performance optimisation
+- **Data Analysis and Modelling Skills**: Build strong analytical capabilities including LCA modelling, environmental data analysis, and performance optimisation
 
 ### Strategic and Commercial Acumen
 - **Sustainability Strategy Integration**: Integrate green technology assessment with overall sustainability strategy and business objectives

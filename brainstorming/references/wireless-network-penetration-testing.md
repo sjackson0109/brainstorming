@@ -59,23 +59,23 @@ The Wireless Network Penetration Testing Brainstorming Skill specialises in comp
 
 ### Enterprise Wireless Security
 - **Corporate Wireless Infrastructure Testing**: Security assessment of large-scale enterprise wireless deployments including controller-based architectures
-- **BYOD and Guest Network Security**: Specialized testing of bring-your-own-device policies and guest network isolation mechanisms
+- **BYOD and Guest Network Security**: Specialised testing of bring-your-own-device policies and guest network isolation mechanisms
 - **Industrial and IoT Wireless Security**: Assessment of industrial wireless networks and Internet of Things device communication security
 
 ### Public and Service Wireless Networks
 - **Public Wi-Fi Security Assessment**: Security testing of public wireless networks including hotspot security and user privacy protection
 - **Hospitality and Retail Wireless**: Assessment of customer-facing wireless networks in hospitality and retail environments
-- **Educational Institution Wireless': Testing of academic wireless networks including student access control and research network security
+- **Educational Institution Wireless**: Testing of academic wireless networks including student access control and research network security
 
 ### Critical Infrastructure Wireless Security
-- **Utility and Energy Sector Wireless': Specialized assessment of critical infrastructure wireless communications including SCADA and industrial control systems
+- **Utility and Energy Sector Wireless**: Specialised assessment of critical infrastructure wireless communications including SCADA and industrial control systems
 - **Transportation Wireless Security**: Assessment of transportation sector wireless networks including airports, railways, and logistics systems
 - **Healthcare Wireless Security**: Medical device wireless communication testing with patient safety and HIPAA compliance considerations
 
 ## Success Metrics and Validation
 
 ### Wireless Security Vulnerability Discovery
-- **Wireless Authentication Bypass': Successful demonstration of unauthorized access to protected wireless networks
+- **Wireless Authentication Bypass**: Successful demonstration of unauthorized access to protected wireless networks
 - **Wireless Traffic Interception**: Effective capture and analysis of wireless communications for security assessment
 - **Wireless Infrastructure Compromise**: Demonstration of unauthorized access to wireless infrastructure components
 

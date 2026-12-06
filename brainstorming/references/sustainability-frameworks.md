@@ -1,4 +1,4 @@
-﻿# Sustainability Frameworks Brainstorming Skill
+# Sustainability Frameworks Brainstorming Skill
 
 ## Purpose
 

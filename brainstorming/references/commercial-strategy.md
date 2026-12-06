@@ -1,9 +1,6 @@
-﻿---
-name: brainstorming-commercial-strategy
-description: "Focused brainstorming for commercial strategy and revenue generation. Covers go-to-market, positioning, pricing, sales processes, marketing strategy, and customer acquisition through structured dialogue."
----
-
 # Commercial Strategy Brainstorming
+
+> Focused brainstorming for commercial strategy and revenue generation. Covers go-to-market, positioning, pricing, sales processes, marketing strategy, and customer acquisition through structured dialogue.
 
 ## Activation Triggers
 
@@ -30,10 +27,10 @@ This skill responds to commercial strategy brainstorming requests:
 - Revenue model design and optimisation
 
 **What this doesn't cover:**
-- Product roadmaps or feature planning (use Product Development Brainstorming)
-- Technical implementation (use Technical Architecture Brainstorming)
-- Internal processes (use Business Operations Brainstorming)
-- Long-term strategic planning (use Strategic Planning Brainstorming)
+- Product roadmaps or feature planning (→ `product-development.md`)
+- Technical implementation (→ `technical-architecture.md`)
+- Internal processes (→ `business-operations.md`)
+- Long-term strategic planning (→ `strategic-planning.md`)
 
 ## Conversation Rules
 

@@ -1,4 +1,4 @@
-﻿# Domain-Expert Integration Brainstorming Skill
+# Domain-Expert Integration Brainstorming Skill
 
 ## Purpose
 
@@ -48,7 +48,7 @@ The Domain-Expert Integration Brainstorming Skill specialises in expert knowledg
 **Technical and Scientific Expertise**
 - **Engineering and Technology Experts**: Integrate engineering and technology expertise for product development and innovation decisions
 - **Scientific and Research Specialists**: Engage scientific experts for research-based decision making and evidence evaluation
-- **Data Science and Analytics Experts**: Integrate data science expertise for advanced analytics and predictive modeling
+- **Data Science and Analytics Experts**: Integrate data science expertise for advanced analytics and predictive modelling
 
 **Business and Strategy Expertise**
 - **Industry and Market Specialists**: Engage industry experts for market analysis and competitive intelligence development
@@ -68,7 +68,7 @@ The Domain-Expert Integration Brainstorming Skill specialises in expert knowledg
 - **Research and Development Collaboration**: Integrate academic and research institution experts for R&D advancement
 
 ### Financial Services
-- **Quantitative Finance Expertise**: Integrate quantitative experts for risk modeling and algorithmic trading development
+- **Quantitative Finance Expertise**: Integrate quantitative experts for risk modelling and algorithmic trading development
 - **Regulatory and Compliance Specialists**: Engage compliance experts for financial regulation and risk management
 - **Economic and Market Analysis**: Integrate economic experts for market analysis and investment strategy development
 

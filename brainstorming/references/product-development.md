@@ -1,9 +1,6 @@
-﻿---
-name: brainstorming-product-development
-description: "Focused brainstorming for product strategy and development planning. Covers roadmaps, feature prioritisation, MVP design, product strategy, and lifecycle planning through structured dialogue."
----
-
 # Product Development Brainstorming
+
+> Focused brainstorming for product strategy and development planning. Covers roadmaps, feature prioritisation, MVP design, product strategy, and lifecycle planning through structured dialogue.
 
 ## Activation Triggers
 
@@ -30,10 +27,10 @@ This skill responds to product development brainstorming requests:
 - Innovation pipeline and R&D planning
 
 **What this doesn't cover:**
-- Technical architecture decisions (use Technical Architecture Brainstorming)
-- Marketing and go-to-market strategy (use Commercial Strategy Brainstorming)
-- Internal team processes (use Business Operations Brainstorming)
-- Long-term market strategy (use Strategic Planning Brainstorming)
+- Technical architecture decisions (→ `technical-architecture.md`)
+- Marketing and go-to-market strategy (→ `commercial-strategy.md`)
+- Internal team processes (→ `business-operations.md`)
+- Long-term market strategy (→ `strategic-planning.md`)
 
 ## Conversation Rules
 

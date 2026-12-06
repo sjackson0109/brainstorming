@@ -1,4 +1,4 @@
-﻿# Game Theory Applications Brainstorming Skill
+# Game Theory Applications Brainstorming Skill
 
 ## Purpose
 
@@ -86,10 +86,10 @@ The Game Theory Applications Brainstorming Skill specialises in strategic intera
 
 ### Game Theory Software and Computational Tools
 - **Game Theory Software Packages**: Use specialised software including Gambit, Game Theory Explorer, and computational game theory libraries
-- **Agent-Based Simulation Platforms**: Implement agent-based simulations modeling strategic learning and evolutionary game dynamics
+- **Agent-Based Simulation Platforms**: Implement agent-based simulations modelling strategic learning and evolutionary game dynamics
 - **Mathematical Programming and Optimisation**: Use mathematical programming tools for solving complex game-theoretic models and mechanism design problems
 
-### Data Analytics and Behavioral Modeling
+### Data Analytics and Behavioural Modelling
 - **Market Data Analysis and Strategy Inference**: Use market data and competitor behaviour analysis for inferring strategies and payoff structures
 - **Experimental Economics and A/B Testing**: Conduct experiments testing game-theoretic predictions and mechanism performance
 - **Machine Learning and Strategy Prediction**: Use machine learning for predicting competitor strategies and optimal responses in dynamic games
@@ -137,17 +137,17 @@ The Game Theory Applications Brainstorming Skill specialises in strategic intera
 
 ### AI-Enhanced Game Theory and Strategic Analysis
 - **Machine Learning Strategy Prediction**: Use machine learning for predicting competitor strategies and optimal responses in complex multi-player games
-- **Evolutionary Game Theory and Learning**: Implement evolutionary game theory modeling strategic learning and adaptation in dynamic competitive environments
-- **Multi-Agent Reinforcement Learning**: Use multi-agent reinforcement learning for modeling and optimising strategies in complex strategic interactions
+- **Evolutionary Game Theory and Learning**: Implement evolutionary game theory modelling strategic learning and adaptation in dynamic competitive environments
+- **Multi-Agent Reinforcement Learning**: Use multi-agent reinforcement learning for modelling and optimising strategies in complex strategic interactions
 
 ### Dynamic and Stochastic Games
-- **Dynamic Game Modeling and Analysis**: Model dynamic strategic interactions including state evolution, investment timing, and long-term strategic planning
+- **Dynamic Game Modelling and Analysis**: Model dynamic strategic interactions including state evolution, investment timing, and long-term strategic planning
 - **Stochastic Games and Uncertainty**: Incorporate uncertainty and random events into strategic analysis including robust strategy design and risk management
 - **Real Options and Strategic Investment**: Combine real options theory with game theory for analysing strategic investment timing and capacity expansion
 
 ### Network and Ecosystem Game Theory
 - **Network Formation and Collaboration**: Model strategic network formation including partnership selection, alliance formation, and ecosystem development
-- **Platform Economics and Two-Sided Markets**: Advanced modeling of platform economics including pricing strategies, quality investment, and market tipping dynamics
+- **Platform Economics and Two-Sided Markets**: Advanced modelling of platform economics including pricing strategies, quality investment, and market tipping dynamics
 - **Global Strategy and International Competition**: Apply game theory to international competition including trade policy, regulatory arbitrage, and global supply chain strategy
 
 The Game Theory Applications Brainstorming Skill represents essential capability for understanding and optimising strategic interactions in competitive and collaborative business environments. Through systematic application of game-theoretic analysis and strategic reasoning, this skill enhances decision-making quality while providing frameworks for predicting and influencing strategic outcomes in complex multi-party interactions.

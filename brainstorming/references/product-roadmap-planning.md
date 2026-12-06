@@ -1,4 +1,4 @@
-﻿# Product Roadmap Planning Brainstorming Skill
+# Product Roadmap Planning Brainstorming Skill
 
 ## Purpose
 

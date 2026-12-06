@@ -1,4 +1,4 @@
-﻿# Digital Strategy Brainstorming Skill
+# Digital Strategy Brainstorming Skill
 
 ## Purpose
 
@@ -86,7 +86,7 @@ The Digital Strategy Brainstorming Skill specialises in developing comprehensive
 
 ### Digital Strategy and Planning Platforms
 - **Digital Strategy Development Tools**: Use strategy platforms including Digital Strategy frameworks, roadmap development tools, and strategic planning software
-- **Enterprise Architecture and Modeling**: Implement architecture tools including enterprise modeling platforms, business architecture, and technology architecture planning
+- **Enterprise Architecture and Modelling**: Implement architecture tools including enterprise modelling platforms, business architecture, and technology architecture planning
 - **Digital Maturity Assessment Tools**: Use assessment platforms including digital readiness tools, capability evaluation frameworks, and maturity benchmarking
 
 ### Technology Implementation and Management
@@ -135,8 +135,8 @@ The Digital Strategy Brainstorming Skill specialises in developing comprehensive
 
 ## Advanced Features
 
-### AI-Enhanced Digital Intelligence and optimisation
-- **Machine Learning Digital optimisation**: Use machine learning for digital optimisation including predictive analytics, customer behaviour modeling, and operational optimisation
+### AI-Enhanced Digital Intelligence and Optimisation
+- **Machine Learning Digital Optimisation**: Use machine learning for digital optimisation including predictive analytics, customer behaviour modelling, and operational optimisation
 - **Natural Language Processing for Digital Insights**: Implement NLP for digital intelligence including customer feedback analysis, market intelligence, and content optimisation
 - **Computer Vision for Digital Enhancement**: Use computer vision for digital augmentation including visual search, quality control, and augmented reality experiences
 

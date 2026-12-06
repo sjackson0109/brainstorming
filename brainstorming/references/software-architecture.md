@@ -1,4 +1,4 @@
-﻿# Software Architecture
+# Software Architecture
 
 ## Purpose
 Software architecture provides systematic approaches to designing, structuring, and implementing software systems that are reliable, scalable, maintainable, and aligned with business requirements. This brainstorming skill enables teams to create robust software architectures, make informed technical decisions, and build systems that support current needs while adapting to future requirements and technological evolution.
@@ -8,7 +8,7 @@ Software architecture provides systematic approaches to designing, structuring, 
 - **Pattern Application and Innovation**: Implementing proven architectural patterns and designing innovative solutions that address specific requirements while maintaining best practices
 - **Technology Stack Selection**: Evaluating and selecting appropriate technologies, frameworks, and platforms that optimise performance, development efficiency, and long-term maintainability
 - **Scalability and Performance Architecture**: Designing systems that can scale efficiently to handle increasing loads while maintaining performance, reliability, and cost-effectiveness
-- **Security Architecture Integration**: Incorporating security principles, threat modeling, and protection mechanisms throughout the software architecture design and implementation
+- **Security Architecture Integration**: Incorporating security principles, threat modelling, and protection mechanisms throughout the software architecture design and implementation
 - **Integration and API Design**: Creating seamless integration strategies, API architectures, and inter-system communication protocols that enable effective system interaction
 - **Quality Attribute Management**: Ensuring software quality attributes including maintainability, testability, reliability, and extensibility are built into architectural decisions
 - **Architecture Evolution and Migration**: Managing architectural evolution, system migrations, and technology transitions while maintaining system functionality and business continuity
@@ -17,9 +17,9 @@ Software architecture provides systematic approaches to designing, structuring, 
 
 ### Architectural Analysis and Requirements
 - **Requirements Gathering and Analysis**: Collect and analyse functional and non-functional requirements including performance, security, scalability, and integration needs
-- **Stakeholder Alignment**: Engage business stakeholders, development teams, and operations to ensure architectural decisions align with organizational objectives
+- **Stakeholder Alignment**: Engage business stakeholders, development teams, and operations to ensure architectural decisions align with organisational objectives
 - **Constraint Identification**: Identify technical, business, and regulatory constraints that influence architectural design decisions and technology selection
-- **Quality Attribute Prioritization**: Prioritize quality attributes and trade-offs to guide architectural decisions and design optimisation
+- **Quality Attribute Prioritisation**: Prioritise quality attributes and trade-offs to guide architectural decisions and design optimisation
 
 ### Architecture Design and Documentation
 - **System Structure Design**: Define overall system architecture including high-level components, modules, and their relationships and interactions
@@ -49,7 +49,7 @@ Software architecture provides systematic approaches to designing, structuring, 
 ### Web and Mobile Applications
 - **E-commerce Platforms**: Scalable e-commerce architectures that handle high traffic, transaction processing, inventory management, and payment integration
 - **Social Media Applications**: Social platform architectures designed for massive user bases, real-time communication, and content distribution at global scale
-- **Mobile App Backend**: Backend architectures that support mobile applications with offline capabilities, push notifications, and seamless synchronization
+- **Mobile App Backend**: Backend architectures that support mobile applications with offline capabilities, push notifications, and seamless synchronisation
 
 ### Data and Analytics Platforms
 - **Big Data Processing**: Architectures for handling large-scale data processing, analytics, and machine learning workloads with distributed computing frameworks
@@ -114,8 +114,8 @@ Software architecture provides systematic approaches to designing, structuring, 
 
 ### Design Excellence
 - **Clear Requirements Understanding**: Comprehensive understanding of business requirements, user needs, and technical constraints that guide architectural decisions
-- **Appropriate Technology Selection**: Selection of technologies and patterns that align with requirements while considering team capabilities and organizational context
-- **Balanced Trade-offs**: Thoughtful evaluation and management of architectural trade-offs including performance vs. complexity and flexibility vs. standardization
+- **Appropriate Technology Selection**: Selection of technologies and patterns that align with requirements while considering team capabilities and organisational context
+- **Balanced Trade-offs**: Thoughtful evaluation and management of architectural trade-offs including performance vs. complexity and flexibility vs. standardisation
 
 ### Implementation Quality
 - **Development Best Practices**: Implementation of coding standards, design patterns, and development practices that ensure consistent architecture execution
@@ -123,7 +123,7 @@ Software architecture provides systematic approaches to designing, structuring, 
 - **Documentation and Communication**: Clear architectural documentation and effective communication that enables team understanding and consistent implementation
 
 ### Team and Process Excellence
-- **Architecture Governance**: Effective governance processes that ensure architectural decisions are made consistently and align with organizational standards
+- **Architecture Governance**: Effective governance processes that ensure architectural decisions are made consistently and align with organisational standards
 - **Team Capability**: Development team skills and experience that align with chosen architectural approaches and technology stack
 - **Continuous Learning**: Commitment to learning new technologies, patterns, and practices that keep architecture current and competitive
 
@@ -137,7 +137,7 @@ Software architecture provides systematic approaches to designing, structuring, 
 ### AI and Machine Learning Integration
 - **ML Pipeline Architecture**: Architecture for machine learning pipelines including data ingestion, model training, deployment, and monitoring at scale
 - **Intelligent System Design**: Integration of AI capabilities including natural language processing, computer vision, and predictive analytics into application architecture
-- **Automated Architecture optimisation**: AI-powered optimisation of system performance, resource allocation, and architectural decision-making
+- **Automated Architecture Optimisation**: AI-powered optimisation of system performance, resource allocation, and architectural decision-making
 
 ### Edge and Distributed Computing
 - **Edge Computing Architecture**: Design of distributed systems that process data at edge locations while maintaining centralised coordination and management
@@ -145,8 +145,8 @@ Software architecture provides systematic approaches to designing, structuring, 
 - **Global Distribution**: Architecture for globally distributed systems with data locality, latency optimisation, and regulatory compliance
 
 ### Advanced Security and Privacy
-- **Privacy-by-Design Architecture**: Integration of privacy protection principles throughout system architecture with data minimization and user control
-- **Blockchain Integration**: Architecture incorporating blockchain technology for trust, transparency, and decentralized data management
+- **Privacy-by-Design Architecture**: Integration of privacy protection principles throughout system architecture with data minimisation and user control
+- **Blockchain Integration**: Architecture incorporating blockchain technology for trust, transparency, and decentralised data management
 - **Quantum-Resistant Security**: Preparation for quantum computing threats through quantum-resistant encryption and security protocols
 
 ### Future-Ready Architecture

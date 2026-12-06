@@ -12,9 +12,9 @@ The Adversary Simulation Infrastructure Brainstorming Skill specialises in compr
 - **Scalable Communication Framework**: Design of robust communication channels that support long-term adversary simulation campaigns with appropriate redundancy
 
 ### Advanced Adversary Infrastructure Emulation
-- **Threat Actor Infrastructure Modeling**: Strategic replication of real-world adversary infrastructure patterns based on threat intelligence and observed attack campaigns
+- **Threat Actor Infrastructure Modelling**: Strategic replication of real-world adversary infrastructure patterns based on threat intelligence and observed attack campaigns
 - **Detection Evasion Architecture**: Systematic design of infrastructure components that bypass security monitoring while maintaining operational effectiveness
-- **Cross-Platform Payload Delivery': Comprehensive payload delivery strategy across multiple operating systems and security environments
+- **Cross-Platform Payload Delivery**: Comprehensive payload delivery strategy across multiple operating systems and security environments
 
 ### Operational Infrastructure Management
 - **Infrastructure Lifecycle Management**: Strategic planning for infrastructure deployment, maintenance, and decommissioning with appropriate security controls
@@ -48,43 +48,43 @@ The Adversary Simulation Infrastructure Brainstorming Skill specialises in compr
 ### Infrastructure Security and Resilience
 - **Redundant Communication Architecture**: Implementation of multiple communication channels and fallback mechanisms for operational continuity
 - **Infrastructure Compartmentalisation**: Strategic isolation of infrastructure components to limit impact of compromise or detection
-- **Automated Infrastructure Management': Development of automated deployment and management capabilities for scalable operations
+- **Automated Infrastructure Management**: Development of automated deployment and management capabilities for scalable operations
 
 ### Advanced Evasion and Obfuscation
-- **Traffic Analysis Resistance**: Implementation of communication patterns that resist traffic analysis and behavioral detection
-- **Domain and IP Reputation Management': Strategic management of domain and IP reputation to maintain operational effectiveness
-- **Communication Timing and Jitter': Sophisticated communication timing strategies to avoid pattern-based detection
+- **Traffic Analysis Resistance**: Implementation of communication patterns that resist traffic analysis and behavioural detection
+- **Domain and IP Reputation Management**: Strategic management of domain and IP reputation to maintain operational effectiveness
+- **Communication Timing and Jitter**: Sophisticated communication timing strategies to avoid pattern-based detection
 
 ## Industry Applications
 
 ### Enterprise Red Team Operations
-- **Financial Services Adversary Simulation**: Specialized infrastructure for banking and financial institution red team exercises with regulatory considerations
+- **Financial Services Adversary Simulation**: Specialised infrastructure for banking and financial institution red team exercises with regulatory considerations
 - **Healthcare Red Team Infrastructure**: Patient safety-focused infrastructure design with HIPAA compliance and medical environment considerations
-- **Critical Infrastructure Simulation': Infrastructure design for critical infrastructure red team exercises including utility and transportation sectors
+- **Critical Infrastructure Simulation**: Infrastructure design for critical infrastructure red team exercises including utility and transportation sectors
 
-### Government and Defense Applications
-- **National Security Red Team Operations**: High-security infrastructure design for government and defense red team exercises
-- **Military Adversary Simulation': Tactical communication infrastructure for military red team operations and training exercises
-- **Intelligence Community Red Teaming': Compartmentalized infrastructure design for intelligence agency security assessment
+### Government and Defence Applications
+- **National Security Red Team Operations**: High-security infrastructure design for government and defence red team exercises
+- **Military Adversary Simulation**: Tactical communication infrastructure for military red team operations and training exercises
+- **Intelligence Community Red Teaming**: Compartmentalized infrastructure design for intelligence agency security assessment
 
 ### Technology and Research Applications
 - **Technology Company Red Teaming**: Infrastructure design for technology sector red team operations including cloud and software environments
-- **Research Institution Security Testing': Academic-focused infrastructure design with research environment considerations
-- **Cybersecurity Vendor Validation': Infrastructure for cybersecurity product testing and vendor security validation
+- **Research Institution Security Testing**: Academic-focused infrastructure design with research environment considerations
+- **Cybersecurity Vendor Validation**: Infrastructure for cybersecurity product testing and vendor security validation
 
 ## Success Metrics and Validation
 
 ### Infrastructure Operational Effectiveness
 - **Communication Reliability Achievement**: Successful maintenance of reliable communication channels throughout adversary simulation campaigns
-- **Detection Evasion Success': Effective bypass of security monitoring and detection systems while maintaining operational capability
-- **Scalability Demonstration': Successful operation of infrastructure at scale with multiple simultaneous simulation exercises
+- **Detection Evasion Success**: Effective bypass of security monitoring and detection systems while maintaining operational capability
+- **Scalability Demonstration**: Successful operation of infrastructure at scale with multiple simultaneous simulation exercises
 
 ### Operational Security Validation
-- **Attribution Avoidance': Successful management of operational security with appropriate attribution obfuscation and OPSEC maintenance
+- **Attribution Avoidance**: Successful management of operational security with appropriate attribution obfuscation and OPSEC maintenance
 - **Infrastructure Protection**: Effective protection of simulation infrastructure from compromise and unauthorised access
-- **Incident Response Capability': Demonstrated ability to respond to infrastructure incidents and maintain operational continuity
+- **Incident Response Capability**: Demonstrated ability to respond to infrastructure incidents and maintain operational continuity
 
 ### Strategic Simulation Outcomes
-- **Realistic Adversary Emulation': Successful emulation of real-world adversary infrastructure patterns and communication behaviours
-- **Comprehensive Security Testing': Infrastructure support for comprehensive red team operations across multiple attack phases
-- **Organizational Learning Enhancement': Infrastructure capability that supports organizational learning and security improvement outcomes
+- **Realistic Adversary Emulation**: Successful emulation of real-world adversary infrastructure patterns and communication behaviours
+- **Comprehensive Security Testing**: Infrastructure support for comprehensive red team operations across multiple attack phases
+- **Organisational Learning Enhancement**: Infrastructure capability that supports organisational learning and security improvement outcomes

@@ -1,4 +1,4 @@
-﻿# Financial Modelling Stress Testing Brainstorming Skill
+# Financial Modelling Stress Testing Brainstorming Skill
 
 ## Purpose
 
@@ -89,7 +89,7 @@ The Financial Modelling Stress Testing Brainstorming Skill specialises in financ
 - **Financial Planning and Analysis Systems**: Implement comprehensive FP&A systems supporting complex scenario modelling and stress testing
 - **Risk Management and Regulatory Reporting**: Use integrated risk management platforms supporting regulatory stress testing and capital adequacy reporting
 
-### Data Analytics and Visualization
+### Data Analytics and Visualisation
 - **Big Data and Alternative Data Integration**: Use big data analytics and alternative data sources enhancing stress testing accuracy and scenario development
 - **Advanced Data Visualisation**: Create sophisticated dashboards and visualisations communicating stress testing results and risk insights effectively
 - **Machine Learning and Predictive Analytics**: Implement machine learning for pattern recognition, scenario development, and predictive stress testing

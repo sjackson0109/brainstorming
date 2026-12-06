@@ -1,4 +1,4 @@
-﻿# Organisational Design
+# Organisational Design
 
 ## Purpose
 Organisational design provides systematic approaches to structuring organisations for optimal performance, efficiency, and strategic alignment. This brainstorming skill enables teams to design, evaluate, and implement organisational structures, processes, and systems that support strategic objectives while adapting to changing business environments and market conditions.
@@ -85,7 +85,7 @@ Organisational design provides systematic approaches to structuring organisation
 
 ### HR Technology Integration
 - **Talent Management Systems**: Comprehensive platforms for recruitment, performance management, and career development aligned with organisational design
-- **Learning Management": Technology solutions for employee development, skill building, and organisational capability enhancement
+- **Learning Management**: Technology solutions for employee development, skill building, and organisational capability enhancement
 - **Workforce Analytics**: Advanced analytics for workforce planning, talent optimisation, and organisational design effectiveness measurement
 
 ## Performance Measurement
@@ -98,7 +98,7 @@ Organisational design provides systematic approaches to structuring organisation
 ### Employee and Culture Metrics
 - **Employee Engagement**: Satisfaction levels, engagement scores, and retention rates as indicators of organisational design effectiveness
 - **Cultural Alignment**: Measurement of cultural values integration, behavioural consistency, and cultural transformation progress
-- **Collaboration Effectiveness": Cross-functional collaboration quality, knowledge sharing frequency, and team performance metrics
+- **Collaboration Effectiveness**: Cross-functional collaboration quality, knowledge sharing frequency, and team performance metrics
 
 ### Adaptability and Innovation
 - **Change Readiness**: Organisation's ability to adapt to market changes, implement strategic pivots, and respond to competitive threats
@@ -118,45 +118,45 @@ Organisational design provides systematic approaches to structuring organisation
 - **Cultural Champions**: Leaders who exemplify desired cultural behaviours and actively support organisational transformation
 
 ### Design Quality
-- **Strategic Alignment": Close alignment between organisational design and strategic objectives with clear connection to business outcomes
+- **Strategic Alignment**: Close alignment between organisational design and strategic objectives with clear connection to business outcomes
 - **Stakeholder Integration**: Comprehensive stakeholder input and buy-in throughout the design process with ongoing engagement and feedback
 - **Practical Implementation**: Realistic design approaches that consider implementation constraints and organisational change capacity
 
 ### Implementation Excellence
 - **Change Management**: Effective change management processes including communication, training, and support for affected employees
 - **System Integration**: Seamless integration of supporting systems including HR processes, technology platforms, and performance management tools
-- **Performance Tracking": Robust measurement and monitoring systems that track progress and enable continuous improvement
+- **Performance Tracking**: Robust measurement and monitoring systems that track progress and enable continuous improvement
 
 ### Cultural Foundation
-- **Value Alignment": Clear alignment between organisational design and cultural values with consistent reinforcement and measurement
-- **Employee Engagement": High levels of employee engagement and support for organisational changes with proactive communication and involvement
-- **Trust and Transparency": Open communication, transparent decision-making, and trust-building throughout the transformation process
+- **Value Alignment**: Clear alignment between organisational design and cultural values with consistent reinforcement and measurement
+- **Employee Engagement**: High levels of employee engagement and support for organisational changes with proactive communication and involvement
+- **Trust and Transparency**: Open communication, transparent decision-making, and trust-building throughout the transformation process
 
 ## Advanced Features
 
 ### AI-Enhanced Design Intelligence
 - **Organisational Analytics**: Machine learning algorithms that analyse organisational performance patterns and recommend structural optimisations
-- **Predictive Modelling": AI models that predict the impact of organisational design changes on performance, culture, and business outcomes
-- **Dynamic Structure Optimisation": Algorithms that continuously optimise organisational structures based on performance data and changing requirements
+- **Predictive Modelling**: AI models that predict the impact of organisational design changes on performance, culture, and business outcomes
+- **Dynamic Structure Optimisation**: Algorithms that continuously optimise organisational structures based on performance data and changing requirements
 
 ### Adaptive Organisational Structures
 - **Network-Based Organisations**: Flexible network structures that adapt to project needs, market conditions, and strategic priorities
 - **Self-Organising Teams**: Autonomous teams with adaptive structures that evolve based on work requirements and performance feedback
-- **Ecosystem Integration": Organisational designs that seamlessly integrate external partners, contractors, and ecosystem participants
+- **Ecosystem Integration**: Organisational designs that seamlessly integrate external partners, contractors, and ecosystem participants
 
 ### Digital-First Design Principles
-- **Virtual Organisation Capabilities": Structures optimised for remote work, digital collaboration, and virtual team coordination
-- **API-Based Structures": Organisational designs that mirror software architecture principles with modular, interoperable organisational units
-- **Platform Organisation Models": Structures that enable platform-based business models with ecosystem orchestration and value creation
+- **Virtual Organisation Capabilities**: Structures optimised for remote work, digital collaboration, and virtual team coordination
+- **API-Based Structures**: Organisational designs that mirror software architecture principles with modular, interoperable organisational units
+- **Platform Organisation Models**: Structures that enable platform-based business models with ecosystem orchestration and value creation
 
 ### Future-Ready Capabilities
-- **Anticipatory Design": Organisational structures that anticipate future challenges and opportunities with built-in adaptation capabilities
-- **Sustainability Integration": Designs that embed environmental and social responsibility throughout organisational structure and processes
-- **Innovation Ecosystems": Structures that foster innovation through internal and external collaboration, experimentation, and knowledge sharing
+- **Anticipatory Design**: Organisational structures that anticipate future challenges and opportunities with built-in adaptation capabilities
+- **Sustainability Integration**: Designs that embed environmental and social responsibility throughout organisational structure and processes
+- **Innovation Ecosystems**: Structures that foster innovation through internal and external collaboration, experimentation, and knowledge sharing
 
 ### Measurement and Intelligence
-- **Real-time Organisation Health": Continuous monitoring of organisational effectiveness with AI-powered insights and recommendations
-- **Predictive People Analytics": Advanced analytics that predict employee performance, engagement, and retention within different organisational structures
-- **Dynamic Resource Allocation": Intelligent systems that optimise resource allocation and organisational capacity based on real-time demand and performance
+- **Real-time Organisation Health**: Continuous monitoring of organisational effectiveness with AI-powered insights and recommendations
+- **Predictive People Analytics**: Advanced analytics that predict employee performance, engagement, and retention within different organisational structures
+- **Dynamic Resource Allocation**: Intelligent systems that optimise resource allocation and organisational capacity based on real-time demand and performance
 
 This organisational design skill provides leaders and teams with comprehensive capabilities to create, implement, and evolve organisational structures that drive performance, support strategic objectives, and enable sustainable success in dynamic business environments.

@@ -1,4 +1,4 @@
-﻿# Strategic Partnerships Brainstorming Skill
+# Strategic Partnerships Brainstorming Skill
 
 ## Purpose
 

@@ -1,4 +1,4 @@
-﻿# Market Entry Strategies
+# Market Entry Strategies
 
 ## Purpose
 Market entry strategies provide systematic approaches for organisations to successfully enter new markets, whether geographical, demographic, or product-based. This brainstorming skill enables teams to analyse market opportunities, develop entry strategies, plan implementation approaches, and execute market penetration initiatives that establish sustainable competitive positions in target markets.

@@ -284,7 +284,7 @@ flowchart TD
 - Failure mode analysis through state diagrams
 - Cross-functional requirement visualisation
 
-### Strategic Planning Visualization
+### Strategic Planning Visualisation
 - Timeline-based roadmap creation
 - Resource allocation and dependency mapping
 - Risk assessment through decision trees

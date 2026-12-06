@@ -1,4 +1,4 @@
-﻿# Trend Analysis Brainstorming Skill
+# Trend Analysis Brainstorming Skill
 
 ## Purpose
 
@@ -86,7 +86,7 @@ The Trend Analysis Brainstorming Skill specialises in systematic identification,
 
 ### Trend Analytics and Monitoring Platforms
 - **Social Media and Web Analytics**: Use social analytics platforms including Brandwatch, Hootsuite Insights, and TrendScope for social trend monitoring
-- **Business Intelligence and Trend Analysis**: Implement BI platforms including Tableau, PowerBI, and Qlik for trend data analysis and visualization
+- **Business Intelligence and Trend Analysis**: Implement BI platforms including Tableau, PowerBI, and Qlik for trend data analysis and visualisation
 - **Market Research and Intelligence Platforms**: Use research platforms including CB Insights, PitchBook, and Mintel for market trend intelligence
 
 ### AI and Machine Learning for Trend Detection

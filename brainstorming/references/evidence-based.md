@@ -1,4 +1,4 @@
-﻿# Evidence-based Brainstorming Skill
+# Evidence-based Brainstorming Skill
 
 ## Purpose
 

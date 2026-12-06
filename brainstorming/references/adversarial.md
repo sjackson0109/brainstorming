@@ -1,4 +1,4 @@
-﻿# Adversarial Brainstorming - Brainstorming Skill
+# Adversarial Brainstorming - Brainstorming Skill
 
 ## Purpose
 Develop robust strategies through systematic adversarial thinking, red team approaches, and constructive confrontation to identify vulnerabilities, challenge assumptions, and strengthen strategic decisions.
@@ -8,12 +8,12 @@ Develop robust strategies through systematic adversarial thinking, red team appr
 ### Red Team Methodologies
 - **Strategic Opposition**: Dedicated teams to challenge and attack proposed strategies
 - **Assumption Hunting**: Systematic identification and testing of underlying assumptions
-- **Failure Mode Analysis**: Comprehensive vulnerability assessment and failure scenario modeling
+- **Failure Mode Analysis**: Comprehensive vulnerability assessment and failure scenario modelling
 - **Devil's Advocate Protocols**: Structured contrarian thinking and argument development
 
 ### Competitive War Gaming
 - **Multi-Party Simulations**: Role-playing exercises with multiple stakeholder perspectives
-- **Competitor Response Modeling**: Predict and prepare for competitive reactions
+- **Competitor Response Modelling**: Predict and prepare for competitive reactions
 - **Market Disruption Scenarios**: Model potential industry disruptions and strategic responses
 - **Zero-Sum Analysis**: Identify win-lose dynamics and competitive advantages
 
@@ -41,7 +41,7 @@ Develop robust strategies through systematic adversarial thinking, red team appr
 
 #### Crisis Simulation
 - **Emergency Response Planning**: Test strategies under crisis conditions
-- **Resource Constraint Modeling**: Operate under severe resource limitations
+- **Resource Constraint Modelling**: Operate under severe resource limitations
 - **Stakeholder Revolt Scenarios**: Model situations where key stakeholders turn adversarial
 - **Regulatory Crackdowns**: Prepare for hostile regulatory environments
 
@@ -87,7 +87,7 @@ Format: Oxford-Style Debates
 
 #### Cultural Integration
 - **Institutional Support**: Leadership backing for adversarial processes
-- **Reward Systems**: Incentivize quality opposition and constructive challenge
+- **Reward Systems**: Incentivise quality opposition and constructive challenge
 - **Training Programs**: Develop adversarial thinking skills across organisation
 - **Safe Practice Spaces**: Low-stakes environments for adversarial skill development
 
@@ -106,7 +106,7 @@ Format: Oxford-Style Debates
 - **Regulatory Disruption**: Prepare for unfavorable regulatory changes
 
 #### Risk Management
-- **Threat Modeling**: Systematic identification of potential threats and attacks
+- **Threat Modelling**: Systematic identification of potential threats and attacks
 - **Vulnerability Assessment**: Find weak points in strategies and operations
 - **Response Planning**: Develop countermeasures for identified threats
 - **Resilience Testing**: Verify ability to recover from adversarial actions
@@ -114,8 +114,8 @@ Format: Oxford-Style Debates
 ### Technology Tools
 
 #### Simulation Platforms
-- **Game Theory Modeling**: Mathematical modeling of strategic interactions
-- **Agent-Based Modeling**: Simulate complex multi-party dynamics
+- **Game Theory Modelling**: Mathematical modelling of strategic interactions
+- **Agent-Based Modelling**: Simulate complex multi-party dynamics
 - **Monte Carlo Simulation**: Model probabilistic outcomes under adversarial conditions
 - **Machine Learning Opposition**: AI-powered adversarial strategy development
 
@@ -137,10 +137,10 @@ Format: Oxford-Style Debates
 - **Good Faith Opposition**: Genuine attempts to find flaws, not personal attacks
 - **Proportional Challenge**: Match adversarial intensity to decision importance
 - **Constructive Intent**: Focus on improvement rather than destruction
-- **Truth Seeking**: Prioritize accuracy and understanding over winning
+- **Truth Seeking**: Prioritise accuracy and understanding over winning
 
 ## Advanced Features
 - **AI-Powered Red Teams**: Machine learning systems to generate adversarial challenges
 - **Crowdsourced Opposition**: Harness collective intelligence for adversarial thinking
-- **Predictive Adversarial Modeling**: Anticipate future adversarial challenges
-- **Adaptive Defense Systems**: Strategies that evolve in response to adversarial pressure
+- **Predictive Adversarial Modelling**: Anticipate future adversarial challenges
+- **Adaptive Defence Systems**: Strategies that evolve in response to adversarial pressure

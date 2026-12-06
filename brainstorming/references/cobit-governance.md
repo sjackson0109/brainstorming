@@ -1,4 +1,4 @@
-﻿# COBIT Governance - Brainstorming Skill
+# COBIT Governance - Brainstorming Skill
 
 ## Purpose
 Develop comprehensive IT governance strategies using COBIT (Control Objectives for Information and Related Technologies) framework to align IT investments with business objectives, manage risks, and optimise resource utilisation.
@@ -45,15 +45,15 @@ Governance System Components:
 - ROI measurement and value demonstration
 - Stakeholder value creation and communication
 
-**EDM03 - Ensure Risk optimisation**
+**EDM03 - Ensure Risk Optimisation**
 - IT risk appetite definition and communication
 - Risk governance framework implementation
 - Risk monitoring and reporting processes
 - Risk-based decision making integration
 
-**EDM04 - Ensure Resource optimisation**
+**EDM04 - Ensure Resource Optimisation**
 - IT resource allocation and utilisation optimisation
-- Investment prioritization and portfolio management
+- Investment prioritisation and portfolio management
 - Capability development and resource planning
 - Performance monitoring and improvement
 
@@ -65,7 +65,7 @@ Governance System Components:
 
 ### Management Objectives Integration
 
-#### Align, Plan and organise (APO)
+#### Align, Plan and Organise (APO)
 - **Strategic Planning**: IT strategy development and business alignment
 - **Architecture Management**: Enterprise and solution architecture governance
 - **Innovation Management**: Technology innovation and digital transformation
@@ -134,7 +134,7 @@ Design Methodology:
 - **Stakeholder Communication**: Regular communication of achieved benefits
 
 #### Investment optimisation
-- **Portfolio Prioritization**: Align IT investments with strategic priorities
+- **Portfolio Prioritisation**: Align IT investments with strategic priorities
 - **Resource Allocation**: optimise distribution of IT resources and capabilities
 - **Cost Management**: Control and optimise IT spending and investments
 - **ROI Measurement**: Quantify return on IT investments and initiatives
@@ -153,7 +153,7 @@ Design Methodology:
 - **Audit Management**: Support internal and external audit activities
 - **Policy Management**: Develop and maintain IT policies and standards
 
-### Organizational Structure and Roles
+### Organisational Structure and Roles
 
 #### Governance Bodies
 - **Board of Directors**: Ultimate accountability for IT governance
@@ -304,4 +304,4 @@ Level 5: optimised - Continuously improving processes
 - **AI-Powered Governance Analytics**: Machine learning for governance performance analysis and prediction
 - **Automated Compliance Monitoring**: Real-time monitoring and reporting of governance compliance
 - **Dynamic Risk Assessment**: Continuous risk evaluation and adaptive governance responses
-- **Predictive Value Modeling**: Advanced analytics for IT investment value prediction
+- **Predictive Value Modelling**: Advanced analytics for IT investment value prediction

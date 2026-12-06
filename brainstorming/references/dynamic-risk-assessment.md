@@ -1,4 +1,4 @@
-﻿# Dynamic Risk Assessment Brainstorming Skill
+# Dynamic Risk Assessment Brainstorming Skill
 
 ## Purpose
 
@@ -90,7 +90,7 @@ The Dynamic Risk Assessment Brainstorming Skill specialises in continuous risk m
 - **Integrated Risk Intelligence**: Create platforms integrating multiple risk data sources for comprehensive risk assessment
 
 ### Predictive Analytics and Early Warning Systems
-- **Predictive Risk Modeling**: Use predictive analytics for forecasting risk probability and potential impact under different scenarios
+- **Predictive Risk Modelling**: Use predictive analytics for forecasting risk probability and potential impact under different scenarios
 - **Anomaly Detection Systems**: Implement automated anomaly detection identifying unusual patterns indicating potential risk emergence
 - **Risk Simulation and Stress Testing**: Create simulation platforms for stress testing risk exposure under extreme scenarios
 
@@ -129,7 +129,7 @@ The Dynamic Risk Assessment Brainstorming Skill specialises in continuous risk m
 - **Risk Learning Integration**: Systematically learn from risk events and near-misses to improve future risk management effectiveness
 
 ### Technology and Analytics Excellence
-- **Advanced Analytics Capability**: Utilise sophisticated analytics and modeling techniques for accurate risk assessment and prediction
+- **Advanced Analytics Capability**: Utilise sophisticated analytics and modelling techniques for accurate risk assessment and prediction
 - **Real-Time Monitoring Infrastructure**: Maintain robust technology infrastructure enabling real-time risk monitoring and response
 - **Data Quality and Integration**: Ensure high-quality, integrated risk data enabling accurate and timely risk assessment
 

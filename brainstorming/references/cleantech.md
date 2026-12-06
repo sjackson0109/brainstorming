@@ -1,4 +1,4 @@
-﻿# CleanTech Energy Brainstorming Skill
+# CleanTech Energy Brainstorming Skill
 
 ## Purpose
 
@@ -89,10 +89,10 @@ The CleanTech Energy Brainstorming Skill specialises in sustainable energy innov
 - **IoT Energy Monitoring**: Deploy comprehensive sensor networks for real-time energy performance monitoring
 - **Digital Twin Energy Systems**: Create virtual replicas of energy systems for optimisation and scenario planning
 
-### Advanced Analytics and Modeling
-- **Energy System Modeling**: Use sophisticated modeling tools for energy system design and performance prediction
+### Advanced Analytics and Modelling
+- **Energy System Modelling**: Use sophisticated modelling tools for energy system design and performance prediction
 - **Lifecycle Assessment Integration**: Implement comprehensive environmental impact assessment throughout project lifecycles
-- **Financial Modeling Tools**: Utilise advanced financial modeling for clean energy project evaluation and optimisation
+- **Financial Modelling Tools**: Utilise advanced financial modelling for clean energy project evaluation and optimisation
 
 ### Emerging Technology Integration
 - **Blockchain Energy Trading**: Explore distributed energy trading and peer-to-peer energy market platforms

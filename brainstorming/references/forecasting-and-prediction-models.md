@@ -1,4 +1,4 @@
-﻿# Forecasting and Prediction Models Brainstorming Skill
+# Forecasting and Prediction Models Brainstorming Skill
 
 ## Purpose
 

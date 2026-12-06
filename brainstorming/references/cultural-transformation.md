@@ -1,4 +1,4 @@
-﻿# Cultural Transformation Brainstorming Skill
+# Cultural Transformation Brainstorming Skill
 
 ## Purpose
 
@@ -118,8 +118,8 @@ The Cultural Transformation Brainstorming Skill specialises in systematically re
 
 ## Success Factors
 
-### Leadership Commitment and Modeling
-- **Visible Leadership Commitment**: Ensure leadership commitment including executive sponsorship, visible participation, and consistent modeling
+### Leadership Commitment and Modelling
+- **Visible Leadership Commitment**: Ensure leadership commitment including executive sponsorship, visible participation, and consistent modelling
 - **Leadership Authenticity and Credibility**: Maintain authenticity including genuine commitment, consistent behaviour, and credible leadership
 - **Change Leadership and Communication**: Provide change leadership including clear communication, inspiring vision, and cultural advocacy
 
@@ -140,10 +140,10 @@ The Cultural Transformation Brainstorming Skill specialises in systematically re
 - **Natural Language Processing for Cultural Insight**: Implement NLP for cultural intelligence including sentiment analysis, feedback processing, and cultural communication analysis
 - **Computer Vision for Behaviour Analysis**: Use computer vision for cultural observation including behaviour analysis, interaction assessment, and cultural demonstration monitoring
 
-### Predictive Cultural Analytics and Modeling
-- **Predictive Cultural Evolution Modeling**: Implement predictive modeling including cultural change prediction, transformation success forecasting, and outcome optimisation
+### Predictive Cultural Analytics and Modelling
+- **Predictive Cultural Evolution Modelling**: Implement predictive modelling including cultural change prediction, transformation success forecasting, and outcome optimisation
 - **Real-Time Cultural Monitoring**: Create real-time monitoring including continuous cultural assessment, immediate feedback, and dynamic cultural adjustment
-- **Intelligent Cultural Reinforcement**: Develop intelligent reinforcement including personalized cultural development, adaptive coaching, and intelligent cultural guidance
+- **Intelligent Cultural Reinforcement**: Develop intelligent reinforcement including personalised cultural development, adaptive coaching, and intelligent cultural guidance
 
 ### Integrated Cultural Ecosystem Networks
 - **Cross-Industry Cultural Intelligence**: Create cultural learning networks including best practice sharing, cross-industry cultural exchange, and innovation diffusion

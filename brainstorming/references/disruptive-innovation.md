@@ -1,4 +1,4 @@
-﻿# Disruptive Innovation Analysis Brainstorming Skill
+# Disruptive Innovation Analysis Brainstorming Skill
 
 ## Purpose
 
@@ -90,7 +90,7 @@ The Disruptive Innovation Analysis Brainstorming Skill specialises in systematic
 - **Startup and Investment Monitoring**: Create systems monitoring startup activity and venture capital investment patterns indicating potential disruption
 
 ### Scenario Planning and Assessment Tools
-- **Disruption Simulation Platforms**: Use simulation tools for modeling potential disruption scenarios and their business impact
+- **Disruption Simulation Platforms**: Use simulation tools for modelling potential disruption scenarios and their business impact
 - **Network Analysis Tools**: Implement network analysis for understanding disruption propagation through value chains and ecosystems
 - **Real-time Market Intelligence**: Create real-time monitoring systems tracking competitive developments and market changes
 
@@ -135,10 +135,10 @@ The Disruptive Innovation Analysis Brainstorming Skill specialises in systematic
 
 ## Advanced Features
 
-### Predictive Disruption Modeling
+### Predictive Disruption Modelling
 - **Machine Learning Disruption Prediction**: Use machine learning for predicting likely sources and timing of disruptive innovation
 - **Cross-Industry Disruption Pattern Analysis**: Analyse disruption patterns across multiple industries for predictive insights
-- **Technology Maturity and Adoption Modeling**: Model technology maturity curves and adoption patterns for timing strategic responses
+- **Technology Maturity and Adoption Modelling**: Model technology maturity curves and adoption patterns for timing strategic responses
 
 ### Adaptive Strategic Response Systems
 - **Dynamic Strategy Adjustment**: Create systems for continuously adjusting strategy based on evolving disruption threats and opportunities

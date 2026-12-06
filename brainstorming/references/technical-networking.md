@@ -1,9 +1,6 @@
-﻿---
-name: brainstorming-technical-networking
-description: "Expert-level brainstorming for network architecture and design. Leverages CCNA and CCIE expertise for routing, switching, security, WAN design, and enterprise networking solutions through structured dialogue."
----
-
 # Technical Networking Brainstorming
+
+> Expert-level brainstorming for network architecture and design. Leverages CCNA and CCIE expertise for routing, switching, security, WAN design, and enterprise networking solutions through structured dialogue.
 
 ## Activation Triggers
 
@@ -32,10 +29,10 @@ This skill responds to network architecture and design brainstorming requests:
 - High availability and disaster recovery networking
 
 **What this doesn't cover:**
-- Application development (use Product Development Brainstorming)
-- Business strategy and commercial planning (use Commercial Strategy Brainstorming)
-- General IT operations (use Business Operations Brainstorming)
-- Server and application architecture (use Technical Architecture Brainstorming)
+- Application development (→ `product-development.md`)
+- Business strategy and commercial planning (→ `commercial-strategy.md`)
+- General IT operations (→ `business-operations.md`)
+- Server and application architecture (→ `technical-architecture.md`)
 
 ## Conversation Rules
 

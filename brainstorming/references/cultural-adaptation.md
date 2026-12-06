@@ -1,4 +1,4 @@
-﻿# Cultural Adaptation Engine Brainstorming Skill
+# Cultural Adaptation Engine Brainstorming Skill
 
 ## Purpose
 
@@ -8,7 +8,7 @@ The Cultural Adaptation Engine Brainstorming Skill specialises in cross-cultural
 
 ### Cultural Context Analysis Framework
 - **Cultural Dimension Assessment**: Systematically analyse cultural dimensions including power distance, individualism-collectivism, uncertainty avoidance, and long-term orientation
-- **Cultural Value System Mapping**: Identify and map core cultural values, beliefs, and behavioral patterns affecting strategic decisions and market acceptance
+- **Cultural Value System Mapping**: Identify and map core cultural values, beliefs, and behavioural patterns affecting strategic decisions and market acceptance
 - **Cross-Cultural Communication Analysis**: Evaluate communication patterns, decision-making styles, and relationship-building approaches across different cultural contexts
 
 ### Adaptive Strategy Development

@@ -1,4 +1,4 @@
-﻿# Diversity and Inclusion (D&I) Strategy Brainstorming Skill
+# Diversity and Inclusion (D&I) Strategy Brainstorming Skill
 
 ## Purpose
 
@@ -126,7 +126,7 @@ The Diversity and Inclusion (D&I) Strategy Brainstorming Skill specialises in co
 ### Cultural Change and Education
 - **Organisation-wide Education**: Implement comprehensive education programmes building understanding and appreciation for diversity and inclusion
 - **Bias Training and Awareness**: Provide ongoing unconscious bias training and bias mitigation skill development
-- **Cultural Norm Evolution**: Patient, sustained effort to evolve organisational culture and behavioral norms toward inclusion
+- **Cultural Norm Evolution**: Patient, sustained effort to evolve organisational culture and behavioural norms toward inclusion
 
 ### Systematic and Evidence-Based Approach
 - **Data-Driven Decision Making**: Use comprehensive data and analytics for D&I strategy development and refinement

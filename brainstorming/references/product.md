@@ -1,9 +1,6 @@
-﻿---
-name: brainstorming-product
-description: "Focused brainstorming for product strategy and development. Activated by 'brainstorm product...', 'brainstorm roadmap...', 'brainstorm features...'. Handles product planning, feature prioritisation, development methodology, and R&D strategy."
----
-
 # Product Development Brainstorming
+
+> Focused brainstorming for product strategy and development. Activated by 'brainstorm product...', 'brainstorm roadmap...', 'brainstorm features...'. Handles product planning, feature prioritisation, development methodology, and R&D strategy.
 
 ## Activation
 

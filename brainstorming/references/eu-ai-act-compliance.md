@@ -1,4 +1,4 @@
-﻿# EU AI Act Compliance Brainstorming Skill
+# EU AI Act Compliance Brainstorming Skill
 
 ## Purpose
 

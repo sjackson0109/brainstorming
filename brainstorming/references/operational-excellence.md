@@ -1,4 +1,4 @@
-﻿# Operational Excellence Brainstorming Skill
+# Operational Excellence Brainstorming Skill
 
 ## Purpose
 

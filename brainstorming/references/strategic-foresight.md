@@ -1,4 +1,4 @@
-﻿# Strategic Foresight Brainstorming Skill
+# Strategic Foresight Brainstorming Skill
 
 ## Purpose
 

@@ -1,12 +1,12 @@
-﻿# Advanced Pricing Strategy - Brainstorming Skill
+# Advanced Pricing Strategy - Brainstorming Skill
 
 ## Purpose
-Develop sophisticated pricing strategies through systematic brainstorming that integrates behavioral economics, competitive dynamics, value engineering, and multi-dimensional pricing models.
+Develop sophisticated pricing strategies through systematic brainstorming that integrates behavioural economics, competitive dynamics, value engineering, and multi-dimensional pricing models.
 
 ## Core Capabilities
 
 ### Pricing Psychology Integration
-- **Behavioral Economics Framework**: Apply cognitive biases and psychological triggers to pricing decisions
+- **Behavioural Economics Framework**: Apply cognitive biases and psychological triggers to pricing decisions
 - **Value Perception Engineering**: Design pricing to enhance perceived value and willingness to pay
 - **Choice Architecture**: Structure pricing options to guide customer decision-making
 - **Anchoring Strategies**: Leverage reference points and price anchoring effects
@@ -22,7 +22,7 @@ Develop sophisticated pricing strategies through systematic brainstorming that i
 - **Segment-Based Pricing**: Develop pricing strategies for distinct customer segments
 - **Usage-Based Pricing**: Create tiered models based on consumption patterns
 - **Value-Based Pricing**: Align pricing with customer-specific value realization
-- **Personalized Pricing**: Individual pricing optimisation using customer data
+- **Personalised Pricing**: Individual pricing optimisation using customer data
 
 ### Competitive Pricing Intelligence
 
@@ -33,7 +33,7 @@ Develop sophisticated pricing strategies through systematic brainstorming that i
 - **Skimming Strategies**: Early adopter and innovation premium capture
 
 #### Game Theory Applications
-- **Competitor Response Modeling**: Predict and plan for competitor pricing reactions
+- **Competitor Response Modelling**: Predict and plan for competitor pricing reactions
 - **Price War Avoidance**: Strategic pricing to maintain market stability
 - **Cooperative Pricing**: Industry-wide pricing optimisation strategies
 - **Nash Equilibrium Analysis**: Find stable pricing positions among competitors
@@ -48,7 +48,7 @@ Develop sophisticated pricing strategies through systematic brainstorming that i
 
 #### Platform Pricing
 - **Two-Sided Markets**: Pricing strategies for platforms with multiple customer types
-- **Network Effect Monetization**: Capture value from network growth
+- **Network Effect Monetisation**: Capture value from network growth
 - **Ecosystem Pricing**: Coordinate pricing across connected products/services
 - **Marketplace Commission Structures**: optimise take rates and participant incentives
 
@@ -75,7 +75,7 @@ Develop sophisticated pricing strategies through systematic brainstorming that i
 - **Churn Prediction Pricing**: Retention-focused pricing strategies
 
 #### Data Analytics Integration
-- **Price Elasticity Modeling**: Understand demand sensitivity to price changes
+- **Price Elasticity Modelling**: Understand demand sensitivity to price changes
 - **Cross-Price Elasticity**: Model how pricing affects related products
 - **Margin optimisation**: Balance volume and profitability objectives
 - **Competitive Intelligence**: Real-time competitor pricing monitoring
@@ -143,5 +143,5 @@ Develop sophisticated pricing strategies through systematic brainstorming that i
 ## Advanced Features
 - **AI Price optimisation**: Machine learning-driven dynamic pricing
 - **Blockchain Pricing**: Smart contract-based automated pricing
-- **Behavioral Nudging**: Psychological pricing trigger integration
+- **Behavioural Nudging**: Psychological pricing trigger integration
 - **Ecosystem Pricing**: Multi-product portfolio pricing optimisation

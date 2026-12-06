@@ -1,4 +1,4 @@
-﻿# Digital Services Act (DSA) Compliance Brainstorming Skill
+# Digital Services Act (DSA) Compliance Brainstorming Skill
 
 ## Purpose
 
@@ -137,7 +137,7 @@ The Digital Services Act (DSA) Compliance Brainstorming Skill specialises in Eur
 
 ### Predictive Content Risk Assessment
 - **Emerging Risk Detection**: Use predictive analytics for detecting emerging content risks and platform safety challenges before they become widespread
-- **Viral Content Risk Modeling**: Model potential risks of content going viral and implement appropriate safeguards and interventions
+- **Viral Content Risk Modelling**: Model potential risks of content going viral and implement appropriate safeguards and interventions
 - **Cross-Platform Risk Analysis**: Analyse content risks across multiple platforms and coordinate appropriate responses
 
 ### Adaptive Content Moderation

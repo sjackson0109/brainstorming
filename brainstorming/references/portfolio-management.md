@@ -1,4 +1,4 @@
-﻿# Portfolio Management
+# Portfolio Management
 
 ## Purpose
 Portfolio management provides systematic approaches to managing collections of projects, products, investments, or business initiatives to maximise strategic value and optimise resource allocation. This brainstorming skill enables teams to develop portfolio strategies, balance risk and return, prioritise initiatives, and align portfolio composition with organisational objectives and market opportunities.
@@ -75,13 +75,13 @@ Portfolio management provides systematic approaches to managing collections of p
 
 ### Performance Monitoring and Reporting
 - **Real-time Dashboards**: Comprehensive dashboards providing real-time portfolio performance metrics, risk indicators, and strategic alignment measures
-- **Automated Reporting": Automated report generation for stakeholder communication including performance summaries, risk assessments, and strategic updates
-- **Business Intelligence": Advanced BI platforms for portfolio analysis, trend identification, and decision support across complex portfolio compositions
+- **Automated Reporting**: Automated report generation for stakeholder communication including performance summaries, risk assessments, and strategic updates
+- **Business Intelligence**: Advanced BI platforms for portfolio analysis, trend identification, and decision support across complex portfolio compositions
 
 ### Risk Management Technology
 - **Risk Analytics Platforms**: Comprehensive risk management systems for portfolio risk measurement, stress testing, and scenario analysis
 - **Correlation Analysis**: Advanced tools for correlation analysis, diversification measurement, and concentration risk assessment across portfolio components
-- **Hedging and Derivatives": Technology platforms for implementing hedging strategies, derivatives management, and risk mitigation across portfolios
+- **Hedging and Derivatives**: Technology platforms for implementing hedging strategies, derivatives management, and risk mitigation across portfolios
 
 ### Collaboration and Governance
 - **Portfolio Management Platforms**: Integrated platforms for portfolio oversight, decision making, and collaborative management across distributed teams
@@ -108,27 +108,27 @@ Portfolio management provides systematic approaches to managing collections of p
 ### Operational Excellence
 - **Decision-Making Speed**: Efficiency of portfolio decision processes including review cycles, approval timelines, and implementation speed
 - **Stakeholder Satisfaction**: Satisfaction levels of investors, business unit leaders, and other stakeholders with portfolio management performance
-- **Governance Effectiveness": Quality of portfolio governance including oversight effectiveness, transparency, and stakeholder engagement
+- **Governance Effectiveness**: Quality of portfolio governance including oversight effectiveness, transparency, and stakeholder engagement
 
 ## Success Factors
 
 ### Strategic Foundation
 - **Clear Strategic Vision**: Well-defined portfolio strategy with clear objectives, success criteria, and alignment with organisational strategy
 - **Robust Investment Framework**: Systematic investment criteria, evaluation processes, and decision-making frameworks that support consistent portfolio construction
-- **Risk Management Excellence": Comprehensive risk management capabilities including identification, measurement, and mitigation across portfolio components
+- **Risk Management Excellence**: Comprehensive risk management capabilities including identification, measurement, and mitigation across portfolio components
 
 ### Analytical Capabilities
-- **Advanced Analytics": Sophisticated analytical capabilities including portfolio optimisation, risk modelling, and performance attribution analysis
+- **Advanced Analytics**: Sophisticated analytical capabilities including portfolio optimisation, risk modelling, and performance attribution analysis
 - **Data Quality and Governance**: High-quality data management systems that support accurate analysis and decision making across portfolio management activities
 - **Scenario Planning**: Strong scenario planning and stress testing capabilities that enable proactive risk management and strategic positioning
 
 ### Execution Excellence
-- **Disciplined Process": Consistent execution of portfolio management processes including regular reviews, systematic rebalancing, and performance evaluation
+- **Disciplined Process**: Consistent execution of portfolio management processes including regular reviews, systematic rebalancing, and performance evaluation
 - **Organisational Alignment**: Strong alignment between portfolio management activities and organisational capabilities, resources, and strategic priorities
-- **Change Management": Effective change management capabilities that enable portfolio evolution and adaptation to changing market conditions
+- **Change Management**: Effective change management capabilities that enable portfolio evolution and adaptation to changing market conditions
 
 ### Governance and Communication
-- **Effective Governance": Strong governance frameworks that provide appropriate oversight while enabling efficient decision making and execution
+- **Effective Governance**: Strong governance frameworks that provide appropriate oversight while enabling efficient decision making and execution
 - **Stakeholder Engagement**: Active communication with stakeholders including transparent reporting, regular updates, and collaborative decision making
 - **Continuous Learning**: Learning orientation that captures insights from portfolio performance and integrates lessons into future decision making
 
@@ -136,27 +136,27 @@ Portfolio management provides systematic approaches to managing collections of p
 
 ### AI-Enhanced Portfolio Optimisation
 - **Machine Learning Optimisation**: Advanced ML algorithms that continuously optimise portfolio allocation based on market conditions, performance patterns, and risk factors
-- **Predictive Analytics": AI-powered prediction of portfolio component performance, market trends, and risk factor evolution for proactive management
+- **Predictive Analytics**: AI-powered prediction of portfolio component performance, market trends, and risk factor evolution for proactive management
 - **Natural Language Processing**: NLP capabilities for automated analysis of market intelligence, news sentiment, and research reports affecting portfolio decisions
 
 ### Dynamic Portfolio Management
 - **Real-time Rebalancing**: Automated rebalancing systems that continuously adjust portfolio allocation based on market movements and strategic parameters
 - **Adaptive Risk Management**: Intelligent risk management systems that adapt risk controls and hedging strategies based on changing market conditions
-- **Smart Beta Strategies": Implementation of factor-based investment strategies and smart beta approaches for enhanced risk-adjusted returns
+- **Smart Beta Strategies**: Implementation of factor-based investment strategies and smart beta approaches for enhanced risk-adjusted returns
 
 ### Ecosystem Integration
-- **External Data Integration": Comprehensive integration with external data sources including market data, economic indicators, and alternative data sources
-- **Partnership Network": Integration with external partners including research providers, service vendors, and strategic alliance partners
-- **Stakeholder Platforms": Digital platforms that enable stakeholder access to portfolio information, performance data, and strategic updates
+- **External Data Integration**: Comprehensive integration with external data sources including market data, economic indicators, and alternative data sources
+- **Partnership Network**: Integration with external partners including research providers, service vendors, and strategic alliance partners
+- **Stakeholder Platforms**: Digital platforms that enable stakeholder access to portfolio information, performance data, and strategic updates
 
 ### Future-Ready Capabilities
 - **ESG Integration**: Comprehensive environmental, social, and governance assessment integrated into portfolio selection and management processes
-- **Digital Asset Management": Capabilities for managing digital and cryptocurrency portfolios including decentralised finance and blockchain-based assets
-- **Quantum-Enhanced Optimisation": Preparation for quantum computing applications in portfolio optimisation and risk management
+- **Digital Asset Management**: Capabilities for managing digital and cryptocurrency portfolios including decentralised finance and blockchain-based assets
+- **Quantum-Enhanced Optimisation**: Preparation for quantum computing applications in portfolio optimisation and risk management
 
 ### Innovation and Experimentation
-- **Portfolio Innovation Labs": Dedicated capabilities for testing new portfolio strategies, investment approaches, and risk management techniques
-- **Alternative Investment Integration": Capabilities for incorporating alternative investments including private equity, hedge funds, and structured products
-- **Sustainable Finance": Integration of sustainable finance principles and impact measurement across portfolio management activities
+- **Portfolio Innovation Labs**: Dedicated capabilities for testing new portfolio strategies, investment approaches, and risk management techniques
+- **Alternative Investment Integration**: Capabilities for incorporating alternative investments including private equity, hedge funds, and structured products
+- **Sustainable Finance**: Integration of sustainable finance principles and impact measurement across portfolio management activities
 
 This portfolio management skill provides organisations with sophisticated capabilities to construct, manage, and optimise portfolios that achieve strategic objectives while maximising risk-adjusted returns and maintaining appropriate diversification across multiple dimensions of risk and opportunity.

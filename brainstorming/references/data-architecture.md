@@ -1,4 +1,4 @@
-﻿# Data Architecture Brainstorming Skill
+# Data Architecture Brainstorming Skill
 
 ## Purpose
 
@@ -137,7 +137,7 @@ The Data Architecture Brainstorming Skill specialises in comprehensive data syst
 
 ### Intelligent Data Architecture
 - **Self-Optimising Data Systems**: Implement systems that automatically optimise performance based on usage patterns and data characteristics
-- **AI-Powered Data Management**: Use artificial intelligence for automated data cataloguing, quality monitoring, and optimisation recommendations
+- **AI-Powered Data Management**: Use artificial intelligence for automated data catalogueuing, quality monitoring, and optimisation recommendations
 - **Adaptive Architecture Patterns**: Create architectures that automatically adapt to changing data patterns and business requirements
 
 ### Edge and Distributed Computing Integration

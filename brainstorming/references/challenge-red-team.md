@@ -1,4 +1,4 @@
-﻿# Challenge/Red Team Brainstorming Skill
+# Challenge/Red Team Brainstorming Skill
 
 ## Purpose
 
@@ -7,14 +7,14 @@ The Challenge/Red Team Brainstorming Skill empowers strategic thinking through s
 ## Core Capabilities
 
 ### Assumption Deconstruction
-- **Fundamental Belief Mapping**: Systematically identify and catalog core assumptions underlying strategic propositions
+- **Fundamental Belief Mapping**: Systematically identify and catalogue core assumptions underlying strategic propositions
 - **Assumption Hierarchy Analysis**: Categorise assumptions by criticality, evidence strength, and potential impact if proven false
 - **Historical Assumption Review**: Examine past instances where similar assumptions led to strategic failures or unexpected outcomes
 
 ### Adversarial Perspective Generation
 - **Opposition Viewpoint Construction**: Develop comprehensive counter-arguments and alternative interpretations of strategic scenarios
 - **Competitive Intelligence Integration**: Incorporate competitor analysis and market opposition research into challenge scenarios
-- **Stakeholder Resistance Modeling**: Map potential sources of resistance and opposition across different stakeholder groups
+- **Stakeholder Resistance Modelling**: Map potential sources of resistance and opposition across different stakeholder groups
 
 ### Vulnerability Assessment Framework
 - **Weakness Identification Protocol**: Systematically scan strategic plans for potential failure points and vulnerabilities
@@ -62,11 +62,11 @@ The Challenge/Red Team Brainstorming Skill empowers strategic thinking through s
 ### Financial Services
 - **Regulatory Challenge Scenarios**: Stress-test compliance strategies against potential regulatory changes
 - **Market Volatility Red Teams**: Challenge investment and risk management strategies through adversarial market scenarios
-- **Cybersecurity Opposition Modeling**: Develop comprehensive attack scenarios to strengthen security strategies
+- **Cybersecurity Opposition Modelling**: Develop comprehensive attack scenarios to strengthen security strategies
 
 ### Technology Sector
 - **Technical Architecture Challenges**: Red team technical decisions through systematic vulnerability assessment
-- **Product Strategy Opposition**: Challenge product roadmaps through competitive response modeling
+- **Product Strategy Opposition**: Challenge product roadmaps through competitive response modelling
 - **Innovation Assumption Testing**: Examine technology adoption and market acceptance assumptions
 
 ### Healthcare Industry
@@ -75,9 +75,9 @@ The Challenge/Red Team Brainstorming Skill empowers strategic thinking through s
 - **Patient Experience Opposition**: Examine healthcare delivery strategies from patient advocacy perspectives
 
 ### Manufacturing and Supply Chain
-- **Supply Chain Vulnerability Assessment**: Challenge supply chain strategies through disruption scenario modeling
+- **Supply Chain Vulnerability Assessment**: Challenge supply chain strategies through disruption scenario modelling
 - **Quality Assumption Testing**: Red team quality control and manufacturing processes through systematic challenge
-- **Environmental Opposition Modeling**: Examine manufacturing strategies through environmental and sustainability challenges
+- **Environmental Opposition Modelling**: Examine manufacturing strategies through environmental and sustainability challenges
 
 ## Technology Integration
 
@@ -89,7 +89,7 @@ The Challenge/Red Team Brainstorming Skill empowers strategic thinking through s
 ### Data-Driven Opposition Research
 - **Competitive Intelligence Analytics**: Leverage data analytics to inform adversarial scenario development
 - **Historical Challenge Databases**: Maintain databases of past opposition scenarios and their strategic implications
-- **Predictive Opposition Modeling**: Use predictive analytics to anticipate potential sources of strategic opposition
+- **Predictive Opposition Modelling**: Use predictive analytics to anticipate potential sources of strategic opposition
 
 ### Virtual Reality Challenge Environments
 - **Immersive Opposition Scenarios**: Create virtual environments for experiencing adversarial scenarios firsthand
@@ -118,7 +118,7 @@ The Challenge/Red Team Brainstorming Skill empowers strategic thinking through s
 ### Psychological Safety and Trust
 - **Constructive Opposition Culture**: Establish organisational norms that value systematic challenging without personal attack
 - **Learning-Oriented Challenge**: Frame red team activities as learning opportunities rather than criticism sessions
-- **Leadership Modeling**: Ensure senior leadership demonstrates openness to challenge and alternative perspectives
+- **Leadership Modelling**: Ensure senior leadership demonstrates openness to challenge and alternative perspectives
 
 ### Systematic Process Discipline
 - **Structured Challenge Protocols**: Maintain rigorous adherence to systematic challenge methodologies

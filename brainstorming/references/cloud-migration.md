@@ -1,4 +1,4 @@
-﻿# Cloud Migration Strategy Brainstorming Skill
+# Cloud Migration Strategy Brainstorming Skill
 
 ## Purpose
 
@@ -124,7 +124,7 @@ The Cloud Migration Strategy Brainstorming Skill specialises in comprehensive cl
 - **Leadership Alignment**: Ensure consistent executive support and vision for cloud transformation initiatives
 
 ### Technical Excellence and Governance
-- **Cloud centre of Excellence**: Establish dedicated teams for cloud strategy, governance, and best practice development
+- **Cloud Centre of Excellence**: Establish dedicated teams for cloud strategy, governance, and best practice development
 - **Security and Compliance Framework**: Implement robust cloud security governance and regulatory compliance management
 - **Vendor Relationship Management**: Develop strategic relationships with cloud providers and technology partners
 

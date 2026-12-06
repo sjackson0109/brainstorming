@@ -51,7 +51,7 @@ The Cloud Penetration Testing Brainstorming Skill specialises in comprehensive o
 - **Cloud Security Configuration Analysis**: Automated and manual analysis of cloud service configurations and security policies
 
 ### Cloud Attack Vector Analysis
-- **Cloud Service Abuse and Misuse': Strategic analysis of legitimate cloud service functionality for unauthorised access and privilege escalation
+- **Cloud Service Abuse and Misuse**: Strategic analysis of legitimate cloud service functionality for unauthorised access and privilege escalation
 - **Cross-Cloud Attack Chains**: Development of attack scenarios spanning multiple cloud services and platforms
 - **Cloud Provider Security Model Testing**: Assessment of shared responsibility model implementation and cloud provider security control effectiveness
 
@@ -65,10 +65,10 @@ The Cloud Penetration Testing Brainstorming Skill specialises in comprehensive o
 ### Cloud-Native Application Security
 - **Microservices Architecture Testing**: Security assessment of cloud-native microservices including service mesh security and inter-service communication
 - **DevOps and CI/CD Pipeline Security**: Assessment of cloud-based development and deployment pipelines including container registries and infrastructure as code
-- **SaaS and PaaS Security Testing': Security evaluation of software-as-a-service and platform-as-a-service implementations
+- **SaaS and PaaS Security Testing**: Security evaluation of software-as-a-service and platform-as-a-service implementations
 
 ### Industry-Specific Cloud Testing
-- **Financial Services Cloud Security**: Specialized cloud security testing for financial institutions with regulatory compliance and data protection requirements
+- **Financial Services Cloud Security**: Specialised cloud security testing for financial institutions with regulatory compliance and data protection requirements
 - **Healthcare Cloud Security**: HIPAA-compliant cloud security testing with patient data protection and medical system integration security
 - **Government Cloud Security**: Security testing of government cloud deployments including FedRAMP compliance and national security considerations
 
@@ -82,9 +82,9 @@ The Cloud Penetration Testing Brainstorming Skill specialises in comprehensive o
 ### Cloud Security Architecture Assessment
 - **Cloud Network Security Evaluation**: Comprehensive assessment of cloud networking security controls and network segmentation effectiveness
 - **Cloud Identity and Access Control Testing**: Thorough evaluation of cloud IAM systems and access control implementation
-- **Cloud Service Integration Security': Assessment of security controls across interconnected cloud services and third-party integrations
+- **Cloud Service Integration Security**: Assessment of security controls across interconnected cloud services and third-party integrations
 
 ### Cloud Security Improvement Outcomes
 - **Cloud Security Posture Enhancement**: Improved cloud security configuration and control implementation based on testing results
-- **Cloud Security Awareness': Enhanced understanding of cloud-specific security risks among development and operations teams
+- **Cloud Security Awareness**: Enhanced understanding of cloud-specific security risks among development and operations teams
 - **Cloud Security Architecture Recommendations**: Strategic guidance for improving cloud security design and implementation practices

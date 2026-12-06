@@ -1,9 +1,6 @@
-﻿---
-name: brainstorming-technical-architecture
-description: "Focused brainstorming for technical architecture and engineering decisions. Covers system design, cloud architecture, integrations, DevOps strategy, scalability planning, and infrastructure decisions through structured dialogue."
----
-
 # Technical Architecture Brainstorming
+
+> Focused brainstorming for technical architecture and engineering decisions. Covers system design, cloud architecture, integrations, DevOps strategy, scalability planning, and infrastructure decisions through structured dialogue.
 
 ## Activation Triggers
 
@@ -30,10 +27,10 @@ This skill responds to technical architecture brainstorming requests:
 - Security architecture and compliance requirements
 
 **What this doesn't cover:**
-- Product features and user experience (use Product Development Brainstorming)
-- Business strategy and market positioning (use Commercial Strategy Brainstorming)
-- Team processes and workflows (use Business Operations Brainstorming)
-- High-level business direction (use Strategic Planning Brainstorming)
+- Product features and user experience (→ `product-development.md`)
+- Business strategy and market positioning (→ `commercial-strategy.md`)
+- Team processes and workflows (→ `business-operations.md`)
+- High-level business direction (→ `strategic-planning.md`)
 
 ## Conversation Rules
 

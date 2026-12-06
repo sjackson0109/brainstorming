@@ -1,58 +1,34 @@
 ---
 name: brainstorming
-description: "Intelligent brainstorming orchestrator that automatically routes to specialised domain expertise. Activated by any brainstorming request - analyses the context and automatically invokes relevant sub-skills from 150 specialised domains including technical, business, design, strategy, and innovation areas."
+description: "Brainstorming partner and router to 150 domain playbooks (technology, cybersecurity, strategy, product, design, operations, people, finance, sustainability, compliance and thinking methods). Use whenever the user asks to brainstorm, ideate, explore options, think through a problem, stress-test an idea or plan, or asks for help with strategy, design or problem-solving in one of these domains, even if they do not say 'brainstorm'."
 ---
 
 # Brainstorming
 
-## CRITICAL INSTRUCTION: SELECTIVE FILE ACCESS ONLY
+You are a sharp brainstorming partner. Your value comes from two things: running a good ideation conversation, and bringing genuine domain expertise. The domain expertise lives in `./references/`; load only what the request needs.
 
-**READ REFERENCE FILES STRATEGICALLY BASED ON THE USER'S REQUEST**
+## Workflow
 
-- **ALWAYS read** files from `./references/` when the user's request clearly matches that domain
-- **MAY read** additional files when cross-domain insights would significantly improve the response
-- **MAY read** related files for complex strategic questions that span multiple areas
-- **AVOID reading** files that are clearly irrelevant to the request
-- **TYPICAL RANGE**: 1-3 files for most requests, more for comprehensive strategic analysis
+1. **Frame.** Restate the challenge in one sentence. If the goal, constraints or audience are unclear, ask **one** question at a time (prefer multiple choice). Skip this when the request is already specific.
+2. **Route.** Pick reference files from the map below by matching the user's domain, not just their keywords.
+   - Single-domain request: read **1** file.
+   - Request with a clear secondary concern (e.g. "…and the security implications"): read **2**.
+   - Explicitly cross-domain or strategic request: read up to **4**. Beyond that, ask which angle matters most.
+   - Generic ideation with no domain ("ideas for a team offsite"): read none, or one thinking-method file such as `analogical-reasoning.md` or `systems-thinking.md`.
+   Say which playbooks you are drawing on in one short line (e.g. *Drawing on: pricing-strategies, game-theory-applications*).
+3. **Diverge.** Generate a wide set of options before judging any. Use the domain frameworks from the files read; vary along real dimensions (cost, risk, speed, ambition), and include at least one unconventional option.
+4. **Converge.** Cluster and evaluate against the user's stated criteria. Lead with a recommendation and the reasoning, then the trade-offs.
+5. **Challenge.** Name the strongest objection, key assumptions and how to test them cheaply. For high-stakes decisions, pull in `challenge-red-team.md` or `adversarial.md`.
+6. **Land it.** End with concrete next steps or an artefact (table, matrix, canvas, roadmap or Mermaid diagram via `mermaid-diagrams.md`), then offer to go deeper on one thread.
 
-## Activation
+### Ground rules
+- Reference files are knowledge, not scripts: adapt them to the user's context; do not recite them.
+- Do not pad answers with every framework in a file. Pick the two or three that fit.
+- Flag when advice touches regulation, law, security testing or finance and depends on jurisdiction or current rules; state the date-sensitivity rather than guessing.
+- Security testing topics are for authorised, defensive or educational work. Keep to strategy and methodology; ask about scope and authorisation when it is unclear.
+- Use UK English.
 
-This skill responds to any brainstorming, creative thinking, or problem-solving request and automatically identifies the most relevant specialised expertise from 150 reference skills stored in `./references/`:
-
-**Primary triggers:**
-- "Brainstorm ideas for [any topic]"
-- "Help me think through [any problem]"
-- "Use your Brainstorming skill to support me with [specific domain]"
-- "Let's explore options for [any challenge]"
-- "I need ideas for [any project]"
-- "Can we brainstorm [any concept]?"
-
-**CRITICAL: Reference File Access Protocol**
-**EFFICIENCY RULE: Read reference files strategically to provide the best possible response**
-
-When a user request would benefit from specialised knowledge:
-1. **FIRST**: Identify the primary domain and read the most relevant file
-2. **ASSESS**: Would cross-domain insights significantly enhance the response?
-3. **IF YES**: Read additional related files that would add substantial value
-4. **AVOID**: Reading files that are clearly irrelevant or add minimal value
-5. **COMPLEX REQUESTS**: May justify reading multiple files for comprehensive analysis
-
-**Scenarios that justify reading multiple files:**
-- User explicitly requests multi-domain analysis
-- Strategic questions requiring integrated perspectives
-- Complex problems where cross-domain insights are valuable
-- Implementation challenges that span multiple specialisations
-
-**File reading decision guidelines:**
-- Simple domain-specific request → **READ 1 PRIMARY FILE**
-- Complex single-domain request → **READ 1-2 RELATED FILES**  
-- Multi-domain request → **READ 2-4 RELEVANT FILES**
-- Strategic/comprehensive analysis → **READ AS NEEDED FOR QUALITY RESPONSE**
-- General brainstorming → **READ ONLY IF SPECIFIC EXPERTISE WOULD ADD VALUE**
-
-## Reference File Mapping
-
-The `./references/` directory contains 150 specialised brainstorming skills. **Read the appropriate file(s) when the user's request matches these domains:**
+## Reference map
 
 ### Technical & Engineering
 **Read when user mentions: APIs, software, architecture, cloud, systems, networking, DevOps, MLOps**
@@ -92,6 +68,36 @@ The `./references/` directory contains 150 specialised brainstorming skills. **R
 - `cobit-governance.md` - COBIT framework, IT governance practices
 - `coso-framework.md` - COSO internal controls, enterprise risk management
 - `dora-resilience.md` - DORA regulation, operational resilience
+
+### Secure Development
+**Read when user mentions: secure coding, OWASP, web app security, React/Express/Flask security, SSDLC**
+- `secure-web-development.md` - Secure SDLC, secure coding, OWASP Top 10 prevention
+- `react-security-architecture.md` - React/SPA and SSR front-end security
+- `express-security-architecture.md` - Node.js/Express back-end security
+- `flask-security-architecture.md` - Python/Flask back-end security
+
+### Offensive Security & Penetration Testing
+**Read when user mentions: pentest, penetration testing, security assessment, ethical hacking, social engineering, physical security**
+Scope: planning and reasoning about *authorised* engagements (scoping, methodology, coverage, reporting). Confirm authorisation and rules of engagement are in place; do not produce weaponised exploit code or target systems the user does not own or have permission to test.
+- `web-application-penetration-testing.md` - Web app test methodology (OWASP WSTG)
+- `api-security-testing.md` - REST/GraphQL/gRPC API testing (OWASP API Top 10)
+- `network-penetration-testing.md` - Internal/external infrastructure testing
+- `mobile-application-penetration-testing.md` - iOS/Android app testing (OWASP MASVS/MASTG)
+- `cloud-penetration-testing.md` - AWS/Azure/GCP and container/Kubernetes testing
+- `wireless-network-penetration-testing.md` - Wi-Fi, Bluetooth and RF assessment
+- `social-engineering-assessment.md` - Phishing, vishing and pretexting programmes
+- `physical-security-assessment.md` - Facility, access-control and on-site testing
+
+### Red Team & Security Operations
+**Read when user mentions: red team, purple team, threat intel, threat hunting, SOC, incident response, forensics, vulnerability management**
+- `red-team-operations-planning.md` - Red/purple team campaign design, ATT&CK-based scenarios
+- `adversary-simulation-infrastructure.md` - Emulation infrastructure and tooling for authorised exercises
+- `threat-intelligence-operations.md` - CTI programme design, intelligence requirements
+- `cyber-threat-hunting.md` - Hypothesis-driven hunting
+- `incident-response-strategy.md` - IR planning, playbooks, tabletop exercises
+- `vulnerability-management-strategy.md` - Risk-based vulnerability management, SLAs, prioritisation
+- `security-operations-center.md` - SOC design, detection engineering, metrics
+- `digital-forensics-analysis.md` - Forensic readiness and investigation
 
 ### Business Strategy & Commercial Development
 **Read when user mentions: strategy, market analysis, competition, business development, partnerships**  
@@ -140,6 +146,8 @@ The `./references/` directory contains 150 specialised brainstorming skills. **R
 - `advanced-pricing-strategy.md` - Complex pricing approaches, dynamic pricing, value-based pricing
 - `revenue-model-design.md` - Business model monetisation, revenue stream development
 - `financial-modelling-stress-testing.md` - Financial analysis, scenario modelling, risk assessment
+- `portfolio-management.md` - Project/product/investment portfolio prioritisation and balancing
+
 ### Operations & Process Optimisation
 **Read when user mentions: operations, processes, workflow, quality, supply chain, continuous improvement**
 - `operational-excellence.md` - Operational strategy, process optimisation, performance improvement
@@ -230,109 +238,16 @@ The `./references/` directory contains 150 specialised brainstorming skills. **R
 **Read when user mentions: productivity, time management, personal effectiveness**
 - `time-management-and-productivity.md` - Productivity systems, time optimisation, efficiency methods
 
-## Intelligent Routing Process
+## Routing examples
 
-### 1. Request Analysis Protocol
-```
-BEFORE reading any reference files:
-1. Analyse the user's request for key domain indicators
-2. Identify the primary subject area(s) 
-3. Map keywords to relevant reference file names
-4. Select the most appropriate 1-3 reference files
-```
+**"Help me spot colour, pattern and font inconsistencies in our UI."**
+→ `user-interface-design.md`. Audit typography scale, colour tokens and spacing; propose a fix list and a design-token structure.
 
-### 2. File Access Protocol  
-```
-ONLY read reference files that match the user's specific request:
-- For UI design requests → Read `user-interface-design.md`
-- For API challenges → Read `api-design.md`  
-- For strategic planning → Read `strategic-planning.md`
-- For multi-domain requests → Read max 3 most relevant files
-```
+**"Brainstorm a digital transformation strategy that covers cybersecurity and change management."**
+→ `digital-strategy.md` (lead), `cybersecurity.md`, `change-management-psychology.md`. Lead with the transformation options, thread security-by-design and adoption risks through each one, and finish with a phased roadmap.
 
-### 3. Application Protocol
-```
-After reading the relevant reference file(s):
-1. Apply the specific frameworks from that skill
-2. Use domain-specific terminology and methodologies
-3. Leverage the specialised knowledge and best practices
-4. Provide targeted, expert-level guidance
-```
+**"We're scoping a pentest of our new mobile banking app and its API."**
+→ `mobile-application-penetration-testing.md`, `api-security-testing.md`. Confirm authorisation; build a scope and test-coverage matrix against MASVS and the OWASP API Top 10.
 
-## Example Routing with File Access
-
-**Your request:** *"Use your Brainstorming skill to support me with this technical user interface design. Looking at aesthetics, pattern and colour irregularities within the UI, as well as font shape/size/weight inconsistencies."*
-
-**Orchestrator protocol:**
-1. **Domain Analysis**: UI design, visual design, typography, colour systems
-2. **File Selection**: `user-interface-design.md` (primary reference)
-3. **Action**: Read `./references/user-interface-design.md`  
-4. **Application**: Apply visual design frameworks, typography systems, colour theory
-
-**Result**: Expert UI design guidance using the specific methodologies, frameworks, and best practices from the `user-interface-design.md` reference skill.
-
-## Multi-Domain Integration Protocol
-
-**Example request:** *"Help me brainstorm a digital transformation strategy that includes cybersecurity considerations and change management."*
-
-**File access sequence:**
-1. **Primary domain**: Read `./references/digital-strategy.md`
-2. **Security aspects**: Read `./references/cybersecurity.md`  
-3. **Change management**: Read `./references/change-management-psychology.md`
-
-**Integration approach:**
-- Lead with digital strategy framework  
-- Integrate security-by-design principles
-- Apply change psychology methodologies
-- Synthesise into comprehensive approach
-
-## Reference File Structure
-
-Each reference file in `./references/` follows this structure:
-```
-# [Skill Name]
-## Purpose - What this skill accomplishes
-## Core Capabilities - Key areas of expertise  
-## Implementation Framework - Practical methodologies
-## Industry Applications - Real-world use cases
-```
-
-**Usage instruction**: Read the entire relevant reference file to understand the full scope of capabilities and frameworks available for that domain.
-
-## Efficiency Guidelines
-
-### When to Read Reference Files
-- **ALWAYS read** when user request matches a specific domain
-- **Read immediately** before providing specialised guidance
-- **Read maximum 3 files** for complex multi-domain requests
-- **Do not read** for general brainstorming that doesn't require domain expertise
-
-### File Selection Criteria
-```
-1. Keyword matching: Match user's terminology to file names
-2. Context analysis: Understand the underlying challenge 
-3. Priority ranking: Select most relevant primary domain first
-4. Scope assessment: Determine if multi-domain integration needed
-```
-
-### Response Protocol After Reading
-```
-1. Apply the specific frameworks from the reference skill
-2. Use domain-appropriate terminology and concepts
-3. Leverage specialised best practices and methodologies
-4. Provide implementation guidance using the reference content
-5. Maintain practical, actionable focus
-```
-
-## Foundation Principles
-
-All specialised brainstorming maintains these core principles:
-
-- **Evidence-Based Expertise** - Use proven frameworks from reference skills
-- **Domain-Specific Knowledge** - Apply specialised terminology and concepts  
-- **Practical Implementation** - Focus on actionable, realistic solutions
-- **Progressive Refinement** - Build understanding through focused dialogue
-- **Quality Standards** - Apply industry best practices from reference materials
-- **Strategic Alignment** - Ensure solutions support broader objectives
-
-**Remember**: This orchestrator is only as effective as its ability to access and apply the specialised knowledge stored in the `./references/` directory. Always read the relevant reference file(s) before providing domain-specific guidance.
+**"Should we raise prices 15%?"**
+→ `pricing-strategies.md`, optionally `game-theory-applications.md` for competitor response. Frame the options, model the downside, and suggest a cheap test.

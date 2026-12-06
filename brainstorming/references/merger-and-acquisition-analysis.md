@@ -1,4 +1,4 @@
-﻿# Merger and Acquisition Analysis
+# Merger and Acquisition Analysis
 
 ## Purpose
 Merger and acquisition analysis provides comprehensive frameworks for evaluating, structuring, and executing M&A transactions. This brainstorming skill enables teams to conduct thorough due diligence, assess strategic fit, evaluate financial implications, and manage complex transaction processes that create value through corporate combinations, acquisitions, and strategic partnerships.
@@ -140,7 +140,7 @@ Merger and acquisition analysis provides comprehensive frameworks for evaluating
 - **Smart Valuation Models**: Advanced algorithms that incorporate multiple valuation approaches, market conditions, and risk factors for optimal pricing
 
 ### Digital Integration Platforms
-- **Virtual Integration Command centres**: Digital platforms that coordinate complex integration activities across multiple workstreams and geographies
+- **Virtual Integration Command Centres**: Digital platforms that coordinate complex integration activities across multiple workstreams and geographies
 - **Real-time Synergy Tracking**: Continuous monitoring of synergy realisation with automated alerting for deviation from targets
 - **Cultural Analytics**: AI-powered analysis of organisational culture compatibility and integration challenges
 

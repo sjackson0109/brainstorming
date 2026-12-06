@@ -1,4 +1,4 @@
-﻿# Value Proposition Design Brainstorming Skill
+# Value Proposition Design Brainstorming Skill
 
 ## Purpose
 
@@ -79,7 +79,7 @@ The Value Proposition Design Brainstorming Skill specialises in creating compell
 
 ### E-commerce and Retail
 - **Online Retail and Marketplace Value**: E-commerce value propositions including convenience, selection, value pricing, and customer experience
-- **Subscription and Service Value**: Subscription value including convenience, personalization, and ongoing value delivery
+- **Subscription and Service Value**: Subscription value including convenience, personalisation, and ongoing value delivery
 - **Omnichannel and Customer Experience**: Retail experience value including seamless experience, customer convenience, and service excellence
 
 ## Technology Integration
@@ -131,23 +131,23 @@ The Value Proposition Design Brainstorming Skill specialises in creating compell
 ### Market Validation and Continuous Improvement
 - **Rigorous Testing and Validation**: Test propositions thoroughly including market testing, customer validation, and iterative improvement
 - **Agile Development and Iteration**: Implement agile approaches including rapid prototyping, quick iteration cycles, and continuous refinement
-- **Performance Monitoring and optimisation**: Monitor performance including regular assessment, optimisation initiatives, and continuous improvement
+- **Performance Monitoring and Optimisation**: Monitor performance including regular assessment, optimisation initiatives, and continuous improvement
 
 ## Advanced Features
 
-### AI-Enhanced Value Proposition Intelligence and optimisation
+### AI-Enhanced Value Proposition Intelligence and Optimisation
 - **Machine Learning Customer Insight**: Use machine learning for customer analysis including behaviour prediction, preference identification, and segment optimisation
 - **Natural Language Processing for Messaging**: Implement NLP for messaging optimisation including sentiment analysis, message effectiveness, and communication enhancement
 - **Computer Vision Customer Research**: Use computer vision for research including visual preference analysis, behaviour observation, and customer insight generation
 
-### Predictive Value Proposition Modeling and Personalization
-- **Predictive Value Modeling**: Implement predictive modeling including value prediction, customer response forecasting, and success probability assessment
-- **Personalized Value Propositions**: Create personalized value including individual customer value propositions, dynamic messaging, and contextual value delivery
-- **Real-Time Value optimisation**: Develop real-time optimisation including dynamic value adjustment, immediate optimisation, and responsive value delivery
+### Predictive Value Proposition Modelling and Personalisation
+- **Predictive Value Modelling**: Implement predictive modelling including value prediction, customer response forecasting, and success probability assessment
+- **Personalised Value Propositions**: Create personalised value including individual customer value propositions, dynamic messaging, and contextual value delivery
+- **Real-Time Value Optimisation**: Develop real-time optimisation including dynamic value adjustment, immediate optimisation, and responsive value delivery
 
 ### Integrated Value Ecosystem and Platform Design
 - **Cross-Platform Value Integration**: Create integrated value including multi-platform consistency, ecosystem value propositions, and connected experience design
-- **Global Value Proposition Coordination**: Develop global capabilities including international value adaptation, cultural customization, and worldwide value consistency
+- **Global Value Proposition Coordination**: Develop global capabilities including international value adaptation, cultural customisation, and worldwide value consistency
 - **Ecosystem Value Network Design**: Implement ecosystem value including network effect optimisation, multi-sided value propositions, and collaborative value creation
 
 The Value Proposition Design Brainstorming Skill represents critical capability for creating compelling customer value that drives business growth and competitive advantage. Through systematic customer analysis and value articulation, this skill enables effective customer acquisition whilst building sustainable market positioning and customer loyalty.

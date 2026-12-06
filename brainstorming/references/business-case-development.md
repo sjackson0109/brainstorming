@@ -1,4 +1,4 @@
-﻿# Business Case Development Brainstorming Skill
+# Business Case Development Brainstorming Skill
 
 ## Purpose
 
@@ -140,13 +140,13 @@ The Business Case Development Brainstorming Skill specialises in creating compel
 - **Natural Language Processing for Document Analysis**: Implement NLP for business case analysis including document review, competitive analysis, and market research processing
 - **Computer Vision for Market Intelligence**: Use computer vision for market analysis including competitive intelligence, market research, and visual data processing
 
-### Predictive Business Case Modelling and optimisation
+### Predictive Business Case Modelling and Optimisation
 - **Predictive ROI and Success Modelling**: Implement predictive modelling including success probability assessment, ROI prediction, and outcome forecasting
 - **Dynamic Business Case Optimisation**: Create dynamic business cases including real-time adjustment, optimisation algorithms, and adaptive planning
 - **Automated Sensitivity and Scenario Analysis**: Develop automated analysis including Monte Carlo simulation, sensitivity automation, and comprehensive scenario testing
 
 ### Integrated Investment Intelligence and Portfolio Management
-- **Cross-Project Portfolio optimisation**: Create portfolio optimisation including investment prioritisation, resource allocation optimisation, and strategic alignment
+- **Cross-Project Portfolio Optimisation**: Create portfolio optimisation including investment prioritisation, resource allocation optimisation, and strategic alignment
 - **Global Business Case Coordination**: Develop global capabilities including multi-region analysis, international investment coordination, and worldwide value assessment
 - **Ecosystem Investment Analysis**: Implement ecosystem analysis including network effect assessment, ecosystem value creation, and collaborative investment evaluation
 

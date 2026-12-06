@@ -1,4 +1,4 @@
-﻿# Digital Markets Act (DMA) Compliance Brainstorming Skill
+# Digital Markets Act (DMA) Compliance Brainstorming Skill
 
 ## Purpose
 

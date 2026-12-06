@@ -1,4 +1,4 @@
-﻿# Automated SWOT Analysis - Brainstorming Skill
+# Automated SWOT Analysis - Brainstorming Skill
 
 ## Purpose
 Develop intelligent, data-driven SWOT (Strengths, Weaknesses, Opportunities, Threats) analysis capabilities that automatically gather, analyse, and synthesize internal and external factors to provide comprehensive strategic insights.
@@ -15,7 +15,7 @@ Develop intelligent, data-driven SWOT (Strengths, Weaknesses, Opportunities, Thr
 
 #### Natural Language Processing
 - **Sentiment Analysis**: Automatically detect positive/negative factors from textual data
-- **Topic Modeling**: Identify key themes and patterns in market and organizational data
+- **Topic Modelling**: Identify key themes and patterns in market and organisational data
 - **Entity Recognition**: Extract relevant companies, technologies, trends, and factors
 - **Context Understanding**: Interpret information within appropriate business context
 
@@ -65,7 +65,7 @@ SWOT Classification Algorithm:
 
 ### Advanced Analytics Capabilities
 
-#### Predictive SWOT Modeling
+#### Predictive SWOT Modelling
 - **Trend Forecasting**: Predict how current SWOT factors will evolve
 - **Scenario Planning**: Model SWOT implications under different scenarios
 - **Risk Assessment**: Quantify probability and impact of threats
@@ -145,9 +145,9 @@ SWOT Classification Algorithm:
 
 #### Decision Support
 - **Strategic Planning**: SWOT insights integrated into planning processes
-- **Resource Allocation**: Factor-based prioritization of investments and initiatives
+- **Resource Allocation**: Factor-based prioritisation of investments and initiatives
 - **Risk Management**: Threat identification and mitigation planning
-- **Innovation Strategy**: Opportunity-driven innovation prioritization
+- **Innovation Strategy**: Opportunity-driven innovation prioritisation
 
 #### Performance Monitoring
 - **KPI Alignment**: Link SWOT factors to key performance indicators
@@ -167,7 +167,7 @@ SWOT Classification Algorithm:
 - **Machine Learning Models**: Custom algorithms for SWOT factor identification
 - **Natural Language Processing**: Advanced text analysis and understanding
 - **Statistical Analysis**: Quantitative methods for factor significance assessment
-- **Visualization Tools**: Interactive charts and graphs for SWOT presentation
+- **Visualisation Tools**: Interactive charts and graphs for SWOT presentation
 
 ### Success Metrics
 
@@ -200,9 +200,9 @@ SWOT Classification Algorithm:
 - Integration with strategic planning processes
 
 #### Phase 3: optimisation
-- Predictive SWOT modeling and scenario planning
-- Advanced visualization and interaction capabilities
-- organisation-wide deployment and adoption
+- Predictive SWOT modelling and scenario planning
+- Advanced visualisation and interaction capabilities
+- Organisation-wide deployment and adoption
 - Continuous improvement and learning systems
 
 ### Risk Management
@@ -214,5 +214,5 @@ SWOT Classification Algorithm:
 ## Advanced Features
 - **AI-Powered Strategic Recommendations**: Generate specific strategic actions based on SWOT analysis
 - **Cross-Industry SWOT Benchmarking**: Compare SWOT profiles across different industries
-- **Dynamic SWOT Visualization**: Interactive, real-time SWOT matrix updates
-- **Predictive Factor Modeling**: Forecast emergence of new SWOT factors before they become obvious
+- **Dynamic SWOT Visualisation**: Interactive, real-time SWOT matrix updates
+- **Predictive Factor Modelling**: Forecast emergence of new SWOT factors before they become obvious

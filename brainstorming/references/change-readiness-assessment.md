@@ -1,4 +1,4 @@
-﻿# Change Readiness Assessment Brainstorming Skill
+# Change Readiness Assessment Brainstorming Skill
 
 ## Purpose
 
@@ -140,13 +140,13 @@ The Change Readiness Assessment Brainstorming Skill specialises in evaluating or
 - **Natural Language Processing for Sentiment Analysis**: Implement NLP for sentiment analysis including communication analysis, feedback processing, and attitude assessment
 - **Computer Vision for Behaviour Analysis**: Use computer vision for behaviour analysis including engagement observation, participation measurement, and body language assessment
 
-### Predictive Change Analytics and optimisation
+### Predictive Change Analytics and Optimisation
 - **Predictive Change Success Modelling**: Implement predictive modelling including change success prediction, failure risk assessment, and outcome optimisation
 - **Real-Time Readiness Monitoring**: Create real-time monitoring including continuous readiness tracking, immediate feedback, and dynamic assessment
-- **Intelligent Readiness Enhancement**: Develop intelligent enhancement including automated recommendation, personalized development, and adaptive support
+- **Intelligent Readiness Enhancement**: Develop intelligent enhancement including automated recommendation, personalised development, and adaptive support
 
 ### Integrated Change Intelligence Networks
-- **Cross-Organizational Learning Networks**: Create learning networks including best practice sharing, change experience exchange, and collaborative improvement
+- **Cross-Organisational Learning Networks**: Create learning networks including best practice sharing, change experience exchange, and collaborative improvement
 - **Global Change Coordination**: Develop global capabilities including multi-region assessment, international change coordination, and worldwide readiness alignment
 - **Ecosystem Change Intelligence**: Implement ecosystem intelligence including partner readiness, supplier change capability, and stakeholder network assessment
 

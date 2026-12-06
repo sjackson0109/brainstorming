@@ -1,8 +1,8 @@
-﻿# ISO Standards Compliance Brainstorming Skill
+# ISO Standards Compliance Brainstorming Skill
 
 ## Purpose
 
-The ISO Standards Compliance Brainstorming Skill specialises in international standards implementation, quality management systems, and systematic compliance frameworks aligned with International organisation for Standardization (ISO) requirements. This skill empowers strategic thinking through comprehensive standards assessment, management system design, and the creation of robust compliance frameworks ensuring certification readiness while enhancing organisational performance and stakeholder confidence.
+The ISO Standards Compliance Brainstorming Skill specialises in international standards implementation, quality management systems, and systematic compliance frameworks aligned with International organisation for Standardisation (ISO) requirements. This skill empowers strategic thinking through comprehensive standards assessment, management system design, and the creation of robust compliance frameworks ensuring certification readiness while enhancing organisational performance and stakeholder confidence.
 
 ## Core Capabilities
 

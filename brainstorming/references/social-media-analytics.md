@@ -1,4 +1,4 @@
-﻿# Social Media Analytics Brainstorming Skill
+# Social Media Analytics Brainstorming Skill
 
 ## Purpose
 
@@ -148,6 +148,6 @@ The Social Media Analytics Brainstorming Skill specialises in extracting meaning
 ### Integrated Social Intelligence Ecosystems
 - **Cross-Platform Social Intelligence**: Create unified social intelligence including cross-platform analysis, integrated insights, and holistic social understanding
 - **Global Social Monitoring Networks**: Develop global monitoring including multi-language analysis, cultural adaptation, and international social intelligence
-- **Social Media Command centres**: Implement command centres including real-time monitoring, crisis management, and coordinated social response
+- **Social Media Command Centres**: Implement command centres including real-time monitoring, crisis management, and coordinated social response
 
 The Social Media Analytics Brainstorming Skill represents essential capability for understanding and leveraging social media's vast data resources for strategic advantage. Through systematic application of advanced analytics and intelligence generation, this skill enables data-driven social strategies whilst building deeper customer connections and sustainable competitive positioning.

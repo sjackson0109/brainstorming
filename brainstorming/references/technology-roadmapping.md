@@ -1,4 +1,4 @@
-﻿# Technology Roadmapping Brainstorming Skill
+# Technology Roadmapping Brainstorming Skill
 
 ## Purpose
 

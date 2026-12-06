@@ -1,4 +1,4 @@
-﻿# Ethical Decision Making Brainstorming Skill
+# Ethical Decision Making Brainstorming Skill
 
 ## Purpose
 
@@ -17,7 +17,7 @@ The Ethical Decision Making Brainstorming Skill specialises in developing system
 - **Corporate Governance and Accountability Framework**: Establish governance including ethical oversight, accountability mechanisms, and transparency requirements
 
 ### Ethical Culture Development and Implementation
-- **Ethical Culture Building and Value Integration**: Build ethical culture including value articulation, behaviour modeling, and ethical norm establishment
+- **Ethical Culture Building and Value Integration**: Build ethical culture including value articulation, behaviour modelling, and ethical norm establishment
 - **Ethical Training and Awareness Development**: Implement training including ethics education, awareness building, and decision-making skill development
 - **Ethical Communication and Stakeholder Engagement**: Create communication including transparent dialogue, stakeholder engagement, and ethical disclosure
 
@@ -58,7 +58,7 @@ The Ethical Decision Making Brainstorming Skill specialises in developing system
 **Professional Ethics and Workplace Responsibility**
 - **Employee Ethics and Workplace Fairness**: Workplace ethics including fair treatment, discrimination prevention, and employee protection
 - **Professional Standards and Integrity**: Professional responsibility including professional conduct, competency maintenance, and ethical practice
-- **Leadership Ethics and Moral Leadership**: Leadership responsibility including ethical leadership, moral modeling, and integrity demonstration
+- **Leadership Ethics and Moral Leadership**: Leadership responsibility including ethical leadership, moral modelling, and integrity demonstration
 
 ## Industry Applications
 
@@ -123,8 +123,8 @@ The Ethical Decision Making Brainstorming Skill specialises in developing system
 - **Consistent Ethical Application**: Apply consistently including uniform standards, fair treatment, and consistent decision-making
 - **Values-Based Decision Making**: Make values-based decisions including moral reasoning, principle application, and integrity maintenance
 
-### Leadership Commitment and Modeling
-- **Authentic Leadership Commitment**: Demonstrate commitment including leader authenticity, moral courage, and ethical modeling
+### Leadership Commitment and Modelling
+- **Authentic Leadership Commitment**: Demonstrate commitment including leader authenticity, moral courage, and ethical modelling
 - **Transparent Communication and Accountability**: Maintain transparency including open communication, honest dialogue, and accountability acceptance
 - **Ethical Leadership Development**: Develop leaders including ethics training, moral reasoning development, and leadership accountability
 
@@ -143,11 +143,11 @@ The Ethical Decision Making Brainstorming Skill specialises in developing system
 ### Intelligent Ethical Decision Support and Automation
 - **AI-Powered Ethical Decision Trees**: Implement intelligent decision support including ethical decision automation, moral reasoning assistance, and conflict resolution guidance
 - **Real-Time Ethical Monitoring**: Create real-time monitoring including continuous ethical assessment, immediate alert systems, and proactive intervention
-- **Personalized Ethics Training and Development**: Develop personalized ethics including customised training, role-specific guidance, and adaptive learning
+- **Personalised Ethics Training and Development**: Develop personalised ethics including customised training, role-specific guidance, and adaptive learning
 
 ### Global Ethics Integration and Cultural Adaptation
 - **Cross-Cultural Ethics Integration**: Create cross-cultural frameworks including cultural sensitivity, ethical universalism, and cultural adaptation
 - **Global Ethics Coordination**: Develop global capabilities including international standards, cross-border consistency, and worldwide ethical alignment
 - **Ecosystem Ethics Networks**: Implement ecosystem ethics including partner ethical standards, supply chain responsibility, and stakeholder ethical coordination
 
-The Ethical Decision Making Brainstorming Skill represents fundamental capability for building trust and sustainable value through responsible business practices. Through systematic ethical analysis and moral reasoning, this skill enables principled decision-making whilst building stakeholder confidence and long-term organizational integrity.
+The Ethical Decision Making Brainstorming Skill represents fundamental capability for building trust and sustainable value through responsible business practices. Through systematic ethical analysis and moral reasoning, this skill enables principled decision-making whilst building stakeholder confidence and long-term organisational integrity.

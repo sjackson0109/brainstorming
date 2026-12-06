@@ -1,15 +1,15 @@
-﻿# Change Management Psychology - Brainstorming Skill
+# Change Management Psychology - Brainstorming Skill
 
 ## Purpose
-Apply psychological principles and behavioral science insights to enhance change management effectiveness, addressing individual and group psychology factors that influence change adoption and resistance.
+Apply psychological principles and behavioural science insights to enhance change management effectiveness, addressing individual and group psychology factors that influence change adoption and resistance.
 
 ## Core Capabilities
 
 ### Psychological Foundations of Change
 - **Individual Psychology**: Understanding personal responses to change and uncertainty
-- **Group Dynamics**: How teams and groups respond to organizational transformation
+- **Group Dynamics**: How teams and groups respond to organisational transformation
 - **Cognitive Biases**: Recognition and mitigation of psychological biases affecting change
-- **Behavioral Economics**: Application of behavioral insights to change design and implementation
+- **Behavioural Economics**: Application of behavioural insights to change design and implementation
 
 ### Individual Change Psychology
 
@@ -47,11 +47,11 @@ Change Adaptation Cycle:
 - **Social Contagion**: How attitudes and behaviours spread through groups
 
 #### Cultural Psychology
-- **Organizational Culture**: Shared values, beliefs, and assumptions affecting change
+- **Organisational Culture**: Shared values, beliefs, and assumptions affecting change
 - **Subcultures**: Different cultural groups within organisation and their change responses
 - **Cultural Alignment**: Degree to which change aligns with existing cultural values
 - **Symbolic Significance**: Psychological meaning and symbolism of change initiatives
-- **Ritual and Tradition**: Impact of change on established organizational rituals
+- **Ritual and Tradition**: Impact of change on established organisational rituals
 
 ### Cognitive and Emotional Factors
 
@@ -69,9 +69,9 @@ Change Adaptation Cycle:
 - **Emotional labour**: Energy required to manage emotions during change process
 - **Psychological Safety**: Creating environment where people feel safe to express concerns
 
-### Behavioral Change Strategies
+### Behavioural Change Strategies
 
-#### behaviour Change Models
+#### Behaviour Change Models
 ```
 Behavioural Change Framework:
 1. Unfreezing: Create readiness and motivation for change
@@ -99,7 +99,7 @@ Behavioural Change Framework:
 
 ### Individual Intervention Strategies
 
-#### Personalized Change Support
+#### Personalised Change Support
 - **Individual Assessment**: Psychological profiling and change readiness evaluation
 - **Coaching and Mentoring**: One-on-one support for change adaptation
 - **Skill Development**: Training and development to build change capabilities
@@ -145,21 +145,21 @@ Behavioural Change Framework:
 - **Active Listening**: Demonstrating genuine interest in employee concerns
 - **Nonverbal Communication**: Body language and tone that reinforce verbal messages
 
-### Organizational Psychology Applications
+### Organisational Psychology Applications
 
 #### Culture Change Psychology
 - **Cultural Assessment**: Understanding existing cultural psychology and dynamics
 - **Cultural Transformation**: Systematic approach to changing cultural beliefs and behaviours
 - **Symbolic Actions**: Using symbols and rituals to reinforce cultural change
-- **Role Modeling**: Leadership demonstration of desired cultural behaviours
+- **Role Modelling**: Leadership demonstration of desired cultural behaviours
 - **Cultural Measurement**: Assessing cultural change progress and impact
 
 #### Systems Thinking Psychology
 - **Interconnectedness**: Understanding how psychological factors relate across organisation
 - **Feedback Loops**: recognising how psychological responses create reinforcing cycles
-- **Emergence**: Understanding how individual psychology creates organizational phenomena
+- **Emergence**: Understanding how individual psychology creates organisational phenomena
 - **Complexity**: Managing psychological complexity in large-scale change
-- **Adaptation**: Building organizational capacity for psychological adaptation
+- **Adaptation**: Building organisational capacity for psychological adaptation
 
 ### Technology and Psychology Integration
 
@@ -194,7 +194,7 @@ Change Psychology Indicators:
 - **Psychological Surveys**: Validated instruments for measuring change psychology
 - **Focus Groups**: Qualitative assessment of psychological responses to change
 - **Individual Interviews**: In-depth exploration of personal change experiences
-- **Behavioral Observation**: Direct observation of change-related behaviours
+- **Behavioural Observation**: Direct observation of change-related behaviours
 - **Physiological Measures**: Stress and engagement measurement through biometric data
 
 ### Cultural and Individual Differences
@@ -211,7 +211,7 @@ Change Psychology Indicators:
 - **Accessibility**: Making change accessible to people with disabilities
 - **Language and Communication**: Adapting communication for diverse audiences
 - **Bias Recognition**: Identifying and addressing unconscious bias in change design
-- **Equitable Outcomes**: Ensuring change benefits all organizational members
+- **Equitable Outcomes**: Ensuring change benefits all organisational members
 
 ### Crisis and Trauma Psychology
 
@@ -219,7 +219,7 @@ Change Psychology Indicators:
 - **Psychological Trauma**: recognising and addressing change-related trauma
 - **Grief and Loss**: Managing grief over loss of familiar ways of working
 - **Post-Traumatic Growth**: Helping people grow and develop through change challenges
-- **Resilience Building**: Developing individual and organizational resilience
+- **Resilience Building**: Developing individual and organisational resilience
 - **Recovery Planning**: Systematic approach to psychological recovery from difficult change
 
 #### Crisis Psychology
@@ -254,15 +254,15 @@ Change Psychology Indicators:
 - **Coping Skills**: Effective strategies for managing change-related stress
 - **Purpose and Meaning**: Clear understanding of personal purpose and meaning
 
-#### Organizational Success Factors
+#### Organisational Success Factors
 - **Psychological Safety**: Environment where people feel safe to be vulnerable and take risks
 - **Leadership Support**: Strong leadership commitment to psychological well-being
 - **Resource Availability**: Adequate resources for psychological support and development
-- **Cultural Alignment**: Organizational culture that supports psychological health
+- **Cultural Alignment**: Organisational culture that supports psychological health
 - **Continuous Learning**: Commitment to ongoing learning about change psychology
 
 ## Advanced Features
-- **AI-Powered Psychological Assessment**: Machine learning for personalized psychological profiling and intervention recommendations
-- **Predictive Psychology Modeling**: Advanced analytics to predict individual and group psychological responses to change
+- **AI-Powered Psychological Assessment**: Machine learning for personalised psychological profiling and intervention recommendations
+- **Predictive Psychology Modelling**: Advanced analytics to predict individual and group psychological responses to change
 - **Virtual Reality Therapy**: Immersive environments for change-related psychological interventions and skill development
 - **Biometric Monitoring**: Real-time monitoring of stress and engagement through wearable technology and physiological measures

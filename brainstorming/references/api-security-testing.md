@@ -68,7 +68,7 @@ The API Security Testing Brainstorming Skill specialises in comprehensive offens
 - **Multi-Tenant SaaS API Testing**: Comprehensive testing of software-as-a-service APIs with focus on tenant isolation and data segregation
 
 ### Financial and Critical Infrastructure APIs
-- **Financial Services API Testing**: Specialized testing of payment APIs, banking interfaces, and financial data APIs with regulatory compliance considerations
+- **Financial Services API Testing**: Specialised testing of payment APIs, banking interfaces, and financial data APIs with regulatory compliance considerations
 - **Healthcare API Testing**: FHIR and healthcare-specific API security testing with patient data protection and HIPAA compliance requirements
 - **IoT and Industrial API Testing**: Assessment of device management APIs, telemetry interfaces, and industrial control system APIs
 

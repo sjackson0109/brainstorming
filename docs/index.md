@@ -103,7 +103,7 @@ brainstorming/
 ```
 
 ### Community and Evolution
-- **GitHub Repository**: [claude-brainstorming](https://github.com/sjackson0109/claude-brainstorming)
+- **GitHub Repository**: [brainstorming](https://github.com/sjackson0109/brainstorming)
 - **Author**: Simon Jackson ([@sjackson0109](https://github.com/sjackson0109))
 - **Last Updated**: March 16, 2026
 

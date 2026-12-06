@@ -1,4 +1,4 @@
-﻿# Innovation Pipeline Brainstorming Skill
+# Innovation Pipeline Brainstorming Skill
 
 ## Purpose
 
@@ -14,7 +14,7 @@ The Innovation Pipeline Brainstorming Skill specialises in systematic innovation
 ### Idea Generation and Opportunity Identification
 - **Systematic Idea Generation and Capture**: Implement comprehensive idea generation systems including structured brainstorming, crowdsourcing, and external innovation networks
 - **Trend Analysis and Emerging Opportunity Identification**: Monitor emerging trends, market shifts, and technology developments identifying innovation opportunities
-- **Design Thinking and Human-Centered Innovation**: Apply design thinking methodologies ensuring innovation addresses real human needs and market demand
+- **Design Thinking and Human-Centred Innovation**: Apply design thinking methodologies ensuring innovation addresses real human needs and market demand
 
 ### Innovation Process Management and Stage-Gate Systems
 - **Stage-Gate and Phase-Gate Implementation**: Design and implement sophisticated stage-gate processes managing innovation from concept to commercialisation
@@ -52,7 +52,7 @@ The Innovation Pipeline Brainstorming Skill specialises in systematic innovation
 
 **Innovation Development and Validation**
 - **Proof of Concept and Prototyping**: Rapid prototyping and proof-of-concept development including technical feasibility and user testing
-- **Business Case Development**: Comprehensive business case development including market analysis, financial modeling, and risk assessment
+- **Business Case Development**: Comprehensive business case development including market analysis, financial modelling, and risk assessment
 - **Pilot Testing and Market Validation**: Structured pilot testing including customer feedback, performance validation, and business model refinement
 
 **Commercialisation and Scale**
@@ -126,7 +126,7 @@ The Innovation Pipeline Brainstorming Skill specialises in systematic innovation
 ### Innovation Process and Methodology
 - **Systematic Innovation Process**: Implement systematic innovation processes balancing structure with creative flexibility and rapid experimentation
 - **Risk Management and Portfolio Balance**: Balance innovation risks with potential returns including appropriate portfolio diversification
-- **Learning organisation and Knowledge Management**: Create learning organisation culture capturing and applying insights from innovation successes and failures
+- **Learning Organisation and Knowledge Management**: Create learning organisation culture capturing and applying insights from innovation successes and failures
 
 ### Technology and Infrastructure
 - **Innovation Infrastructure and Technology**: Maintain robust innovation infrastructure including prototyping facilities, testing capabilities, and collaboration technologies

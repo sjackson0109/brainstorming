@@ -46,7 +46,7 @@ The Red Team Operations Planning Brainstorming Skill specialises in comprehensiv
 - **Collaborative Planning**: Integrate multiple red team disciplines including social engineering, technical exploitation, and physical security assessment
 
 ### Threat Actor Emulation
-- **APT Group Behaviour Modeling**: Detailed emulation of specific advanced persistent threat groups including their tools, techniques, and operational patterns
+- **APT Group Behaviour Modelling**: Detailed emulation of specific advanced persistent threat groups including their tools, techniques, and operational patterns
 - **Industry-Specific Threat Simulation**: Focus on threat actors relevant to the target organisation's industry sector and threat landscape
 - **Campaign Lifecycle Simulation**: Model complete attack campaigns from initial reconnaissance through objective achievement and persistence
 
@@ -58,14 +58,14 @@ The Red Team Operations Planning Brainstorming Skill specialises in comprehensiv
 ## Industry Applications
 
 ### Enterprise Red Team Operations
-- **Financial Services Red Teaming**: Specialized operations for banking and financial institutions with regulatory compliance considerations
+- **Financial Services Red Teaming**: Specialised operations for banking and financial institutions with regulatory compliance considerations
 - **Healthcare Red Team Assessments**: Patient safety-focused operations with HIPAA compliance and medical device security considerations
 - **Critical Infrastructure Testing**: Industrial control system and SCADA security assessment with safety-first operational planning
 
-### Government and Defense Applications
+### Government and Defence Applications
 - **National Security Red Team Operations**: High-classification environment testing with compartmentalized planning and security clearance requirements
-- **Military Infrastructure Assessment**: Defense-specific red team operations including physical security and communications security testing
-- **Intelligence Community Security Testing**: Specialized operations for intelligence agencies with counterintelligence and operational security focus
+- **Military Infrastructure Assessment**: Defence-specific red team operations including physical security and communications security testing
+- **Intelligence Community Security Testing**: Specialised operations for intelligence agencies with counterintelligence and operational security focus
 
 ### Technology and Innovation Sectors
 - **Technology Company Red Teaming**: Assessment of software development environments, intellectual property protection, and cloud infrastructure security

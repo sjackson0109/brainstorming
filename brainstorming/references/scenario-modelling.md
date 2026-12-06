@@ -1,4 +1,4 @@
-﻿# Scenario Modelling Brainstorming Skill
+# Scenario Modelling Brainstorming Skill
 
 ## Purpose
 

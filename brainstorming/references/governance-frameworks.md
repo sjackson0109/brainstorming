@@ -1,4 +1,4 @@
-﻿# Governance Frameworks
+# Governance Frameworks
 
 ## Purpose
 Governance frameworks provide structured approaches to decision-making, accountability, and oversight within organisations. This brainstorming skill enables teams to design, implement, and optimise governance structures that ensure effective leadership, risk management, compliance, and strategic alignment across all organisational levels.

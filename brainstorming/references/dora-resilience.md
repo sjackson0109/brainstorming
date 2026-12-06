@@ -1,4 +1,4 @@
-﻿# DORA Operational Resilience Brainstorming Skill
+# DORA Operational Resilience Brainstorming Skill
 
 ## Purpose
 

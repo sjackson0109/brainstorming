@@ -1,4 +1,4 @@
-﻿# Common Criteria Security Evaluation Brainstorming Skill
+# Common Criteria Security Evaluation Brainstorming Skill
 
 ## Purpose
 
@@ -12,7 +12,7 @@ The Common Criteria Security Evaluation Brainstorming Skill specialises in IT se
 - **Evaluation Assurance Level (EAL) Strategy**: Design appropriate evaluation assurance levels balancing security requirements with cost and implementation complexity
 
 ### Security Evaluation Methodology
-- **Threat Modeling Integration**: Systematically identify and analyse security threats using Common Criteria threat analysis methodology
+- **Threat Modelling Integration**: Systematically identify and analyse security threats using Common Criteria threat analysis methodology
 - **Security Functional Requirements (SFR) Design**: Develop comprehensive security functional requirements addressing confidentiality, integrity, availability, and accountability
 - **Security Assurance Requirements (SAR) Planning**: Create security assurance requirements that provide confidence in correct security implementation
 

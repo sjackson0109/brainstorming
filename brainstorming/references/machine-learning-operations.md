@@ -1,4 +1,4 @@
-﻿# Machine Learning Operations (MLOps) Brainstorming Skill
+# Machine Learning Operations (MLOps) Brainstorming Skill
 
 ## Purpose
 
@@ -74,7 +74,7 @@ The Machine Learning Operations (MLOps) Brainstorming Skill specialises in ML li
 
 ### Healthcare and Life Sciences
 - **Medical Imaging and Diagnostics**: Implement MLOps for medical imaging including regulatory compliance and clinical validation
-- **Drug Discovery and Development**: Deploy MLOps for drug discovery including molecular modeling and clinical trial optimisation
+- **Drug Discovery and Development**: Deploy MLOps for drug discovery including molecular modelling and clinical trial optimisation
 - **Personalised Medicine and Treatment**: Create MLOps infrastructure for personalised medicine including genomics analysis and treatment recommendation
 
 ### Manufacturing and Industrial IoT

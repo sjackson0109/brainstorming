@@ -1,4 +1,4 @@
-﻿# Partnership Development Brainstorming Skill
+# Partnership Development Brainstorming Skill
 
 ## Purpose
 

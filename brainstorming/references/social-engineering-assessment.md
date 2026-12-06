@@ -43,48 +43,48 @@ The Social Engineering Assessment Brainstorming Skill specialises in comprehensi
 ### Social Engineering Testing Methodologies
 - **NIST Cybersecurity Framework Human Element Integration**: Systematic assessment approach incorporating human factors into cybersecurity framework implementation
 - **Psychological Influence Technique Analysis**: Strategic application of psychological principles including authority, scarcity, and social proof in security testing
-- **Realistic Attack Scenario Development':Creation of believable social engineering scenarios based on current events and organisational context
+- **Realistic Attack Scenario Development**:Creation of believable social engineering scenarios based on current events and organisational context
 
 ### Human Behaviour Analysis Techniques
-- **Susceptibility Factor Assessment': Systematic analysis of individual and organisational factors contributing to social engineering vulnerability
-- **Security Culture Maturity Evaluation': Comprehensive assessment of organisational security culture including leadership commitment and employee engagement
-- **Behavioural Security Metrics Development': Strategic measurement of human security behaviour including baseline establishment and improvement tracking
+- **Susceptibility Factor Assessment**: Systematic analysis of individual and organisational factors contributing to social engineering vulnerability
+- **Security Culture Maturity Evaluation**: Comprehensive assessment of organisational security culture including leadership commitment and employee engagement
+- **Behavioural Security Metrics Development**: Strategic measurement of human security behaviour including baseline establishment and improvement tracking
 
 ### Educational Integration and Awareness
-- **Just-in-Time Security Education': Integration of social engineering assessment with immediate educational opportunities and teachable moments
-- **Personalised Security Awareness': Development of targeted security awareness based on individual susceptibility patterns and role-specific risks
-- **Continuous Security Culture Development': Long-term organisational security culture improvement through ongoing assessment and education integration
+- **Just-in-Time Security Education**: Integration of social engineering assessment with immediate educational opportunities and teachable moments
+- **Personalised Security Awareness**: Development of targeted security awareness based on individual susceptibility patterns and role-specific risks
+- **Continuous Security Culture Development**: Long-term organisational security culture improvement through ongoing assessment and education integration
 
 ## Industry Applications
 
 ### Enterprise Social Engineering Assessment
-- **Financial Services Social Engineering': Specialized assessment for banking and financial institutions including fraud prevention and customer protection
-- **Healthcare Social Engineering': Patient data protection focused assessment with HIPAA compliance and medical environment considerations
-- **Critical Infrastructure Social Engineering': Assessment for critical infrastructure sectors including utility and transportation system protection
+- **Financial Services Social Engineering**: Specialised assessment for banking and financial institutions including fraud prevention and customer protection
+- **Healthcare Social Engineering**: Patient data protection focused assessment with HIPAA compliance and medical environment considerations
+- **Critical Infrastructure Social Engineering**: Assessment for critical infrastructure sectors including utility and transportation system protection
 
-### Government and Defense Applications
-- **Government Agency Social Engineering Assessment': Public sector assessment including citizen data protection and classified information handling
-- **Military Social Engineering Testing': Defense-focused assessment including operational security and mission protection considerations
-- **Intelligence Community Social Engineering': Specialized assessment for intelligence agencies with counterintelligence and compartmentalization requirements
+### Government and Defence Applications
+- **Government Agency Social Engineering Assessment**: Public sector assessment including citizen data protection and classified information handling
+- **Military Social Engineering Testing**: Defence-focused assessment including operational security and mission protection considerations
+- **Intelligence Community Social Engineering**: Specialised assessment for intelligence agencies with counterintelligence and compartmentalization requirements
 
 ### Technology and Corporate Environment
-- **Technology Company Social Engineering': Intellectual property protection focused assessment including source code and research data protection
-- **Remote Work Environment Testing': Assessment of distributed workforce vulnerabilities including home office security and virtual collaboration risks
-- **Third-Party and Vendor Assessment': Social engineering testing of vendor relationships and supply chain human factor security
+- **Technology Company Social Engineering**: Intellectual property protection focused assessment including source code and research data protection
+- **Remote Work Environment Testing**: Assessment of distributed workforce vulnerabilities including home office security and virtual collaboration risks
+- **Third-Party and Vendor Assessment**: Social engineering testing of vendor relationships and supply chain human factor security
 
 ## Success Metrics and Validation
 
 ### Social Engineering Assessment Effectiveness
-- **Baseline Vulnerability Establishment': Successful measurement of organisational baseline social engineering susceptibility across multiple attack vectors
-- **Realistic Attack Simulation': Effective execution of believable social engineering scenarios that test actual employee response patterns
-- **Security Awareness Gap Identification': Comprehensive identification of security awareness gaps and employee education needs
+- **Baseline Vulnerability Establishment**: Successful measurement of organisational baseline social engineering susceptibility across multiple attack vectors
+- **Realistic Attack Simulation**: Effective execution of believable social engineering scenarios that test actual employee response patterns
+- **Security Awareness Gap Identification**: Comprehensive identification of security awareness gaps and employee education needs
 
 ### Human Security Behaviour Analysis
-- **Susceptibility Pattern Recognition': Successful identification of individual and organisational patterns contributing to social engineering vulnerability
-- **Security Culture Maturity Assessment': Effective evaluation of organisational security culture including leadership and employee engagement levels
-- **Behavioural Change Measurement': Measurable improvement in employee security behaviour through targeted assessment and education
+- **Susceptibility Pattern Recognition**: Successful identification of individual and organisational patterns contributing to social engineering vulnerability
+- **Security Culture Maturity Assessment**: Effective evaluation of organisational security culture including leadership and employee engagement levels
+- **Behavioural Change Measurement**: Measurable improvement in employee security behaviour through targeted assessment and education
 
 ### Organisational Security Enhancement
-- **Security Awareness Program Improvement': Enhanced security awareness programs based on realistic assessment of employee vulnerabilities
-- **Human Factor Risk Reduction': Demonstrable reduction in organisational risk through improved human factor security controls
-- **Incident Response Integration': Improved incident response capabilities including human factor incident detection and response procedures
+- **Security Awareness Program Improvement**: Enhanced security awareness programs based on realistic assessment of employee vulnerabilities
+- **Human Factor Risk Reduction**: Demonstrable reduction in organisational risk through improved human factor security controls
+- **Incident Response Integration**: Improved incident response capabilities including human factor incident detection and response procedures

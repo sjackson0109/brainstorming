@@ -1,4 +1,4 @@
-﻿# Workforce Planning Brainstorming Skill
+# Workforce Planning Brainstorming Skill
 
 ## Purpose
 
@@ -48,10 +48,10 @@ The Workforce Planning Brainstorming Skill specialises in systematic analysis an
 **Strategic Workforce Planning**
 - **Executive and Leadership Planning**: Senior leadership workforce planning including succession planning, leadership development, and executive talent management
 - **Critical Role and Core Competency Planning**: Essential role planning including mission-critical positions, specialised expertise, and key capability preservation
-- **Organisational Design and Structure": Structure planning including organisational architecture, role definition, and reporting relationship optimisation
+- **Organisational Design and Structure**: Structure planning including organisational architecture, role definition, and reporting relationship optimisation
 
 **Functional and Operational Workforce Planning**
-- **Technical and specialised Skills Planning**: Technical workforce planning including engineering capabilities, IT skills, and specialised expertise development
+- **Technical and Specialised Skills Planning**: Technical workforce planning including engineering capabilities, IT skills, and specialised expertise development
 - **Sales and Customer-Facing Teams**: Customer team planning including sales force optimisation, customer service capabilities, and client relationship management
 - **Operations and Production Workforce**: Operational workforce planning including production capacity, operational efficiency, and service delivery capabilities
 
@@ -103,7 +103,7 @@ The Workforce Planning Brainstorming Skill specialises in systematic analysis an
 
 ### Workforce Efficiency and Productivity Metrics
 - **Employee Productivity and Performance**: Track productivity including performance metrics, productivity indicators, and output measurement
-- **Workforce utilisation and Capacity**: Monitor utilisation including capacity planning, resource optimisation, and efficiency measurement
+- **Workforce Utilisation and Capacity**: Monitor utilisation including capacity planning, resource optimisation, and efficiency measurement
 - **Skills Development and Competency Growth**: Measure development including skill advancement, competency improvement, and capability enhancement
 
 ### Talent Acquisition and Retention Indicators
@@ -120,7 +120,7 @@ The Workforce Planning Brainstorming Skill specialises in systematic analysis an
 
 ### Strategic Alignment and Business Integration
 - **Clear Business Strategy Alignment**: Ensure workforce planning aligns with business strategy including objective alignment, capability matching, and strategic coherence
-- **Leadership Commitment and Support**: Secure leadership commitment including executive sponsorship, resource allocation, and strategic prioritization
+- **Leadership Commitment and Support**: Secure leadership commitment including executive sponsorship, resource allocation, and strategic prioritisation
 - **Cross-Functional Collaboration**: Foster collaboration including business unit engagement, HR partnership, and cross-functional coordination
 
 ### Data-Driven Planning and Analysis
@@ -130,7 +130,7 @@ The Workforce Planning Brainstorming Skill specialises in systematic analysis an
 
 ### Employee-Centric Approach
 - **Employee Development and Career Growth**: Focus on employee development including career planning, skill enhancement, and growth opportunities
-- **Employee Experience and Engagement**: Prioritize experience including engagement improvement, satisfaction enhancement, and culture development
+- **Employee Experience and Engagement**: Prioritise experience including engagement improvement, satisfaction enhancement, and culture development
 - **Diversity, Equity, and Inclusion**: Ensure inclusive practices including diverse talent acquisition, equitable treatment, and inclusive culture building
 
 ## Advanced Features
@@ -140,9 +140,9 @@ The Workforce Planning Brainstorming Skill specialises in systematic analysis an
 - **Natural Language Workforce Analytics**: Implement NLP for workforce analysis including sentiment analysis, feedback processing, and workforce intelligence
 - **Computer Vision Performance Assessment**: Use computer vision for performance analysis including behaviour analysis, engagement assessment, and productivity monitoring
 
-### Predictive Talent Analytics and optimisation
+### Predictive Talent Analytics and Optimisation
 - **Predictive Employee Performance**: Implement predictive performance analytics including performance forecasting, potential assessment, and success prediction
-- **Intelligent Workforce optimisation**: Create intelligent optimisation including automatic workforce allocation, dynamic skill matching, and adaptive planning
+- **Intelligent Workforce Optimisation**: Create intelligent optimisation including automatic workforce allocation, dynamic skill matching, and adaptive planning
 - **Real-Time Workforce Intelligence**: Develop real-time workforce intelligence including immediate insights, dynamic adjustments, and responsive planning
 
 ### Integrated Talent Ecosystems and Networks

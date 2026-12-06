@@ -1,4 +1,4 @@
-﻿# Data Governance Act Compliance Brainstorming Skill
+# Data Governance Act Compliance Brainstorming Skill
 
 ## Purpose
 
@@ -46,7 +46,7 @@ The Data Governance Act Compliance Brainstorming Skill specialises in European d
 ### Data Governance Act Pillar Integration
 
 **Public Sector Data Re-use (Chapter II)**
-- **Data Asset Cataloguing**: Create comprehensive catalogues of public sector data assets with metadata and access conditions
+- **Data Asset Catalogueuing**: Create comprehensive catalogues of public sector data assets with metadata and access conditions
 - **Re-use Request Processing**: Implement efficient processes for handling public sector data re-use requests and access provision
 - **Exclusive Arrangement Management**: Manage exclusive arrangements for public sector data re-use in compliance with regulatory requirements
 
@@ -138,7 +138,7 @@ The Data Governance Act Compliance Brainstorming Skill specialises in European d
 ### Intelligent Data Governance Automation
 - **AI-Powered Consent Management**: Use artificial intelligence for intelligent consent management and automated privacy preference enforcement
 - **Automated Compliance Monitoring**: Implement AI systems for continuous monitoring of Data Governance Act compliance across all data processing activities
-- **Smart Data Cataloguing**: Use machine learning for automated data asset discovery, cataloguing, and metadata generation
+- **Smart Data Catalogueuing**: Use machine learning for automated data asset discovery, catalogueuing, and metadata generation
 
 ### Adaptive Data Sharing Frameworks
 - **Dynamic Data Access Controls**: Implement systems for dynamically adapting data access controls based on use case, user, and context

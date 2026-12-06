@@ -1,4 +1,4 @@
-﻿# Crisis Management Brainstorming Skill
+# Crisis Management Brainstorming Skill
 
 ## Purpose
 
@@ -137,7 +137,7 @@ The Crisis Management Brainstorming Skill specialises in comprehensive emergency
 
 ### Predictive Crisis Management
 - **Early Warning Systems**: Implement sophisticated monitoring systems for early detection of potential crisis indicators
-- **Scenario Modeling**: Use advanced modeling for predicting crisis evolution and testing response strategy effectiveness
+- **Scenario Modelling**: Use advanced modelling for predicting crisis evolution and testing response strategy effectiveness
 - **Risk Integration**: Integrate crisis management with enterprise risk management for comprehensive risk and crisis preparedness
 
 ### Adaptive Response Capabilities

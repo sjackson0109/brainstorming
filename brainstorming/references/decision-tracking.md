@@ -1,4 +1,4 @@
-﻿# Decision Tracking System Brainstorming Skill
+# Decision Tracking System Brainstorming Skill
 
 ## Purpose
 
@@ -91,7 +91,7 @@ The Decision Tracking System Brainstorming Skill specialises in comprehensive de
 
 ### Analytics and Business Intelligence
 - **Decision Analytics Dashboards**: Create comprehensive dashboards providing visibility into decision patterns and outcomes
-- **Predictive Decision Modeling**: Use machine learning for predicting decision outcomes based on historical patterns and contextual factors
+- **Predictive Decision Modelling**: Use machine learning for predicting decision outcomes based on historical patterns and contextual factors
 - **Real-time Decision Monitoring**: Implement systems providing real-time monitoring of decision implementation progress and early outcome indicators
 
 ### Knowledge Management Integration
@@ -121,7 +121,7 @@ The Decision Tracking System Brainstorming Skill specialises in comprehensive de
 ### Cultural Integration and Adoption
 - **Decision Transparency Culture**: Foster organisational culture that values decision transparency and learning from both successes and failures
 - **Continuous Learning Mindset**: Encourage mindset focused on continuous improvement in decision-making through systematic learning
-- **Leadership Modeling**: Ensure leadership demonstrates commitment to decision tracking and learning through their own decision-making practices
+- **Leadership Modelling**: Ensure leadership demonstrates commitment to decision tracking and learning through their own decision-making practices
 
 ### Process Integration and Workflow
 - **Natural Workflow Integration**: Integrate decision tracking into natural decision-making workflows minimising additional administrative burden

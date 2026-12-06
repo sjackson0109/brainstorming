@@ -1,4 +1,4 @@
-﻿# GDPR Compliance Frameworks Brainstorming Skill
+# GDPR Compliance Frameworks Brainstorming Skill
 
 ## Purpose
 

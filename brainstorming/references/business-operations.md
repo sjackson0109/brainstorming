@@ -1,9 +1,6 @@
-﻿---
-name: brainstorming-business-operations
-description: "Focused brainstorming for business operations and process optimisation. Covers process design, workflow optimisation, internal systems, operational planning, and efficiency improvements through structured dialogue."
----
-
 # Business Operations Brainstorming
+
+> Focused brainstorming for business operations and process optimisation. Covers process design, workflow optimisation, internal systems, operational planning, and efficiency improvements through structured dialogue.
 
 ## Activation Triggers
 
@@ -30,10 +27,10 @@ This skill responds to business operations brainstorming requests:
 - Communication and collaboration processes
 
 **What this doesn't cover:**
-- Product features and development (use Product Development Brainstorming)
-- Technical system architecture (use Technical Architecture Brainstorming)
-- Market strategy and customer-facing activities (use Commercial Strategy Brainstorming)
-- Long-term strategic direction (use Strategic Planning Brainstorming)
+- Product features and development (→ `product-development.md`)
+- Technical system architecture (→ `technical-architecture.md`)
+- Market strategy and customer-facing activities (→ `commercial-strategy.md`)
+- Long-term strategic direction (→ `strategic-planning.md`)
 
 ## Conversation Rules
 

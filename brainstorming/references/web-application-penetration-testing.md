@@ -62,9 +62,9 @@ The Web Application Penetration Testing Brainstorming Skill specialises in compr
 - **Customer-Facing Application Security**: Testing of e-commerce platforms, customer portals, and public-facing web services
 - **SaaS Application Security Assessment**: Multi-tenant application testing with focus on data isolation and privilege escalation
 
-### Specialized Web Technology Testing
+### Specialised Web Technology Testing
 - **Single Page Application (SPA) Security**: Testing React, Angular, and Vue.js applications for client-side vulnerabilities and API security
-- **Mobile Web Application Testing**: Assessment of responsive web applications and mobile-optimized interfaces
+- **Mobile Web Application Testing**: Assessment of responsive web applications and mobile-optimised interfaces
 - **Rich Internet Application Testing**: Testing applications using WebSocket, Server-Sent Events, and real-time communication protocols
 
 ### Compliance and Regulatory Testing

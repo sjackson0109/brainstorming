@@ -1,4 +1,4 @@
-﻿# Cultural Intelligence System Brainstorming Skill
+# Cultural Intelligence System Brainstorming Skill
 
 ## Purpose
 
@@ -12,7 +12,7 @@ The Cultural Intelligence System Brainstorming Skill specialises in systematic c
 - **Cross-Cultural Skill Development**: Develop practical skills for effective interaction, communication, and collaboration across cultural contexts
 
 ### Intelligent Cultural Navigation Framework
-- **Cultural Context Recognition**: Quickly identify and interpret cultural cues, communication styles, and behavioral expectations in different contexts
+- **Cultural Context Recognition**: Quickly identify and interpret cultural cues, communication styles, and behavioural expectations in different contexts
 - **Adaptive Communication Strategy**: Develop sophisticated communication approaches that adapt to different cultural communication preferences and styles
 - **Cultural Relationship Building**: Create effective strategies for building trust, rapport, and meaningful relationships across cultural differences
 
@@ -137,7 +137,7 @@ The Cultural Intelligence System Brainstorming Skill specialises in systematic c
 
 ### Predictive Cultural Intelligence
 - **Cultural Trend Analysis**: Use predictive analytics for anticipating cultural evolution and changing cultural dynamics
-- **Cultural Scenario Modeling**: Create sophisticated models for predicting cultural responses and cultural interaction outcomes
+- **Cultural Scenario Modelling**: Create sophisticated models for predicting cultural responses and cultural interaction outcomes
 - **Cultural Risk Assessment**: Develop predictive capabilities for identifying potential cultural risks and challenges in strategic initiatives
 
 ### Dynamic Cultural Adaptation Systems

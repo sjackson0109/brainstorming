@@ -1,4 +1,4 @@
-﻿# Lean Startup Methodology Brainstorming Skill
+# Lean Startup Methodology Brainstorming Skill
 
 ## Purpose
 
@@ -137,11 +137,11 @@ The Lean Startup Methodology Brainstorming Skill specialises in rapid experiment
 
 ### AI-Enhanced Lean Startup Analytics
 - **Machine Learning Customer Insight Generation**: Use machine learning for analysing customer feedback and behaviour patterns identifying opportunities and concerns
-- **Predictive Product-Market Fit Modeling**: Implement predictive analytics forecasting product-market fit probability based on early customer adoption patterns
+- **Predictive Product-Market Fit Modelling**: Implement predictive analytics forecasting product-market fit probability based on early customer adoption patterns
 - **Automated Experimentation and Optimisation**: Create automated systems for A/B testing and optimisation reducing manual experiment management overhead
 
 ### Advanced Customer Development and Validation
-- **Behavioral Economics and Customer Psychology**: Apply behavioural economics principles understanding customer decision-making and optimising value proposition design
+- **Behavioural Economics and Customer Psychology**: Apply behavioural economics principles understanding customer decision-making and optimising value proposition design
 - **Network Effect and Platform Strategy**: Use lean methodology for validating network effects and platform strategies including multi-sided market development
 - **Global Market Validation**: Implement lean approaches for global market expansion including cross-cultural validation and localisation testing
 

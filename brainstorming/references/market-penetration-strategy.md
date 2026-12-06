@@ -1,4 +1,4 @@
-﻿# Market Penetration Strategy Brainstorming Skill
+# Market Penetration Strategy Brainstorming Skill
 
 ## Purpose
 

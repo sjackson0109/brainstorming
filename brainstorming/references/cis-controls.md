@@ -1,8 +1,8 @@
-﻿# CIS Critical Security Controls Brainstorming Skill
+# CIS Critical Security Controls Brainstorming Skill
 
 ## Purpose
 
-The CIS Critical Security Controls Brainstorming Skill integrates cybersecurity best practices into strategic thinking through systematic application of the centre for Internet Security (CIS) Critical Security Controls framework. This skill ensures that all strategic initiatives incorporate robust cybersecurity considerations, threat modeling, and defensive strategies aligned with internationally recognised security standards.
+The CIS Critical Security Controls Brainstorming Skill integrates cybersecurity best practices into strategic thinking through systematic application of the centre for Internet Security (CIS) Critical Security Controls framework. This skill ensures that all strategic initiatives incorporate robust cybersecurity considerations, threat modelling, and defensive strategies aligned with internationally recognised security standards.
 
 ## Core Capabilities
 
@@ -80,7 +80,7 @@ The CIS Critical Security Controls Brainstorming Skill integrates cybersecurity 
 ### Technology Sector
 - **Software Development Security**: Integrate CIS controls into software development lifecycle and DevSecOps strategies
 - **Cloud Security Strategy**: Apply CIS controls to cloud adoption, migration, and multi-cloud management strategies
-- **Data centre Security**: Use CIS framework for data centre modernisation and hybrid infrastructure strategies
+- **Data Centre Security**: Use CIS framework for data centre modernisation and hybrid infrastructure strategies
 
 ## Technology Integration
 
@@ -136,7 +136,7 @@ The CIS Critical Security Controls Brainstorming Skill integrates cybersecurity 
 ## Advanced Features
 
 ### Adaptive Security Strategy
-- **Dynamic Threat Modeling**: Continuously update security strategies based on emerging threats and attack patterns
+- **Dynamic Threat Modelling**: Continuously update security strategies based on emerging threats and attack patterns
 - **Context-Aware Security Controls**: Adapt CIS control implementation based on specific industry, regulatory, and organisational contexts
 - **Security Strategy Evolution**: Systematically evolve security strategies as technology and threat landscapes change
 

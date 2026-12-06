@@ -1,4 +1,4 @@
-﻿# User Experience Design Brainstorming Skill
+# User Experience Design Brainstorming Skill
 
 ## Purpose
 
@@ -57,7 +57,7 @@ The User Experience Design Brainstorming Skill specialises in creating human-cen
 
 **Emerging Technology and Innovation**
 - **Augmented and Virtual Reality UX**: Immersive experience design including AR/VR interfaces, spatial design, and immersive interaction patterns
-- **AI and Machine Learning Integration**: AI-powered UX including intelligent interfaces, personalization, and predictive user experiences
+- **AI and Machine Learning Integration**: AI-powered UX including intelligent interfaces, personalisation, and predictive user experiences
 - **IoT and Connected Device Design**: Internet of Things UX including connected device interfaces, smart home experiences, and ambient computing
 
 ## Industry Applications
@@ -130,14 +130,14 @@ The User Experience Design Brainstorming Skill specialises in creating human-cen
 
 ### Strategic Design Integration
 - **Business Objective Alignment**: Align design with business goals including strategic objective support, user need balancing, and value creation
-- **Design System and Consistency**: Maintain design consistency including component standardization, brand coherence, and scalable design solutions
+- **Design System and Consistency**: Maintain design consistency including component standardisation, brand coherence, and scalable design solutions
 - **Innovation and Future-Forward Thinking**: Foster design innovation including emerging technology adoption, future trend integration, and innovative solution development
 
 ## Advanced Features
 
-### AI-Enhanced UX Design and Personalization
-- **Machine Learning User Personalization**: Use machine learning for personalized experiences including adaptive interfaces, recommendation systems, and dynamic content optimisation
-- **Natural Language Processing for Content**: Implement NLP for content optimisation including readability analysis, content personalization, and automated content generation
+### AI-Enhanced UX Design and Personalisation
+- **Machine Learning User Personalisation**: Use machine learning for personalised experiences including adaptive interfaces, recommendation systems, and dynamic content optimisation
+- **Natural Language Processing for Content**: Implement NLP for content optimisation including readability analysis, content personalisation, and automated content generation
 - **Computer Vision User Behaviour Analysis**: Use computer vision for user analysis including facial expression recognition, gesture tracking, and visual attention analysis
 
 ### Predictive UX and Intelligent Interfaces

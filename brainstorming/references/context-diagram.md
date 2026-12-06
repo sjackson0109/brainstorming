@@ -1,4 +1,4 @@
-﻿# Context-Aware Diagram Generation Brainstorming Skill
+# Context-Aware Diagram Generation Brainstorming Skill
 
 ## Purpose
 

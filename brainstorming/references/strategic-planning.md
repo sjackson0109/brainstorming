@@ -1,9 +1,6 @@
-﻿---
-name: brainstorming-strategic-planning
-description: "Focused brainstorming for strategic and long-term planning. Covers market entry, expansion strategy, competitive positioning, high-level direction, and long-term business strategy through structured dialogue."
----
-
 # Strategic Planning Brainstorming
+
+> Focused brainstorming for strategic and long-term planning. Covers market entry, expansion strategy, competitive positioning, high-level direction, and long-term business strategy through structured dialogue.
 
 ## Activation Triggers
 
@@ -30,10 +27,10 @@ This skill responds to strategic planning brainstorming requests:
 - Strategic risk assessment and scenario planning
 
 **What this doesn't cover:**
-- Detailed product features (use Product Development Brainstorming)
-- Technical implementation details (use Technical Architecture Brainstorming)
-- Day-to-day operations (use Business Operations Brainstorming)
-- Tactical marketing execution (use Commercial Strategy Brainstorming)
+- Detailed product features (→ `product-development.md`)
+- Technical implementation details (→ `technical-architecture.md`)
+- Day-to-day operations (→ `business-operations.md`)
+- Tactical marketing execution (→ `commercial-strategy.md`)
 
 ## Conversation Rules
 

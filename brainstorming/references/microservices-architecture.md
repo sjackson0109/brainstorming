@@ -1,4 +1,4 @@
-﻿# Microservices Architecture Brainstorming Skill
+# Microservices Architecture Brainstorming Skill
 
 ## Purpose
 
@@ -64,7 +64,7 @@ The Microservices Architecture Brainstorming Skill specialises in distributed sy
 
 ### Technology and Software Platforms
 - **Software-as-a-Service (SaaS) Platforms**: Design SaaS applications using microservices for multi-tenancy and scalability
-- **E-commerce and Digital Platforms**: Implement e-commerce platforms including product catalog, payment processing, and order management services
+- **E-commerce and Digital Platforms**: Implement e-commerce platforms including product catalogue, payment processing, and order management services
 - **Social Media and Content Platforms**: Build social media platforms including user management, content delivery, and real-time messaging services
 
 ### Enterprise Applications and Systems

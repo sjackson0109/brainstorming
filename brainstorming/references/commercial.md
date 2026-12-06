@@ -1,9 +1,6 @@
-﻿---
-name: brainstorming-commercial
-description: "Focused brainstorming for commercial strategies. Activated by 'brainstorm marketing...', 'brainstorm sales...', 'brainstorm go-to-market...'. Handles marketing campaigns, sales processes, customer acquisition, and revenue strategies."
----
-
 # Commercial Strategy Brainstorming
+
+> Focused brainstorming for commercial strategies. Activated by 'brainstorm marketing...', 'brainstorm sales...', 'brainstorm go-to-market...'. Handles marketing campaigns, sales processes, customer acquisition, and revenue strategies.
 
 ## Activation
 

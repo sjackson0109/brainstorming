@@ -1,4 +1,4 @@
-﻿# Innovation Labs
+# Innovation Labs
 
 ## Purpose
 Innovation labs serve as dedicated environments for experimental thinking, rapid prototyping, and breakthrough innovation. This brainstorming skill enables teams to design, establish, and operate innovation laboratories that foster creative exploration, test new concepts, and develop transformative solutions through structured experimentation and collaborative innovation processes.

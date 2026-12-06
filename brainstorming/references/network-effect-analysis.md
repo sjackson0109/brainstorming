@@ -1,4 +1,4 @@
-﻿# Network Effect Analysis Brainstorming Skill
+# Network Effect Analysis Brainstorming Skill
 
 ## Purpose
 
@@ -142,7 +142,7 @@ The Network Effect Analysis Brainstorming Skill specialises in network dynamics 
 
 ### Advanced Network Models and Dynamics
 - **Complex Network Theory Application**: Apply complex network theory including small-world networks and scale-free network characteristics
-- **Network Simulation and Modeling**: Create network simulation models predicting growth dynamics and intervention effects
+- **Network Simulation and Modelling**: Create network simulation models predicting growth dynamics and intervention effects
 - **Multi-Layer Network Analysis**: Analyse multi-layer networks including overlapping communities and cross-platform network effects
 
 ### Blockchain and Decentralised Networks

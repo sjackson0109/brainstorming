@@ -1,4 +1,4 @@
-﻿# Regulatory Technology Brainstorming Skill
+# Regulatory Technology Brainstorming Skill
 
 ## Purpose
 

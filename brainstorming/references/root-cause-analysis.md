@@ -1,4 +1,4 @@
-﻿# Root Cause Analysis Brainstorming Skill
+# Root Cause Analysis Brainstorming Skill
 
 ## Purpose
 
@@ -86,7 +86,7 @@ The Root Cause Analysis Brainstorming Skill specialises in systematic investigat
 
 ### Data Analytics and Investigation Platforms
 - **Advanced Data Analytics for RCA**: Use advanced analytics platforms including statistical analysis, pattern recognition, and correlation analysis
-- **Timeline and Event Reconstruction Tools**: Implement event reconstruction tools including timeline visualization, sequence analysis, and dependency mapping
+- **Timeline and Event Reconstruction Tools**: Implement event reconstruction tools including timeline visualisation, sequence analysis, and dependency mapping
 - **Evidence Management and Documentation**: Use evidence management systems including digital evidence collection, documentation systems, and audit trail maintenance
 
 ### AI and Machine Learning for Causal Analysis

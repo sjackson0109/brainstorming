@@ -1,4 +1,4 @@
-﻿# Crowdsourced Validation System Brainstorming Skill
+# Crowdsourced Validation System Brainstorming Skill
 
 ## Purpose
 
@@ -147,7 +147,7 @@ The Crowdsourced Validation System Brainstorming Skill specialises in collective
 
 ### Predictive Validation Analytics
 - **Validation Outcome Prediction**: Use machine learning for predicting validation outcomes and optimising validation design
-- **Participant Behaviour Modeling**: Model participant engagement patterns for improving validation community management
+- **Participant Behaviour Modelling**: Model participant engagement patterns for improving validation community management
 - **Quality Prediction Systems**: Predict validation quality and reliability before full validation completion
 
 The Crowdsourced Validation System Brainstorming Skill represents powerful methodology for enhancing decision-making quality through collective intelligence and distributed expertise. Through systematic engagement of diverse stakeholder communities, this skill provides robust validation capabilities that improve strategic outcomes while building stakeholder engagement and organisational learning capacity.

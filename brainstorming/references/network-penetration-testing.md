@@ -63,7 +63,7 @@ The Network Penetration Testing Brainstorming Skill specialises in comprehensive
 - **Cloud-Hybrid Network Testing**: Assessment of hybrid cloud environments including VPN connections and cloud integration security
 
 ### Critical Infrastructure Testing
-- **Industrial Control System (ICS) Network Testing**: Specialized assessment of operational technology networks with safety-first approaches
+- **Industrial Control System (ICS) Network Testing**: Specialised assessment of operational technology networks with safety-first approaches
 - **Financial Services Network Security**: Testing of high-security financial networks with compliance considerations and minimal disruption
 - **Healthcare Network Assessment**: Patient data protection focused testing with HIPAA compliance and operational continuity requirements
 
@@ -76,7 +76,7 @@ The Network Penetration Testing Brainstorming Skill specialises in comprehensive
 
 ### Network Compromise Effectiveness
 - **Network Access Achievement**: Successful demonstration of network penetration from external or simulated insider attack positions
-- **Credential Harvesting Success**: Effective extraction and utilization of network credentials for authorized testing purposes
+- **Credential Harvesting Success**: Effective extraction and utilisation of network credentials for authorized testing purposes
 - **Lateral Movement Demonstration**: Successful progression through network segments demonstrating security control bypass capabilities
 
 ### Infrastructure Security Assessment

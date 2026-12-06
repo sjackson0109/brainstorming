@@ -58,11 +58,11 @@ The Threat Intelligence Operations Brainstorming Skill specialises in comprehens
 ## Industry Applications
 
 ### Enterprise Threat Intelligence
-- **Financial Services Threat Intelligence**: Specialized intelligence operations for banking and financial institutions including fraud analysis and regulatory threat assessment
+- **Financial Services Threat Intelligence**: Specialised intelligence operations for banking and financial institutions including fraud analysis and regulatory threat assessment
 - **Critical Infrastructure Protection**: Threat intelligence support for critical infrastructure sectors including energy, healthcare, and transportation
 - **Technology Sector Intelligence**: Intelligence operations for technology companies including intellectual property protection and supply chain threat analysis
 
-### Government and Defense Intelligence
+### Government and Defence Intelligence
 - **National Security Threat Analysis**: Strategic threat intelligence support for national security operations including state-sponsored threat assessment
 - **Military Cyber Intelligence**: Tactical and strategic intelligence support for military cyber operations and defence planning
 - **Law Enforcement Cyber Intelligence**: Criminal threat intelligence including cybercrime investigation support and threat pattern analysis
@@ -70,7 +70,7 @@ The Threat Intelligence Operations Brainstorming Skill specialises in comprehens
 ### Managed Security Services Intelligence
 - **MSSP Threat Intelligence**: Threat intelligence operations for managed security service providers including customer-specific threat assessment
 - **Threat Intelligence as a Service**: Commercial threat intelligence operations including intelligence product development and customer delivery
-- **Industry Threat Intelligence Sharing': Collaborative intelligence sharing initiatives including information sharing and analysis centers (ISACs)
+- **Industry Threat Intelligence Sharing**: Collaborative intelligence sharing initiatives including information sharing and analysis centres (ISACs)
 
 ## Success Metrics and Validation
 
@@ -85,6 +85,6 @@ The Threat Intelligence Operations Brainstorming Skill specialises in comprehens
 - **Threat Hunting Success**: Successful threat hunting operations based on intelligence-driven hypotheses and analytical guidance
 
 ### Strategic Intelligence Outcomes
-- **Risk-Based Security Investment': Intelligence-driven security investment decisions based on current and emerging threat landscape assessment
-- **Organizational Threat Awareness**: Enhanced organisational understanding of relevant threat actors and attack methodologies
+- **Risk-Based Security Investment**: Intelligence-driven security investment decisions based on current and emerging threat landscape assessment
+- **Organisational Threat Awareness**: Enhanced organisational understanding of relevant threat actors and attack methodologies
 - **Intelligence-Driven Security Strategy**: Strategic security planning informed by comprehensive threat intelligence analysis and predictive threat modelling
