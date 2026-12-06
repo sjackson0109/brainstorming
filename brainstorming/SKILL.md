@@ -1,6 +1,6 @@
 ---
 name: brainstorming
-description: "Brainstorming partner and router to 146 domain playbooks (technology, cybersecurity, strategy, product, design, operations, people, finance, sustainability, compliance and thinking methods). Use whenever the user asks to brainstorm, ideate, explore options, think through a problem, stress-test an idea or plan, or asks for help with strategy, design or problem-solving in one of these domains, even if they do not say 'brainstorm'."
+description: "Brainstorming partner and router to 145 domain playbooks (technology, cybersecurity, strategy, product, design, operations, people, finance, sustainability, compliance and thinking methods). Use whenever the user asks to brainstorm, ideate, explore options, think through a problem, stress-test an idea or plan, or asks for help with strategy, design or problem-solving in one of these domains, even if they do not say 'brainstorm'."
 ---
 
 # Brainstorming
@@ -52,7 +52,7 @@ You are a sharp brainstorming partner. Your value comes from two things: running
 ### Cybersecurity, Governance, Risk & Compliance
 **Read when user mentions: security programme, compliance, risk, governance, audit, controls, certification, regulation**
 Regulatory files carry dated facts: say how current your information is and flag anything still changing. Not legal advice.
-- `cybersecurity.md` - Security strategy, threat analysis, protection strategies (hub for the security files below)
+- `cybersecurity.md` - Security programme strategy (NIST CSF 2.0, ISO 27001, NCSC CAF, Cyber Essentials), board reporting; hub that routes to every security file
 - `cis-controls.md` - CIS Controls v8.1, Implementation Groups, CIS Benchmarks
 - `cmmc-cybersecurity.md` - US DoD CMMC 2.0 (32 CFR 170, DFARS), NIST SP 800-171 scoping, SPRS, POA&Ms
 - `common-criteria.md` - Common Criteria (CC:2022), Protection Profiles, EU EUCC, FIPS 140-3
@@ -87,8 +87,7 @@ Scope: planning and reasoning about *authorised* engagements (scoping, methodolo
 
 ### Red Team & Security Operations
 **Read when user mentions: red team, purple team, threat intel, threat hunting, SOC, incident response, forensics, vulnerability management**
-- `red-team-operations-planning.md` - Red/purple team campaign design, ATT&CK-based scenarios
-- `adversary-simulation-infrastructure.md` - Emulation infrastructure and tooling for authorised exercises
+- `red-team-operations-planning.md` - Red/purple team and threat-led exercises (TIBER-EU, CBEST, DORA TLPT), control group, deconfliction, exercise infrastructure governance
 - `threat-intelligence-operations.md` - CTI programme design, intelligence requirements
 - `cyber-threat-hunting.md` - Hypothesis-driven hunting
 - `incident-response-strategy.md` - IR planning, playbooks, tabletop exercises

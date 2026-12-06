@@ -1,90 +1,83 @@
-# Cyber Threat Hunting Brainstorming Skill
+# Cyber Threat Hunting
 
-## Purpose
+> **Load when:** starting or maturing a threat hunting capability, writing hunt hypotheses, checking whether telemetry can support a hunt, planning ATT&CK-based hunt coverage, or turning hunt findings into durable detections.
+> **Not for:** producing threat intelligence and requirements (→ `threat-intelligence-operations.md`); SOC operating model and alert triage (→ `security-operations-center.md`); responding to a confirmed incident (→ `incident-response-strategy.md`); evidence handling for legal proceedings (→ `digital-forensics-analysis.md`); adversary emulation exercises (→ `red-team-operations-planning.md`).
+> **Boundary:** hunt only on systems and data the organisation owns or is authorised to monitor, within its monitoring policy, employee privacy notices and data-protection law (e.g. UK GDPR / GDPR for user activity data). Escalate a confirmed compromise to incident response rather than continuing to "hunt" it.
 
-The Cyber Threat Hunting Brainstorming Skill specialises in comprehensive proactive threat detection strategy and systematic adversary discovery operations. This skill empowers strategic thinking through hypothesis-driven threat hunting, behavioural analysis, and comprehensive threat detection methodologies for identifying advanced persistent threats and sophisticated attack campaigns.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time.
 
-### Strategic Threat Hunting Framework
-- **Hypothesis-Driven Threat Discovery**: Systematic development of threat hunting hypotheses based on threat intelligence, environmental indicators, and adversary behaviour patterns
-- **Behavioural Analysis and Anomaly Detection**: Strategic analysis of network and system behaviour to identify indicators of sophisticated adversary activity
-- **Intelligence-Driven Hunting Operations**: Integration of threat intelligence into proactive hunting activities including IOC development and TTP-based detection
+1. **Why hunt now?** A new threat report, an incident elsewhere in the sector, a red-team finding, a compliance expectation (the NCSC CAF v4.0, August 2025, expanded its threat hunting content), or a desire to find unknown compromise.
+2. **What telemetry do you actually have, and for how long?** EDR process and network events, Sysmon, Windows Security logs, DNS, proxy, NetFlow or Zeek, identity provider sign-ins, cloud audit logs (CloudTrail, Entra ID, M365 Unified Audit Log), SaaS logs. Retention decides how far back you can look.
+3. **Who hunts, and how much time do they have?** Dedicated hunters, SOC analysts on rotation, or an MSSP. Hunting that competes with alert queues rarely happens.
+4. **What happens to a finding?** Is there a detection engineering pipeline and an IR hand-off?
+5. **Which threats matter most?** Use CTI priorities or crown jewels to choose where to look first.
 
-### Advanced Threat Detection Methodology
-- **Multi-Source Data Integration**: Comprehensive analysis framework combining network logs, system events, security tool outputs, and threat intelligence feeds
-- **Timeline Analysis and Attack Reconstruction**: Systematic reconstruction of attack timelines including lateral movement patterns and persistence mechanisms
-- **Hunt Team Coordination and Methodology**: Strategic coordination of threat hunting activities including team workflow and collaborative analysis procedures
+## Frameworks and tools
 
-### Threat Hunting Technology Integration
-- **SIEM and Log Analysis Strategy**: Strategic utilisation of security information and event management platforms for large-scale threat hunting operations
-- **Endpoint Detection and Response Integration**: Comprehensive integration of EDR platforms for host-based threat hunting and forensic analysis
-- **Threat Hunting Platform Utilisation**: Strategic implementation of dedicated threat hunting platforms and custom analysis tools
+### Hunting process models
+- **PEAK** (Splunk SURGe, David Bianco and Ryan Fetterman, 2023): **Prepare → Execute → Act, with Knowledge** feeding every phase. Three hunt types: **hypothesis-driven**, **baseline** (exploratory data analysis of "normal"), and **model-assisted** (M-ATH, using ML or statistics). Hypotheses are structured with **ABLE**: Actor, Behaviour, Location, Evidence.
+- **TaHiTI** (Dutch financial sector, FI-ISAC NL, v1.0 December 2018): **Initiate → Hunt → Finalise**, intelligence-driven, explicitly focused on the upper layers of the Pyramid of Pain. A later revision exists; check the current version.
+- **Sqrrl Hunting Maturity Model** (HM0 Initial → HM4 Leading): use it to describe current state and the next step, e.g. moving from IOC sweeps (HM1) to hypothesis-driven procedures (HM2–HM3) to automating successful hunts (HM4).
+- **Pyramid of Pain** (Bianco): prioritise behaviours and tools over hashes and IPs.
 
-## Implementation Framework
+### Hypothesis template
+"**[Actor or archetype]** using **[ATT&CK technique]** against **[location: system, identity or data]** would leave **[evidence]** in **[data source]**; we expect normal to look like **[baseline]**."
 
-### Phase 1: Threat Hunting Planning and Intelligence Integration (70 minutes)
-- Develop comprehensive threat hunting strategy based on organisational risk profile and current threat landscape assessment
-- Integrate threat intelligence into hunting operations including IOC development, TTP mapping, and adversary profile analysis
-- Establish hunt team methodology including roles, responsibilities, and collaborative analysis procedures
+Example hypotheses to adapt (technique classes, not queries):
+| Hypothesis | ATT&CK area | Evidence and data |
+|---|---|---|
+| Credential theft tooling is accessing LSASS memory on servers | Credential Access (OS Credential Dumping) | EDR process-access events; Sysmon Event ID 10 |
+| Office or browser processes are spawning shells or script hosts | Execution | Parent-child process lineage from EDR |
+| Attackers are persisting through malicious OAuth app consent in M365 | Persistence / Credential Access (cloud) | Entra ID audit logs, consent grants, app permissions |
+| Kerberos service tickets are being requested in bulk for service accounts | Credential Access (Kerberoasting) | Domain controller event 4769 volumes and encryption types |
+| Remote management tools not on the approved list are in use | Command and Control / remote access software | EDR software inventory, DNS, proxy |
+| Data is being staged and sent to unusual cloud storage | Collection / Exfiltration | Proxy and DNS volumes per user, CASB logs |
 
-### Phase 2: Data Source Integration and Hunt Infrastructure (75 minutes)
-- Implement comprehensive data source integration including log aggregation, network monitoring, and endpoint telemetry collection
-- Deploy threat hunting technology stack including SIEM integration, EDR platform utilisation, and custom analysis tool development
-- Establish hunt data retention and analysis framework including historical data analysis and trend identification
+### Data-source readiness
+Before a hunt, score each required data source: **present / complete coverage / parsed / retained long enough / queryable at speed**. Tools such as **DeTT&CT** and the ATT&CK data components help map data sources to techniques. If a source fails, the hunt's first output is a logging requirement.
 
-### Phase 3: Proactive Hunting Operations and Continuous Improvement (85 minutes)
-- Execute systematic threat hunting campaigns including hypothesis development, data analysis, and threat validation
-- Perform comprehensive hunt result analysis including false positive reduction and hunting effectiveness measurement
-- Develop continuous improvement framework including hunt methodology refinement and detection enhancement
+### From hunt to detection (the Act phase)
+1. Write down the logic that separated malicious from benign, including the baseline used.
+2. Estimate false-positive volume against 30 days of data; tune or add context until triage is workable.
+3. Express it as a Sigma rule or native SIEM rule with ATT&CK tags, a triage guide and an owner.
+4. Test it, ideally by re-running the technique in a controlled purple-team session.
+5. Record what could not be detected and why (missing source, retention, parsing) as a logging requirement.
 
-## Key Techniques and Methodologies
+### Coverage and codification
+- Map hunts and detections onto **MITRE ATT&CK** (current release) in ATT&CK Navigator; prioritise techniques that CTI says matter and that have no detection.
+- Codify repeatable logic as **Sigma** rules (vendor-neutral; convert with pySigma or sigma-cli) so a successful hunt becomes a detection in any SIEM.
+- Use **CIS Controls v8.1** (Control 8: audit log management; Control 13: network monitoring and defence) to justify logging investment.
+- Tooling by context: SIEM query languages (KQL, SPL, ES|QL), Velociraptor or osquery for endpoint sweeps, Zeek for network metadata, Jupyter notebooks for baseline analysis.
 
-### Threat Hunting Methodologies
-- **MITRE ATT&CK Framework Integration**: Systematic hunting approach using ATT&CK techniques for comprehensive adversary behaviour detection
-- **Diamond Model Analysis**: Strategic application of Diamond Model methodology for threat actor analysis and hunt focus development
-- **Critical Security Control Validation**: Hunt-based validation of security control effectiveness and gap identification
+## Idea-generation moves
 
-### Data Analysis and Investigation Techniques
-- **Statistical Analysis and Baseline Development**: Establishment of behavioural baselines and statistical anomaly detection for threat identification
-- **Network Traffic Analysis**: Comprehensive network behaviour analysis including protocol analysis and communication pattern assessment
-- **Host-Based Artifact Analysis**: Systematic analysis of host-based indicators including process behaviour, file system changes, and registry modifications
+- **"One report, three hypotheses."** Take the latest relevant advisory and write three ABLE hypotheses at different points in the attack.
+- **"Hunt the gaps in the heatmap."** Pick techniques that are high-relevance and zero-coverage.
+- **"Baseline before you hunt."** Profile normal admin tool use, service-account behaviour or OAuth apps; anomalies become the next hypotheses.
+- **"Hunt your red team's path."** Re-run the hunting logic against the last red team or incident timeline: would it have caught them?
+- **"Identity first."** Many modern intrusions live in identity and SaaS logs, not endpoints; give cloud identity a hunt every cycle.
+- **"Ship or explain."** Every hunt ends with a detection shipped, a logging gap raised, or a documented reason why neither applies.
 
-### Hunt Operations and Team Coordination
-- **Hunt Campaign Management**: Strategic planning and execution of threat hunting campaigns including objective setting and success measurement
-- **Collaborative Analysis Procedures**: Team-based analysis methodologies including peer review and collaborative investigation techniques
-- **Hunt Documentation and Knowledge Management**: Systematic documentation of hunt procedures and knowledge transfer mechanisms
+## Challenge and pitfalls
 
-## Industry Applications
+- **IOC sweeps called hunting.** Searching for yesterday's hashes is useful hygiene but sits at the bottom of the Pyramid of Pain.
+- **Hunting without baselines.** Without knowing normal, every result is either nothing or noise.
+- **Hunts that never become detections.** Without the Act phase, the same hunt is repeated manually forever.
+- **Blind spots treated as clean.** "Found nothing" in a source with 30% coverage proves nothing; report coverage with the result.
+- **Privacy creep.** User-activity hunts need a lawful basis and proportionality; involve the DPO for broad user-behaviour analytics.
+- **Over-reliance on one vendor's telemetry.** EDR blind spots (unmanaged hosts, appliances, SaaS) are exactly where attackers sit.
+- **Red-team question:** "Which technique could an attacker use here that leaves no evidence in any source we retain?"
 
-### Enterprise Threat Hunting Operations
-- **Financial Services Threat Hunting**: Specialised threat hunting for banking and financial institutions including fraud detection and regulatory compliance
-- **Healthcare Threat Hunting**: Patient data protection focused hunting operations with HIPAA compliance and medical system security
-- **Critical Infrastructure Hunting**: Threat hunting for critical infrastructure sectors including utility and transportation system protection
+## Output shapes
 
-### Government and Defence Hunting Operations
-- **National Security Threat Hunting**: High-classification threat hunting operations with national security considerations
-- **Military Cyber Threat Hunting**: Defence-focused hunting operations including operational security and mission protection
-- **Intelligence Community Hunting**: Specialised hunting operations for intelligence agencies with counterintelligence considerations
+- **Hunt card:** title · hypothesis (ABLE) · ATT&CK technique · data sources and readiness score · analysis approach · result · detection or gap shipped · time spent.
+- **Data-source readiness matrix:** source × (present, coverage, parsed, retention, query speed).
+- **ATT&CK hunt and detection heatmap:** relevance from CTI × coverage, updated after each hunt cycle.
+- **Hunt backlog:** hypotheses ranked by threat relevance, impact and data readiness.
+- **Quarterly hunt report:** hunts run, findings, detections created, logging gaps raised, incidents escalated.
 
-### Technology and Cloud Environment Hunting
-- **Cloud-Based Threat Hunting**: Threat hunting in cloud environments including multi-tenant security and cloud-native threat detection
-- **Technology Company Hunting**: Intellectual property protection focused hunting including source code and research data protection
-- **Managed Security Services Hunting**: MSP-based threat hunting operations including customer environment protection and service delivery
+## Related references
 
-## Success Metrics and Validation
-
-### Threat Detection Effectiveness
-- **Advanced Threat Discovery**: Successful identification of sophisticated threats that bypass automated detection systems
-- **Dwell Time Reduction**: Measurable reduction in threat actor dwell time within organisational environments
-- **False Positive Optimisation**: Effective reduction of false positive alerts through refined hunting techniques and improved detection quality
-
-### Hunt Operations Maturity
-- **Hunt Team Capability Development**: Enhanced threat hunting team capabilities including analysis skills and investigation effectiveness
-- **Hunt Methodology Maturation**: Improved hunting procedures including standardised workflows and repeatable investigation processes
-- **Intelligence Integration Success**: Effective integration of threat intelligence into hunting operations with actionable hunt leads
-
-### Organisational Security Enhancement
-- **Detection Gap Identification**: Successful identification and remediation of security detection gaps through hunting activities
-- **Security Control Validation**: Hunt-based validation of security control effectiveness and identification of improvement opportunities
-- **Incident Response Integration**: Enhanced incident response capabilities through hunt-based threat discovery and investigation support
+`threat-intelligence-operations.md` · `security-operations-center.md` · `incident-response-strategy.md` · `digital-forensics-analysis.md` · `red-team-operations-planning.md`
