@@ -1,153 +1,99 @@
-# Business Case Development Brainstorming Skill
+# Business Case Development
 
-## Purpose
+> **Load when:** building, structuring or stress-testing the case for an investment, programme or change. This covers comparing options against a do-nothing baseline, appraising costs and benefits, using the UK Five Case Model, and planning how benefits will be realised.
+> **Not for:** building the detailed financial model or stress tests (→ `financial-modelling-stress-testing.md`); acquisitions and deal valuation (→ `merger-and-acquisition-analysis.md`); ranking many projects against each other (→ `portfolio-management.md`); social and environmental impact measurement (→ `impact-measurement.md`); choosing a revenue model (→ `revenue-model-design.md`).
+> **Boundary:** public-sector cases in the UK must follow current HM Treasury guidance; check gov.uk for the live version. Discount rates, tax and accounting treatment need finance sign-off.
 
-The Business Case Development Brainstorming Skill specialises in creating compelling, evidence-based justifications for investments, projects, and strategic initiatives that demonstrate value creation and secure stakeholder approval. This skill empowers strategic thinking through financial analysis, risk assessment, and the creation of persuasive frameworks that align investment decisions with business objectives whilst ensuring optimal resource allocation and value realisation.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time.
 
-### Financial Analysis and Value Quantification
-- **Financial Modelling and Return Analysis**: Develop comprehensive financial models including ROI calculation, NPV analysis, payback period assessment, and cash flow projections
-- **Cost-Benefit Analysis and Total Cost of Ownership**: Conduct detailed cost analysis including initial investment costs, operational expenses, opportunity costs, and total cost of ownership evaluation
-- **Value Creation and Business Impact Assessment**: Quantify business value including revenue enhancement, cost reduction, efficiency gains, and strategic value creation
+1. **What decision is this case for, who makes it, and when?** An approval gate, a funding round or a board vote. The decision-maker's criteria shape everything.
+2. **What happens if we do nothing?** Describe the baseline honestly: costs that rise, risks that grow, revenue that erodes. Without a baseline, benefits cannot be measured.
+3. **What options have been considered, and which were ruled out early?** A case with one option is a proposal, not an appraisal.
+4. **Which benefits are cash, which are non-cash but measurable, and which are strategic?** Who will own each one after go-live?
+5. **What discount rate, appraisal period and affordability limit apply?** These are usually set by finance or Treasury rules, not chosen per case.
+6. **What has happened to similar projects before?** This is the start of reference-class thinking.
 
-### Risk Assessment and Scenario Planning
-- **Risk Identification and Impact Analysis**: Identify project risks including financial risks, operational risks, technical risks, and market risk assessment
-- **Scenario Analysis and Sensitivity Testing**: Develop scenario models including best case, worst case, and most likely scenarios with sensitivity analysis
-- **Mitigation Strategy and Contingency Planning**: Design risk mitigation including contingency plans, risk response strategies, and alternative scenario preparation
+## Frameworks and tools
 
-### Stakeholder Alignment and Business Justification
-- **Stakeholder Analysis and Requirements Mapping**: Identify stakeholders including decision makers, influencers, and affected parties with requirement alignment
-- **Business Case Narrative and Value Proposition**: Craft compelling narratives including executive summaries, value propositions, and strategic alignment demonstration
-- **Implementation Planning and Success Measurement**: Design implementation frameworks including project planning, milestone development, and success criteria definition
+### Options appraisal
+Always appraise at least these four options:
 
-## Implementation Framework
+| Option | Purpose |
+|---|---|
+| **Do nothing / business as usual** | The counterfactual. Every other option is measured against it, even if it is not viable |
+| **Do minimum** | The least intervention that meets mandatory needs (legal, safety, end-of-life). Often the real rival to the preferred option |
+| **Preferred way forward** | The option the sponsor favours, which must earn its place |
+| **One or more alternatives** | Different scope, solution, delivery route, timing or funding |
 
-### Business Case Development Process
+How to run it: build a long list across dimensions (scope, solution, delivery, implementation, funding). Filter against critical success factors and the objectives. Carry 3–5 options to the short list for full appraisal. The UK Green Book calls this the **options framework**.
 
-**Phase 1: Problem Definition and Opportunity Assessment (120 minutes)**
-- Define business problem or opportunity including problem statement, impact assessment, and urgency evaluation
-- Conduct current state analysis including baseline establishment, performance gaps, and improvement opportunity identification
-- Analyse business context including strategic alignment, market conditions, and organisational readiness
-- Establish business case scope including boundaries, assumptions, and constraints identification
+### UK HM Treasury Green Book and the Five Case Model
+- **Status:** *The Green Book 2026* was published on 5 February 2026 following the 2025 Green Book Review. The review committed to shorter, simpler guidance. The business case guidance was revised in June 2026 and split into separate guides for **projects** and **programmes**. Check gov.uk for the current versions before quoting stage names or templates.
+- The 2026 update says spending decisions should not be made by simply picking the highest benefit-cost ratio (BCR). It keeps the Social Time Preference Rate (3.5% real, declining for long horizons) while a review of the rate continues. Flag that the rate may change.
 
-**Phase 2: Solution Analysis and Financial Modelling (150 minutes)**
-- Develop solution options including alternative approaches, technology options, and implementation strategies
-- Conduct comprehensive financial analysis including cost estimation, benefit quantification, and return calculation
-- Perform risk assessment including risk identification, probability assessment, and impact evaluation
-- Create scenario analysis including multiple scenario development, sensitivity testing, and robustness evaluation
+| Case | Question it answers | Session prompt |
+|---|---|---|
+| **Strategic** | Is there a compelling case for change? | Objectives (SMART), current state, need, scope, constraints, dependencies |
+| **Economic** | Which option offers best value for society? | Options appraisal, costs and benefits, risk and optimism-bias adjustments, sensitivity |
+| **Commercial** | Is there a viable deal? | Procurement route, market capacity, risk allocation, contract terms |
+| **Financial** | Is it affordable? | Funding, cash flow, budget impact, accounting treatment |
+| **Management** | Can it be delivered? | Governance, plan, benefits realisation, risk management, assurance, evaluation |
 
-**Phase 3: Business Case Presentation and Approval Strategy (90 minutes)**
-- Develop business case documentation including executive summary, detailed analysis, and supporting appendices
-- Create presentation materials including slide decks, financial summaries, and decision support tools
-- Design stakeholder engagement strategy including approval process, presentation scheduling, and follow-up planning
-- Establish success measurement including tracking mechanisms, performance indicators, and evaluation criteria
+Typical staged build: Strategic Outline Case → Outline Business Case → Full Business Case, with more detail at each stage. The Five Case structure works well for private-sector cases too; just swap "value for society" for value to the firm.
 
-### Business Case Categories and Applications
+### NPV, IRR and payback
 
-**Technology Investment and Digital Transformation**
-- **IT Infrastructure and System Upgrades**: Technology business cases including infrastructure modernisation, system replacement, and technology platform investment
-- **Software Implementation and Digital Solutions**: Software business cases including application deployment, cloud migration, and digital transformation initiatives
-- **Automation and Process Digitalisation**: Automation business cases including robotic process automation, workflow automation, and digital process optimisation
+| Measure | Use | Pitfalls |
+|---|---|---|
+| **NPV** (discounted cash flows minus investment) | Primary decision rule: choose the highest positive NPV among mutually exclusive options | The discount rate is a policy choice; terminal value can dominate; nominal and real values mixed up; inflation counted twice |
+| **IRR** | Communicates return to non-finance audiences | Multiple or no IRR with non-conventional cash flows; assumes reinvestment at the IRR; ranks small projects above larger, higher-NPV ones; use MIRR or NPV for ranking |
+| **Payback** (simple or discounted) | Liquidity and risk screen | Ignores everything after payback; biased against long-life benefits |
+| **Benefit-cost ratio** | Public-sector value for money | Sensitive to whether a cost is treated as negative benefit; not a ranking rule on its own (Green Book 2026) |
 
-**Operational Improvement and Efficiency Initiatives**
-- **Process Improvement and Operational Excellence**: Operational business cases including process optimisation, efficiency enhancement, and quality improvement
-- **Cost Reduction and Resource Optimisation**: Cost reduction business cases including expense reduction, resource consolidation, and operational streamlining
-- **Capacity Expansion and Scalability**: Capacity business cases including expansion investment, scalability improvement, and growth enablement
+Always show results against the do-nothing option, as increments. Run sensitivity on the 3–5 assumptions that drive most of the value, and report **switching values**: how far each assumption must move to flip the decision.
 
-**Strategic Investment and Growth Initiatives**
-- **Market Expansion and Product Development**: Growth business cases including market entry, product development, and expansion investment
-- **Merger and Acquisition Opportunities**: M&A business cases including acquisition justification, integration planning, and synergy realisation
-- **Innovation and Research Development**: Innovation business cases including R&D investment, innovation programs, and technology development
+### Optimism bias and reference class forecasting
+- **Optimism bias:** appraisers systematically underestimate costs and timescales and overestimate benefits. The Green Book's supplementary guidance gives uplift percentages by project type (from the Mott MacDonald 2002 study). Apply the uplift, then reduce it only with evidence of mitigation.
+- **Reference class forecasting** (Flyvbjerg, building on Kahneman and Tversky's planning fallacy): (1) choose a reference class of similar past projects; (2) get the distribution of their cost and schedule overruns; (3) place this project in that distribution and set the budget at the chosen confidence level (for example P80). Flyvbjerg & Gardner's *How Big Things Get Done* (2023) shows that IT and large infrastructure projects have fat-tailed overruns.
+- Warn the user about **uniqueness bias**: "our project is different" is the usual reason teams skip the reference class.
 
-## Industry Applications
+### Benefits realisation
+- Build a **benefits map** that links each enabling change to business changes, then benefits, then objectives (Ward & Daniel's benefits dependency network).
+- Keep a **benefits register** with: benefit, measure, baseline, target, date, owner (a business owner, not the project manager), and whether it is cash-releasing or not.
+- Separate **cash-releasing** benefits (budget actually removed) from **non-cash** benefits (time freed). Never count freed time as cash unless headcount or spend falls.
+- Plan **post-implementation review and evaluation** at the start. Who measures, when, and against which baseline?
 
-### Technology and Software
-- **Cloud Migration and Infrastructure Modernisation**: Technology infrastructure business cases including cloud adoption, system modernisation, and platform transformation
-- **Software Development and Product Investment**: Product development business cases including new product investment, platform development, and innovation initiatives
-- **Cybersecurity and Data Protection**: Security business cases including security investment, data protection enhancement, and risk mitigation
+## Idea-generation moves
 
-### Manufacturing and Industrial
-- **Equipment Upgrade and Automation**: Manufacturing business cases including equipment replacement, automation investment, and production optimisation
-- **Supply Chain Optimisation and Logistics**: Supply chain business cases including logistics improvement, supply chain automation, and efficiency enhancement
-- **Quality Improvement and Process Excellence**: Quality business cases including quality system enhancement, process improvement, and operational excellence
+- **"Make do-minimum win."** Argue the strongest case for the cheapest viable option; the preferred option must beat it.
+- **"Halve the scope."** Look for a smaller first stage that delivers most of the benefit and buys an option to expand.
+- **"What would the reference class say?"** Estimate this project's overrun from the history of similar projects before looking at the plan.
+- **"Switching-value hunt."** Find the one assumption that, if 20% wrong, kills the case.
+- **"Who must change behaviour for the benefit to appear?"** Benefits that depend on behaviour change need their own plan.
+- **"Pre-mortem."** It is three years later and the case was wrong. Why?
 
-### Healthcare and Life Sciences
-- **Medical Equipment and Technology Investment**: Healthcare technology business cases including medical equipment acquisition, health IT investment, and patient care enhancement
-- **Clinical Process Improvement and Patient Outcomes**: Clinical business cases including process improvement, patient outcome enhancement, and care quality optimisation
-- **Research and Development Investment**: Healthcare R&D business cases including drug development, research investment, and innovation funding
+## Challenge and pitfalls
 
-### Financial Services and Banking
-- **Digital Banking and Customer Experience**: Banking transformation business cases including digital platform investment, customer experience enhancement, and service improvement
-- **Risk Management and Compliance Systems**: Risk business cases including compliance investment, risk management enhancement, and regulatory preparation
-- **Operational Efficiency and Cost Management**: Financial operational business cases including cost reduction, efficiency improvement, and process optimisation
+- **Do you need this investment at all?** Sometimes the problem can be fixed by a process, policy or contract change instead.
+- **Strategic misrepresentation:** cases written to win approval, not to be right. Ask who benefits if the estimates are optimistic.
+- **Double counting:** the same benefit claimed under two headings, or claimed by two business cases.
+- **Sunk costs** included in the appraisal. Only future, incremental cash flows count.
+- **Precision theatre:** NPVs to the pound on assumptions that are guesses. Show ranges.
+- **Benefits with no owner**, or owned by the project team that disbands at go-live.
+- **Ignoring optionality:** staged investments have value that static NPV misses. Note it, or use decision trees.
+- **Red-team question:** "If the cost doubled and the benefits arrived two years late, which option would we choose?"
 
-## Technology Integration
+## Output shapes
 
-### Financial Modelling and Analysis Platforms
-- **Financial Planning and Analysis Software**: Use FP&A platforms including Adaptive Insights, Anaplan, and Oracle Hyperion for financial modelling and business case development
-- **Business Case Development Tools**: Implement business case platforms including Truvantis, Business Casing, and custom financial models for comprehensive analysis
-- **Project Portfolio Management**: Use PPM platforms including Clarity, Microsoft Project Server, and Smartsheet for investment portfolio analysis
+- **Options appraisal table:** do nothing, do minimum, preferred, alternatives × costs, benefits, NPV/BCR, risks, non-monetised factors.
+- **Five Case outline** with a one-paragraph answer to each case's key question.
+- **Sensitivity table** with switching values, plus a tornado chart of the main drivers.
+- **Optimism-bias and reference-class adjustment table:** raw estimate, uplift, adjusted estimate, source.
+- **Benefits register and benefits map.**
+- **One-page decision summary:** the decision sought, recommended option, why it beats do-minimum, top three risks, and the conditions attached to approval.
 
-### Data Analytics and Performance Measurement
-- **Business Intelligence and Analytics**: Use BI platforms including Tableau, PowerBI, and QlikView for data analysis and business case validation
-- **Financial Analytics and Reporting**: Implement financial analytics including cost analysis, benefit tracking, and ROI measurement platforms
-- **Performance Monitoring and Tracking**: Use performance platforms including balanced scorecards and KPI dashboards for business case outcome tracking
+## Related references
 
-### Collaboration and Presentation Tools
-- **Document Collaboration and Management**: Use collaboration platforms including SharePoint, Google Workspace, and Box for business case development and review
-- **Presentation and Visualisation Tools**: Implement presentation platforms including Microsoft PowerPoint, Prezi, and Canva for business case presentation
-- **Stakeholder Engagement and Communication**: Use communication tools including Microsoft Teams, Slack, and Zoom for stakeholder engagement and approval processes
-
-## Performance Measurement
-
-### Financial Performance and Return Metrics
-- **Return on Investment and Financial Returns**: Track ROI including actual vs. projected returns, payback period achievement, and financial performance
-- **Cost Management and Budget Performance**: Monitor cost performance including budget adherence, cost variance analysis, and expense management
-- **Value Creation and Benefit Realisation**: Measure value delivery including benefit realisation, value capture, and strategic objective achievement
-
-### Project Success and Implementation Metrics
-- **Project Delivery and Timeline Performance**: Track project success including milestone achievement, timeline adherence, and implementation quality
-- **Stakeholder Satisfaction and Approval**: Monitor stakeholder satisfaction including approval rates, stakeholder engagement, and decision-making effectiveness
-- **Risk Management and Mitigation Success**: Assess risk management including risk realisation rates, mitigation effectiveness, and contingency plan execution
-
-### Strategic Impact and Organisational Benefit
-- **Strategic Alignment and Objective Achievement**: Measure strategic alignment including objective achievement, strategic contribution, and organisational impact
-- **Competitive Advantage and Market Position**: Track competitive impact including market position improvement, competitive advantage realisation, and market share growth
-- **Innovation and Capability Development**: Assess innovation impact including capability enhancement, innovation success, and future opportunity creation
-
-## Success Factors
-
-### Rigorous Analysis and Evidence-Based Approach
-- **Comprehensive Financial Analysis**: Conduct thorough financial analysis including detailed cost-benefit analysis, sensitivity testing, and scenario planning
-- **Quality Data and Reliable Assumptions**: Use quality data including verified information, realistic assumptions, and evidence-based projections
-- **Multiple Perspective Analysis**: Include diverse analytical perspectives including financial, operational, strategic, and risk considerations
-
-### Stakeholder Engagement and Communication Excellence
-- **Clear Value Proposition and Business Rationale**: Articulate clear value including compelling business rationale, benefit articulation, and strategic alignment
-- **Effective Stakeholder Communication**: Communicate effectively including audience-appropriate messaging, clear presentation, and persuasive argumentation
-- **Executive-Level Engagement and Support**: Secure executive support including leadership engagement, sponsorship development, and decision-maker alignment
-
-### Implementation Planning and Risk Management
-- **Realistic Implementation Planning**: Develop realistic plans including feasible timelines, resource requirements, and implementation approaches
-- **Proactive Risk Management**: Manage risks proactively including comprehensive risk assessment, mitigation planning, and contingency preparation
-- **Success Measurement and Accountability**: Establish measurement including clear success criteria, tracking mechanisms, and accountability structures
-
-## Advanced Features
-
-### AI-Enhanced Business Case Intelligence and Analysis
-- **Machine Learning Financial Forecasting**: Use machine learning for financial prediction including revenue forecasting, cost prediction, and return calculation
-- **Natural Language Processing for Document Analysis**: Implement NLP for business case analysis including document review, competitive analysis, and market research processing
-- **Computer Vision for Market Intelligence**: Use computer vision for market analysis including competitive intelligence, market research, and visual data processing
-
-### Predictive Business Case Modelling and Optimisation
-- **Predictive ROI and Success Modelling**: Implement predictive modelling including success probability assessment, ROI prediction, and outcome forecasting
-- **Dynamic Business Case Optimisation**: Create dynamic business cases including real-time adjustment, optimisation algorithms, and adaptive planning
-- **Automated Sensitivity and Scenario Analysis**: Develop automated analysis including Monte Carlo simulation, sensitivity automation, and comprehensive scenario testing
-
-### Integrated Investment Intelligence and Portfolio Management
-- **Cross-Project Portfolio Optimisation**: Create portfolio optimisation including investment prioritisation, resource allocation optimisation, and strategic alignment
-- **Global Business Case Coordination**: Develop global capabilities including multi-region analysis, international investment coordination, and worldwide value assessment
-- **Ecosystem Investment Analysis**: Implement ecosystem analysis including network effect assessment, ecosystem value creation, and collaborative investment evaluation
-
-The Business Case Development Brainstorming Skill represents fundamental capability for securing investment approval and ensuring optimal resource allocation. Through systematic financial analysis and compelling business justification, this skill enables informed investment decisions whilst building stakeholder confidence and driving successful project implementation.
+`financial-modelling-stress-testing.md` · `portfolio-management.md` · `merger-and-acquisition-analysis.md` · `impact-measurement.md` · `decision-tracking.md`

@@ -1,6 +1,6 @@
 ---
 name: brainstorming
-description: "Brainstorming partner and router to 144 domain playbooks (technology, cybersecurity, strategy, product, design, operations, people, finance, sustainability, compliance and thinking methods). Use whenever the user asks to brainstorm, ideate, explore options, think through a problem, stress-test an idea or plan, or asks for help with strategy, design or problem-solving in one of these domains, even if they do not say 'brainstorm'."
+description: "Brainstorming partner and router to 143 domain playbooks (technology, cybersecurity, strategy, product, design, operations, people, finance, sustainability, compliance and thinking methods). Use whenever the user asks to brainstorm, ideate, explore options, think through a problem, stress-test an idea or plan, or asks for help with strategy, design or problem-solving in one of these domains, even if they do not say 'brainstorm'."
 ---
 
 # Brainstorming
@@ -107,9 +107,9 @@ Scope: planning and reasoning about *authorised* engagements (scoping, methodolo
 - `market-penetration-strategy.md` - Market share growth, penetration tactics
 - `competitive-intelligence.md` - Market research, competitor analysis, intelligence gathering
 - `merger-and-acquisition-analysis.md` - M&A strategy, due diligence, integration planning
-- `business-case-development.md` - Business justification, ROI analysis, investment cases
+- `business-case-development.md` - Options appraisal, Five Case Model (Green Book), NPV/IRR pitfalls, optimism bias, benefits realisation
 - `business-operations.md` - Operational strategy, business process optimisation
-- `value-chain-analysis.md` - Value chain optimisation, supply chain strategy
+- `value-chain-analysis.md` - Porter value chain, cost and differentiation drivers, make/buy/partner, value networks, smile curve
 - `partnership-development.md` - Strategic partnerships, alliance management
 - `network-effect-analysis.md` - Network effects, platform dynamics, ecosystem strategy
 
@@ -138,9 +138,8 @@ Scope: planning and reasoning about *authorised* engagements (scoping, methodolo
 
 ### Financial Strategy & Pricing
 **Read when user mentions: pricing, revenue, financial modelling, portfolio management**
-- `pricing-strategies.md` - Pricing models, revenue optimisation, pricing psychology
-- `advanced-pricing-strategy.md` - Complex pricing approaches, dynamic pricing, value-based pricing
-- `revenue-model-design.md` - Business model monetisation, revenue stream development
+- `pricing-strategies.md` - Value-based pricing, WTP research, packaging, price metrics, discounting, price increases, dynamic pricing, pricing law
+- `revenue-model-design.md` - Revenue model archetypes, unit economics (LTV:CAC, NRR), Business Model Canvas
 - `financial-modelling-stress-testing.md` - Financial analysis, scenario modelling, risk assessment
 - `portfolio-management.md` - Project/product/investment portfolio prioritisation and balancing
 
