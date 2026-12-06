@@ -1,90 +1,80 @@
-# Mobile Application Penetration Testing Brainstorming Skill
+# Mobile Application Penetration Testing
 
-## Purpose
+> **Load when:** planning, scoping, running or reviewing an authorised security assessment of an iOS or Android app (native, Flutter, React Native, Xamarin/.NET MAUI, hybrid WebView), choosing MASVS controls and MAS testing profiles, or deciding how deep to test resilience and privacy.
+> **Not for:** the backend APIs the app calls (→ `api-security-testing.md`, which this file hands off to); browser-based apps (→ `web-application-penetration-testing.md`); secure coding guidance (→ `secure-web-development.md`); device fleet, MDM or wireless testing (→ `wireless-network-penetration-testing.md`, `network-penetration-testing.md`).
+> **Boundary:** authorised testing only. Confirm written authorisation from the app owner, scope and rules of engagement first. Unauthorised access is an offence under the UK Computer Misuse Act 1990 and the US CFAA; backends, third-party SDK endpoints and cloud services need their owners' permission or published testing policy. App store terms and anti-reverse-engineering clauses do not authorise or forbid testing on their own: get it in writing. Stay at test-objective level: no working exploits, bypass scripts or tamper recipes for apps the user does not own.
 
-The Mobile Application Penetration Testing Brainstorming Skill specialises in comprehensive offensive security assessment strategy for mobile applications across Android and iOS platforms. This skill empowers strategic thinking through systematic mobile vulnerability discovery, platform-specific attack vector analysis, and comprehensive security testing methodologies for mobile application ecosystems.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time and skip any already answered.
 
-### Mobile Security Assessment Framework
-- **Cross-Platform Testing Strategy**: Comprehensive security assessment approach covering both Android and iOS applications with platform-specific vulnerability analysis
-- **Mobile API Security Testing**: Strategic assessment of mobile application backend APIs, authentication flows, and data transmission security
-- **Runtime Application Security Testing**: Dynamic analysis of mobile applications during execution including memory manipulation and runtime behaviour modification
+1. **Who authorised it, and what is in scope?** App IDs and versions, platforms, store versus enterprise builds, the backend APIs (in or out), third-party SDK endpoints (usually out), test windows and contacts.
+2. **What builds and access will testers get?** Release and debug builds, source code, test accounts per role, and whether certificate pinning, root/jailbreak detection or obfuscation can be disabled in a test build to save time.
+3. **What test devices are available?** Rooted Android and jailbroken iOS devices on supported OS versions, emulators/simulators, and current non-rooted devices to check behaviour in the real world.
+4. **What is the risk profile?** Banking, health, government ID, payments or high-value IP raise the need for resilience (anti-tamper) and privacy testing; a content app may need only the baseline.
+5. **What is the driver?** Pre-release assurance, a regulator or scheme (PSD2 strong customer authentication, PCI MPoC for payment acceptance on phones, health-data rules), app-store privacy declarations, or a customer due-diligence request.
 
-### Platform-Specific Security Analysis
-- **Android Application Security**: Comprehensive APK analysis, Android manifest security review, and Android-specific vulnerability assessment including Intent hijacking and storage security
-- **iOS Application Security**: Systematic IPA analysis, iOS keychain security testing, and iOS-specific vulnerability assessment including jailbreak detection bypass
-- **Mobile Device Security Integration**: Assessment of mobile device security features integration including biometric authentication and secure enclave utilisation
+## Frameworks and tools
 
-### Mobile Application Ecosystem Testing
-- **Mobile Backend Security**: Comprehensive testing of mobile application server-side components and cloud service integrations
-- **Third-Party Library Security**: Strategic analysis of mobile application dependencies and third-party SDK security implementations
-- **Mobile DevOps Security**: Assessment of mobile application build pipelines, code signing, and distribution security
+### OWASP MAS project (verify current versions at mas.owasp.org)
+- **MASVS v2.1.0** (January 2024): the verification standard. 24 controls in eight groups; v2 removed the v1 L1/L2/R levels from the standard itself.
+- **MASWE:** weakness enumeration linking each MASVS control to concrete weaknesses (and CWE).
+- **MASTG v2.0.0** (June 2026): the testing guide, refactored into atomic tests, techniques, demos and best practices, each linked to a MASWE weakness and MASVS control. Old v1 test IDs are deprecated: remap legacy test plans.
+- **MAS testing profiles:** **MAS-L1** (baseline), **MAS-L2** (defence in depth for sensitive apps), **MAS-R** (resilience against reverse engineering and tampering), **MAS-P** (privacy). Pick profiles per app instead of claiming "full MASVS".
 
-## Implementation Framework
+| MASVS group | What to brainstorm tests for |
+|---|---|
+| MASVS-STORAGE | Secrets and PII in files, databases, preferences, logs, backups, keyboard caches, screenshots and clipboard |
+| MASVS-CRYPTO | Hard-coded keys, weak algorithms, misuse of Keychain/Keystore, hardware-backed keys (Secure Enclave, StrongBox) |
+| MASVS-AUTH | Local versus server-side authentication, biometric binding to a key (not a boolean), session and token handling, step-up for sensitive actions |
+| MASVS-NETWORK | TLS validation, cleartext traffic, Android Network Security Config, iOS App Transport Security exceptions, pinning design and rotation |
+| MASVS-PLATFORM | Exported components, intents and deep links (Android App Links, iOS Universal Links, URL schemes), WebView JavaScript bridges, pasteboard, app extensions |
+| MASVS-CODE | Outdated SDKs and third-party libraries, unsafe deserialisation, input validation, forced updates and minimum OS |
+| MASVS-RESILIENCE | Root/jailbreak, debugger, emulator and hooking detection; integrity and attestation; obfuscation. Only in scope when the threat model needs it |
+| MASVS-PRIVACY (added v2.1.0) | Data minimisation, preventing user identification, transparency about collection, user control over data; check against store privacy declarations |
 
-### Phase 1: Mobile Application Reconnaissance and Analysis (65 minutes)
-- Conduct comprehensive mobile application reverse engineering and static analysis to understand application architecture and functionality
-- Perform mobile application fingerprinting including technology stack identification, framework analysis, and third-party integration mapping
-- Develop mobile-specific attack surface analysis including API endpoints, local storage, and inter-app communication channels
+**OWASP Mobile Top 10 (2024)** is for awareness and executive reporting (M1 Improper Credential Usage through M10 Insufficient Cryptography); test against MASVS/MASTG.
 
-### Phase 2: Runtime Security Testing and Exploitation (85 minutes)
-- Execute dynamic mobile application testing using instrumentation frameworks and runtime manipulation techniques
-- Perform comprehensive mobile API testing including authentication bypass, parameter manipulation, and business logic vulnerabilities
-- Conduct mobile-specific vulnerability testing including SSL pinning bypass, certificate validation bypass, and cryptographic implementation analysis
+### Platform changes to account for (check current status)
+- **Android:** SafetyNet Attestation has been replaced by the **Play Integrity API**; testers should verify the server enforces verdicts, not just the client. **Developer verification** became mandatory for installs on certified devices in Brazil, Indonesia, Singapore and Thailand from 30 September 2026, with global rollout planned from 2027: affects sideloaded test builds and enterprise distribution. Check target SDK, Credential Manager/passkey use and Network Security Config.
+- **iOS:** privacy manifests and required-reason API declarations have been enforced at App Store submission since 1 May 2024, including for third-party SDKs; compare declared versus observed data flows. **App Attest** (DeviceCheck framework) is Apple's app-integrity signal: check server-side validation. In the EU, alternative app marketplaces change the distribution and tamper threat model; check current rules.
+- **Cross-platform frameworks** move logic into JS bundles (React Native/Hermes), Dart snapshots (Flutter) or .NET assemblies: adjust static analysis and hooking approach accordingly.
 
-### Phase 3: Platform Security and Data Protection Testing (70 minutes)
-- Analyse mobile application data storage security including local databases, shared preferences, and keychain implementations
-- Test mobile application inter-process communication security including Intent handling, URL schemes, and background processing
-- Assess mobile application privacy and data protection compliance including permission models and data leakage prevention
+### Backend API linkage
+Most critical mobile findings are server-side. Capture traffic, build the endpoint inventory from the app binary and traffic, then run the API authorisation matrix from `api-security-testing.md` (BOLA, BFLA, mass assignment, rate limits). Check that every control the app enforces locally (price, entitlement, premium features, attestation verdict) is re-enforced by the server.
 
-## Key Techniques and Methodologies
+### Methodology and reporting
+PTES or NIST SP 800-115 for engagement structure; CVSS v4.0 plus business context for severity; map each finding to MASVS control, MASWE ID and MASTG test.
 
-### Mobile Testing Methodologies
-- **OWASP Mobile Security Testing Guide Compliance**: Systematic testing approach using established mobile security testing standards
-- **Platform-Specific Testing Integration**: Combined Android and iOS testing with platform-appropriate tools and techniques
-- **Real Device and Emulator Testing**: Strategic use of both physical devices and emulated environments for comprehensive testing coverage
+### Tooling to suggest (choose by context, never list them all)
+MobSF (automated static and dynamic triage); jadx, apktool (Android static); Ghidra or Hopper (native code); Frida and objection (dynamic instrumentation); Burp Suite or mitmproxy (traffic); Android Studio emulator and adb; Xcode and Console (iOS logs); Semgrep or CodeQL (source review).
 
-### Mobile Application Analysis Tools
-- **Static Analysis Integration**: Comprehensive code analysis using automated tools combined with manual source code review
-- **Dynamic Instrumentation**: Strategic use of runtime manipulation frameworks for behaviour analysis and vulnerability exploitation
-- **Network Traffic Analysis**: Mobile application communication interception and analysis for API security assessment
+## Idea-generation moves
 
-### Mobile Security Vulnerability Assessment
-- **Authentication and Session Management**: Mobile-specific authentication flow testing including biometric authentication and token management
-- **Data Storage and Cryptography**: Systematic analysis of mobile application cryptographic implementations and secure storage mechanisms
-- **Application Logic and Business Flow**: Mobile workflow testing including offline functionality and synchronisation security
+- **"Assume the device is hostile."** Anything on the device can be read and changed by its owner: which secrets and decisions are therefore in the wrong place?
+- **"Every exported thing is an API."** List activities, services, receivers, providers, deep links and extensions; who else can call them, with what input?
+- **"Diff mobile and web."** The mobile API is often an older or more trusting version of the web API.
+- **"Follow one token."** Issue, storage, refresh, biometric unlock, logout, device change: where is it exposed?
+- **"Resilience is a speed bump, not a wall."** Ask what root detection is protecting, and what server-side control should exist instead.
+- **"Read the privacy label against the traffic."** Compare store declarations and privacy manifests with SDK calls actually observed.
 
-## Industry Applications
+## Challenge and pitfalls
 
-### Enterprise Mobile Security
-- **Corporate Mobile Application Testing**: Security assessment of internal mobile applications including BYOD and enterprise mobility management integration
-- **Mobile Banking and Financial Services**: Specialised testing of financial mobile applications with regulatory compliance and transaction security focus
-- **Healthcare Mobile Applications**: HIPAA-compliant mobile application testing with patient data protection and medical device integration security
+- **Testing only the client.** Pinning bypass and storage findings look impressive but the backend authorisation flaw is usually the critical one.
+- **Over-scoping resilience.** Not every app needs MAS-R; anti-tamper effort on a low-risk app is wasted, and on a banking app its absence is a finding.
+- **Rooted-device-only testing.** Some behaviour (attestation, Keystore, biometrics) differs on stock devices; test both.
+- **Third-party SDKs out of sight.** Analytics and ad SDKs often drive privacy and data-leak findings; get permission before testing their endpoints.
+- **Stale references.** Reports citing "MSTG", MASVS v1 levels, or SafetyNet need updating.
+- **Red-team question:** "If someone repackaged this app with a hook that flips every client-side check, what would the server still refuse?"
 
-### Consumer Mobile Application Security
-- **Social Media and Communication Apps**: Privacy-focused security testing of consumer communication platforms and social networking applications
-- **E-commerce and Retail Mobile Apps**: Payment security testing and customer data protection assessment for retail mobile applications
-- **Gaming and Entertainment Apps**: Security testing of mobile gaming platforms including in-app purchase security and digital rights management
+## Output shapes
 
-### Mobile Development Lifecycle Security
-- **Mobile CI/CD Pipeline Security**: Assessment of mobile application build and deployment pipelines including code signing and distribution security
-- **Mobile Application Store Security**: Analysis of application store submission requirements and security validation processes
-- **Mobile Update and Patch Management**: Testing of mobile application update mechanisms and version migration security
+- **Rules of engagement:** apps, builds, devices, backends in/out, SDK endpoints, accounts, windows, contacts, data handling.
+- **Coverage matrix:** MASVS group × platform, with chosen MAS profiles and MASTG tests planned versus executed.
+- **Findings table:** ID, title, platform, MASVS control and MASWE ID, CVSS v4.0 and business priority, evidence summary, fix, retest status.
+- **Data-flow map (Mermaid):** app → SDKs → backend → third parties, marking where sensitive data is stored or sent.
+- **Handover list for the API test:** endpoints, roles and client-enforced controls that the server must re-check.
 
-## Success Metrics and Validation
+## Related references
 
-### Mobile Vulnerability Discovery
-- **Platform-Specific Vulnerability Identification**: Successful discovery of Android and iOS specific security vulnerabilities affecting mobile application security
-- **Mobile API Security Assessment**: Comprehensive evaluation of mobile backend API security including authentication, authorisation, and data protection
-- **Runtime Security Analysis**: Effective mobile application behaviour analysis and runtime vulnerability exploitation demonstration
-
-### Mobile Security Testing Coverage
-- **OWASP Mobile Top 10 Compliance**: Systematic testing coverage across all major mobile security vulnerability categories
-- **Cross-Platform Testing Effectiveness**: Comprehensive security assessment across both major mobile platforms with appropriate depth
-- **Mobile Ecosystem Integration**: Assessment of mobile application integration with device features and third-party services
-
-### Mobile Security Improvement Outcomes
-- **Mobile Development Security Enhancement**: Improved mobile application security practices within development teams and organisations
-- **Mobile Security Awareness**: Enhanced understanding of mobile-specific security risks among development and business stakeholders
-- **Mobile Security Architecture Improvement**: Strategic recommendations for improving mobile application security design and implementation practices
+`api-security-testing.md` · `web-application-penetration-testing.md` · `secure-web-development.md` · `vulnerability-management-strategy.md` · `gdpr-compliance-frameworks.md`
