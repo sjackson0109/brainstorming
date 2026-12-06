@@ -1,153 +1,81 @@
-# CIS Critical Security Controls Brainstorming Skill
+# CIS Critical Security Controls
 
-## Purpose
+> **Load when:** choosing, prioritising or gap-assessing a security baseline using the CIS Critical Security Controls (v8.1), sizing a programme by Implementation Group, or deciding how the CIS Controls relate to CIS Benchmarks and other frameworks.
+> **Not for:** broad security strategy or operating model (→ `cybersecurity.md`), ISO/IEC 27001 certification (→ `iso-standards-compliance.md`), patch and vulnerability programmes in depth (→ `vulnerability-management-strategy.md`), US defence supply-chain certification (→ `cmmc-cybersecurity.md`), enterprise risk frameworks (→ `risk-management-frameworks.md`).
+> **Boundary:** the CIS Controls are a voluntary best-practice framework, not a law or certification. If the user needs to prove compliance to a regulator, insurer or customer, check what that party actually requires.
 
-The CIS Critical Security Controls Brainstorming Skill integrates cybersecurity best practices into strategic thinking through systematic application of the centre for Internet Security (CIS) Critical Security Controls framework. This skill ensures that all strategic initiatives incorporate robust cybersecurity considerations, threat modelling, and defensive strategies aligned with internationally recognised security standards.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time and skip any the user has already answered.
 
-### CIS Controls Framework Integration
-- **Control Mapping Methodology**: Systematically map strategic initiatives against all 18 CIS Critical Security Controls
-- **Control Prioritisation Analysis**: Apply CIS Implementation Groups (IG1, IG2, IG3) to align security investments with organisational maturity and risk profile
-- **Control Effectiveness Assessment**: Evaluate proposed strategies through the lens of CIS control effectiveness metrics and measurements
+1. **Why CIS, and who is asking?** Internal baseline, cyber-insurance questionnaire, customer due diligence, a regulator's "recognised framework", or a mapping exercise to ISO 27001 / NIST CSF 2.0. The driver decides how much evidence you need.
+2. **What size and sensitivity?** Headcount, IT staff (in-house or MSP), and whether you hold regulated or sensitive data. This sets the target Implementation Group.
+3. **Do you know what you own?** Is there a current inventory of devices, software, cloud accounts and SaaS? If not, start with Controls 1 and 2.
+4. **What does the estate look like?** On-premises, cloud, SaaS-heavy, OT or remote-first. Some safeguards land differently (e.g. Control 12 network infrastructure in a SaaS-only firm).
+5. **What has already been measured?** A previous CIS CSAT assessment, an insurer scan, a pen test, or nothing. Start from evidence, not opinion.
 
-### Security-First Strategy Development
-- **Defensive Architecture Planning**: Integrate cybersecurity considerations into strategic architecture from inception
-- **Threat-Informed Decision Making**: Incorporate current threat intelligence and attack patterns into strategic brainstorming sessions
-- **Risk-Based Security Integration**: Balance security requirements with business objectives through systematic risk assessment
+## Frameworks and tools
 
-### Cybersecurity Governance Integration
-- **Security Policy Alignment**: Ensure strategic initiatives align with organisational cybersecurity policies and CIS framework recommendations
-- **Compliance Integration**: Incorporate cybersecurity compliance requirements into strategic planning processes
-- **Security Metrics Integration**: Embed security performance measurement into strategic success criteria
+### Get the model right (common error)
+- **Current version: CIS Controls v8.1**, released June 2024 as an iterative update to v8 (May 2021). It has **18 Controls** and **153 Safeguards**. v8.1 added a **Governance** security function (aligning to NIST CSF 2.0, six functions in all), revised asset classes and Safeguard wording. CIS has said it is thinking about v9; as of late 2026 none was published, so tell Claude to check cisecurity.org before quoting the version.
+- **Implementation Groups (IGs) are tiers of Safeguards, not groups of Controls.** Each IG cuts across all 18 Controls:
 
-## Implementation Framework
+| IG | Safeguards | Who it is for |
+|---|---|---|
+| IG1 "essential cyber hygiene" | 56 | Every organisation; small firms with limited IT expertise and mostly non-sensitive data |
+| IG2 | IG1 + 74 = 130 | Organisations with dedicated IT staff, multiple departments, or regulated/sensitive data |
+| IG3 | IG2 + 23 = 153 | Organisations with security specialists, highly sensitive data, or exposure to targeted attacks |
 
-### CIS-Informed Brainstorming Process
+- Older material that calls the groups "Basic / Foundational / Organisational" or maps Controls 1–6 to IG1 is the **v7** model (20 Controls). Correct it if the user quotes it.
 
-**Phase 1: Security Context Assessment (45 minutes)**
-- Map organisational cybersecurity maturity against CIS Implementation Groups
-- Identify applicable CIS controls for the strategic domain under consideration
-- Assess current threat landscape and relevant attack patterns
-- Review existing cybersecurity governance and policy frameworks
+### The 18 Controls (v8.1)
+1 Inventory and Control of Enterprise Assets · 2 Inventory and Control of Software Assets · 3 Data Protection · 4 Secure Configuration of Enterprise Assets and Software · 5 Account Management · 6 Access Control Management · 7 Continuous Vulnerability Management · 8 Audit Log Management · 9 Email and Web Browser Protections · 10 Malware Defenses · 11 Data Recovery · 12 Network Infrastructure Management · 13 Network Monitoring and Defense · 14 Security Awareness and Skills Training · 15 Service Provider Management · 16 Application Software Security · 17 Incident Response Management · 18 Penetration Testing.
 
-**Phase 2: Security-Integrated Ideation (90 minutes)**
-- Generate strategic alternatives while maintaining CIS control alignment
-- Apply security-by-design principles to all proposed initiatives
-- Integrate defensive thinking into creative problem-solving processes
-- Consider security implications across all implementation phases
+### CIS Controls vs CIS Benchmarks
+- **Controls** say *what* to do (e.g. Safeguard 4.1, establish and maintain a secure configuration process).
+- **Benchmarks** say *how*, per product: consensus hardening guides for operating systems, cloud platforms, databases, browsers and network devices, with Level 1/Level 2 profiles. **CIS Hardened Images** and **CIS-CAT Pro** apply and check them.
+- A firm can "use CIS Benchmarks" and still fail most Controls (no inventory, no backups tested, no incident plan). Do not let the user treat them as the same thing.
 
-**Phase 3: Security Validation and Enhancement (60 minutes)**
-- Validate strategic proposals against CIS control requirements
-- Enhance strategies with additional security controls and safeguards
-- Develop security-specific success metrics and monitoring approaches
-- Create security escalation and incident response considerations
+### Supporting CIS resources (real, name them by context)
+- **CIS Controls Navigator**: searchable Safeguards with mappings to other frameworks (NIST CSF 2.0, ISO/IEC 27001, PCI DSS and others). Check the Navigator for the mapping the user needs.
+- **CIS Controls Self Assessment Tool (CSAT)**: tracks implementation status per Safeguard.
+- **CIS Risk Assessment Method (CIS RAM)**: risk-based way to justify which Safeguards to apply or defer. Use it when "IG2 in full" is unaffordable.
+- **CIS Community Defense Model**: maps Safeguards to ATT&CK-based attack patterns (ransomware, web app hacking, insider misuse) to show which Safeguards defend against what.
 
-### CIS Controls Application Framework
+### Gap-assessment method
+1. Pick the target IG from the opening answers. Default to IG1 for small organisations; do not start at IG3.
+2. For each Safeguard in scope, score status: not implemented / partly / implemented on some assets / implemented on all assets, plus whether it is automated and evidenced.
+3. Weight gaps by the Community Defense Model or the user's top threats (ransomware is usually the first).
+4. Sequence: inventory (1, 2) → secure configuration and accounts (4, 5, 6) → backups and recovery (11) → vulnerability management (7) → logging (8) → awareness and incident response (14, 17). Controls 1 and 2 are prerequisites for measuring nearly everything else.
+5. Record exceptions with a risk owner rather than silently skipping Safeguards.
 
-**Basic CIS Controls (Implementation Group 1)**
-- **Inventory and Control of Enterprise Assets (CIS Control 1)**: Ensure strategies include comprehensive asset identification and management
-- **Inventory and Control of Software Assets (CIS Control 2)**: Integrate software lifecycle management into strategic technology decisions
-- **Data Protection (CIS Control 3)**: Embed data protection and privacy considerations into all strategic initiatives
+## Idea-generation moves
 
-**Foundational CIS Controls (Implementation Group 2)**
-- **Secure Configuration of Enterprise Assets and Software (CIS Control 4)**: Include security configuration management in technology strategy
-- **Account Management (CIS Control 5)**: Integrate identity and access management into organisational strategy
-- **Access Control Management (CIS Control 6)**: Ensure privilege management aligns with strategic organisational design
+- **"Inventory first, tools second."** Before buying any product, ask which Safeguard it would evidence and whether you can measure coverage without an asset list.
+- **"What does IG1 cost here?"** List the 56 IG1 Safeguards and mark which existing tools (MDM, EDR, M365/Google admin, backup) already cover them. The gap is often smaller than feared.
+- **"Ransomware walk-through."** Trace a ransomware attack step by step and name the Safeguard that should stop or detect each step (phishing → 9, 14; credential use → 5, 6; lateral movement → 12, 13; encryption → 11).
+- **"Shift the Safeguard to the provider."** For SaaS and MSP-run services, ask which Safeguards the provider covers and how Control 15 will verify it.
+- **"Benchmark one estate, not all."** Pilot a CIS Benchmark on one OS image or cloud account before rolling out, and track the exceptions you had to make.
+- **"Map once, report many."** Use one Safeguard status table to answer insurer, customer and ISO 27001 Annex A questions.
 
-**Organisational CIS Controls (Implementation Group 3)**
-- **Continuous Vulnerability Management (CIS Control 7)**: Include ongoing vulnerability assessment in strategic risk management
-- **Audit Log Management (CIS Control 8)**: Integrate security monitoring and logging into operational strategy
-- **Email and Web Browser Protections (CIS Control 9)**: Include communication security in digital transformation strategy
+## Challenge and pitfalls
 
-## Industry Applications
+- **IG confusion.** Treating IGs as groups of Controls, or calling IG1 "Controls 1–6", is the most common error. Each IG has Safeguards in almost every Control.
+- **Over-reaching.** A 40-person firm aiming at IG3 will stall. IG1 done well and evidenced beats IG2 on paper.
+- **Coverage vs existence.** "We have EDR" is not Safeguard 10.1 implemented. Ask what percentage of enterprise assets have it, and how you know.
+- **Untested recovery.** Control 11 is often "backups exist" but restores have never been tested, or backups are reachable from the same admin credentials as production.
+- **Static assessment.** A one-off spreadsheet goes stale. Tie Safeguard status to live data sources (MDM, EDR console, identity provider).
+- **Framework claims.** CIS is not certifiable. Some insurers and regulators reference it, but check the exact wording of what they require; do not tell the user they are "CIS compliant" as if it were a certificate.
+- **Red-team question:** "If an attacker phished one user today, which three Safeguards would actually stop them, and do you have evidence those Safeguards work on every device?"
 
-### Financial Services
-- **Banking Security Strategy**: Apply CIS controls to financial technology modernisation and digital banking transformation
-- **Payment System Security**: Integrate CIS framework into payment processing and financial transaction security strategies
-- **Regulatory Compliance Integration**: Align CIS controls with financial services regulatory requirements (PCI DSS, SOX, etc.)
+## Output shapes
 
-### Healthcare Sector
-- **HIPAA-CIS Integration**: Combine CIS controls with HIPAA requirements for comprehensive healthcare security strategy
-- **Medical Device Security**: Apply CIS controls to medical technology and IoT device integration strategies
-- **Patient Data Protection**: Integrate CIS data protection controls into healthcare information system strategies
+- **Target-IG decision note:** size, data sensitivity, staff, chosen IG and why, deferred Safeguards with risk owners.
+- **Safeguard gap table:** Control · Safeguard ID · IG · status · coverage % · evidence source · owner · target date.
+- **Threat-weighted roadmap:** quarters × Controls, ordered by Community Defense Model impact and dependencies (inventory first).
+- **Crosswalk:** Safeguard → NIST CSF 2.0 / ISO/IEC 27001:2022 Annex A / insurer question, built from the CIS Navigator mappings.
+- **Benchmark rollout plan:** platforms, Benchmark profile (Level 1 or 2), tooling (CIS-CAT Pro or equivalent), exception register.
 
-### Critical Infrastructure
-- **Infrastructure Security Strategy**: Apply CIS controls to critical infrastructure protection and resilience planning
-- **Industrial Control Systems**: Integrate CIS framework with industrial cybersecurity and operational technology security
-- **Supply Chain Security**: Use CIS controls to enhance supply chain cybersecurity and vendor management strategies
+## Related references
 
-### Technology Sector
-- **Software Development Security**: Integrate CIS controls into software development lifecycle and DevSecOps strategies
-- **Cloud Security Strategy**: Apply CIS controls to cloud adoption, migration, and multi-cloud management strategies
-- **Data Centre Security**: Use CIS framework for data centre modernisation and hybrid infrastructure strategies
-
-## Technology Integration
-
-### Security Orchestration Platforms
-- **CIS Control Automation**: Implement automated tools for continuous CIS control monitoring and compliance assessment
-- **Security Information Integration**: Integrate threat intelligence and security event data into strategic decision-making processes
-- **Security Metrics Dashboards**: Create real-time visibility into CIS control effectiveness and security posture
-
-### Risk Assessment Technologies
-- **Automated Vulnerability Scanning**: Integrate continuous vulnerability assessment into strategic technology planning
-- **Security Configuration Management**: Use automated tools to maintain and monitor secure configuration standards
-- **Risk Quantification Systems**: Implement tools for quantifying cybersecurity risk in business terms for strategic decision-making
-
-### Governance, Risk, and Compliance (GRC) Integration
-- **Policy Management Systems**: Integrate CIS control requirements into organisational policy management frameworks
-- **Compliance Monitoring Tools**: Implement automated compliance monitoring for CIS controls across strategic initiatives
-- **Risk Register Integration**: Include CIS-identified risks in enterprise risk management and strategic planning processes
-
-## Performance Measurement
-
-### CIS Control Compliance Metrics
-- **Control Implementation Rate**: Percentage of applicable CIS controls successfully implemented across strategic initiatives
-- **Control Effectiveness Scores**: Measurement of CIS control effectiveness using framework-specified metrics
-- **Security Posture Improvement**: Track enhancement in overall security posture following CIS-informed strategic decisions
-
-### Security Integration Success Indicators
-- **Security-by-Design Adoption**: Measure integration of security considerations into strategic planning processes
-- **Threat Response Readiness**: Assess improvement in organisational ability to respond to cybersecurity threats
-- **Security Risk Reduction**: Quantify reduction in cybersecurity risk exposure through CIS-informed strategies
-
-### Strategic Security Alignment
-- **Business-Security Balance**: Measure achievement of business objectives while maintaining strong security posture
-- **Security Investment Efficiency**: Assess return on security investment through CIS-guided strategic decisions
-- **Security Culture Development**: Track improvement in organisational cybersecurity awareness and culture
-
-## Success Factors
-
-### Cybersecurity Leadership Engagement
-- **Executive Security Commitment**: Ensure senior leadership understands and supports CIS-informed strategic decision-making
-- **Security-Business Partnership**: Foster collaboration between cybersecurity professionals and business strategists
-- **Security Investment Prioritisation**: Establish clear frameworks for prioritising security investments within strategic budgets
-
-### Continuous Security Learning
-- **Threat Intelligence Integration**: Maintain current awareness of evolving cybersecurity threats and attack patterns
-- **CIS Framework Evolution**: Stay current with updates and improvements to CIS Critical Security Controls framework
-- **Security Skill Development**: Invest in developing cybersecurity knowledge across strategic planning teams
-
-### Cross-functional Security Integration
-- **Security Champion Networks**: Establish security advocates across all business functions and strategic planning teams
-- **Security Training Programmes**: Provide comprehensive cybersecurity education for strategic decision-makers
-- **Security Communication Frameworks**: Develop clear methods for communicating security requirements and implications
-
-## Advanced Features
-
-### Adaptive Security Strategy
-- **Dynamic Threat Modelling**: Continuously update security strategies based on emerging threats and attack patterns
-- **Context-Aware Security Controls**: Adapt CIS control implementation based on specific industry, regulatory, and organisational contexts
-- **Security Strategy Evolution**: Systematically evolve security strategies as technology and threat landscapes change
-
-### Security Innovation Integration
-- **Emerging Technology Security**: Apply CIS principles to evaluation and adoption of emerging technologies
-- **Security Technology Integration**: Integrate advanced security technologies into strategic technology adoption decisions
-- **Zero Trust Strategy Integration**: Incorporate Zero Trust security principles into organisational and technology strategies
-
-### Multi-stakeholder Security Coordination
-- **Vendor Security Management**: Apply CIS controls to vendor selection, management, and supply chain security
-- **Customer Security Communication**: Integrate security considerations into customer-facing strategic communications
-- **Partner Security Collaboration**: Coordinate security strategies with business partners and strategic alliances
-
-The CIS Critical Security Controls Brainstorming Skill represents essential capability for modern strategic thinking, ensuring that cybersecurity considerations are systematically integrated into all strategic initiatives. Through structured application of internationally recognised security frameworks, this skill enhances strategic resilience while maintaining operational effectiveness and business value creation.
+`cybersecurity.md` · `vulnerability-management-strategy.md` · `iso-standards-compliance.md` · `risk-management-frameworks.md` · `security-operations-center.md`

@@ -1,153 +1,84 @@
-# Common Criteria Security Evaluation Brainstorming Skill
+# Common Criteria Product Evaluation
 
-## Purpose
+> **Load when:** a vendor or buyer is deciding whether and how to get an IT product evaluated under Common Criteria (ISO/IEC 15408), choosing a scheme (NIAP, EUCC, other CCRA schemes), picking a Protection Profile, scoping the Target of Evaluation, or planning certificate maintenance.
+> **Not for:** organisation-level ISO/IEC 27001 certification (→ `iso-standards-compliance.md`), US defence supplier certification (→ `cmmc-cybersecurity.md`), product security engineering in general (→ `cybersecurity.md`, `secure-web-development.md`), product penetration testing (→ `vulnerability-management-strategy.md`).
+> **Boundary:** not legal advice. Scheme rules, transition dates and EU delegated acts change; confirm with the chosen certification body or evaluation lab (ITSEF) and, for EU regulatory obligations, qualified counsel.
 
-The Common Criteria Security Evaluation Brainstorming Skill specialises in IT security evaluation methodology, protection profile development, and security assurance framework implementation. This skill empowers strategic thinking around systematic security evaluation, international security standard compliance, and evidence-based security assurance for complex information technology systems and products.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time and skip any the user has already answered.
 
-### Common Criteria Framework implementation
-- **Protection Profile Development**: Create comprehensive security requirements specifications using Common Criteria methodology and standardised protection profiles
-- **Security Target Specification**: Develop detailed security targets that define security objectives, assumptions, and threats for specific IT products and systems
-- **Evaluation Assurance Level (EAL) Strategy**: Design appropriate evaluation assurance levels balancing security requirements with cost and implementation complexity
+1. **Who is demanding the certificate, and where?** US national security systems (NIAP), EU public sector or the Cyber Resilience Act (EUCC), another government (e.g. Canada, Australia, Japan, Korea, India), or a private customer. The buyer decides the scheme, PP and assurance level.
+2. **What kind of product is it?** Firewall, VPN gateway, network device, mobile device, OS, hypervisor, smartcard or secure element, HSM, application. This tells you whether an approved PP or cPP exists.
+3. **What exactly is the TOE?** Which version, which hardware platforms, which features and interfaces. A smaller, stable TOE is cheaper and survives longer.
+4. **What is your release cadence?** Monthly releases fight with a certificate tied to one version; plan assurance continuity from the start.
+5. **Budget and deadline?** Is there a procurement or tender date? Evaluations take many months and depend on lab capacity; ask the lab for a schedule rather than quoting one.
+6. **Do you also need FIPS 140-3?** Many government buyers want CC and a validated cryptographic module.
 
-### Security Evaluation Methodology
-- **Threat Modelling Integration**: Systematically identify and analyse security threats using Common Criteria threat analysis methodology
-- **Security Functional Requirements (SFR) Design**: Develop comprehensive security functional requirements addressing confidentiality, integrity, availability, and accountability
-- **Security Assurance Requirements (SAR) Planning**: Create security assurance requirements that provide confidence in correct security implementation
+## Frameworks and tools
 
-### International Standards Integration
-- **ISO/IEC 15408 Compliance**: Ensure full compliance with Common Criteria international standard requirements and evaluation methodology
-- **CCRA Mutual Recognition**: Leverage Common Criteria Recognition Arrangement for international recognition and market access
-- **Industry Standards Integration**: Integrate Common Criteria with industry-specific security standards and regulatory requirements
+### The standard (current versions)
+- **CC:2022 Release 1** = ISO/IEC 15408-1 to -5:2022 (five parts: introduction and model; security functional components; security assurance components; framework for evaluation methods and activities; pre-defined assurance packages). Methodology: **CEM:2022** = ISO/IEC 18045:2022. CC:2022 adds PP-Modules, PP-Configurations, exact conformance and the formal basis for evaluation activities used by cPPs.
+- **Transition from CC v3.1 R5** (CCRA policy, April 2023): new initial v3.1 evaluations could start until 30 June 2024; evaluations against v3.1 exact-conformance PPs were allowed until 31 December 2025, and some schemes have extended this until six months after a CC:2022 successor PP is published; CC:2022 Security Targets may claim v3.1 PPs until 31 December 2027. Check the scheme's current notice.
+- **Security Functional Requirement classes (Part 2):** FAU audit, FCO communication, FCS cryptographic support, FDP user data protection, FIA identification and authentication, FMT security management, FPR privacy, FPT protection of the TSF, FRU resource utilisation, FTA TOE access, FTP trusted path/channels.
+- **Assurance (Part 3):** ADV development, AGD guidance, ALC life-cycle (including ALC_FLR flaw remediation), ASE security target, ATE tests, AVA vulnerability assessment (AVA_VAN.1–5 sets attacker potential).
 
-## Implementation Framework
+### PP-based vs EAL-based evaluation
+| Route | When | How it works |
+|---|---|---|
+| **PP / cPP exact conformance** | A PP exists for your product type and your buyer accepts it (NIAP requires it) | The ST claims exact conformance; the PP and its Supporting Documents fix SFRs and evaluation activities. No EAL is claimed. More repeatable and comparable |
+| **EAL package (EAL1–EAL7)** | No suitable PP, or a buyer or sector (e.g. smartcards, EU high assurance) asks for a level such as EAL4+ AVA_VAN.5 | The vendor writes the ST and SFRs; assurance comes from the chosen EAL plus augmentations. Flexible but less comparable; easy to over-claim |
 
-### Common Criteria Evaluation Process
+### Schemes and recognition
+- **CCRA** (Common Criteria Recognition Arrangement): members are certificate-authorising or consuming nations. Mutual recognition covers certificates based on **cPPs**, or assurance up to **EAL2 plus ALC_FLR**. An EAL4+ certificate is not automatically recognised across all CCRA members. The UK has been a consuming member only since October 2019 (NCSC no longer issues CC certificates).
+- **NIAP (US):** evaluates only against NIAP-approved PPs/cPPs with exact conformance; products go on the NIAP Product Compliant List. Required for national security systems under CNSSP 11.
+- **EUCC (EU):** Commission Implementing Regulation **(EU) 2024/482**, adopted under the Cybersecurity Act (Regulation (EU) 2019/881), applies from **27 February 2025**; amended by (EU) 2024/3144 and (EU) 2025/2462. It replaces national CC schemes in EU Member States and the SOG-IS agreement (SOG-IS certificate issuance ended 27 February 2026).
+  - Assurance levels: **substantial** = AVA_VAN.1 or .2; **high** = AVA_VAN.3, .4 or .5.
+  - Certificates are valid for up to **five years** and carry ongoing duties: vulnerability handling and disclosure, reporting to the certification body, and possible suspension or withdrawal. Patch management can be included in the certification.
+  - EUCC is voluntary unless EU or national law makes it mandatory. Check ENISA's certification portal for current state-of-the-art documents.
+- **EUCC and the Cyber Resilience Act** (Regulation (EU) 2024/2847): reporting obligations apply from 11 September 2026 and most obligations, including essential requirements and conformity assessment, from 11 December 2027. Under CRA Article 27, a certificate under a Cybersecurity Act scheme can give a presumption of conformity once a Commission delegated act specifies it; the Commission planned the EUCC act for Q4 2026. CRA Article 8 lets the Commission require EU certification for critical products listed in Annex IV. **Flag both as "check current status": adoption and scope of these delegated acts may have moved.**
 
-**Phase 1: Security Requirements Analysis (75 minutes)**
-- Conduct comprehensive threat and risk assessment using Common Criteria methodology
-- Define security environment including assumptions, threats, and organisational security policies
-- Identify applicable protection profiles and security functional requirement categories
-- Establish evaluation assurance level requirements based on risk assessment and operational needs
+### Neighbouring scheme: FIPS 140-3
+- Cryptographic module validation by **CMVP** (NIST and the Canadian Centre for Cyber Security), based on ISO/IEC 19790:2012 and ISO/IEC 24759. Security levels 1–4.
+- FIPS 140-2 validations moved to the **Historical list on 21 September 2026**: usable for existing systems only, not for new procurements. Make sure the module the product depends on has a FIPS 140-3 certificate.
+- CC and FIPS are separate: a CC certificate does not validate the crypto module, and FIPS 140-3 does not evaluate the product's other security functions. Many NIAP PPs require CAVP-tested algorithms; check each PP.
 
-**Phase 2: Security Architecture Design (120 minutes)**
-- Develop security target document defining security objectives and security functions
-- Create detailed security functional requirements specifications using Common Criteria catalogue
-- Design security architecture addressing all identified threats and security objectives
-- Define security assurance measures and evaluation evidence requirements
+### Evaluation flow
+1. Choose scheme and lab (ITSEF/CCTL) based on the buyer.
+2. Pick the PP/cPP (or EAL package) and define the TOE boundary and operational environment.
+3. Write the **Security Target**: TOE description, threats, assumptions, organisational security policies → security objectives → SFRs → TOE Summary Specification.
+4. Produce assurance evidence (design, guidance, life-cycle, tests); the lab evaluates using CEM and the PP's evaluation activities, including vulnerability analysis and testing.
+5. Certification body issues the certificate and report; plan **assurance continuity** (maintenance with an impact analysis report for minor changes, re-evaluation for major ones).
 
-**Phase 3: Evaluation Planning and Validation (90 minutes)**
-- Develop comprehensive evaluation plan including testing, analysis, and vulnerability assessment strategies
-- Create evaluation evidence collection and documentation frameworks
-- Design validation approaches for security functional and assurance requirements
-- Establish ongoing security maintenance and re-evaluation procedures
+## Idea-generation moves
 
-### Common Criteria Components Integration
+- **"Start from the buyer's list."** Look up the NIAP PCL, the EUCC certificate list or the target country's list for competitors; copy the PP, not the marketing claim.
+- **"Shrink the TOE."** Ask which features the buyer actually needs evaluated; exclude the rest in an evaluated configuration.
+- **"Design for maintenance."** Separate security-relevant components so routine releases qualify for assurance maintenance rather than re-evaluation.
+- **"Two markets, one evidence pack."** If you need NIAP and EUCC, check whether a cPP evaluation can serve both, and what EUCC adds (vulnerability handling, AVA_VAN level).
+- **"Crypto first."** Lock the cryptographic library and get its FIPS 140-3 and algorithm validations in train before the CC evaluation starts.
+- **"CRA readiness lens."** For EU products, ask whether EUCC would also support CRA conformity, and what it would not cover (e.g. CRA reporting duties apply regardless).
 
-**Security Functional Requirements (SFR) Categories**
-- **Security Audit (FAU)**: Design comprehensive audit and accountability mechanisms for security-relevant events
-- **Communication (FCO)**: Implement secure communication protocols and non-repudiation services
-- **Cryptographic Support (FCS)**: Integrate cryptographic key management, encryption, and digital signature capabilities
+## Challenge and pitfalls
 
-**Identification and Authentication (FIA)**
-- **User Identity Management**: Design robust user identification, authentication, and session management systems
-- **Multi-factor Authentication**: Implement advanced authentication mechanisms including biometric and token-based systems
-- **Identity Federation**: Create secure identity federation and single sign-on capabilities
+- **"EAL4+ gets us everywhere."** It does not: CCRA recognition stops at EAL2 + ALC_FLR or cPPs, and NIAP does not accept EAL claims.
+- **Old version assumptions.** Planning a new CC v3.1 R5 evaluation in 2026 is generally not possible; check transition notices.
+- **SOG-IS and national EU schemes.** These have been replaced by EUCC; don't plan around them.
+- **TOE scope creep.** Every extra interface adds SFRs, tests and vulnerability analysis; buyers often only need the evaluated configuration.
+- **Over-claiming SFRs in an EAL ST.** Claims you cannot evidence become findings or narrow the certificate's usefulness.
+- **Certificate ≠ secure product.** A certificate covers one version, one configuration and one threat model. Make sure users deploy the evaluated configuration.
+- **Ongoing EUCC obligations.** Vulnerability handling and reporting continue for the certificate's life; budget for them.
+- **Wrong sector.** CC is used for security products and government procurement, not as a general assurance route for business applications such as banking or health records systems.
+- **Red-team question:** "If a buyer reads only your certificate and Security Target, which of your marketing claims would they find unsupported?"
 
-**Security Management (FMT)**
-- **Security Administration**: Design comprehensive security management functions and administrative controls
-- **Security Attribute Management**: Implement systematic management of security attributes and access control parameters
-- **Security Function Management**: Create frameworks for secure configuration and management of security functions
+## Output shapes
 
-## Industry Applications
+- **Market-to-scheme decision table:** target market · buyer requirement · scheme · PP/cPP or EAL · recognition · FIPS needed?
+- **TOE boundary diagram (Mermaid):** evaluated components, excluded features, operational environment, interfaces.
+- **Security Target skeleton:** threats → objectives → SFRs → TSS rationale, with PP references.
+- **Evaluation plan:** lab, scheme, evidence owners, crypto dependencies, milestones agreed with the lab, assurance continuity approach.
+- **Lifecycle register:** certificate ID, version, expiry, maintenance submissions, vulnerability reports (EUCC).
 
-### Defence and National Security
-- **Military Information Systems**: Apply Common Criteria for evaluation of classified information systems and secure communications
-- **Intelligence System Security**: Develop security evaluation frameworks for intelligence collection and analysis systems
-- **Critical Infrastructure Protection**: Use Common Criteria for security evaluation of essential government and military infrastructure
+## Related references
 
-### Financial Services
-- **Banking System Evaluation**: Apply Common Criteria methodology to evaluate security of core banking systems and financial technology
-- **Payment System Security**: Use Common Criteria frameworks for secure payment processing and financial transaction systems
-- **Regulatory Compliance Integration**: Integrate Common Criteria with financial services regulatory requirements and standards
-
-### Healthcare Information Systems
-- **Medical Device Security**: Apply Common Criteria evaluation to medical devices and healthcare information technology systems
-- **Electronic Health Record Security**: Use Common Criteria methodology for comprehensive healthcare data protection evaluation
-- **Telemedicine Platform Security**: Evaluate security of remote healthcare delivery and patient monitoring systems
-
-### Critical Infrastructure
-- **Industrial Control Systems**: Apply Common Criteria evaluation to supervisory control and data acquisition (SCADA) systems
-- **Smart Grid Security**: Use Common Criteria frameworks for electrical grid modernisation and smart energy system security
-- **Transportation System Security**: Evaluate security of intelligent transportation systems and autonomous vehicle technologies
-
-## Technology Integration
-
-### Security Evaluation Automation
-- **Automated Vulnerability Assessment**: Integrate automated security testing tools with Common Criteria evaluation methodology
-- **Continuous Security Monitoring**: Implement ongoing security monitoring systems aligned with Common Criteria assurance requirements
-- **Evidence Collection Automation**: Use automated tools for collecting and managing Common Criteria evaluation evidence
-
-### Advanced Testing and Analysis
-- **Formal Security Verification**: Apply formal methods and mathematical proof techniques for high-assurance security evaluation
-- **Penetration Testing Integration**: Combine systematic penetration testing with Common Criteria vulnerability assessment requirements
-- **Configuration Security Analysis**: Implement automated analysis of security configuration compliance with Common Criteria requirements
-
-### International Evaluation Coordination
-- **Evaluation Laboratory Integration**: Coordinate with accredited Common Criteria testing laboratories for formal security evaluation
-- **Multi-national Evaluation**: Manage complex evaluations involving multiple countries and mutual recognition arrangements
-- **Evaluation Scheme Compliance**: Ensure compliance with national Common Criteria evaluation schemes and certification processes
-
-## Performance Measurement
-
-### Evaluation Quality Metrics
-- **Security Requirement Coverage**: Measure completeness of security functional and assurance requirement coverage
-- **Evaluation Evidence Quality**: Assess depth and quality of evaluation evidence against Common Criteria standards
-- **Evaluation Timeline Adherence**: Track completion of evaluation milestones against planned schedules and certification timelines
-
-### Security Assurance Achievement
-- **EAL Achievement Success**: Measure successful achievement of target Evaluation Assurance Level requirements
-- **Vulnerability Assessment Results**: Track identification and resolution of security vulnerabilities through formal evaluation processes
-- **Security Function Validation**: Assess successful validation of security functions against specified requirements
-
-### International Recognition Success
-- **Certification Achievement**: Track successful achievement of Common Criteria certification and international recognition
-- **Market Access Enhancement**: Measure improvement in international market access through Common Criteria certification
-- **Regulatory Compliance Success**: Assess achievement of regulatory compliance requirements through Common Criteria evaluation
-
-## Success Factors
-
-### Technical Excellence and Expertise
-- **Common Criteria Expertise**: Develop deep knowledge of Common Criteria methodology, protection profiles, and evaluation processes
-- **Security Engineering Capability**: Build strong security engineering skills for threat analysis, security architecture, and assurance design
-- **Evaluation Process Management**: Establish effective processes for managing complex, long-duration security evaluations
-
-### International Standards Compliance
-- **ISO/IEC 15408 Adherence**: Maintain strict compliance with international Common Criteria standard requirements
-- **Evaluation Laboratory Partnership**: Develop strong working relationships with accredited Common Criteria testing laboratories
-- **Certification Authority Engagement**: Maintain effective communication with national certification authorities and evaluation schemes
-
-### Quality Assurance and Documentation
-- **Comprehensive Documentation**: Create detailed, high-quality documentation meeting Common Criteria evaluation evidence requirements
-- **Configuration Management**: Implement rigorous configuration management for evaluated products throughout their lifecycle
-- **Continuous Improvement**: Establish processes for incorporating evaluation lessons learned into future security development
-
-## Advanced Features
-
-### Multi-Level Security Integration
-- **Cross-Domain Solution Evaluation**: Apply Common Criteria to complex cross-domain and multi-level security systems
-- **Trusted Computing Base Assessment**: Use Common Criteria for systematic evaluation of trusted computing base components
-- **Security Domain Separation**: Evaluate complex systems with multiple security domains and separation requirements
-
-### Emerging Technology Evaluation
-- **Cloud Security Evaluation**: Adapt Common Criteria methodology for evaluation of cloud computing and virtualised security systems
-- **IoT Security Assessment**: Apply Common Criteria principles to Internet of Things and edge computing security evaluation
-- **Artificial Intelligence Security**: Develop evaluation approaches for AI-enabled security systems and machine learning security
-
-### Lifecycle Security Assurance
-- **Product Lifecycle Security**: Integrate Common Criteria evaluation with secure product development and lifecycle management
-- **Continuous Evaluation**: Implement ongoing security evaluation and assurance throughout product operational lifecycle
-- **Maintenance and Evolution**: Design approaches for maintaining Common Criteria assurance through product updates and modifications
-
-The Common Criteria Security Evaluation Brainstorming Skill represents gold standard capability for systematic security evaluation and assurance, enabling organisations to demonstrate security effectiveness through internationally recognised evaluation methodology. Through structured application of Common Criteria frameworks, this skill provides confidence in security implementations while facilitating international market access and regulatory compliance.
+`iso-standards-compliance.md` · `cybersecurity.md` · `vulnerability-management-strategy.md` · `cmmc-cybersecurity.md` · `product-development.md`

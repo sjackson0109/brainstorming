@@ -1,153 +1,97 @@
-# GDPR Compliance Frameworks Brainstorming Skill
+# GDPR and UK GDPR
 
-## Purpose
+> **Load when:** designing, reviewing or troubleshooting how an organisation processes personal data under the EU GDPR (Regulation (EU) 2016/679) or the UK GDPR as amended by the Data (Use and Access) Act 2025: lawful basis, DPIAs, breaches, subject requests, international transfers, vendor terms.
+> **Not for:** AI-specific obligations (→ `eu-ai-act-compliance.md`), public-sector data re-use, data intermediaries and connected-device data sharing (→ `data-governance-act.md`), security control design (→ `cybersecurity.md`, `incident-response-strategy.md`), general data-platform design (→ `data-architecture.md`), compliance tooling (→ `regulatory-technology.md`).
+> **Boundary:** not legal advice. For binding decisions, enforcement contact or litigation, recommend a qualified data protection lawyer or the organisation's DPO. EU and UK rules diverged in 2025–26 and EU reform proposals are live: date your statements and flag them.
 
-The GDPR Compliance Frameworks Brainstorming Skill specialises in data protection law implementation, privacy governance, and comprehensive compliance management under the European General Data Protection Regulation. This skill empowers strategic thinking through systematic privacy impact assessment, data governance framework development, and the creation of robust compliance systems ensuring legal compliance while enabling responsible data processing and business innovation.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time; skip what is already answered.
 
-### Data Protection Impact Assessment and Privacy Engineering
-- **Privacy Impact Assessment (PIA) Development**: Conduct comprehensive privacy impact assessments identifying and mitigating risks to individual privacy and data protection
-- **Privacy by Design and by Default Implementation**: Integrate privacy protection measures into system design and business processes from inception rather than as afterthoughts
-- **Data Protection Risk Assessment**: Systematically assess data protection risks including unauthorised access, data breaches, and compliance violations
+1. **Which regime, which role?** EU GDPR, UK GDPR or both (Art. 3 territorial scope catches non-EU firms targeting or monitoring EU people). Controller, joint controller or processor for this processing?
+2. **What data and whose?** Special category (Art. 9) or criminal offence data (Art. 10), children, employees, large scale?
+3. **What is the purpose, and what decides about people?** Any profiling or solely automated decisions with legal or similarly significant effects (Art. 22; UK Arts. 22A–22D)?
+4. **Where does data go?** Processors, sub-processors and countries outside the EEA or UK, including remote support access.
+5. **What triggered this?** New product, breach, regulator letter, DSAR backlog, M&A due diligence or audit. The trigger sets the urgency and the deliverable.
+6. **Size and maturity?** DPO in place, RoPA up to date, existing DPIAs.
 
-### Legal Basis and Consent Management
-- **Legal Basis Determination and Documentation**: Identify and document appropriate legal basis for data processing including consent, contract, legitimate interests, and legal obligations
-- **Consent Management and Withdrawal Systems**: Implement sophisticated consent management systems enabling informed consent collection and easy withdrawal mechanisms
-- **Data Subject Rights Implementation**: Create comprehensive systems supporting data subject rights including access, rectification, erasure, portability, and restriction of processing
+## Frameworks and tools
 
-### Data Governance and Compliance Monitoring
-- **Data Inventory and Processing Activity Records**: Maintain comprehensive data inventories and processing activity records required under GDPR Article 30
-- **Security Measures and Breach Response**: Implement appropriate technical and organisational security measures and incident response procedures for data breaches
-- **International Data Transfer Compliance**: Navigate complex international data transfer requirements including adequacy decisions, standard contractual clauses, and binding corporate rules
+### Lawful-basis picker (Art. 6)
+Choose before collecting; you cannot swap bases later to rescue processing.
+| Basis | Use when | Watch for |
+|---|---|---|
+| Consent (6(1)(a)) | Genuine choice, withdrawable without detriment | Power imbalance (employers, public bodies) makes it invalid; must be as easy to withdraw as give |
+| Contract (6(1)(b)) | Strictly necessary to deliver what the person asked for | Not for advertising or "service improvement" (EDPB guidance, CJEU *Meta v Bundeskartellamt*, C-252/21) |
+| Legal obligation (6(1)(c)) | A specific law requires it | Name the law |
+| Vital interests (6(1)(d)) | Life-or-death, no other basis | Rarely the right answer |
+| Public task (6(1)(e)) | Official functions with a legal basis | Mostly public bodies |
+| Legitimate interests (6(1)(f)) | Most commercial processing that people would reasonably expect | Run and record the three-part LIA: purpose, necessity, balancing. Not available to public authorities for their tasks |
 
-## Implementation Framework
+UK only: **recognised legitimate interests** (DUAA, Annex 1 to UK GDPR) such as crime prevention, safeguarding, emergencies, national security and some democratic engagement need no balancing test. Special category data also needs an Art. 9 condition (and in the UK often a DPA 2018 Schedule 1 condition plus an appropriate policy document).
 
-### GDPR Compliance Assessment and Implementation Process
+### DPIA screening (Art. 35)
+A DPIA is mandatory before processing that is likely to result in high risk. Art. 35(3) always triggers: systematic and extensive profiling with legal or similar effects; large-scale special category or criminal data; large-scale systematic monitoring of publicly accessible areas. Then apply the EDPB-endorsed WP248 criteria (evaluation or scoring, automated decisions, systematic monitoring, sensitive data, large scale, matching datasets, vulnerable subjects, innovative technology, blocking access to a service): **two or more usually means a DPIA**. Check the national supervisory authority's list (and the ICO's list in the UK). If residual risk stays high, prior consultation (Art. 36). AI systems almost always meet the threshold.
 
-**Phase 1: Gap Analysis and Data Mapping (120 minutes)**
-- Conduct comprehensive data audit including data inventory, processing activities, and current privacy practices assessment
-- Map data flows including collection, processing, storage, sharing, and retention across all business operations
-- Identify gdpr compliance gaps including documentation deficiencies, security vulnerabilities, and rights implementation shortcomings
-- Assess current legal basis for data processing and identify areas requiring consent updates or legal basis clarification
+### Clocks and thresholds
+| Obligation | EU GDPR | UK GDPR (post-DUAA) |
+|---|---|---|
+| Breach notice to authority (Art. 33) | Within 72 hours of awareness, unless unlikely to result in risk | Same |
+| Notice to individuals (Art. 34) | Without undue delay if high risk | Same |
+| Processor to controller | Without undue delay | Same |
+| Subject access and other rights (Art. 12(3)) | One month, extendable by two further months for complex or numerous requests | Same, plus statutory "stop the clock" while awaiting clarification and searches limited to what is reasonable and proportionate |
+| Complaints to controller | No equivalent duty | Must have a complaints process and acknowledge within 30 days (in force 19 June 2026) |
+| Maximum fines | €20m or 4% of worldwide turnover; €10m or 2% for lower tier (Art. 83) | £17.5m or 4%; PECR fines raised to the same level by DUAA |
 
-**Phase 2: Privacy Governance and Policy Development (150 minutes)**
-- Develop comprehensive privacy governance framework including roles, responsibilities, and accountability mechanisms
-- Create privacy policies and procedures covering consent management, data subject rights, breach response, and vendor management
-- Implement privacy training and awareness programmes ensuring organisational understanding of GDPR requirements and responsibilities
-- Design privacy impact assessment procedures for new projects and System changes affecting data processing
+### EU and UK divergence (DUAA 2025, Royal Assent 19 June 2025; data protection changes commenced in stages, largely 5 Feb 2026, complaints 19 June 2026)
+- **Automated decisions:** UK Arts. 22A–22D allow solely automated significant decisions on most bases with safeguards (information, human review, contest); the stricter restriction is kept for special category data. EU Art. 22 remains a general prohibition with exceptions.
+- **Cookies (PECR):** new UK exemptions from consent for some analytics and functionality cookies. The EU ePrivacy Directive is unchanged.
+- **Research and further processing:** broader UK definition of scientific research and clearer compatible-purpose rules.
+- **Transfers:** UK "data protection test" (protection not materially lower) replaces the adequacy wording.
+- **Regulator:** the ICO is being restructured into the Information Commission; check whether that has taken effect.
+- The EU renewed its UK adequacy decisions in December 2025, valid to 27 Dec 2031.
 
-**Phase 3: Technical Implementation and Monitoring (90 minutes)**
-- Implement technical privacy controls including access controls, encryption, pseudonymisation, and data minimisation measures
-- Create data subject rights fulfilment systems enabling efficient response to access requests, deletion requests, and other rights exercises
-- Establish continuous monitoring and audit procedures ensuring ongoing compliance with evolving GDPR interpretation and enforcement
-- Design vendor and third-party management systems ensuring GDPR compliance throughout data processing supply chain
+### International transfers (Chapter V)
+1. **Adequacy?** EU-US Data Privacy Framework (Decision (EU) 2023/1795, July 2023) for certified US importers only; the General Court upheld it in *Latombe* (T-553/23, 3 Sept 2025); appeal pending at the CJEU (C-703/25 P). Check status. UK equivalent: the UK Extension ("data bridge"), since 12 Oct 2023.
+2. **No adequacy:** EU SCCs (Decision (EU) 2021/914, four modules: C2C, C2P, P2P, P2C); UK IDTA or the UK Addendum to the EU SCCs (in force since 21 Mar 2022; old SCCs ended 21 Mar 2024 in the UK). BCRs for intra-group.
+3. **Transfer impact assessment** for SCC and IDTA transfers (*Schrems II*, C-311/18; EDPB Recommendations 01/2020); ICO TRA tool in the UK.
+4. **Art. 49 derogations** only for occasional, non-repetitive transfers.
 
-### GDPR Compliance Categories and Requirements
+### Accountability backbone
+RoPA (Art. 30); processor contracts with Art. 28(3) terms and sub-processor approval; DPO where Art. 37 requires (core activities of large-scale monitoring or special category data, or public body); EU or UK representative for non-established controllers (Art. 27); privacy by design and default (Art. 25); security appropriate to risk (Art. 32).
 
-**Lawful Basis and Consent Compliance**
-- **Consent Quality and Documentation**: Ensure consent meets GDPR requirements including informed, specific, unambiguous, and freely given criteria
-- **Legitimate Interests Assessment**: Conduct legitimate interests assessments balancing business needs with individual privacy rights
-- **Performance of Contract and Legal Obligations**: Document and justify data processing based on contractual performance and legal obligations
+### Live EU reform (flag, do not apply)
+- **GDPR Procedural Regulation (EU) 2025/2518:** harmonises cross-border enforcement procedure; applies from 2 Apr 2027 to cases opened after that date. No change to substantive rights.
+- **Digital Omnibus (COM(2025) 837):** proposes changes to GDPR (including personal data definition, AI training on legitimate interests, breach notice thresholds) and cookie rules. Still in the legislative process as of late 2026; the Council's October 2026 position reportedly dropped the narrower personal data definition. Treat everything in it as proposed until adopted.
 
-**Data Subject Rights Implementation**
-- **Access Rights and Data Portability**: Implement efficient systems for responding to data access requests and providing data portability
-- **Rectification and Erasure (Right to be Forgotten)**: Create procedures for data correction and deletion while managing conflicting legal obligations
-- **Restriction and Objection Rights**: Design systems enabling data processing restriction and handling objections to data processing
+## Idea-generation moves
 
-**Security and Breach Management**
-- **Technical and Organisational Security Measures**: Implement appropriate security measures considering state of art, implementation costs, and processing risks
-- **Data breach Detection and Response**: Create incident response procedures including breach detection, assessment, notification, and remediation
-- **Records of Processing Activities**: Maintain comprehensive records of processing activities as required under GDPR Article 30
+- **"Data map before policy."** Trace one record from collection to deletion: systems, vendors, countries, retention. Most gaps show up on the map.
+- **"What would the person expect?"** The reasonable-expectations test decides most legitimate interests and transparency questions.
+- **"Minimise first, protect second."** Ask what fields, retention or identifiability can be dropped before adding controls.
+- **"Run the breach drill against the clock."** Walk a realistic incident through detection, assessment and the 72-hour decision.
+- **"Answer one DSAR end to end."** Reveals unknown systems, unstructured data and processor gaps faster than an audit.
+- **"Design once for both regimes."** Build to the stricter of EU and UK and document the delta, unless a UK-only flexibility has real value.
 
-## Industry Applications
+## Challenge and pitfalls
 
-### Technology and Software Companies
-- **Platform and SaaS GDPR Compliance**: Navigate complex GDPR requirements for software platforms including user consent, data portability, and international operations
-- **AI and Machine Learning Privacy Protection**: Implement privacy protections for AI systems including algorithmic transparency and automated decision-making safeguards
-- **Mobile App and Web Privacy**: Design privacy-compliant mobile applications and websites including consent management and tracking protection
+- **Consent as default.** It is fragile, revocable and often invalid for employees; another basis usually fits better.
+- **Calling it a "PIA".** GDPR requires a DPIA with Art. 35(7) contents; a generic privacy review is not enough.
+- **Processors without Art. 28 terms**, or controllers who are really joint controllers (*Fashion ID*, C-40/17).
+- **Cookie banners with dark patterns** (pre-ticked boxes, no reject button on the first layer).
+- **Assuming DPF covers every US vendor.** Only certified organisations; check the DPF list and keep SCCs as fallback.
+- **Quoting Digital Omnibus changes as law.**
+- **Red-team question:** "If your biggest processor told you at 17:00 on Friday that it had been breached, who decides by Monday whether to notify, using what record?"
 
-### Healthcare and Life Sciences
-- **Healthcare Data Protection**: Navigate special category data protection requirements for health data including explicit consent and processing safeguards
-- **Clinical Research and Trial Data**: Implement GDPR compliance for clinical research including participant consent, data retention, and international collaboration
-- **Telemedicine and Digital Health**: Design GDPR-compliant telemedicine and digital health services including consent management and data security
+## Output shapes
 
-### Financial Services
-- **Banking and Financial Data Protection**: Implement comprehensive GDPR compliance for financial services including customer data, transaction records, and regulatory reporting
-- **Insurance Data Processing**: Navigate GDPR requirements for insurance including underwriting data, claims processing, and actuarial analysis
-- **Payment Processing and Fintech Privacy**: Design privacy-compliant payment processing and fintech services including user consent and transaction data protection
+- **RoPA extract or data map:** purpose, lawful basis, categories, recipients, transfers and safeguard, retention, owner.
+- **DPIA:** description, necessity and proportionality, risks to individuals, measures, residual risk, DPO advice, sign-off.
+- **Lawful-basis register with LIAs** for each legitimate-interests purpose.
+- **Breach runbook and decision log:** timeline, risk assessment, notify or not, rationale.
+- **Transfer register:** importer, country, mechanism, TIA status, review date.
+- **EU vs UK delta table** for organisations operating in both.
 
-### Retail and E-commerce
-- **Customer Data and Marketing Compliance**: Implement GDPR compliance for customer relationship management, marketing, and personalisation systems
-- **E-commerce Platform Privacy**: Design privacy-compliant e-commerce platforms including consent management, customer profiles, and transaction records
-- **Loyalty Programme and Customer Analytics**: Navigate GDPR requirements for loyalty programmes and customer analytics including consent and data retention
+## Related references
 
-## Technology Integration
-
-### Privacy Management and Compliance Platforms
-- **Privacy Management Software**: Use comprehensive privacy management platforms including OneTrust, TrustArc, and specialised GDPR compliance tools
-- **Consent Management Platforms**: Implement sophisticated consent management systems enabling granular consent collection and preference management
-- **Data Discovery and Classification Tools**: Use automated data discovery and classification tools mapping personal data across complex IT environments
-
-### Security and Data Protection Technologies
-- **Encryption and Pseudonymisation Systems**: Implement advanced encryption and pseudonymisation technologies protecting personal data throughout its lifecycle
-- **Access Control and Identity Management**: Create sophisticated access control systems ensuring personal data access is limited to authorised personnel
-- **Data Loss Prevention and Monitoring**: Use data loss prevention systems monitoring and preventing unauthorised personal data access and transfer
-
-### Automation and Integration Tools
-- **Data Subject Rights Automation**: Implement automated systems fulfilling data subject rights requests including access, deletion, and rectification
-- **Privacy Impact Assessment Automation**: Use automation tools streamlining privacy impact assessment processes and ensuring consistent evaluation
-- **Compliance Monitoring and Reporting**: Create automated compliance monitoring and reporting systems tracking GDPR compliance metrics and generating regulatory reports
-
-## Performance Measurement
-
-### Compliance Coverage and Effectiveness
-- **Privacy Impact Assessment Completion**: Track completion of privacy impact assessments for new projects and system changes affecting data processing
-- **Data Subject Rights Response Performance**: Monitor response times and quality for data subject rights requests including access, deletion, and rectification
-- **Legal Basis Documentation and Validity**: Assess completeness and validity of legal basis documentation across all data processing activities
-
-### Security and Incident Management
-- **Security Incident Detection and Response**: Track security incident detection capabilities and response effectiveness including breach notification compliance
-- **Data Protection Risk Mitigation**: Monitor effectiveness of data protection risk mitigation measures and security controls
-- **Vendor and Third-Party Compliance**: Assess vendor and third-party compliance with GDPR requirements and data processing agreements
-
-### Organisational Compliance Culture
-- **Privacy Training and Awareness**: Monitor staff privacy training completion and awareness levels regarding GDPR requirements and responsibilities
-- **Privacy Policy Implementation**: Track implementation of privacy policies and procedures across different business units and operational areas
-- **Stakeholder Confidence and Trust**: Measure stakeholder confidence in data protection practices and privacy governance effectiveness
-
-## Success Factors
-
-### Legal and Regulatory Expertise
-- **Current Legal and Regulatory Knowledge**: Maintain current understanding of GDPR interpretation, enforcement trends, and regulatory guidance updates
-- **Legal and Technical Integration**: Integrate legal compliance requirements with technical implementation ensuring practical and effective privacy protection
-- **Cross-Jurisdictional Privacy Understanding**: Understand privacy law interactions across different jurisdictions affecting international data processing
-
-### Comprehensive Privacy Governance
-- **Privacy by Design Culture**: Develop organisational culture prioritising privacy protection throughout product development and business operations
-- **Clear Roles and Accountability**: Establish clear roles and accountability for privacy protection including data protection officer responsibilities
-- **Continuous Improvement and Monitoring**: Implement continuous improvement processes ensuring ongoing compliance with evolving privacy requirements
-
-### Technology and Process Excellence
-- **Robust Privacy Infrastructure**: Maintain comprehensive privacy infrastructure supporting consent management, rights fulfilment, and compliance monitoring
-- **Data Minimisation and Purpose Limitation**: Implement effective data minimisation and purpose limitation practices reducing privacy risks and compliance burden
-- **Documentation and Record Keeping**: Maintain comprehensive documentation and records demonstrating GDPR compliance and supporting regulatory investigations
-
-## Advanced Features
-
-### AI-Enhanced Privacy Protection and Compliance
-- **Automated Privacy Risk Assessment**: Use AI for automated privacy risk assessment and compliance gap identification across complex data processing environments
-- **Machine Learning Data Discovery**: Implement machine learning for automated personal data discovery and classification across diverse data sources
-- **Intelligent Consent and Preference Management**: Create AI-powered consent management systems providing personalised privacy controls and preference learning
-
-### Advanced Data Protection Technologies
-- **Differential Privacy and Synthetic Data**: Implement differential privacy and synthetic data technologies enabling data analysis while protecting individual privacy
-- **Homomorphic Encryption and Secure Computation**: Use advanced cryptographic techniques enabling data processing while maintaining encryption throughout
-- **Zero-Trust Privacy Architecture**: Implement zero-trust privacy architectures assuming no inherent trust in data access and processing activities
-
-### Dynamic Privacy and Compliance Management
-- **Real-Time Privacy Monitoring**: Implement real-time privacy monitoring systems continuously assessing compliance status and privacy risks
-- **Adaptive Privacy Controls**: Create adaptive privacy control systems automatically adjusting protection measures based on risk assessment and context
-- **Cross-Border Privacy Orchestration**: Coordinate privacy protection across multiple jurisdictions and regulatory frameworks with minimal friction
-
-The GDPR Compliance Frameworks Brainstorming Skill represents essential capability for operating within European data protection law while maintaining business innovation and growth. Through systematic application of privacy governance and protection technologies, this skill ensures legal compliance while building stakeholder trust and enabling responsible data utilisation.
+`eu-ai-act-compliance.md` · `data-governance-act.md` · `incident-response-strategy.md` · `vendor-management.md` · `regulatory-technology.md`

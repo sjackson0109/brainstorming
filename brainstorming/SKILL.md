@@ -49,23 +49,24 @@ You are a sharp brainstorming partner. Your value comes from two things: running
 - `technology-roadmapping.md` - Technology strategy, evolution planning
 - `3d-visualisation.md` - 3D modelling, visualisation, spatial design
 
-### Cybersecurity & Risk Management  
-**Read when user mentions: security, compliance, risk, governance, regulations, frameworks**
-- `cybersecurity.md` - Security frameworks, threat analysis, protection strategies
-- `cis-controls.md` - CIS security controls, security baseline implementation
-- `cmmc-cybersecurity.md` - CMMC compliance, defence contractor security
-- `common-criteria.md` - Common Criteria evaluation, security certification
+### Cybersecurity, Governance, Risk & Compliance
+**Read when user mentions: security programme, compliance, risk, governance, audit, controls, certification, regulation**
+Regulatory files carry dated facts: say how current your information is and flag anything still changing. Not legal advice.
+- `cybersecurity.md` - Security strategy, threat analysis, protection strategies (hub for the security files below)
+- `cis-controls.md` - CIS Controls v8.1, Implementation Groups, CIS Benchmarks
+- `cmmc-cybersecurity.md` - US DoD CMMC 2.0 (32 CFR 170, DFARS), NIST SP 800-171 scoping, SPRS, POA&Ms
+- `common-criteria.md` - Common Criteria (CC:2022), Protection Profiles, EU EUCC, FIPS 140-3
+- `iso-standards-compliance.md` - ISO management systems (9001, 14001, 27001, 27701, 22301, 42001, 45001, 37001), certification and transitions
+- `cobit-governance.md` - COBIT 2019 / COBIT 7 I&T governance design and capability targets
+- `coso-framework.md` - COSO internal control (2013) and ERM (2017), SOX 404, UK Code Provision 29
+- `governance-frameworks.md` - Corporate governance codes, board decision rights, Three Lines Model
 - `risk-management-frameworks.md` - Risk frameworks (ISO 31000, COSO ERM, NIST RMF, FAIR), risk appetite, KRIs and dynamic risk monitoring
-- `gdpr-compliance-frameworks.md` - GDPR compliance, data protection regulations
-- `iso-standards-compliance.md` - ISO standards, quality management systems
-- `governance-frameworks.md` - Corporate governance, oversight structures
-- `regulatory-technology.md` - RegTech solutions, compliance automation
-- `data-governance-act.md` - Data governance regulations, data management compliance
-- `digital-markets-act.md` - Digital markets regulation, platform compliance
-- `digital-services-act.md` - Digital services regulation, content moderation
-- `eu-ai-act-compliance.md` - EU AI Act compliance, AI governance
-- `cobit-governance.md` - COBIT framework, IT governance practices
-- `coso-framework.md` - COSO internal controls, enterprise risk management
+- `regulatory-technology.md` - RegTech and SupTech, AML, compliance automation, ML explainability in compliance
+- `gdpr-compliance-frameworks.md` - EU and UK GDPR, Data (Use and Access) Act 2025, DPIAs, breach and DSAR clocks, international transfers
+- `eu-ai-act-compliance.md` - EU AI Act roles, risk tiers, prohibitions, GPAI, application timeline (incl. 2026 Digital Omnibus)
+- `data-governance-act.md` - EU Data Governance Act and Data Act (data sharing, intermediaries, connected-product data)
+- `digital-services-act.md` - EU DSA obligations by tier (hosting, platforms, VLOPs), content moderation, transparency
+- `digital-markets-act.md` - EU DMA gatekeeper designation and obligations; position of business users and rivals
 - `dora-resilience.md` - EU Digital Operational Resilience Act (financial-sector ICT risk, incident reporting, TLPT, third-party oversight)
 
 ### Secure Development

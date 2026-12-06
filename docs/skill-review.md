@@ -23,6 +23,7 @@ A review of every reference skill in `brainstorming/references/`. Each file was 
   - Converted "use X Brainstorming" pointers into filename links.
 - Removed the stray "Congratulations! You have completed all 150 skills" conclusion from `systems-thinking.md`.
 - `api-security-testing.md` rewritten to the new template as the worked example.
+- **Cluster 1 (compliance and regulation): done.** These 15 files were rewritten to the template, with facts checked against current sources as of Dec 2026: `eu-ai-act-compliance`, `gdpr-compliance-frameworks`, `data-governance-act`, `digital-services-act`, `digital-markets-act`, `dora-resilience`, `cis-controls`, `cmmc-cybersecurity`, `common-criteria`, `iso-standards-compliance`, `cobit-governance`, `coso-framework`, `governance-frameworks`, `risk-management-frameworks` and `regulatory-technology`. `dynamic-risk-assessment.md` was merged into `risk-management-frameworks.md`. The Priority 1 table rows for these files are resolved.
 
 ## Priority 1: accuracy and safety fixes
 
@@ -47,6 +48,9 @@ These are worth fixing before any wider rewrite.
 | `virtual-collaboration.md` | Claims quantum technology enables "instantaneous" communication, which is physically wrong. |
 | Stale product names (many files) | Google Optimize, CrowdTangle, InVision, "Twitter", Yammer, Workplace by Meta, UsabilityHub (now Lyssna), ProcessGold, "AI Platform" (now Vertex AI). |
 | Missing current versions | OWASP Top 10:2025, ASVS 5.0, CVSS 4.0, WCAG 2.2, NIST CSF 2.0, OWASP MASVS v2. |
+
+### Coverage gaps found during cluster 1
+None of these has a reference file, but rewritten files already cite them. Candidates for new references: **NIS2**, the **EU Cyber Resilience Act**, **NIST CSF 2.0 / SP 800-171**, **SOC 2**, **FedRAMP**, **AML and financial crime**, and the **UK Online Safety Act**.
 
 ## Priority 2: consolidation proposal (150 → about 115 files)
 
