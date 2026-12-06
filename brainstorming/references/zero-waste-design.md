@@ -69,7 +69,7 @@ Zero-waste design provides systematic approaches to creating products, services,
 ## Technology Integration
 
 ### Design and Modelling Tools
-- **Circular Design Software**: specialised design tools that incorporate circular economy principles and waste elimination guidelines
+- **Circular Design Software**:  specialised design tools that incorporate circular economy principles and waste elimination guidelines
 - **Lifecycle Assessment Platforms**: LCA software that evaluates environmental impact and waste generation across product lifecycles
 - **Material Database and Selection**: Comprehensive databases of sustainable materials with waste impact analysis and selection guidance
 
@@ -83,7 +83,7 @@ Zero-waste design provides systematic approaches to creating products, services,
 - **Collaboration and Partnership Platforms**: Tools that enable collaboration with suppliers, customers, and partners for circular economy implementation
 - **Knowledge Sharing and Learning**: Platforms that share zero-waste best practices and enable continuous learning across organisations
 
-### Automation and optimisation
+### Automation and Optimisation
 - **Process Optimisation Software**: Automation tools that optimise processes for zero-waste performance including resource utilisation and waste prevention
 - **Supply Chain Optimisation**: Supply chain management tools that optimise for circular resource flows and waste elimination
 - **Smart Systems and IoT**: IoT integration that enables real-time monitoring and optimisation of resource utilisation and waste prevention

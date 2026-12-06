@@ -70,7 +70,7 @@ Revenue model design provides systematic approaches to creating, optimising, and
 
 ### Revenue Management Platforms
 - **Comprehensive Revenue Systems**: Integrated platforms that manage multiple revenue streams, billing cycles, and customer accounts across diverse business models
-- **Subscription Management**: specialised platforms for subscription revenue management including recurring billing, plan changes, and churn management
+- **Subscription Management**:  specialised platforms for subscription revenue management including recurring billing, plan changes, and churn management
 - **Usage-Based Billing**: Technology systems that track usage metrics and implement consumption-based billing for usage-dependent revenue models
 
 ### Analytics and Intelligence

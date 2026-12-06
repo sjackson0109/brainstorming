@@ -102,7 +102,7 @@ Integrate systematic A/B testing methodologies into strategic brainstorming proc
 #### Analysis Methods
 - **Bayesian Testing**: Incorporate prior beliefs and update with evidence
 - **Sequential Analysis**: Stop testing early when results are clear
-- **Multi-Armed Bandits**: optimise resource allocation during testing
+- **Multi-Armed Bandits**:  optimise resource allocation during testing
 
 ### Success Metrics
 - **Testing Velocity**: Number of strategic hypotheses tested per quarter

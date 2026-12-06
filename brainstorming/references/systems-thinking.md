@@ -71,7 +71,7 @@ Systems thinking provides systematic approaches to understanding and analysing c
 ### Systems Modelling and Visualisation Tools
 - **System Dynamics Modelling Software**: Comprehensive modelling platforms including Vensim, Stella, and AnyLogic for dynamic systems analysis
 - **Network Analysis and Visualisation**: Network analysis tools that map and analyse relationships, influence patterns, and information flows
-- **Causal Mapping and Diagramming**: specialised tools for creating causal loop diagrams, influence diagrams, and systems maps
+- **Causal Mapping and Diagramming**:  specialised tools for creating causal loop diagrams, influence diagrams, and systems maps
 
 ### Data Analytics and Pattern Recognition
 - **Complex Systems Analytics**: Analytics platforms that identify patterns and relationships in complex datasets from systems perspectives

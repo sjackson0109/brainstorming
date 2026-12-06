@@ -28,7 +28,7 @@ Writing and communication provides systematic approaches to creating clear, pers
 - **Quality Assurance and Editing**: Comprehensive editing and quality assurance processes that ensure accuracy, clarity, and professional presentation
 
 ### Delivery and Presentation
-- **Written Communication Optimisation**: optimisation of written communications for different formats including emails, reports, proposals, and digital content
+- **Written Communication Optimisation**:  optimisation of written communications for different formats including emails, reports, proposals, and digital content
 - **Verbal Communication and Presentation**: Development of verbal communication skills including presentation delivery, meeting facilitation, and interpersonal communication
 - **Digital Communication Management**: Management of digital communication including social media, online content, and digital marketing communications
 - **Feedback Integration and Improvement**: Collection and integration of feedback to continuously improve communication effectiveness

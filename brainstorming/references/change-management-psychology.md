@@ -156,7 +156,7 @@ Behavioural Change Framework:
 
 #### Systems Thinking Psychology
 - **Interconnectedness**: Understanding how psychological factors relate across organisation
-- **Feedback Loops**: recognising how psychological responses create reinforcing cycles
+- **Feedback Loops**:  recognising how psychological responses create reinforcing cycles
 - **Emergence**: Understanding how individual psychology creates organisational phenomena
 - **Complexity**: Managing psychological complexity in large-scale change
 - **Adaptation**: Building organisational capacity for psychological adaptation
@@ -216,7 +216,7 @@ Change Psychology Indicators:
 ### Crisis and Trauma Psychology
 
 #### Change-Related Trauma
-- **Psychological Trauma**: recognising and addressing change-related trauma
+- **Psychological Trauma**:  recognising and addressing change-related trauma
 - **Grief and Loss**: Managing grief over loss of familiar ways of working
 - **Post-Traumatic Growth**: Helping people grow and develop through change challenges
 - **Resilience Building**: Developing individual and organisational resilience

@@ -120,7 +120,7 @@ Message Framework:
 ```
 
 #### Message Consistency Management
-- **Message Templates**: standardised templates for different communication types
+- **Message Templates**:  standardised templates for different communication types
 - **Talking Points**: Key points for managers and communicators
 - **FAQ Development**: Frequently asked questions and approved responses
 - **Approval Processes**: Review and approval workflows for communications
@@ -172,7 +172,7 @@ Message Framework:
 - **External Communication**: Managing communication with external stakeholders
 - **Media Relations**: Handling media inquiries and public communication
 - **Social Media Monitoring**: Tracking and responding to online conversations
-- **Damage Control**: minimising negative impact from communication failures
+- **Damage Control**:  minimising negative impact from communication failures
 
 ### Technology-Enabled Communication
 

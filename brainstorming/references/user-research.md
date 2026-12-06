@@ -34,7 +34,7 @@ User research provides systematic approaches to understanding user behaviours, n
 - **Statistical Analysis and Validation**: Applying appropriate statistical methods to analyse quantitative data and validate research findings
 
 ### Analysis and Insight Development
-- **Data Synthesis and Pattern Recognition**: analysing qualitative and quantitative data to identify patterns, themes, and insights that inform design and strategy decisions
+- **Data Synthesis and Pattern Recognition**:  analysing qualitative and quantitative data to identify patterns, themes, and insights that inform design and strategy decisions
 - **Persona Development and User Modelling**: Creating detailed user personas and mental models that capture key user segments and their characteristics
 - **Journey Mapping and Experience Analysis**: Mapping user journeys to identify pain points, opportunities, and moments that matter in user experiences
 - **Insight Prioritisation and Recommendation**: Prioritising research insights based on impact and feasibility and developing actionable recommendations
@@ -69,7 +69,7 @@ User research provides systematic approaches to understanding user behaviours, n
 ## Technology Integration
 
 ### Research Collaboration and Management Platforms
-- **Research Repository Systems**: centralised platforms for storing, organising, and sharing research findings including transcripts, recordings, and insights
+- **Research Repository Systems**:  centralised platforms for storing, organising, and sharing research findings including transcripts, recordings, and insights
 - **Project Management and Collaboration**: Tools for coordinating research projects, managing timelines, and facilitating team collaboration
 - **Research Operations Platforms**: Comprehensive platforms that support the entire research lifecycle from planning through insight delivery
 
@@ -84,7 +84,7 @@ User research provides systematic approaches to understanding user behaviours, n
 - **Panel and Community Management**: Tools for building and managing research participant panels and user communities
 
 ### Analysis and Insight Platforms
-- **Qualitative Analysis Software**: specialised tools for analysing qualitative data including coding, theme identification, and pattern recognition
+- **Qualitative Analysis Software**:  specialised tools for analysing qualitative data including coding, theme identification, and pattern recognition
 - **Data Visualisation and Reporting**: Tools for creating compelling visualisations and reports that communicate research insights effectively
 - **Insight Management and Sharing**: Platforms for organising, sharing, and democratising research insights across organisations
 

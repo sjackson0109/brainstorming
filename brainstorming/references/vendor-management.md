@@ -81,7 +81,7 @@ Vendor management provides systematic approaches to selecting, engaging, monitor
 ### Contract and Compliance Management
 - **Contract Lifecycle Management**: CLM platforms that manage contract creation, negotiation, execution, and ongoing administration
 - **Compliance Monitoring and Reporting**: Tools for monitoring vendor compliance with regulatory requirements and internal policies
-- **Document Management and Repository**: centralised repositories for vendor contracts, certifications, and performance documentation
+- **Document Management and Repository**:  centralised repositories for vendor contracts, certifications, and performance documentation
 
 ### Communication and Collaboration
 - **Vendor Portal and Collaboration**: Portals that enable vendors to access information, submit reports, and collaborate on projects

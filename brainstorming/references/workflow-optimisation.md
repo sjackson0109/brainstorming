@@ -1,4 +1,4 @@
-# Workflow optimisation
+# Workflow Optimisation
 
 ## Purpose
 Workflow optimisation provides systematic approaches to analysing, improving, and streamlining business processes to maximise efficiency, reduce waste, improve quality, and enhance overall organisational performance. This brainstorming skill enables teams to identify bottlenecks, eliminate redundancies, automate routine tasks, and design workflows that support strategic objectives while improving employee productivity and customer satisfaction.
@@ -10,7 +10,7 @@ Workflow optimisation provides systematic approaches to analysing, improving, an
 - **Automation Integration and Design**: Strategic integration of automation technologies to streamline routine tasks and improve process consistency and speed
 - **Performance Measurement and Analytics**: Implementation of metrics and analytics systems that monitor workflow performance and identify continuous improvement opportunities
 - **Change Management and Adoption**: Effective management of workflow changes including stakeholder engagement, training, and adoption strategies
-- **Cross-Functional Coordination**: optimisation of workflows that span multiple departments or functions to improve integration and eliminate handoff inefficiencies
+- **Cross-Functional Coordination**:  optimisation of workflows that span multiple departments or functions to improve integration and eliminate handoff inefficiencies
 - **Quality Assurance and Error Reduction**: Design of workflows that inherently reduce errors, improve quality control, and ensure consistent output standards
 
 ## Implementation Framework
@@ -24,7 +24,7 @@ Workflow optimisation provides systematic approaches to analysing, improving, an
 ### Future State Design and Optimisation
 - **Optimised Workflow Design**: Design of improved workflows that eliminate waste, reduce complexity, and improve performance
 - **Automation Opportunity Assessment**: Evaluation of tasks and processes suitable for automation including cost-benefit analysis
-- **Resource Optimisation and Allocation**: optimisation of resource allocation including human resources, technology, and physical assets
+- **Resource Optimisation and Allocation**:  optimisation of resource allocation including human resources, technology, and physical assets
 - **Quality Control and Validation Integration**: Integration of quality control measures and validation steps that ensure consistent output quality
 
 ### Implementation and Change Management
@@ -43,21 +43,21 @@ Workflow optimisation provides systematic approaches to analysing, improving, an
 
 ### Manufacturing and Operations
 - **Production Line Optimisation**: Manufacturing workflow optimisation including assembly line design, inventory management, and quality control
-- **Supply Chain Workflow Improvement**: optimisation of supply chain processes including procurement, logistics, and distribution workflows
+- **Supply Chain Workflow Improvement**:  optimisation of supply chain processes including procurement, logistics, and distribution workflows
 - **Quality Management and Control**: Workflow optimisation for quality management including inspection processes, defect resolution, and compliance
 
 ### Healthcare and Medical Services
 - **Clinical Workflow Optimisation**: Healthcare workflow improvement including patient care processes, medical record management, and clinical protocols
 - **Hospital Operations and Administration**: Administrative workflow optimisation including patient registration, billing, and discharge processes
-- **Medical Device and Laboratory Workflows**: optimisation of laboratory and medical device workflows including testing procedures and result reporting
+- **Medical Device and Laboratory Workflows**:  optimisation of laboratory and medical device workflows including testing procedures and result reporting
 
 ### Financial Services and Banking
 - **Transaction Processing Optimisation**: Banking workflow optimisation including payment processing, account management, and regulatory compliance
-- **Loan and Credit Processing**: optimisation of lending workflows including application processing, underwriting, and approval procedures
+- **Loan and Credit Processing**:  optimisation of lending workflows including application processing, underwriting, and approval procedures
 - **Customer Service and Support**: Financial services customer support workflow optimisation including issue resolution and account servicing
 
 ### Technology and Software Development
-- **Software Development Lifecycle**: optimisation of software development workflows including coding, testing, deployment, and maintenance processes
+- **Software Development Lifecycle**:  optimisation of software development workflows including coding, testing, deployment, and maintenance processes
 - **DevOps and Deployment Workflows**: DevOps workflow optimisation including continuous integration, deployment, and monitoring processes
 - **IT Service Management**: IT service workflow optimisation including help desk operations, incident management, and change management
 

@@ -8,12 +8,12 @@ Develop comprehensive IT governance strategies using COBIT (Control Objectives f
 ### COBIT Framework Integration
 - **Governance vs. Management**: Clear distinction and integration between IT governance and management activities
 - **Business-IT Alignment**: Systematic alignment of IT strategy with business goals and objectives
-- **Value Creation**: maximising business value from IT investments and initiatives
+- **Value Creation**:  maximising business value from IT investments and initiatives
 - **Risk optimisation**: Balancing IT risks with business opportunities and requirements
 
 ### COBIT 2019 Framework Structure
 
-#### organisation Context
+#### Organisation Context
 ```
 Governance System Components:
 - Governance Framework: Structures, principles, and processes
@@ -133,9 +133,9 @@ Design Methodology:
 - **Value Tracking**: Monitor and report on value realization progress
 - **Stakeholder Communication**: Regular communication of achieved benefits
 
-#### Investment optimisation
+#### Investment Optimisation
 - **Portfolio Prioritisation**: Align IT investments with strategic priorities
-- **Resource Allocation**: optimise distribution of IT resources and capabilities
+- **Resource Allocation**:  optimise distribution of IT resources and capabilities
 - **Cost Management**: Control and optimise IT spending and investments
 - **ROI Measurement**: Quantify return on IT investments and initiatives
 

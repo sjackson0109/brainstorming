@@ -130,7 +130,7 @@ The Market Penetration Strategy Brainstorming Skill specialises in market share 
 
 ### Strategic Flexibility and Adaptive Management
 - **Agile Strategy Adaptation**: Maintain strategic flexibility enabling rapid adaptation to market changes and competitive responses
-- **Portfolio and Resource Management**: optimise resource allocation across different penetration initiatives and market opportunities
+- **Portfolio and Resource Management**:  optimise resource allocation across different penetration initiatives and market opportunities
 - **Continuous Learning and Improvement**: Implement continuous learning processes incorporating market feedback and performance insights
 
 ## Advanced Features

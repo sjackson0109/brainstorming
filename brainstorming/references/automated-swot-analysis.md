@@ -9,7 +9,7 @@ Develop intelligent, data-driven SWOT (Strengths, Weaknesses, Opportunities, Thr
 - **Multi-Source Integration**: Automatically gather data from internal systems, market research, competitor analysis, and external databases
 - **Real-Time Monitoring**: Continuous scanning of business environment for SWOT factor changes
 - **Structured Data Mining**: Extract relevant information from structured databases and reports
-- **Unstructured Data Processing**: analyse text, social media, news, and other unstructured sources
+- **Unstructured Data Processing**:  analyse text, social media, news, and other unstructured sources
 
 ### AI-Powered Analysis Framework
 
@@ -72,7 +72,7 @@ SWOT Classification Algorithm:
 - **Opportunity Sizing**: Estimate potential value of identified opportunities
 
 #### Cross-Factor Analysis
-- **Factor Interdependencies**: analyse how SWOT factors influence each other
+- **Factor Interdependencies**:  analyse how SWOT factors influence each other
 - **Strategic Fit**: Assess alignment between strengths and opportunities
 - **Vulnerability Analysis**: Identify where weaknesses expose organisation to threats
 - **Synergy Identification**: Find combinations of factors that create strategic advantages
@@ -199,7 +199,7 @@ SWOT Classification Algorithm:
 - Cross-factor analysis and strategic insights
 - Integration with strategic planning processes
 
-#### Phase 3: optimisation
+#### Phase 3: Optimisation
 - Predictive SWOT modelling and scenario planning
 - Advanced visualisation and interaction capabilities
 - Organisation-wide deployment and adoption

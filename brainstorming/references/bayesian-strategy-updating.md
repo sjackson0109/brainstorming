@@ -129,7 +129,7 @@ Where:
 
 #### Bayesian Thinking Culture
 - **Training Programs**: Educate teams on Bayesian reasoning principles
-- **Decision Protocols**: standardised processes for evidence-based strategy updates
+- **Decision Protocols**:  standardised processes for evidence-based strategy updates
 - **Communication Methods**: Clear communication of probability updates and implications
 - **Leadership Support**: Executive commitment to evidence-based strategy evolution
 
@@ -183,7 +183,7 @@ Where:
 
 ### Success Factors
 - **Clear Evidence Standards**: Well-defined criteria for what constitutes valid evidence
-- **Systematic Processes**: standardised methods for probability updates and decision-making
+- **Systematic Processes**:  standardised methods for probability updates and decision-making
 - **Technology Support**: Appropriate tools and platforms for Bayesian analysis
 - **Organisational Commitment**: Leadership support and cultural alignment
 - **Continuous Improvement**: Regular refinement of models and processes

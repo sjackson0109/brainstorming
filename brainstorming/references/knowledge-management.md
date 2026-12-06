@@ -119,7 +119,7 @@ Knowledge management provides systematic approaches to capturing, organising, sh
 
 ### Process Integration and Standardisation
 - **Process Integration**: Integration of knowledge management into core business processes and workflows
-- **Standardised Approaches**: standardised methods and tools for knowledge capture, organisation, and sharing
+- **Standardised Approaches**:  standardised methods and tools for knowledge capture, organisation, and sharing
 - **Quality Assurance and Governance**: Quality assurance processes that maintain knowledge accuracy and relevance
 
 ### Technology Infrastructure and Usability

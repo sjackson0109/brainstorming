@@ -35,7 +35,7 @@ Scalability planning provides systematic approaches to designing and implementin
 
 ### Performance Monitoring and Optimisation
 - **Real-time Performance Monitoring**: Implement comprehensive monitoring systems that track performance metrics, identify bottlenecks, and enable proactive optimisation
-- **Capacity Utilisation Analytics**: analyse resource utilisation patterns, demand forecasting, and capacity optimisation to maintain efficiency at scale
+- **Capacity Utilisation Analytics**:  analyse resource utilisation patterns, demand forecasting, and capacity optimisation to maintain efficiency at scale
 - **Performance Benchmarking**: Establish performance benchmarks, service level objectives, and quality metrics that guide scaling decisions and optimisation efforts
 - **Continuous Improvement Processes**: Implement ongoing optimisation processes that adapt systems and processes based on scaling experiences and performance data
 

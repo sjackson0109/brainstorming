@@ -85,7 +85,7 @@ Develop innovative agricultural technology solutions through systematic brainsto
 - **Nutrient Cycling**: Closed-loop systems for fertilizer use
 - **Water Recycling**: Capture and reuse of agricultural water
 - **Energy optimisation**: Reduce energy consumption in farming operations
-- **Land Use Efficiency**: maximise productivity per acre
+- **Land Use Efficiency**:  maximise productivity per acre
 
 ### Market and Business Models
 

@@ -73,7 +73,7 @@ Selection Criteria:
 
 #### Database and Search Systems
 - **Analogical Case Retrieval**: Find relevant source domains from vast case libraries
-- **Cross-Domain Indexing**: organise knowledge by structural patterns rather than content
+- **Cross-Domain Indexing**:  organise knowledge by structural patterns rather than content
 - **Similarity Search**: Advanced algorithms for finding analogical matches
 - **Pattern Libraries**: Curated collections of successful analogical solutions
 
@@ -148,7 +148,7 @@ Selection Criteria:
 - **Critical Questioning**: Systematically challenge analogical assumptions
 
 #### Over-Extension
-- **Scope Limitations**: recognise where analogies break down
+- **Scope Limitations**:  recognise where analogies break down
 - **Context Differences**: Account for important contextual variations
 - **Partial Application**: Use parts of analogies rather than wholesale transfer
 - **Iterative Adaptation**: Modify analogical solutions to fit target context

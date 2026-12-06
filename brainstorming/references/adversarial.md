@@ -91,7 +91,7 @@ Format: Oxford-Style Debates
 - **Training Programs**: Develop adversarial thinking skills across organisation
 - **Safe Practice Spaces**: Low-stakes environments for adversarial skill development
 
-### specialised Applications
+### Specialised Applications
 
 #### Strategic Planning
 - **Strategy Stress Testing**: Pressure-test strategies under adversarial conditions

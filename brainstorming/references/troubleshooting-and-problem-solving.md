@@ -75,7 +75,7 @@ Troubleshooting and problem solving provides systematic approaches to identifyin
 
 ### Problem Management Platforms
 - **Incident Management Systems**: Comprehensive incident management platforms that track problems from identification through resolution
-- **Problem Database and Knowledge Base**: centralised repositories of problem history, solutions, and troubleshooting procedures
+- **Problem Database and Knowledge Base**:  centralised repositories of problem history, solutions, and troubleshooting procedures
 - **Workflow and Collaboration Tools**: Platforms that support collaborative problem-solving including task management and communication tools
 
 ### Analytics and Intelligence

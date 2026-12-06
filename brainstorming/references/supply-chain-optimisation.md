@@ -7,7 +7,7 @@ Supply chain optimisation provides systematic approaches to designing, managing,
 - **Supply Chain Analysis and Mapping**: Comprehensive analysis of supply chain networks including supplier relationships, logistics flows, and process dependencies to identify optimisation opportunities
 - **Demand Forecasting and Planning**: Advanced forecasting methodologies and demand planning strategies that optimise inventory levels, production schedules, and resource allocation
 - **Inventory optimisation**: Implementing inventory management strategies that balance carrying costs, service levels, and operational efficiency across multiple locations and product categories
-- **Logistics and Distribution Optimisation**: optimising transportation, warehousing, and distribution networks to reduce costs while improving delivery performance and customer satisfaction
+- **Logistics and Distribution Optimisation**:  optimising transportation, warehousing, and distribution networks to reduce costs while improving delivery performance and customer satisfaction
 - **Supplier Relationship Management**: Developing strategic supplier partnerships, performance monitoring, and collaboration frameworks that enhance supply chain reliability and innovation
 - **Risk Management and Resilience**: Building supply chain resilience through risk assessment, contingency planning, and diversification strategies that maintain operations during disruptions
 - **Technology Integration and Automation**: Leveraging technology solutions including IoT, AI, and automation to improve supply chain visibility, efficiency, and decision-making capabilities
@@ -24,13 +24,13 @@ Supply chain optimisation provides systematic approaches to designing, managing,
 ### Process Optimisation and Design
 - **End-to-End Process Mapping**: Map complete supply chain processes from raw materials to end customers, identifying bottlenecks and inefficiencies
 - **Demand Planning Optimisation**: Implement advanced demand planning processes using statistical forecasting, market intelligence, and collaborative planning
-- **Production Planning Enhancement**: optimise production scheduling, capacity planning, and resource allocation to meet demand efficiently
+- **Production Planning Enhancement**:  optimise production scheduling, capacity planning, and resource allocation to meet demand efficiently
 - **Order Fulfillment Improvement**: Design order fulfillment processes that optimise speed, accuracy, and cost across different customer segments
 
 ### Network Optimisation and Design
 - **Facility Location Optimisation**: Determine optimal locations for manufacturing, distribution, and service facilities based on cost, service, and strategic considerations
 - **Transportation Network Design**: Design transportation networks that minimise costs while meeting service level requirements across all markets
-- **Inventory Positioning**: optimise inventory placement across network locations to balance service levels with inventory carrying costs
+- **Inventory Positioning**:  optimise inventory placement across network locations to balance service levels with inventory carrying costs
 - **Distribution Strategy**: Develop distribution strategies that leverage multiple channels and fulfillment options for different customer segments
 
 ### Technology Implementation and Integration
@@ -115,7 +115,7 @@ Supply chain optimisation provides systematic approaches to designing, managing,
 ### Strategic Alignment and Leadership
 - **Executive Support**: Strong leadership commitment to supply chain optimisation with adequate resource allocation and organisational priority
 - **Strategic Integration**: Supply chain strategy aligned with overall business strategy, customer requirements, and competitive positioning
-- **Performance Culture**: organisation culture that prioritises supply chain performance, continuous improvement, and customer service excellence
+- **Performance Culture**:  organisation culture that prioritises supply chain performance, continuous improvement, and customer service excellence
 
 ### Technology and Analytics Capabilities
 - **Advanced Technology Infrastructure**: Modern technology platforms that support supply chain optimisation including planning systems, visibility tools, and analytics
@@ -128,7 +128,7 @@ Supply chain optimisation provides systematic approaches to designing, managing,
 - **Customer Integration**: Close integration with customers including demand visibility, service level agreements, and collaborative planning
 
 ### Operational Excellence
-- **Process Standardisation**: standardised supply chain processes that enable consistent performance and continuous improvement
+- **Process Standardisation**:  standardised supply chain processes that enable consistent performance and continuous improvement
 - **Quality Management**: Robust quality management systems that ensure product quality and supplier performance
 - **Risk Management**: Comprehensive risk management including supplier assessment, contingency planning, and supply chain diversification
 

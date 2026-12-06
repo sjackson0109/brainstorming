@@ -10,7 +10,7 @@ Time management and productivity provides systematic approaches to optimising ho
 - **Technology and Tool Integration**: Leveraging productivity tools, automation, and technology solutions to enhance efficiency and reduce manual overhead
 - **Time Blocking and Schedule Management**: Strategic scheduling approaches that protect time for important work while maintaining flexibility for unexpected priorities
 - **Interruption Management and Focus Protection**: Strategies for minimising distractions, managing interruptions, and maintaining deep focus on high-value activities
-- **Team Productivity and Collaboration**: optimising team productivity through effective communication, collaboration tools, and shared productivity practices
+- **Team Productivity and Collaboration**:  optimising team productivity through effective communication, collaboration tools, and shared productivity practices
 - **Work-Life Integration and Sustainable Productivity**: Balancing productivity goals with well-being, avoiding burnout, and maintaining sustainable performance over time
 
 ## Implementation Framework
@@ -147,7 +147,7 @@ Time management and productivity provides systematic approaches to optimising ho
 ### Advanced Collaboration and Team Productivity
 - **Team Productivity Analytics**: Comprehensive analytics that measure and optimise team productivity including collaboration effectiveness and shared goals
 - **Collective Intelligence Systems**: Tools that harness collective team intelligence and optimise team decision-making and problem-solving
-- **Remote Work Optimisation**: specialised productivity strategies and tools for remote and hybrid work environments
+- **Remote Work Optimisation**:  specialised productivity strategies and tools for remote and hybrid work environments
 
 ### Cognitive Enhancement and Learning
 - **Cognitive Training Integration**: Cognitive training programs that improve attention, memory, and processing speed to enhance overall productivity

@@ -1,4 +1,4 @@
-# Yield optimisation
+# Yield Optimisation
 
 ## Purpose
 Yield optimisation provides systematic approaches to maximising output, efficiency, and profitability across various business operations by identifying and implementing strategies that increase productive capacity, reduce waste, and improve resource utilisation. This brainstorming skill enables teams to analyse performance bottlenecks, optimise resource allocation, and implement improvements that enhance overall yield while maintaining quality standards and operational sustainability.
@@ -151,7 +151,7 @@ Yield optimisation provides systematic approaches to maximising output, efficien
 
 ### Sustainable Yield Optimisation
 - **Circular Economy Integration**: Yield optimisation approaches that integrate circular economy principles including waste reduction and resource recycling
-- **Carbon-Neutral Yield Improvement**: optimisation strategies that improve yield while reducing or neutralizing carbon footprint
+- **Carbon-Neutral Yield Improvement**:  optimisation strategies that improve yield while reducing or neutralizing carbon footprint
 - **Regenerative Process Design**: Process designs that not only optimise yield but also improve environmental and social sustainability
 
 ### Future Yield Technologies

@@ -1,7 +1,7 @@
 # COSO Framework - Brainstorming Skill
 
 ## Purpose
-Develop comprehensive internal control and risk management strategies using the Committee of Sponsoring organisations (COSO) framework to enhance organisational governance, risk management, and fraud prevention capabilities.
+Develop comprehensive internal control and risk management strategies using the Committee of Sponsoring Organizations of the Treadway Commission (COSO) framework to enhance organisational governance, risk management, and fraud prevention capabilities.
 
 ## Core Capabilities
 
@@ -285,9 +285,9 @@ Risk Monitoring Metrics:
 - **Industry Learning**: Integration of industry lessons learned and experience
 - **Stakeholder Feedback**: Incorporation of stakeholder input and expectations
 
-#### Performance optimisation
+#### Performance Optimisation
 - **Efficiency Improvements**: Streamlining of control processes and procedures
-- **Cost-Benefit Analysis**: optimisation of control cost-effectiveness
+- **Cost-Benefit Analysis**:  optimisation of control cost-effectiveness
 - **Risk-Based Prioritisation**: Focus on highest-risk areas and controls
 - **Automated Enhancement**: Increased automation and technology utilisation
 - **Cultural Development**: Strengthening of risk and control culture

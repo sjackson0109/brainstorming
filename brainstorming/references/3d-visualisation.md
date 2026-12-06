@@ -52,7 +52,7 @@ Layers:
 #### Corporate Strategy
 - **Merger Visualisation**: Model organisational integration in 3D space
 - **Market Positioning**: Create competitive landscapes with positioning vectors
-- **Resource Allocation**: visualise budget flows and resource dependencies
+- **Resource Allocation**:  visualise budget flows and resource dependencies
 
 #### Product Development
 - **Feature Ecosystem**: Map product features as interconnected 3D network
@@ -61,7 +61,7 @@ Layers:
 
 #### Crisis Management
 - **Scenario Modelling**: Build 3D representations of crisis scenarios
-- **Response Coordination**: visualise team roles and communication flows
+- **Response Coordination**:  visualise team roles and communication flows
 - **Timeline Management**: Create temporal sequences with branching possibilities
 
 ### Output Formats
@@ -88,5 +88,5 @@ Layers:
 ## Advanced Features
 - **AI-Assisted Layout**: Automatic optimisation of 3D arrangement for clarity
 - **Physics Simulation**: Model cause-and-effect relationships with realistic physics
-- **Emotional Mapping**: colour and texture coding for stakeholder sentiment
+- **Emotional Mapping**:  colour and texture coding for stakeholder sentiment
 - **Procedural Generation**: Auto-create 3D environments from textual strategies

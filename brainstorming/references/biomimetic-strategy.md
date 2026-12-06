@@ -8,7 +8,7 @@ Apply principles and patterns from biological systems to strategic planning and 
 ### Natural System Analysis
 - **Ecosystem Mapping**: Study biological ecosystems for organisational and market insights
 - **Evolutionary Principles**: Apply natural selection, adaptation, and survival mechanisms to strategy
-- **Behavioural Patterns**: analyse animal behaviour for team dynamics and leadership models
+- **Behavioural Patterns**:  analyse animal behaviour for team dynamics and leadership models
 - **System Resilience**: Learn from nature's approach to stability, recovery, and growth
 
 ### Biological Strategy Models
@@ -37,7 +37,7 @@ Swarm-Based Decision Making:
 - Adaptive Response Systems
 ```
 
-#### Cellular organisations
+#### Cellular Organisations
 - **Cell Division**: Strategic approach to scaling through replication of successful units
 - **Specialisation**: Functional differentiation like biological cells and organs
 - **Communication Networks**: Information flow systems like neural networks
@@ -128,7 +128,7 @@ Biomimetic Strategy Development:
 #### Computational Modelling
 - **Simulation Software**: Model biological systems and their applications
 - **AI and Machine Learning**: Implement biological algorithms in business systems
-- **Data Analytics**: analyse patterns in both biological and business data
+- **Data Analytics**:  analyse patterns in both biological and business data
 - **Optimisation Tools**: Apply evolutionary algorithms to business optimisation
 
 #### Observation Tools
@@ -142,7 +142,7 @@ Biomimetic Strategy Development:
 #### Ant Colonies
 - **Foraging Algorithms**: Supply chain and logistics optimisation
 - **Pheromone Trails**: Communication and information sharing systems
-- **Division of labour**: specialised roles and task allocation
+- **Division of labour**:  specialised roles and task allocation
 - **Collective Problem Solving**: Distributed decision-making processes
 
 #### Honey Bee Colonies

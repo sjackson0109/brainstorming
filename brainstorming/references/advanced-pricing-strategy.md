@@ -15,7 +15,7 @@ Develop sophisticated pricing strategies through systematic brainstorming that i
 
 #### Time-Based Pricing
 - **Temporal Demand Patterns**: Model pricing based on time-of-day, seasonal, and cyclical factors
-- **Lifecycle Pricing**: optimise prices across product/service lifecycle stages
+- **Lifecycle Pricing**:  optimise prices across product/service lifecycle stages
 - **Event-Driven Pricing**: Reactive pricing for market events, competitors, and external factors
 
 #### Customer-Centric Models
@@ -50,7 +50,7 @@ Develop sophisticated pricing strategies through systematic brainstorming that i
 - **Two-Sided Markets**: Pricing strategies for platforms with multiple customer types
 - **Network Effect Monetisation**: Capture value from network growth
 - **Ecosystem Pricing**: Coordinate pricing across connected products/services
-- **Marketplace Commission Structures**: optimise take rates and participant incentives
+- **Marketplace Commission Structures**:  optimise take rates and participant incentives
 
 ### Advanced Pricing Techniques
 

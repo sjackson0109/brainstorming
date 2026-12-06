@@ -74,7 +74,7 @@ Merger and acquisition analysis provides comprehensive frameworks for evaluating
 - **Project Management Tools**: Comprehensive platforms for managing complex M&A projects including timeline tracking, milestone management, and team coordination
 
 ### Financial Analysis Tools
-- **Valuation Software**: specialised financial modelling tools for M&A valuation including DCF models, comparable analysis, and scenario planning
+- **Valuation Software**:  specialised financial modelling tools for M&A valuation including DCF models, comparable analysis, and scenario planning
 - **Financial Due Diligence Platforms**: Technology solutions for automated financial analysis, ratio calculation, and performance benchmarking
 - **Synergy Tracking Tools**: Platforms for identifying, quantifying, and tracking synergy realisation throughout the transaction lifecycle
 

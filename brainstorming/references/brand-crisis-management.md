@@ -184,7 +184,7 @@ Ongoing:
 ### Technology and Tools
 
 #### Crisis Management Platforms
-- **Communication Hubs**: centralised crisis communication and coordination
+- **Communication Hubs**:  centralised crisis communication and coordination
 - **Monitoring Systems**: Real-time tracking of brand mentions and sentiment
 - **Decision Support**: Data-driven crisis response decision making
 - **Workflow Management**: Task assignment and progress tracking

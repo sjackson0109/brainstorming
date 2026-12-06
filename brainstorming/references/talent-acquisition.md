@@ -24,7 +24,7 @@ Talent acquisition provides systematic approaches to attracting, identifying, as
 ### Employer Brand Development and Marketing
 - **Brand Strategy Development**: Creation of authentic employer brand strategies that reflect organisational culture, values, and employee value propositions
 - **Content Marketing and Storytelling**: Development of compelling content that showcases company culture, career opportunities, and employee success stories across multiple channels
-- **Digital Presence Optimisation**: optimisation of company websites, social media profiles, and professional networks to attract and engage potential candidates
+- **Digital Presence Optimisation**:  optimisation of company websites, social media profiles, and professional networks to attract and engage potential candidates
 - **Reputation Management**: Proactive management of employer reputation through review platforms, social media, and industry networks
 
 ### Sourcing Strategy and Execution

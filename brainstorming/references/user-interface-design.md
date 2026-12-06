@@ -24,7 +24,7 @@ User interface design provides systematic approaches to creating visual interfac
 ### Layout and Information Architecture
 - **Grid Systems and Structure**: Implementing systematic grid systems and layout structures that provide consistency and flexibility across interface designs
 - **Information Hierarchy Design**: Creating clear visual hierarchies that guide users through content and functionality in logical and intuitive sequences
-- **Content Organisation and Grouping**: organising interface elements and content into logical groups that support user mental models and task flows
+- **Content Organisation and Grouping**:  organising interface elements and content into logical groups that support user mental models and task flows
 - **Whitespace and Visual Balance**: Strategic use of whitespace and visual balance to improve readability, reduce cognitive load, and enhance aesthetic appeal
 
 ### Component and Pattern Development

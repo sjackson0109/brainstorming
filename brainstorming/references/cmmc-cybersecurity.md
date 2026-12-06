@@ -73,7 +73,7 @@ Foundational Requirements:
 
 #### Business-Security Alignment
 - **Risk Appetite Integration**: Align CMMC implementation with organisational risk tolerance
-- **Operational Impact Assessment**: minimise business disruption during implementation
+- **Operational Impact Assessment**:  minimise business disruption during implementation
 - **ROI Justification**: Demonstrate value and return on CMMC investment
 - **Strategic Planning**: Long-term cybersecurity strategy incorporating CMMC
 
@@ -133,7 +133,7 @@ Assessment Process:
 
 #### Security Culture Building
 - **Leadership Engagement**: Executive commitment to security excellence
-- **Employee Awareness**: organisation-wide security consciousness development
+- **Employee Awareness**:  organisation-wide security consciousness development
 - **Incident Response**: Comprehensive incident response capabilities
 - **Continuous Improvement**: Regular security program enhancement
 

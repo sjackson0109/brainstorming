@@ -9,7 +9,7 @@ User testing provides systematic approaches to evaluating how real users interac
 - **Moderated and Unmoderated Testing**: Both facilitated testing sessions with real-time observation and self-guided testing that captures natural user behaviour
 - **Remote and In-Person Testing**: Testing methodologies that span different environments from traditional lab settings to remote testing that reaches diverse user populations
 - **A/B and Multivariate Testing**: Controlled experiments that compare different design variations to determine which performs better for specific metrics
-- **Accessibility Testing and Inclusive Design Validation**: specialised testing with users who have disabilities to ensure products are accessible and inclusive
+- **Accessibility Testing and Inclusive Design Validation**:  specialised testing with users who have disabilities to ensure products are accessible and inclusive
 - **Performance and Stress Testing**: Testing user experiences under various conditions including high load, slow connections, and challenging usage scenarios
 - **Longitudinal and Follow-up Testing**: Extended testing studies that evaluate user experience changes over time and measure long-term adoption patterns
 
@@ -47,7 +47,7 @@ User testing provides systematic approaches to evaluating how real users interac
 - **Enterprise Software Testing**: Testing of business applications with focus on workflow efficiency, learning curve, and professional user needs
 
 ### E-commerce and Retail
-- **E-commerce Checkout Testing**: specialised testing of shopping carts, payment processes, and checkout flows to optimise conversion rates
+- **E-commerce Checkout Testing**:  specialised testing of shopping carts, payment processes, and checkout flows to optimise conversion rates
 - **Product Discovery and Search**: Testing of product browsing, filtering, search, and recommendation features
 - **Cross-Channel Experience Testing**: Testing of omnichannel experiences that span online, mobile, and in-store touchpoints
 
@@ -64,14 +64,14 @@ User testing provides systematic approaches to evaluating how real users interac
 ### Educational Technology
 - **Learning Platform Testing**: Testing of educational applications including course navigation, content interaction, and assessment interfaces
 - **Student and Educator Testing**: Testing with both learners and educators to understand different user perspectives and needs
-- **Accessibility in Education**: specialised testing to ensure educational technology is accessible to students with diverse abilities
+- **Accessibility in Education**:  specialised testing to ensure educational technology is accessible to students with diverse abilities
 
 ## Technology Integration
 
 ### Testing Platform and Tools
 - **Remote Testing Platforms**: Comprehensive platforms that enable remote user testing including screen sharing, recording, and real-time observation
 - **Unmoderated Testing Tools**: Self-guided testing tools that allow users to complete tasks independently while capturing their interactions
-- **Mobile Testing Solutions**: specialised tools for mobile device testing including touch interaction recording and mobile-specific analytics
+- **Mobile Testing Solutions**:  specialised tools for mobile device testing including touch interaction recording and mobile-specific analytics
 
 ### Session Recording and Analysis
 - **Screen Recording and Replay**: Tools for capturing user interactions including mouse movements, clicks, scrolls, and navigation patterns

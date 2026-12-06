@@ -15,7 +15,7 @@ Develop comprehensive approaches to identify, measure, mitigate, and prevent alg
 
 #### Historical Bias
 - **Training Data Legacy**: Identify inherited biases from historical data patterns
-- **Societal Prejudice Reflection**: recognise how AI systems amplify existing social biases
+- **Societal Prejudice Reflection**:  recognise how AI systems amplify existing social biases
 - **Institutional Bias Perpetuation**: Address how organisational biases become embedded in algorithms
 - **Cultural Bias Integration**: Account for cultural assumptions in training data and model design
 
@@ -127,7 +127,7 @@ Common Fairness Metrics:
 #### Bias Detection Tools
 - **Fairness Toolkits**: Open-source libraries for bias measurement (AIF360, Fairlearn)
 - **Model Auditing Platforms**: Commercial solutions for ongoing bias monitoring
-- **Data Profiling Tools**: analyse training data for representation and bias issues
+- **Data Profiling Tools**:  analyse training data for representation and bias issues
 - **Explainability Platforms**: Tools to understand and explain algorithmic decisions
 
 #### Monitoring Systems

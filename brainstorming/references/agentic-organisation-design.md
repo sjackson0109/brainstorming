@@ -23,7 +23,7 @@ Design autonomous, self-organising organisational structures that leverage AI ag
 - **Decision Rights Mapping**: Define what decisions can be made autonomously by different agents
 - **Escalation Protocols**: Clear pathways for complex decisions requiring human input
 - **Collective Intelligence Systems**: Aggregate wisdom from all organisational agents
-- **Real-Time Adaptation**: organisations that adjust behaviour based on environmental feedback
+- **Real-Time Adaptation**:  organisations that adjust behaviour based on environmental feedback
 
 #### Knowledge Management Systems
 - **Institutional Memory**: AI systems that preserve and apply organisational learning
@@ -116,7 +116,7 @@ Design autonomous, self-organising organisational structures that leverage AI ag
 - **Compliance Monitoring**: Automated regulatory compliance and reporting
 - **Customer Advisory**: AI-powered financial planning and investment advice
 
-#### Healthcare organisations
+#### Healthcare Organisations
 - **Diagnostic Support**: AI agents assisting in medical diagnosis and treatment planning
 - **Administrative Automation**: Intelligent scheduling, billing, and record management
 - **Research Coordination**: AI-powered clinical research and development
@@ -152,6 +152,6 @@ Design autonomous, self-organising organisational structures that leverage AI ag
 
 ## Advanced Features
 - **Evolutionary organisation**: Self-improving organisational structures through machine learning
-- **Ecosystem Intelligence**: organisations that learn from and adapt to their entire business ecosystem
+- **Ecosystem Intelligence**:  organisations that learn from and adapt to their entire business ecosystem
 - **Predictive Restructuring**: Proactive organisational changes based on predictive analytics
 - **Human-AI Symbiosis**: Deep integration creating new forms of collective intelligence
