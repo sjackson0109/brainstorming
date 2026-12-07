@@ -1,153 +1,99 @@
-# Innovation Pipeline Brainstorming Skill
+# Innovation Pipeline
 
-## Purpose
+> **Load when:** designing or fixing how an organisation finds, selects, funds, kills and scales new ideas: idea intake, stage-gates and their agile hybrids, venture boards and metered funding, innovation portfolio balance, and where innovation should live (labs, venture builders, CVC, intrapreneurship, open innovation).
+> **Not for:** testing one venture's assumptions (→ `lean-startup-methodology.md`), whether a specific threat or opportunity is "disruptive" (→ `disruptive-innovation.md`), running a single ideation workshop (→ `design-thinking.md`, `workshop-facilitation.md`), general project or investment portfolios (→ `portfolio-management.md`), one product's roadmap (→ `product.md`).
 
-The Innovation Pipeline Brainstorming Skill specialises in systematic innovation management, idea development processes, and scalable innovation systems that transform creative concepts into valuable business solutions. This skill empowers strategic thinking through structured innovation frameworks, stage-gate methodologies, and the creation of comprehensive innovation ecosystems that consistently generate, evaluate, and commercialise breakthrough ideas.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time; skip any already answered.
 
-### Innovation Platform and Ecosystem Development
-- **Innovation Strategy and Portfolio Management**: Develop comprehensive innovation strategies spanning portfolio balance, resource allocation, and alignment with business objectives
-- **Innovation Culture and Organisational Design**: Build innovation-supportive organisational cultures including psychological safety, experimentation, and creative risk-taking
-- **Innovation Metrics and Performance Management**: Create sophisticated measurement systems tracking innovation input, process, and output metrics across the innovation funnel
+1. **What is innovation for here?** Defend the core, grow into adjacencies, or build a new business. The answer sets the process, the people and the metrics.
+2. **What happens to an idea today, step by step?** Who receives it, who decides, how money is released, and what the last three killed projects were. If nothing has been killed, start there.
+3. **Who owns the outcome when a project graduates?** Name the business unit or P&L that will adopt it. No receiver means no pipeline.
+4. **How is money released: annual budget, per project, or in tranches against evidence?**
+5. **How many ideas, projects and people are in flight, and at which stage?** You need the shape of the funnel before redesigning it.
+6. **What has leadership already tried (lab, hackathon, idea portal), and why did it stall?**
 
-### Idea Generation and Opportunity Identification
-- **Systematic Idea Generation and Capture**: Implement comprehensive idea generation systems including structured brainstorming, crowdsourcing, and external innovation networks
-- **Trend Analysis and Emerging Opportunity Identification**: Monitor emerging trends, market shifts, and technology developments identifying innovation opportunities
-- **Design Thinking and Human-Centred Innovation**: Apply design thinking methodologies ensuring innovation addresses real human needs and market demand
+## Frameworks and tools
 
-### Innovation Process Management and Stage-Gate Systems
-- **Stage-Gate and Phase-Gate Implementation**: Design and implement sophisticated stage-gate processes managing innovation from concept to commercialisation
-- **Innovation Project Management and Resource Allocation**: Create innovation-specific project management approaches balancing structure with creative flexibility
-- **Risk Management and Portfolio Optimisation**: Implement risk management frameworks balancing high-potential breakthrough innovations with incremental improvements
+### Where innovation happens: structural options
+Compare options on control, speed, cost, and above all **transfer**: how output reaches the core business.
 
-## Implementation Framework
+| Model | Good for | Main risk | Ask |
+|---|---|---|---|
+| **Core teams with discovery time** | Incremental and adjacent work | Swamped by delivery | Is discovery protected in the team's goals? |
+| **Internal lab or innovation team** | Exploring new tech and models close to the core | "Innovation theatre"; transfer gap | Which BU has signed up to receive its output? |
+| **Venture builder / internal incubator** | New businesses with their own P&L | Corporate antibodies, slow procurement and legal | Does it have its own governance and spin-out path? |
+| **Corporate venture capital (CVC)** | Window on startups, strategic options | Financial vs strategic goals conflict; tourist investing | What is the strategic thesis and who uses the insight? |
+| **Accelerator / startup partnering** | Fast pilots with external solutions | Pilot purgatory; procurement kills the deal | Is there a path from pilot to purchase order? |
+| **Open innovation** (Chesbrough, *Open Innovation*, 2003) | Pulling in external ideas and licensing out unused IP | Not-invented-here; IP disputes | Who in-house can absorb what comes in? |
+| **Intrapreneurship** (Pinchot coined "intrapreneur", 1985) | Engaging staff with ideas | Ideas without time, money or authority | What do intrapreneurs actually get: time, budget, a sponsor? |
 
-### Innovation Pipeline Development Process
+Use **ambidexterity** (O'Reilly & Tushman, HBR 2004): separate exploration units, integrated at senior level, rather than full isolation or full integration. Govindarajan & Trimble (*The Other Side of Innovation*, 2010) add that a dedicated team must partner with the existing "performance engine", whose conflicts must be managed explicitly.
 
-**Phase 1: Innovation Strategy and Foundation (120 minutes)**
-- Develop comprehensive innovation strategy including innovation objectives, focus areas, and resource allocation frameworks
-- Assess current innovation capabilities including processes, culture, and infrastructure supporting innovation activities
-- Design innovation portfolio strategy balancing core improvements, adjacent innovations, and transformational breakthroughs
-- Create innovation governance structure including roles, responsibilities, and decision-making authorities
+**Why labs fail (the innovation-theatre critique).** Steve Blank ("Why Companies Do 'Innovation Theater' Instead of Actual Innovation", HBR 2019) and others describe activity that looks like innovation (hackathons, posters, demo days) but changes no products, revenue or processes. Typical causes: no business-unit sponsor or receiver; measuring activity (ideas submitted, events held) not learning or adoption; lab isolated from core assets (customers, data, channels); funding tied to the annual cycle; a sponsor leaves and the lab dies. Test any proposed lab with: "Name the first thing it will hand over, to whom, and how they will fund it."
 
-**Phase 2: Idea Generation and Evaluation System (150 minutes)**
-- Implement systematic idea generation processes including internal brainstorming, open innovation, and external collaboration
-- Design idea evaluation and screening methodology including feasibility assessment, market potential, and strategic alignment
-- Create innovation funnel management system tracking ideas through defined stages with clear advancement criteria
-- Establish innovation resource planning including funding mechanisms, talent allocation, and infrastructure requirements
+### Funnel and gating
+- **Stage-Gate** (Robert G. Cooper, *Winning at New Products*): stages (discovery, scoping, business case, development, testing and validation, launch) separated by gates where a gatekeeper team decides **Go / Kill / Hold / Recycle**. Use **must-meet** criteria (knock-outs: strategic fit, legal, safety) and **should-meet** criteria (scored). Best for capital-heavy, regulated or physical products where late failure is expensive.
+- **Agile–Stage-Gate hybrids** (Cooper & Sommer, *Research-Technology Management*, 2016): keep gates for investment decisions, run sprints inside stages, and let the product evolve between gates. Use when the user has a stage-gate that is too slow but cannot drop governance.
+- **Lean venture boards and metered funding** (see Viki, Toma & Gons, *The Corporate Startup*, 2017; Ries, *The Startup Way*, 2017): a small board meets each team every few months and releases the next tranche only if the team has learned what it said it would. Fund evidence, not plans. Use for uncertain, early-stage bets where business cases are fiction.
 
-**Phase 3: Development and Commercialisation Framework (90 minutes)**
-- Implement innovation development processes including prototyping, pilot testing, and iterative improvement methodologies
-- Create commercialisation pathway including business model development, market launch planning, and scaling strategies
-- Design innovation learning and knowledge management systems capturing insights from both successful and failed innovations
-- Establish innovation communication and stakeholder engagement ensuring organisational support and resource commitment
+**Choose:** high uncertainty about desirability → venture board with tranches; high cost of late failure and known market → stage-gate; both → hybrid with lean early stages and Cooper-style gates later.
 
-### Innovation Categories and Pipeline Stages
+### Gate scorecard (fill per project)
 
-**Front-End Innovation and Ideation**
-- **Idea Generation and Creative Thinking**: Systematic idea generation including brainstorming, crowdsourcing, and external innovation partnerships
-- **Opportunity Recognition and Market Sensing**: Advanced market sensing including trend analysis, customer insight, and competitive intelligence
-- **Concept Development and Initial Assessment**: Concept development including feasibility analysis, market validation, and resource requirement estimation
+| Criterion | Question | Evidence level (0 none, 1 opinion, 2 interviews, 3 behaviour, 4 paying customers) |
+|---|---|---|
+| Desirability | Do target customers want it, and how do we know? | |
+| Feasibility | Can we build and operate it? | |
+| Viability | Can it make money at scale with plausible unit economics? | |
+| Strategic fit | Does it use an advantage we have or want? | |
+| Learning since last gate | What did we expect, what happened? | |
 
-**Innovation Development and Validation**
-- **Proof of Concept and Prototyping**: Rapid prototyping and proof-of-concept development including technical feasibility and user testing
-- **Business Case Development**: Comprehensive business case development including market analysis, financial modelling, and risk assessment
-- **Pilot Testing and Market Validation**: Structured pilot testing including customer feedback, performance validation, and business model refinement
+Rule: early gates judge the **evidence level and learning rate**, not the size of the forecast; later gates judge the business case. Set kill criteria **before** the stage starts.
 
-**Commercialisation and Scale**
-- **Product Development and Launch Preparation**: Full product development including quality assurance, regulatory compliance, and manufacturing preparation
-- **Market Launch and Go-to-Market Strategy**: Comprehensive market launch including marketing strategy, sales enablement, and customer acquisition
-- **Scaling and Growth Management**: Scaling strategies including capacity expansion, market extension, and continuous improvement
+### Kill criteria
+Pre-agree, per project: the riskiest assumption, the signal that would disprove it, and the date by which it must be seen ("If fewer than 5 of 20 pilot customers reorder by 31 March, we stop"). Celebrate a good kill publicly; it frees budget and people.
 
-## Industry Applications
+### Portfolio balance
+- **Innovation ambition matrix** (Nagji & Tuff, "Managing Your Innovation Portfolio", HBR May 2012): plot initiatives on "where to play" (existing → adjacent → new markets) and "how to win" (existing → incremental → new products and assets) to get **core / adjacent / transformational**. They reported a 70/20/10 split associated with outperformance in their sample, with returns roughly inverting (10/20/70). **Caveats:** correlational and from one consultancy's sample; they stress the right ratio varies by industry and competitive position; classify by honest uncertainty, not by aspiration.
+- **Three Horizons** (Baghai, Coley & White, *The Alchemy of Growth*, 1999): H1 defend the core, H2 build emerging businesses, H3 create options. Useful for conversations with leaders; weak as an allocation rule.
 
-### Technology and Software Development
-- **Technology Innovation and R&D Pipeline**: Create comprehensive technology innovation pipelines including research, development, and commercialisation processes
-- **Software Product Innovation**: Design software innovation processes including agile development, user experience innovation, and platform evolution
-- **Digital Transformation and Innovation**: Implement digital innovation pipelines supporting organisational digital transformation and technology adoption
+### Idea intake and selection without bureaucracy
+- **Ask for problems before ideas.** Publish 3–5 strategic challenges ("reduce onboarding drop-off for SMEs") and collect ideas against them; open idea boxes produce volume, not focus.
+- **One-page intake:** problem, who has it, evidence, riskiest assumption, smallest test, sponsor. Nothing more at stage 0.
+- **Fast triage:** respond to every submitter within a fixed, short window with one of: test it, combine it, park it, decline with reason.
+- **Small first money:** a fixed small budget and a few weeks to run the smallest test, approved by one sponsor, not a committee.
+- **Funnel maths:** work backwards from the number of launches needed. Illustrative only: if 1 in 4 passes each of three gates, one launch needs around 64 entrants. Use the organisation's own conversion history where it exists.
 
-### Manufacturing and Industrial Innovation
-- **Product Innovation and Development**: Create systematic product innovation processes including design, engineering, and manufacturing integration
-- **Process Innovation and Operational Excellence**: Implement process innovation including lean manufacturing, automation, and quality improvement
-- **Sustainability and Green Innovation**: Design environmental innovation processes including clean technology development and sustainable manufacturing
+## Idea-generation moves
 
-### Healthcare and Life Sciences
-- **Medical Device and Drug Innovation**: Create comprehensive innovation pipelines for medical devices and pharmaceutical development including regulatory compliance
-- **Digital Health and Telemedicine Innovation**: Implement digital health innovation including mobile health applications and remote patient monitoring
-- **Precision Medicine and Personalised Healthcare**: Design precision medicine innovation including genomics integration and personalised treatment development
+- **Kill review:** "List every project in flight. Which would we not start today?" Close them first.
+- **Receiver first:** for each initiative, name the business unit leader who will own it at scale; if none, redesign or stop.
+- **Evidence ladder:** for each project, what is the cheapest step up the evidence scale (concierge test, fake door, letter of intent)?
+- **Map the portfolio:** place every initiative on the ambition matrix; ask whether the shape matches the stated strategy.
+- **Buy, partner or build:** for each transformational bet, could CVC or a startup partnership answer the question faster?
+- **Steal from VC:** tranches, pro-rata follow-on, a thesis, and a willingness to write off most bets.
 
-### Financial Services and Fintech
-- **Financial Product and Service Innovation**: Create financial innovation processes including new product development and service enhancement
-- **Fintech and Digital Banking Innovation**: Implement fintech innovation including blockchain technology, digital payments, and automated financial services
-- **Risk Management and Compliance Innovation**: Design innovation in risk management including automated compliance and predictive risk analytics
+## Challenge and pitfalls
 
-## Technology Integration
+- **Challenge the premise:** is the real problem a lack of ideas, or a lack of decision rights, money or a receiving team? Most pipelines are clogged at the back, not starved at the front.
+- **Zombie projects:** gates that never kill. Check the kill rate; if it is near zero, gates are rubber stamps.
+- **Fictional business cases** at stage 1. Early numbers are guesses; judge evidence and learning instead.
+- **Activity metrics:** ideas submitted, hackathons held. Prefer learning velocity, evidence levels, money released by tranche, adoption by BUs and revenue from new offers.
+- **Idea-portal overload:** thousands of ideas, no capacity to respond, cynicism follows.
+- **Isolation:** labs cut off from customers, data and channels cannot validate or transfer.
+- **Portfolio by label:** calling incremental projects "transformational" to hit a 10% target.
+- **Red-team question:** "If the sponsor left tomorrow, which projects would survive, and who would notice?"
 
-### Innovation Management Platforms and Systems
-- **Innovation Management Software**: Use comprehensive innovation management platforms including IdeaScale, Brightidea, and Spigit for managing innovation pipelines
-- **Portfolio Management and Project Tracking**: Implement portfolio management systems tracking innovation projects, resources, and performance across the innovation pipeline
-- **Collaboration and Open Innovation Platforms**: Create collaboration platforms enabling cross-functional and external innovation partnerships
+## Output shapes
 
-### Emerging Technology Integration
-- **Artificial Intelligence and Machine Learning**: Integrate AI and ML in innovation processes including automated idea generation and predictive innovation analytics
-- **Internet of Things and Sensor Technology**: Use IoT and sensor technology for innovation including smart product development and connected device innovation
-- **Blockchain and Distributed Systems**: Apply blockchain technology in innovation including supply chain innovation and decentralised solution development
+- **Pipeline design canvas:** strategic challenges, intake route, stages, gates and criteria, decision-makers, funding rule, receiving units, metrics.
+- **Gate scorecard** per project (table above) with Go/Kill/Hold/Recycle decision and reason.
+- **Portfolio map:** ambition matrix with initiatives as bubbles (size = spend), plus target vs actual split.
+- **Structural option comparison** (table above) with a recommended model and transfer path.
+- **Funnel diagram** (Mermaid flowchart: intake → triage → test → gate → scale) with conversion rates per stage.
 
-### Analytics and Performance Measurement
-- **Innovation Analytics and Business Intelligence**: Use advanced analytics platforms measuring innovation performance and identifying improvement opportunities
-- **Predictive Analytics for Innovation Success**: Implement predictive analytics identifying high-potential innovations and optimising resource allocation
-- **Real-Time Innovation Monitoring**: Create real-time monitoring systems tracking innovation progress and providing early warning of potential issues
+## Related references
 
-## Performance Measurement
-
-### Innovation Pipeline Performance and Throughput
-- **Innovation Funnel Metrics**: Track innovation funnel performance including idea submission rates, conversion rates, and time-to-market metrics
-- **Innovation Revenue and Return on Investment**: Measure innovation financial performance including revenue from new products and innovation ROI
-- **Innovation Portfolio Balance**: Monitor innovation portfolio balance including allocation across incremental, adjacent, and breakthrough innovations
-
-### Innovation Capability and Culture
-- **Innovation Culture Assessment**: Assess innovation culture including employee engagement in innovation and organisational innovation climate
-- **Innovation Skills and Capability Development**: Monitor innovation capability development including training completion and skill advancement
-- **Innovation Leadership and Champions**: Track innovation leadership effectiveness and innovation champion programme participation
-
-### Market Impact and Competitive Position
-- **Market Share and Competitive Advantage**: Measure market impact of innovation including market share gains and competitive differentiation
-- **Customer Satisfaction and Adoption**: Track customer satisfaction with innovative products and services including adoption rates and customer feedback
-- **Innovation Recognition and Awards**: Monitor external recognition of innovation excellence including industry awards and innovation rankings
-
-## Success Factors
-
-### Innovation Strategy and Leadership
-- **Clear Innovation Strategy and Vision**: Maintain clear innovation strategy aligned with business strategy and market opportunities
-- **Strong Innovation Leadership**: Provide strong innovation leadership including senior management commitment and innovation champion development
-- **Innovation Resource Commitment**: Ensure adequate resource commitment including funding, talent, and infrastructure supporting innovation activities
-
-### Innovation Process and Methodology
-- **Systematic Innovation Process**: Implement systematic innovation processes balancing structure with creative flexibility and rapid experimentation
-- **Risk Management and Portfolio Balance**: Balance innovation risks with potential returns including appropriate portfolio diversification
-- **Learning Organisation and Knowledge Management**: Create learning organisation culture capturing and applying insights from innovation successes and failures
-
-### Technology and Infrastructure
-- **Innovation Infrastructure and Technology**: Maintain robust innovation infrastructure including prototyping facilities, testing capabilities, and collaboration technologies
-- **Data and Analytics Capabilities**: Use data and analytics for innovation decision-making including market intelligence and performance measurement
-- **External Innovation Networks**: Build external innovation networks including university partnerships, startup collaboration, and industry consortiums
-
-## Advanced Features
-
-### AI-Powered Innovation Discovery and Management
-- **Machine Learning Innovation Opportunity Identification**: Use machine learning for identifying innovation opportunities through patent analysis, trend detection, and market intelligence
-- **Automated Idea Evaluation and Clustering**: Implement AI for automated idea evaluation, similarity detection, and portfolio optimisation
-- **Predictive Innovation Analytics**: Use predictive analytics for forecasting innovation success probability and optimising resource allocation
-
-### Open Innovation and Ecosystem Integration
-- **Startup Ecosystem and Corporate Venture Capital**: Create startup ecosystem engagement including corporate venture capital and innovation partnerships
-- **Open Innovation and Crowdsourcing Platforms**: Implement advanced open innovation platforms enabling global idea generation and collaboration
-- **Innovation Ecosystem Orchestration**: Orchestrate innovation ecosystems including universities, research institutions, and industry partners
-
-### Breakthrough Innovation and Deep Technology
-- **Deep Technology and Scientific Innovation**: Create pipelines for deep technology innovation including quantum computing, biotechnology, and advanced materials
-- **Breakthrough Innovation and Moonshot Projects**: Implement breakthrough innovation programmes including moonshot projects and radical innovation initiatives
-- **Technology Convergence and Interdisciplinary Innovation**: Design innovation processes leveraging technology convergence and interdisciplinary collaboration
-
-The Innovation Pipeline Brainstorming Skill represents essential capability for systematic innovation management and sustainable competitive advantage through continuous innovation. Through systematic application of innovation frameworks and pipeline management practices, this skill enhances innovation success rates while building organisational innovation capabilities and market leadership.
+`lean-startup-methodology.md` · `portfolio-management.md` · `disruptive-innovation.md` · `design-thinking.md` · `business-case-development.md`

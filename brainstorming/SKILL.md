@@ -1,6 +1,6 @@
 ---
 name: brainstorming
-description: "Brainstorming partner and router to 137 domain playbooks (technology, cybersecurity, strategy, product, design, operations, people, finance, sustainability, compliance and thinking methods). Use whenever the user asks to brainstorm, ideate, explore options, think through a problem, stress-test an idea or plan, or asks for help with strategy, design or problem-solving in one of these domains, even if they do not say 'brainstorm'."
+description: "Brainstorming partner and router to 135 domain playbooks (technology, cybersecurity, strategy, product, design, operations, people, finance, sustainability, compliance and thinking methods). Use whenever the user asks to brainstorm, ideate, explore options, think through a problem, stress-test an idea or plan, or asks for help with strategy, design or problem-solving in one of these domains, even if they do not say 'brainstorm'."
 ---
 
 # Brainstorming
@@ -112,11 +112,10 @@ Scope: planning and reasoning about *authorised* engagements (scoping, methodolo
 - `product-development.md` - Product strategy, development processes, lifecycle management
 - `product.md` - General product considerations, product management
 - `product-roadmap-planning.md` - Roadmap creation, feature prioritisation, product strategy
-- `innovation-pipeline.md` - Innovation management, idea development, innovation processes
-- `innovation-labs.md` - Innovation lab setup, experimental approaches, R&D management
-- `disruptive-innovation.md` - Breakthrough innovation, market disruption, transformation
+- `innovation-pipeline.md` - Innovation funnel and portfolio (Stage-Gate, venture boards, metered funding, kill criteria), labs, CVC, open innovation, innovation theatre
+- `disruptive-innovation.md` - Christensen's disruption defined correctly (low-end and new-market footholds), litmus tests, incumbent responses, critiques; radical vs disruptive
 - `lean-startup-methodology.md` - Startup validation, MVP development, iterative development
-- `design-thinking.md` - Creative problem-solving, human-centred innovation
+- `design-thinking.md` - Design thinking and human-centred design: Double Diamond, ISO 9241-210, inclusive design, how-might-we, ideation techniques, prototyping
 - `value-proposition-design.md` - Value proposition development, customer value creation
 - `platform-strategy.md` - Platform design, network effects, cold start, liquidity, take rates, multi-homing, platform regulation
 
@@ -127,7 +126,6 @@ Scope: planning and reasoning about *authorised* engagements (scoping, methodolo
 - `user-experience-design.md` - UX strategy, user journeys, interaction design
 - `user-research.md` - User research methodologies, behaviour analysis, user insights
 - `user-testing.md` - Usability testing, validation methods, user feedback
-- `human-centred-design.md` - Design thinking, empathy-driven design, human factors
 - `customer-experience.md` - Customer journey design, experience optimisation
 
 ### Financial Strategy & Pricing

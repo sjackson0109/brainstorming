@@ -1,6 +1,6 @@
 # Installation Guide — Brainstorming Skill for Claude Code
 
-This guide covers how to install the Brainstorming Skill in [Claude Code](https://claude.ai/claude-code). The skill provides an intelligent brainstorming orchestrator with 137 specialised domain expertise skills covering technical, business, design, innovation, cybersecurity, and strategic domains.
+This guide covers how to install the Brainstorming Skill in [Claude Code](https://claude.ai/claude-code). The skill provides an intelligent brainstorming orchestrator with 135 specialised domain expertise skills covering technical, business, design, innovation, cybersecurity, and strategic domains.
 
 ---
 
@@ -140,7 +140,7 @@ To remove the marketplace entirely:
 
 ## Domain Coverage
 
-The Brainstorming Skill covers **137 specialised domains** across 16 categories:
+The Brainstorming Skill covers **135 specialised domains** across 16 categories:
 
 | Category | Skills | Examples |
 |---|---|---|
