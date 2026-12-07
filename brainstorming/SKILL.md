@@ -1,6 +1,6 @@
 ---
 name: brainstorming
-description: "Brainstorming partner and router to 133 domain playbooks (technology, cybersecurity, strategy, product, design, operations, people, finance, sustainability, compliance and thinking methods). Use whenever the user asks to brainstorm, ideate, explore options, think through a problem, stress-test an idea or plan, or asks for help with strategy, design or problem-solving in one of these domains, even if they do not say 'brainstorm'."
+description: "Brainstorming partner and router to 132 domain playbooks (technology, cybersecurity, strategy, product, design, operations, people, finance, sustainability, compliance and thinking methods). Use whenever the user asks to brainstorm, ideate, explore options, think through a problem, stress-test an idea or plan, or asks for help with strategy, design or problem-solving in one of these domains, even if they do not say 'brainstorm'."
 ---
 
 # Brainstorming
@@ -120,11 +120,10 @@ Scope: planning and reasoning about *authorised* engagements (scoping, methodolo
 ### Design & User Experience
 **Read when user mentions: UI/UX, design, user research, interface, customer experience, usability, diagrams, visualisation**
 - `mermaid-diagrams.md` - Mermaid diagrams for brainstorming: flowcharts, mindmaps, impact/effort quadrants, timelines, journeys, system context (C4/DFD level 0), sequence, state, ER
-- `user-interface-design.md` - UI design, visual systems, typography, colour theory
-- `user-experience-design.md` - UX strategy, user journeys, interaction design
-- `user-research.md` - User research methodologies, behaviour analysis, user insights
-- `user-testing.md` - Usability testing, validation methods, user feedback
-- `customer-experience.md` - Customer journey design, experience optimisation
+- `user-interface-design.md` - UI audits and visual systems: type scale, spacing, colour and design tokens (DTCG), contrast and target size (WCAG 2.2), component states, dark mode
+- `user-experience-design.md` - UX strategy, IA (card sorting, tree testing), interaction design, heuristic evaluation, content design, accessibility law, dark patterns
+- `user-research.md` - Research method choice, interviews, usability testing (moderated/unmoderated, SUS), recruiting, synthesis, research ops, consent and GDPR
+- `customer-experience.md` - Journey maps vs service blueprints, moments of truth, VoC and closed loop, NPS/CSAT/CES with critiques, omnichannel, Consumer Duty
 
 ### Financial Strategy & Pricing
 **Read when user mentions: pricing, revenue, financial modelling, portfolio management**
@@ -225,7 +224,7 @@ Scope: planning and reasoning about *authorised* engagements (scoping, methodolo
 ## Routing examples
 
 **"Help me spot colour, pattern and font inconsistencies in our UI."**
-→ `user-interface-design.md`. Audit typography scale, colour tokens and spacing; propose a fix list and a design-token structure.
+→ `user-interface-design.md`. Run the inventory → cluster → normalise → tokenise audit, return a UI audit table with severities, and propose a token structure.
 
 **"Brainstorm a digital transformation strategy that covers cybersecurity and change management."**
 → `digital-strategy.md` (lead), `cybersecurity.md`, `change-management-psychology.md`. Lead with the transformation options, thread security-by-design and adoption risks through each one, and finish with a phased roadmap.

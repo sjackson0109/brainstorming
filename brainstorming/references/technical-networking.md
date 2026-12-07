@@ -29,7 +29,7 @@ This skill responds to network architecture and design brainstorming requests:
 - High availability and disaster recovery networking
 
 **What this doesn't cover:**
-- Application development (→ `product-development.md`)
+- Application development (→ `product.md`)
 - Business strategy and commercial planning (→ `commercial-strategy.md`)
 - General IT operations (→ `business-operations.md`)
 - Server and application architecture (→ `technical-architecture.md`)

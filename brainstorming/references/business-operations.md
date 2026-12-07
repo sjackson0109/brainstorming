@@ -27,7 +27,7 @@ This skill responds to business operations brainstorming requests:
 - Communication and collaboration processes
 
 **What this doesn't cover:**
-- Product features and development (→ `product-development.md`)
+- Product features and development (→ `product.md`)
 - Technical system architecture (→ `technical-architecture.md`)
 - Market strategy and customer-facing activities (→ `commercial-strategy.md`)
 - Long-term strategic direction (→ `strategic-planning.md`)

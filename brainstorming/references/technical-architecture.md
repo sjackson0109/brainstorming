@@ -27,7 +27,7 @@ This skill responds to technical architecture brainstorming requests:
 - Security architecture and compliance requirements
 
 **What this doesn't cover:**
-- Product features and user experience (→ `product-development.md`)
+- Product features and user experience (→ `product.md`)
 - Business strategy and market positioning (→ `commercial-strategy.md`)
 - Team processes and workflows (→ `business-operations.md`)
 - High-level business direction (→ `strategic-planning.md`)
