@@ -1,6 +1,6 @@
 # Brainstorming Skill
 
-**An intelligent brainstorming orchestration system with 135 specialised domain expertise skills, designed for Claude**
+**An intelligent brainstorming orchestration system with 133 specialised domain expertise skills, designed for Claude**
 
 ---
 
@@ -12,7 +12,7 @@
 
 ## Overview
 
-The Brainstorming Orchestrator is an intelligent system that automatically routes brainstorming requests to the most relevant specialised domain expertise. Rather than providing generic creative thinking, it leverages 135 specialised skills across technical, business, design, innovation, and strategic domains to deliver expert-level guidance tailored to your specific challenge.
+The Brainstorming Orchestrator is an intelligent system that automatically routes brainstorming requests to the most relevant specialised domain expertise. Rather than providing generic creative thinking, it leverages 133 specialised skills across technical, business, design, innovation, and strategic domains to deliver expert-level guidance tailored to your specific challenge.
 
 ## How It Works
 
@@ -29,12 +29,12 @@ brainstorming/
 ├── todo.md                      # Project planning notes
 └── brainstorming/
     ├── SKILL.md                 # Main orchestrator skill
-    └── references/              # 135 specialised domain skills
+    └── references/              # 133 specialised domain skills
         ├── api-design.md
         ├── user-interface-design.md
         ├── strategic-planning.md
         ├── cybersecurity.md
-        └── ... (135 more skills)
+        └── ... (133 more skills)
 ```
 
 ## Usage Examples
@@ -49,7 +49,7 @@ brainstorming/
 
 **Result:** Integrates expertise from `digital-strategy.md`, `cybersecurity.md`, and `change-management-psychology.md`.
 
-## Domain Coverage (135 Skills)
+## Domain Coverage (133 Skills)
 
 ### Technical & Engineering (16 skills)
 - **Software Architecture**: `api-design.md`, `software-architecture.md`, `microservices-architecture.md`
@@ -72,7 +72,7 @@ brainstorming/
 - **Commercial**: `commercial-strategy.md`, `value-chain-analysis.md`, `platform-strategy.md`
 
 ### Product & Innovation (10 skills)
-- **Product Strategy**: `product-development.md`, `product-roadmap-planning.md`, `value-proposition-design.md`
+- **Product Strategy**: `product.md`, `value-proposition-design.md`
 - **Innovation**: `innovation-pipeline.md`, `disruptive-innovation.md`
 - **Methodologies**: `lean-startup-methodology.md`, `design-thinking.md`, `platform-strategy.md`
 
@@ -137,7 +137,7 @@ brainstorming/
 - **Strategic File Access**: Reads only relevant reference files to maintain efficiency
 - **Multi-Domain Integration**: Combines expertise from multiple domains when beneficial  
 - **UK English Standardisation**: All content follows British English conventions
-- **Comprehensive Coverage**: 135 specialised skills across all major business domains
+- **Comprehensive Coverage**: 133 specialised skills across all major business domains
 - **Intelligent Routing**: Automatic domain detection and appropriate skill selection
 
 ## File Organisation

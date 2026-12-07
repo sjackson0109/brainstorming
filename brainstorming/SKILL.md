@@ -1,6 +1,6 @@
 ---
 name: brainstorming
-description: "Brainstorming partner and router to 135 domain playbooks (technology, cybersecurity, strategy, product, design, operations, people, finance, sustainability, compliance and thinking methods). Use whenever the user asks to brainstorm, ideate, explore options, think through a problem, stress-test an idea or plan, or asks for help with strategy, design or problem-solving in one of these domains, even if they do not say 'brainstorm'."
+description: "Brainstorming partner and router to 133 domain playbooks (technology, cybersecurity, strategy, product, design, operations, people, finance, sustainability, compliance and thinking methods). Use whenever the user asks to brainstorm, ideate, explore options, think through a problem, stress-test an idea or plan, or asks for help with strategy, design or problem-solving in one of these domains, even if they do not say 'brainstorm'."
 ---
 
 # Brainstorming
@@ -109,14 +109,12 @@ Scope: planning and reasoning about *authorised* engagements (scoping, methodolo
 
 ### Product Development & Innovation
 **Read when user mentions: product strategy, innovation, development, lean startup, design thinking**
-- `product-development.md` - Product strategy, development processes, lifecycle management
-- `product.md` - General product considerations, product management
-- `product-roadmap-planning.md` - Roadmap creation, feature prioritisation, product strategy
+- `product.md` - Product management: strategy to outcomes, discovery (four risks, opportunity solution trees), prioritisation (RICE, Kano, WSJF), roadmaps (outcome, Now/Next/Later), product metrics, PRDs
 - `innovation-pipeline.md` - Innovation funnel and portfolio (Stage-Gate, venture boards, metered funding, kill criteria), labs, CVC, open innovation, innovation theatre
 - `disruptive-innovation.md` - Christensen's disruption defined correctly (low-end and new-market footholds), litmus tests, incumbent responses, critiques; radical vs disruptive
-- `lean-startup-methodology.md` - Startup validation, MVP development, iterative development
+- `lean-startup-methodology.md` - Build-Measure-Learn, leap-of-faith assumptions, MVP types, customer development, The Mom Test, innovation accounting, pivots
 - `design-thinking.md` - Design thinking and human-centred design: Double Diamond, ISO 9241-210, inclusive design, how-might-we, ideation techniques, prototyping
-- `value-proposition-design.md` - Value proposition development, customer value creation
+- `value-proposition-design.md` - Value Proposition Canvas facilitation, fit, positioning, assumption mapping and test cards
 - `platform-strategy.md` - Platform design, network effects, cold start, liquidity, take rates, multi-homing, platform regulation
 
 ### Design & User Experience

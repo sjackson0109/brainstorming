@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "brainstorming-skills",
-  "description": "Intelligent brainstorming orchestration system with 135 specialised domain expertise skills for Claude — covering technical, business, design, innovation, cybersecurity, and strategic domains.",
+  "description": "Intelligent brainstorming orchestration system with 133 specialised domain expertise skills for Claude — covering technical, business, design, innovation, cybersecurity, and strategic domains.",
   "owner": {
     "name": "Simon Jackson",
     "email": "sjackson0109@users.noreply.github.com"
@@ -10,7 +10,7 @@
     {
       "name": "brainstorming",
       "source": "./brainstorming",
-      "description": "Intelligent brainstorming orchestrator that automatically routes to 135 specialised domain expertise skills across technical, business, design, strategy, cybersecurity, and innovation domains.",
+      "description": "Intelligent brainstorming orchestrator that automatically routes to 133 specialised domain expertise skills across technical, business, design, strategy, cybersecurity, and innovation domains.",
       "version": "1.0.0",
       "author": {
         "name": "Simon Jackson",
