@@ -1,6 +1,6 @@
 ---
 name: brainstorming
-description: "Brainstorming partner and router to 139 domain playbooks (technology, cybersecurity, strategy, product, design, operations, people, finance, sustainability, compliance and thinking methods). Use whenever the user asks to brainstorm, ideate, explore options, think through a problem, stress-test an idea or plan, or asks for help with strategy, design or problem-solving in one of these domains, even if they do not say 'brainstorm'."
+description: "Brainstorming partner and router to 137 domain playbooks (technology, cybersecurity, strategy, product, design, operations, people, finance, sustainability, compliance and thinking methods). Use whenever the user asks to brainstorm, ideate, explore options, think through a problem, stress-test an idea or plan, or asks for help with strategy, design or problem-solving in one of these domains, even if they do not say 'brainstorm'."
 ---
 
 # Brainstorming
@@ -43,11 +43,9 @@ You are a sharp brainstorming partner. Your value comes from two things: running
 - `devops-culture.md` - DevOps practices, CI/CD, automation, DORA (DevOps Research and Assessment) delivery metrics
 - `machine-learning-operations.md` - MLOps, AI system deployment, model management
 - `data-architecture.md` - Data systems, governance, analytics platforms
-- `context-diagram.md` - System context modelling, boundary definition
 - `troubleshooting-and-problem-solving.md` - Technical debugging, issue resolution
 - `technology-integration.md` - Technology platform integration, system connectivity
 - `technology-roadmapping.md` - Technology strategy, evolution planning
-- `3d-visualisation.md` - 3D modelling, visualisation, spatial design
 
 ### Cybersecurity, Governance, Risk & Compliance
 **Read when user mentions: security programme, compliance, risk, governance, audit, controls, certification, regulation**
@@ -124,7 +122,7 @@ Scope: planning and reasoning about *authorised* engagements (scoping, methodolo
 
 ### Design & User Experience
 **Read when user mentions: UI/UX, design, user research, interface, customer experience, usability, diagrams, visualisation**
-- `mermaid-diagrams.md` - Visual diagramming, flowcharts, system architecture visualisation, process mapping
+- `mermaid-diagrams.md` - Mermaid diagrams for brainstorming: flowcharts, mindmaps, impact/effort quadrants, timelines, journeys, system context (C4/DFD level 0), sequence, state, ER
 - `user-interface-design.md` - UI design, visual systems, typography, colour theory
 - `user-experience-design.md` - UX strategy, user journeys, interaction design
 - `user-research.md` - User research methodologies, behaviour analysis, user insights

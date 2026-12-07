@@ -1,6 +1,6 @@
 # Brainstorming Skill
 
-**An intelligent brainstorming orchestration system with 139 specialised domain expertise skills, designed for Claude**
+**An intelligent brainstorming orchestration system with 137 specialised domain expertise skills, designed for Claude**
 
 ---
 
@@ -12,7 +12,7 @@
 
 ## Overview
 
-The Brainstorming Orchestrator is an intelligent system that automatically routes brainstorming requests to the most relevant specialised domain expertise. Rather than providing generic creative thinking, it leverages 139 specialised skills across technical, business, design, innovation, and strategic domains to deliver expert-level guidance tailored to your specific challenge.
+The Brainstorming Orchestrator is an intelligent system that automatically routes brainstorming requests to the most relevant specialised domain expertise. Rather than providing generic creative thinking, it leverages 137 specialised skills across technical, business, design, innovation, and strategic domains to deliver expert-level guidance tailored to your specific challenge.
 
 ## How It Works
 
@@ -29,12 +29,12 @@ brainstorming/
 ├── todo.md                      # Project planning notes
 └── brainstorming/
     ├── SKILL.md                 # Main orchestrator skill
-    └── references/              # 139 specialised domain skills
+    └── references/              # 137 specialised domain skills
         ├── api-design.md
         ├── user-interface-design.md
         ├── strategic-planning.md
         ├── cybersecurity.md
-        └── ... (139 more skills)
+        └── ... (137 more skills)
 ```
 
 ## Usage Examples
@@ -49,13 +49,13 @@ brainstorming/
 
 **Result:** Integrates expertise from `digital-strategy.md`, `cybersecurity.md`, and `change-management-psychology.md`.
 
-## Domain Coverage (139 Skills)
+## Domain Coverage (137 Skills)
 
 ### Technical & Engineering (16 skills)
 - **Software Architecture**: `api-design.md`, `software-architecture.md`, `microservices-architecture.md`
 - **Infrastructure**: `cloud-migration.md`, `scalability-planning.md`, `technical-networking.md`
 - **Operations**: `devops-culture.md`, `machine-learning-operations.md`, `data-architecture.md`
-- **Specialised**: `3d-visualisation.md`, `context-diagram.md`, `troubleshooting-and-problem-solving.md`
+- **Specialised**: `mermaid-diagrams.md` (incl. system context diagrams), `troubleshooting-and-problem-solving.md`
 
 ### Cybersecurity & Offensive Security (37 skills)
 - **Strategic Security**: `cybersecurity.md`, `cis-controls.md`, `cmmc-cybersecurity.md`, `common-criteria.md`
@@ -137,7 +137,7 @@ brainstorming/
 - **Strategic File Access**: Reads only relevant reference files to maintain efficiency
 - **Multi-Domain Integration**: Combines expertise from multiple domains when beneficial  
 - **UK English Standardisation**: All content follows British English conventions
-- **Comprehensive Coverage**: 139 specialised skills across all major business domains
+- **Comprehensive Coverage**: 137 specialised skills across all major business domains
 - **Intelligent Routing**: Automatic domain detection and appropriate skill selection
 
 ## File Organisation
