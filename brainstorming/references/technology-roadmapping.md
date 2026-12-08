@@ -1,153 +1,94 @@
-# Technology Roadmapping Brainstorming Skill
+# Technology Roadmapping
 
-## Purpose
+> **Load when:** building or reviewing a technology roadmap that links business goals to technology choices and timing: R&D and product-technology roadmaps, enterprise IT modernisation, capability-based planning, technology radars, lifecycle and obsolescence planning, or deciding when to adopt an emerging technology.
+> **Not for:** product feature roadmaps and prioritisation (→ `product.md`), long-range futures and scenarios (→ `strategic-foresight.md`, `scenario-modelling.md`), balancing an investment portfolio (→ `portfolio-management.md`), running the idea funnel (→ `innovation-pipeline.md`), tracking competitors (→ `competitive-intelligence.md`).
 
-The Technology Roadmapping Brainstorming Skill specialises in systematic technology planning, innovation pathway development, and strategic technology investment decisions that align technological capabilities with business objectives. This skill empowers strategic thinking through technology foresighting, roadmap development, and the creation of comprehensive frameworks that guide technology evolution whilst ensuring competitive advantage and sustainable innovation success.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time; skip any already answered.
 
-### Technology Assessment and Horizon Scanning
-- **Technology Landscape Analysis**: Conduct comprehensive technology environment assessment including emerging technology identification, maturity evaluation, and competitive technology intelligence
-- **Innovation Trend Analysis and Forecasting**: Implement trend analysis including technology trajectory forecasting, hype cycle assessment, and innovation pattern recognition
-- **Technology Readiness and Maturity Assessment**: Evaluate technology readiness including TRL (Technology Readiness Level) assessment, commercialisation timeline, and adoption barrier analysis
+1. **Which decisions must this roadmap inform, and by when?** Budget round, R&D funding, platform choice, end-of-support deadline. A roadmap that informs no decision is a poster.
+2. **Whose roadmap is it?** R&D, enterprise IT, a product line, a sector consortium. That sets the layers and the owner.
+3. **What horizon and cadence?** 12–18 months for IT estates, 5–15 years for deep tech. Who reviews it, how often, and what triggers a change?
+4. **What business goals or market drivers does it serve?** If nobody can name them, start there.
+5. **How certain is each item?** Committed, planned, exploring. Missing confidence levels turn guesses into promises.
+6. **What is forcing change already?** Vendor end-of-life, regulation, skills loss, contract expiry, security debt.
 
-### Strategic Technology Planning and Roadmap Development
-- **Multi-Layered Technology Roadmapping**: Develop comprehensive roadmaps including market layer, product layer, technology layer, and research layer integration
-- **Technology-Business Alignment**: Align technology development with business strategy including market opportunity mapping, customer needs analysis, and value proposition development
-- **Investment Prioritisation and Portfolio Management**: Prioritise technology investments including portfolio balancing, risk assessment, and resource allocation optimisation
+## Frameworks and tools
 
-### Innovation Ecosystem and Partnership Strategy
-- **Technology Partnership and Collaboration**: Design technology partnerships including R&D collaboration, technology licensing, and innovation ecosystem development
-- **Open Innovation and External Integration**: Implement open innovation including external technology acquisition, startup collaboration, and university partnerships
-- **Intellectual Property and Technology Transfer**: Manage IP strategy including patent portfolio development, technology transfer, and intellectual property commercialisation
+### Multi-layer roadmap and the Cambridge T-Plan (Phaal, Farrukh and Probert, Institute for Manufacturing, 2001)
+The standard structure has time across the top and layers down the side:
 
-## Implementation Framework
+| Layer | Question | Typical contents |
+|---|---|---|
+| Market and business (know-why) | Why act? | Customer needs, trends, regulation, competitor moves, business goals |
+| Product, service or capability (know-what) | What must we deliver? | Products, features, services, capabilities, performance targets |
+| Technology and resources (know-how) | How will we do it? | Technologies, platforms, skills, partners, funding, R&D projects |
 
-### Technology Roadmapping Development Process
+Run a T-Plan-style fast start as a short sequence of facilitated workshops:
+1. **Market:** list drivers; group and prioritise them per segment.
+2. **Product:** list feature or capability concepts; score them against the drivers in a grid.
+3. **Technology:** list technology options; score them against the features in a second grid.
+4. **Charting:** place items on the time-based chart, draw links across layers, mark gaps and decision points.
+Cambridge's S-Plan (2007) adapts the approach for strategic, organisation-wide landscapes. Start small (one product line) before scaling.
 
-**Phase 1: Technology Intelligence and Market Analysis (120 minutes)**
-- Conduct technology landscape scanning including current state assessment, competitive intelligence, and emerging technology identification
-- Perform market and customer analysis including market opportunity assessment, customer need identification, and value proposition development
-- Execute competitive technology analysis including competitor roadmap analysis, patent landscape review, and competitive advantage assessment
-- Create technology assessment framework including evaluation criteria, maturity models, and technology selection methodology
+### Capability-based planning
+- Build a **business capability map** (what the organisation does, not how; stable over years). The Open Group's TOGAF describes capability-based planning.
+- Heat-map each capability for strategic importance and current maturity or technology health. Roadmap items should close the gap on capabilities that are both important and weak.
+- Use when IT roadmaps are project lists without a "why", or when several departments want overlapping systems.
 
-**Phase 2: Roadmap Construction and Strategic Integration (150 minutes)**
-- Develop multi-layer technology roadmaps including market evolution, product development, technology development, and research requirements
-- Create technology-business alignment including strategic objective mapping, business case development, and value creation analysis
-- Implement scenario planning including multiple technology pathways, contingency planning, and adaptive roadmap development
-- Design investment strategy including budget allocation, risk management, and portfolio optimisation
+### Technology readiness
+- **TRL 1–9** (originated at NASA; used by the EU Horizon programmes and many funders): 1–3 research, 4–6 lab-to-relevant-environment validation, 7–9 demonstrated and proven in operation. Ask "what evidence puts it at that level?"
+- **MRL** (manufacturing readiness levels, US DoD) when scaling production is the risk.
+- Use readiness to set the roadmap layer and the type of investment (research grant, pilot, procurement).
 
-**Phase 3: Implementation Planning and Ecosystem Orchestration (90 minutes)**
-- Create implementation framework including project planning, milestone development, and resource allocation strategies
-- Establish innovation ecosystem including partnership development, collaboration frameworks, and external relationship management
-- Design monitoring and updating systems including progress tracking, roadmap revision, and adaptive strategy management
-- Develop communication and stakeholder engagement including roadmap communication, stakeholder alignment, and executive reporting
+### Technology radar (Thoughtworks)
+- Quadrants: techniques; tools; platforms; languages and frameworks. Rings: **Adopt, Trial, Assess, Hold**.
+- Build your own: each team nominates items, a small group agrees rings with a one-line rationale, and the radar is republished on a fixed cadence (Thoughtworks publishes twice a year). "Hold" is as useful as "Adopt": it records what to stop starting.
 
-### Technology Roadmapping Categories and Applications
+### Lifecycle and obsolescence
+- Inventory components with vendor end-of-sale, end-of-support and end-of-life dates; flag anything unsupported within the roadmap horizon.
+- Classify applications with Gartner's **TIME** model (Tolerate, Invest, Migrate, Eliminate) or a similar lifecycle stage (emerging, mainstream, contained, retiring).
+- Example of a dated forcing event: Microsoft Project Online retired on 30 September 2026. Check current vendor notices; they move.
 
-**Product and Service Technology Roadmaps**
-- **Product Development Roadmapping**: Product-focused roadmaps including feature development, capability enhancement, and product evolution planning
-- **Service Innovation Roadmapping**: Service technology roadmaps including digital service development, customer experience enhancement, and service delivery innovation
-- **Platform and Ecosystem Roadmaps**: Platform roadmaps including ecosystem development, API evolution, and integration capability planning
+### Wardley mapping (Simon Wardley)
+- Map user needs down a value chain of components, then place each on the evolution axis: genesis, custom-built, product (and rental), commodity (and utility).
+- Read it for strategy: build what is in genesis and differentiating, buy products, consume commodities as utilities. Look for inertia (custom-building commodities) and for components about to commoditise.
 
-**Infrastructure and Capability Roadmaps**
-- **IT Infrastructure and Architecture**: Infrastructure roadmaps including system modernisation, cloud migration, and architectural evolution
-- **Manufacturing and Operations Technology**: Operations technology roadmaps including automation development, process innovation, and operational capability enhancement
-- **Research and Development Roadmaps**: R&D roadmaps including scientific research planning, technology development, and innovation pipeline management
+### Portfolio balance and staging
+- **Three Horizons** (Baghai, Coley and White, *The Alchemy of Growth*, 1999): H1 defend the core, H2 build emerging businesses, H3 create options. Check the roadmap is not all H1.
+- **Real options:** stage investments with explicit decision gates (proceed, pivot, stop) and the evidence each gate needs.
+- Hype cycles describe attention, not adoption; treat them as one input, not a timing model.
 
-**Industry and Sector-Specific Roadmaps**
-- **Digital Transformation Roadmaps**: Digital roadmaps including digitalisation planning, technology adoption, and digital capability development
-- **Sustainability and Clean Technology**: Sustainability roadmaps including clean technology development, environmental innovation, and sustainable technology adoption
-- **Emerging Technology Integration**: Emerging technology roadmaps including AI adoption, blockchain implementation, and next-generation technology integration
+## Idea-generation moves
 
-## Industry Applications
+- **"Start from the forcing dates."** Plot every end-of-support, contract expiry and regulatory deadline first; much of the roadmap is already written.
+- **"Draw the missing link."** For every technology item, name the capability and business driver it serves; for every driver, the item that addresses it.
+- **"What would make this item obsolete?"** For each big bet, name the substitute technology and the signal that would show it arriving.
+- **"Move one dot."** On the Wardley map, ask what happens if a key component commoditises two years early.
+- **"Hold list."** Ask the team for three technologies to stop investing in.
+- **"Fund the uncertainty."** Turn low-confidence items into small, time-boxed experiments with a decision date.
 
-### Technology and Software
-- **Software Product and Platform Roadmaps**: Software development roadmaps including product feature evolution, platform development, and technical architecture planning
-- **AI and Machine Learning Roadmaps**: AI technology roadmaps including machine learning capability development, AI product integration, and intelligent system evolution
-- **Cloud and Infrastructure Technology**: Cloud roadmaps including infrastructure modernisation, cloud-native development, and scalability planning
+## Challenge and pitfalls
 
-### Healthcare and Life Sciences
-- **Medical Technology and Device Roadmaps**: Medical device roadmaps including device development, regulatory approval planning, and clinical integration
-- **Digital Health and Telemedicine**: Digital health roadmaps including telemedicine development, health technology integration, and patient care innovation
-- **Pharmaceutical and Drug Development**: Pharmaceutical roadmaps including drug pipeline planning, clinical development, and regulatory strategy
+- **Roadmap as Gantt chart:** dates without confidence or decision points create false commitments. Use committed, planned and exploring bands.
+- **Technology push:** layers drawn bottom-up from what engineers find interesting, with no market link.
+- **Set and forget:** no owner, no review cadence, no trigger for change.
+- **One roadmap for every audience:** executives need decisions and investment; engineers need sequencing and dependencies. Derive views from one source.
+- **Ignoring run costs and skills:** a new platform needs people to operate it and budget beyond year one.
+- **Tool before method:** buying a roadmapping tool before agreeing layers, owners and cadence.
+- **Challenge the premise:** "Would a shorter list of three bets and a hold list serve the decision better than a full roadmap?"
+- **Red-team question:** "If budget were cut by a third tomorrow, which items would you drop, and does the roadmap show why?"
 
-### Energy and Utilities
-- **Renewable Energy Technology Roadmaps**: Clean energy roadmaps including renewable technology development, grid integration, and energy storage advancement
-- **Smart Grid and Energy Infrastructure**: Smart grid roadmaps including grid modernisation, smart technology deployment, and infrastructure enhancement
-- **Energy Storage and Distribution**: Energy technology roadmaps including storage technology development, distribution innovation, and efficiency improvement
+## Output shapes
 
-### Manufacturing and Industrial
-- **Industry 4.0 and Smart Manufacturing**: Manufacturing roadmaps including automation development, IoT integration, and smart factory implementation
-- **Process Innovation and Automation**: Process technology roadmaps including automation deployment, efficiency enhancement, and quality improvement
-- **Supply Chain and Logistics Technology**: Supply chain roadmaps including logistics innovation, tracking technology, and supply chain optimisation
+- **Multi-layer roadmap table:** rows market/business, capability/product, technology/resources; columns time buckets (Now/Next/Later, or years); confidence band and decision gates marked.
+- **Link grids:** drivers × features and features × technologies with scores.
+- **Capability heat map:** capability, importance, current health, target, roadmap item.
+- **Technology radar:** item, quadrant, ring, rationale, owner, date.
+- **Obsolescence register:** component, version, end-of-support date, risk, action, owner.
+- **Mermaid gantt** for sequencing, with milestones for decision gates.
 
-## Technology Integration
+## Related references
 
-### Roadmapping and Strategy Platforms
-- **Technology Roadmapping Software**: Use specialised platforms including ProductPlan, Roadmunk, and Aha! for comprehensive technology roadmap development
-- **Innovation Management Systems**: Implement innovation platforms including IdeaScale, Brightidea, and Qmarkets for innovation pipeline management
-- **Project and Portfolio Management**: Use PPM platforms including Microsoft Project, Smartsheet, and Clarity for technology project coordination
-
-### Technology Intelligence and Analytics
-- **Patent and Technology Analytics**: Use patent platforms including PatSnap, Derwent Innovation, and Google Patents for technology intelligence
-- **Market and Technology Research**: Implement research platforms including Gartner, IDC, and Forrester for technology market analysis
-- **Competitive Intelligence and Monitoring**: Use intelligence platforms including Crayon, Klue and CB Insights for competitive technology tracking
-
-### AI and Advanced Analytics for Roadmapping
-- **AI-Powered Technology Forecasting**: Use artificial intelligence for technology prediction including trend analysis, pattern recognition, and forecasting automation
-- **Machine Learning Market Analysis**: Implement machine learning for market intelligence including customer behaviour analysis, demand forecasting, and opportunity identification
-- **Natural Language Processing for Intelligence**: Use NLP for technology intelligence including patent analysis, research paper processing, and competitive intelligence
-
-## Performance Measurement
-
-### Roadmap Accuracy and Predictive Performance
-- **Roadmap Prediction Accuracy**: Track roadmap accuracy including timeline adherence, milestone achievement, and forecasting precision
-- **Technology Adoption and Market Timing**: Monitor adoption success including market timing accuracy, customer adoption rates, and competitive positioning
-- **Investment ROI and Value Realisation**: Measure investment returns including technology ROI, value creation, and cost-benefit realisation
-
-### Innovation and Development Effectiveness
-- **Innovation Pipeline and Portfolio Health**: Assess innovation effectiveness including pipeline strength, portfolio diversity, and innovation cycle time
-- **Technology Development Speed and Quality**: Monitor development performance including time-to-market, quality metrics, and development efficiency
-- **Research and Development Productivity**: Track R&D performance including research output, patent generation, and knowledge creation
-
-### Strategic Alignment and Business Impact
-- **Technology-Business Alignment**: Measure strategic alignment including business objective achievement, strategic goal contribution, and value proposition realisation
-- **Competitive Advantage and Market Position**: Assess competitive impact including market position improvement, differentiation achievement, and competitive response
-- **Stakeholder Satisfaction and Adoption**: Monitor stakeholder satisfaction including user adoption, customer satisfaction, and internal acceptance
-
-## Success Factors
-
-### Comprehensive Technology Intelligence
-- **Robust Technology Scanning and Intelligence**: Maintain comprehensive technology intelligence including global technology monitoring, trend analysis, and weak signal detection
-- **Multiple Information Sources and Perspectives**: Include diverse information sources including academic research, industry intelligence, and expert consultation
-- **Continuous Environmental Monitoring**: Implement continuous monitoring including real-time technology tracking, competitive surveillance, and market evolution assessment
-
-### Strategic Integration and Business Alignment
-- **Clear Technology Strategy and Vision**: Develop clear technology vision including strategic objectives, technology priorities, and innovation goals
-- **Business-Technology Alignment**: Ensure strategic alignment including customer needs alignment, market opportunity matching, and business value creation
-- **Cross-Functional Collaboration**: Foster collaboration including R&D coordination, business unit engagement, and executive leadership involvement
-
-### Adaptive and Evolutionary Approach
-- **Flexible and Adaptive Roadmapping**: Implement adaptive approaches including scenario-based planning, contingency development, and iterative refinement
-- **Regular Review and Update Cycles**: Establish review cycles including periodic roadmap updates, strategy refinement, and course correction
-- **Learning and Continuous Improvement**: Foster learning culture including lessons learned integration, best practice development, and methodology enhancement
-
-## Advanced Features
-
-### AI-Enhanced Technology Intelligence and Prediction
-- **Machine Learning Technology Forecasting**: Use machine learning for advanced technology prediction including pattern recognition, trend extrapolation, and disruption anticipation
-- **Natural Language Technology Analysis**: Implement NLP for technology intelligence including research paper analysis, patent mining, and expert knowledge extraction
-- **Computer Vision Patent and Research Analysis**: Use computer vision for technology analysis including visual patent analysis, diagram interpretation, and technical drawing processing
-
-### Predictive Roadmapping and Dynamic Planning
-- **Predictive Technology Roadmapping**: Implement predictive approaches including Monte Carlo roadmapping, probabilistic planning, and uncertainty modelling
-- **Dynamic Roadmap Optimisation**: Create dynamic roadmaps including real-time adjustment, automatic optimisation, and adaptive planning algorithms
-- **Autonomous Technology Monitoring**: Develop autonomous monitoring including self-learning intelligence systems and automatic roadmap updates
-
-### Integrated Innovation Ecosystems and Networks
-- **Cross-Industry Technology Intelligence**: Create cross-industry intelligence including technology transfer identification, convergence opportunities, and innovation diffusion
-- **Global Technology Coordination**: Develop global capabilities including international technology coordination, multi-region roadmaps, and worldwide innovation tracking
-- **Collaborative Innovation Networks**: Implement collaborative networks including open innovation platforms, ecosystem orchestration, and distributed technology development
-
-The Technology Roadmapping Brainstorming Skill represents fundamental capability for navigating technological change and achieving innovation-driven competitive advantage. Through systematic application of technology intelligence and strategic roadmapping, this skill enables informed technology investment whilst building sustainable innovation capabilities and long-term market leadership.
+`strategic-foresight.md` · `portfolio-management.md` · `innovation-pipeline.md` · `product.md` · `digital-strategy.md`

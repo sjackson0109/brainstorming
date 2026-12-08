@@ -1,162 +1,92 @@
 # Training and Development
 
-## Purpose
-Training and development provides systematic approaches to building individual and organisational capabilities through structured learning experiences, skill development programs, and knowledge transfer initiatives. This brainstorming skill enables teams to design comprehensive learning strategies that enhance performance, foster career growth, support organisational change, and create competitive advantages through continuous capability building and talent development.
+> **Load when:** deciding whether training is the answer to a performance problem, designing a learning programme or curriculum, choosing learning methods, building skills frameworks for development, or evaluating whether learning changed behaviour and results.
+> **Not for:** deciding which skills the organisation needs and in what numbers (→ `workforce-planning.md`), capturing and sharing organisational knowledge (→ `knowledge-management.md`), behaviour change during a transformation (→ `change-management-psychology.md`), engagement and retention (→ `employee-engagement.md`), designing a single workshop session (→ `workshop-facilitation.md`).
+> **Boundary:** use evidence-based learning science. Do not recommend matching instruction to "learning styles", "left/right brain" approaches or other neuromyths. AI literacy training may be a legal duty for EU deployers of AI (EU AI Act Art. 4; see `eu-ai-act-compliance.md`).
 
-## Core Capabilities
-- **Learning Needs Assessment and Analysis**: Comprehensive analysis of skill gaps, performance requirements, and development needs to inform targeted training and development strategies
-- **Curriculum Design and Learning Architecture**: Creating structured learning paths, competency frameworks, and educational programs that support systematic skill development and career progression
-- **Instructional Design and Content Development**: Designing effective learning experiences including content creation, delivery methods, and assessment strategies that maximise learning retention and application
-- **Multi-Modal Learning Delivery**: Implementing diverse learning delivery methods including classroom training, e-learning, mentoring, coaching, and experiential learning approaches
-- **Performance Support and Knowledge Management**: Creating just-in-time learning resources, job aids, and knowledge management systems that support continuous learning and performance improvement
-- **Leadership Development and Succession Planning**: Developing leadership capabilities and succession planning programs that prepare future leaders and support organisational continuity
-- **Technology-Enhanced Learning**: Leveraging learning technologies including LMS platforms, virtual reality, AI-powered learning, and mobile learning solutions
-- **Learning Culture and Organisational Development**: Building learning cultures that encourage continuous development, knowledge sharing, and innovation throughout the organisation
+## Opening questions
 
-## Implementation Framework
+Ask one at a time; skip any already answered.
 
-### Strategic Learning and Development Planning
-- **Organisational Learning Strategy**: Development of comprehensive learning strategies that align with business objectives, talent requirements, and organisational capability needs
-- **Competency Framework Development**: Creation of detailed competency frameworks that define required skills, knowledge, and behaviours for different roles and career levels
-- **Learning Roadmap and Planning**: Design of learning roadmaps that outline development paths, milestone achievements, and progression requirements for different career tracks
-- **Resource Allocation and Budgeting**: Strategic allocation of learning and development resources including budget planning, technology investments, and staff allocation
+1. **What should people do differently, and how will you see it?** A behaviour on the job, not "understand X".
+2. **What business measure should move, and what is it now?** Errors, sales conversion, time to competence, safety incidents, customer complaints.
+3. **Why aren't they doing it already?** Lack of knowledge or skill, or unclear expectations, missing tools, poor feedback, conflicting incentives? Only the first is a training problem.
+4. **Who are the learners?** Experience level, role, time available, location, access needs, language.
+5. **What support exists after the course?** Manager involvement, practice opportunities, job aids.
+6. **Is there a compliance or licensing driver** (health and safety, regulated roles, AI literacy) that fixes content or evidence requirements?
 
-### Learning Program Design and Development
-- **Needs Analysis and Gap Assessment**: Comprehensive analysis of current capabilities versus required capabilities to identify specific training and development needs
-- **Learning Objective Definition**: Clear definition of learning objectives that specify what learners will know and be able to do after completing development programs
-- **Content Development and Curation**: Creation and curation of learning content including courses, modules, resources, and assessment materials
-- **Delivery Method Selection**: Selection of optimal delivery methods based on learning objectives, audience needs, content type, and organisational constraints
+## Frameworks and tools
 
-### Implementation and Execution
-- **Program Delivery and Facilitation**: Effective delivery of learning programs including instructor-led training, facilitated workshops, and guided learning experiences
-- **Learning Experience Management**: Management of the complete learning experience including registration, scheduling, progress tracking, and completion certification
-- **Coaching and Mentoring Integration**: Integration of coaching and mentoring programs that provide personalised development support and career guidance
-- **On-the-Job Learning and Application**: Design of experiential learning opportunities including job rotations, stretch assignments, and project-based learning
+### Needs analysis: is it a training problem?
+- **Gilbert's Behaviour Engineering Model** (*Human Competence*, 1978): check environment first (information and feedback, resources and tools, incentives), then the individual (knowledge and skills, capacity, motives). Gilbert argued environmental fixes usually give more leverage.
+- **Mager & Pipe, *Analyzing Performance Problems*:** "Could they do it if their life depended on it?" If yes, it is not a skill gap; fix consequences, obstacles or feedback instead.
+- **Action Mapping** (Cathy Moore): business goal → observable behaviours → realistic practice activities → only the information needed for that practice. Use it to cut content that does not change behaviour.
+- Output: a gap table of behaviour × cause (skill / environment / motivation) × solution (training, job aid, process fix, management action).
 
-### Assessment and Continuous Improvement
-- **Learning Assessment and Evaluation**: Comprehensive assessment of learning effectiveness including knowledge retention, skill application, and behavioural change
-- **Performance Impact Measurement**: Measurement of training impact on individual and organisational performance including productivity gains and capability improvements
-- **Feedback Integration and Improvement**: Systematic collection and integration of feedback from learners, managers, and stakeholders to continuously improve programs
-- **Program Evolution and Adaptation**: Regular evolution and adaptation of learning programs based on changing needs, new technologies, and emerging best practices
+### Writing objectives
+Use Bloom's revised taxonomy (Anderson & Krathwohl, 2001) to pitch the verb at the right level (remember, understand, apply, analyse, evaluate, create), and write each objective as an observable performance with conditions and standard. If the job needs "apply", a quiz testing "remember" is not evidence.
 
-## Industry Applications
+### Evidence-based learning methods
+| Principle | What to do | Key source |
+|---|---|---|
+| Retrieval practice | Make learners recall and apply, not reread: scenarios, low-stakes quizzes, explain-back | Roediger & Karpicke, 2006; Dunlosky et al., 2013 |
+| Spaced practice | Spread practice over days and weeks; schedule follow-up refreshers instead of one long event | Cepeda et al., 2006 |
+| Interleaving and varied practice | Mix problem types once basics are in place | Dunlosky et al., 2013 (moderate evidence) |
+| Worked examples, then fading | Show solved examples for novices, remove support as skill grows | Sweller, cognitive load theory |
+| Deliberate practice with feedback | Targeted practice on specific weaknesses with expert feedback | Ericsson et al., 1993 |
+| Transfer support | Manager briefing before, practice on the job after, job aids at the point of need | Baldwin & Ford, 1988; Blume et al., 2010 |
 
-### Technology and Software Development
-- **Technical Skills Development**: Training programs for software developers, data scientists, and technical professionals including coding bootcamps and certification programs
-- **Agile and DevOps Training**: Development programs focused on agile methodologies, DevOps practices, and modern software development approaches
-- **Emerging Technology Education**: Continuous learning programs for emerging technologies including AI, blockchain, cloud computing, and cybersecurity
+Caveats: deliberate practice explains less variance in performance than once claimed, and less in professions than in games and music (Macnamara, Hambrick & Oswald, 2014 meta-analysis). Adjust format to the *content* and the task, not to a learner's preferred "style" (Pashler et al., 2008 found no adequate evidence for the meshing hypothesis).
 
-### Healthcare and Medical Education
-- **Clinical Skills Training**: Hands-on training programs for healthcare professionals including medical procedures, patient care, and safety protocols
-- **Medical Device and Technology**: Training on medical equipment, health information systems, and emerging healthcare technologies
-- **Continuing Medical Education**: Ongoing education programs that maintain professional certifications and keep healthcare professionals current with medical advances
+### 70-20-10, as a heuristic only
+Attributed to research at the Center for Creative Leadership and popularised by Lombardo & Eichinger: roughly 70% of development from challenging experience, 20% from others, 10% from formal courses. Use it to remind stakeholders that courses alone rarely change behaviour, and to design stretch assignments, coaching and feedback. It is not an empirically validated ratio and not a budget formula.
 
-### Financial Services and Banking
-- **Regulatory Compliance Training**: Comprehensive training on financial regulations, compliance requirements, and risk management practices
-- **Financial Products and Services**: Training on financial products, investment strategies, and customer advisory services
-- **Digital Banking and FinTech**: Education on digital banking technologies, cryptocurrency, and emerging financial technology solutions
+### Design process: ADDIE versus SAM
+| | ADDIE (Analyse, Design, Develop, Implement, Evaluate) | SAM (Successive Approximation Model; Michael Allen, 2012) |
+|---|---|---|
+| Use when | Stable, regulated or large-scale content needing sign-offs | Requirements unclear, stakeholders need to see it to judge it |
+| Strength | Traceability, thorough analysis | Early prototypes, fast feedback, less wasted build |
+| Risk | Slow; errors found late if run as a strict waterfall | Scope creep without a clear goal and stop rule |
 
-### Manufacturing and Engineering
-- **Technical and Safety Training**: Comprehensive safety training, equipment operation, and technical skills development for manufacturing professionals
-- **Lean Manufacturing and Process Improvement**: Training on lean manufacturing principles, Six Sigma methodology, and continuous improvement practices
-- **Industry 4.0 and Digital Manufacturing**: Education on smart manufacturing, IoT integration, and digital transformation in manufacturing
+Either way, test a prototype with real learners before full build.
 
-### Sales and Customer Service
-- **Sales Skills and Methodology**: Comprehensive sales training including prospecting, presentation skills, negotiation, and closing techniques
-- **Customer Service Excellence**: Training programs focused on customer service skills, problem resolution, and customer experience improvement
-- **Product Knowledge and Technical Training**: In-depth product training that enables sales and service teams to effectively support customers
+### Evaluation
+- **Kirkpatrick four levels** (reaction, learning, behaviour, results; updated as the "New World Kirkpatrick Model", 2016): plan from Level 4 backwards. Critiques: the levels are not a causal chain, and reaction scores correlate weakly with learning (Alliger et al., 1997 meta-analysis; Holton, 1996).
+- **Phillips ROI Methodology** adds a fifth level: monetary benefit versus cost, with isolation of the programme's effect (control groups, trend analysis, estimates). Use for expensive, high-visibility programmes; isolation is the hard and contestable part.
+- **Thalheimer's LTEM** (Learning-Transfer Evaluation Model, 2018): eight tiers from attendance (1), activity (2) and learner perceptions (3) through knowledge (4), decision-making competence (5) and task competence (6) to transfer (7) and effects of transfer (8). Use it to show that tiers 1–3 say little about learning and to push evaluation up to realistic decision and task performance.
+- **Brinkerhoff's Success Case Method:** study the most and least successful learners to learn what made transfer work or fail; cheap and persuasive.
 
-## Technology Integration
+### Skills frameworks for development
+Use an existing framework as the backbone: SFIA 9 (2024) for digital and IT roles, ESCO or O\*NET for broad occupations, professional body frameworks where they exist (e.g. CIPD Profession Map). Define proficiency levels with observable evidence, link each level to development activities and on-the-job assignments, and review annually. Self-assessed skills ratings are a conversation starter, not evidence.
 
-### Learning Management Systems (LMS)
-- **Comprehensive LMS Platforms**: Advanced learning management systems that support course delivery, progress tracking, assessment, and reporting
-- **Mobile Learning Solutions**: Mobile-optimised learning platforms that enable learning on-demand and flexible access across devices
-- **Social Learning Platforms**: Collaborative learning platforms that support peer-to-peer learning, knowledge sharing, and community building
+## Idea-generation moves
 
-### Virtual and Augmented Reality Training
-- **Immersive Training Simulations**: VR and AR applications that provide realistic training simulations for high-risk or complex procedures
-- **Virtual Classroom Environments**: Virtual reality classroom experiences that enable immersive remote learning and collaboration
-- **Augmented Performance Support**: AR applications that provide real-time guidance and instruction during work performance
+- **"Fix the environment first."** For each behaviour, ask what tool, feedback or incentive change would make training unnecessary.
+- **"Practice, not content."** Replace one slide module with three realistic decision scenarios.
+- **"Space it out."** Break one-day events into short sessions with retrieval tasks spread over weeks.
+- **"Manager in the loop."** Design a ten-minute pre-brief and a 30-day follow-up conversation for managers.
+- **"Job aid instead of course."** If it is rarely done and easy to look up, give a checklist at the point of need.
+- **"Measure the behaviour."** Pick one observable behaviour and decide now how you will see it at 60 days.
 
-### AI and Adaptive Learning
-- **Personalised Learning Paths**: AI-powered learning systems that adapt content and pacing based on individual learning styles and progress
-- **Intelligent Tutoring Systems**: AI tutors that provide personalised instruction, feedback, and support throughout the learning process
-- **Predictive Learning Analytics**: Machine learning algorithms that predict learning outcomes and recommend interventions to improve success rates
+## Challenge and pitfalls
 
-### Content Creation and Management
-- **Authoring Tools and Platforms**: Advanced authoring tools that enable rapid development of interactive learning content
-- **Content Management Systems**: Comprehensive content management platforms that organise, version, and distribute learning materials
-- **Video and Multimedia Production**: Tools and platforms for creating professional video content, animations, and interactive multimedia learning experiences
+- **Challenge the premise:** "We need training" is often a request to be seen doing something. Ask what will be different and whether a non-training fix is cheaper.
+- **Learning styles and other neuromyths** still appear in vendor material; ask for evidence.
+- **Happy sheets as proof:** satisfaction is not learning and learning is not transfer.
+- **Information dumps:** content coverage measured instead of practice and performance.
+- **No transfer climate:** learners return to managers who do not support the new behaviour.
+- **Over-claiming ROI** with no isolation of effects.
+- **Monitoring creep:** learning analytics that track individuals' behaviour or infer emotion raise data-protection issues, and emotion recognition at work is prohibited in the EU (AI Act Art. 5).
+- **Red-team question:** "If we cancelled this programme, what measurable thing would get worse, and how would we know?"
 
-## Performance Measurement
+## Output shapes
 
-### Learning Effectiveness and Retention
-- **Knowledge Retention Testing**: Assessment of knowledge retention and skill application over time to measure learning effectiveness
-- **Skill Assessment and Competency Measurement**: Comprehensive evaluation of skill development and competency achievement through practical assessments
-- **Learning Completion and Engagement**: Tracking of course completion rates, engagement levels, and learner satisfaction with development programs
+- **Performance gap table:** behaviour × cause × solution (training or not) × owner.
+- **Action map:** goal → behaviours → practice activities → minimum information.
+- **Programme blueprint:** objectives (Bloom level), methods, spacing schedule, practice and feedback, manager actions, job aids.
+- **Evaluation plan:** LTEM tier or Kirkpatrick level × measure × source × timing × owner.
+- **Skills matrix:** skill × proficiency level × evidence × development activity.
 
-### Business Impact and ROI
-- **Performance Improvement Measurement**: Assessment of performance improvements following training including productivity gains and quality improvements
-- **Business Outcome Correlation**: Analysis of correlation between training investments and business outcomes including revenue growth and customer satisfaction
-- **Return on Investment Calculation**: Comprehensive ROI analysis that quantifies the financial return on training and development investments
+## Related references
 
-### Career Development and Progression
-- **Career Advancement Tracking**: Monitoring of career progression and advancement for individuals who complete development programs
-- **Succession Planning Effectiveness**: Assessment of succession planning success including leadership readiness and internal promotion rates
-- **Employee Engagement and Retention**: Measurement of employee engagement and retention improvements resulting from development opportunities
-
-### Organisational Capability Building
-- **Organisational Learning Maturity**: Assessment of organisational learning maturity including learning culture, knowledge sharing, and innovation capability
-- **Knowledge Transfer Effectiveness**: Measurement of knowledge transfer success including knowledge retention and application across the organisation
-- **Cultural Transformation Impact**: Assessment of cultural change and transformation resulting from comprehensive development initiatives
-
-## Success Factors
-
-### Leadership Commitment and Support
-- **Executive Sponsorship**: Strong executive support for learning and development including resource allocation and visible participation
-- **Manager Engagement**: Active engagement of managers in supporting employee development and reinforcing learning applications
-- **Learning Culture Leadership**: Leadership behaviours that model continuous learning and create environments that encourage development
-
-### Learner-Centred Design and Engagement
-- **Adult Learning Principles**: Application of adult learning principles including relevance, experience integration, and practical application
-- **Engagement and Motivation**: Design approaches that maximise learner engagement, motivation, and active participation in development programs
-- **Personalisation and Flexibility**: Personalised learning approaches that accommodate different learning styles, preferences, and scheduling needs
-
-### Quality and Continuous Improvement
-- **Content Quality and Relevance**: High-quality, relevant content that addresses real workplace challenges and supports immediate application
-- **Instructional Design Excellence**: Application of instructional design best practices that optimise learning effectiveness and retention
-- **Continuous Feedback and Improvement**: Systematic collection of feedback and continuous improvement of programs based on learner and stakeholder input
-
-### Technology and Infrastructure
-- **Learning Technology Infrastructure**: Robust technology infrastructure that supports diverse learning delivery methods and provides excellent user experiences
-- **Integration and Accessibility**: Seamless integration with business systems and full accessibility to ensure all learners can participate effectively
-- **Data Analytics and Insights**: Comprehensive learning analytics that provide insights into learning effectiveness and enable data-driven improvements
-
-## Advanced Features
-
-### AI-Powered Personalised Learning
-- **Adaptive Learning Algorithms**: Machine learning systems that continuously adapt content, pace, and methodology based on individual learning patterns and preferences
-- **Intelligent Content Recommendation**: AI systems that recommend learning content based on career goals, skill gaps, and performance requirements
-- **Automated Learning Path Optimisation**: AI-powered optimisation of learning paths that maximises effectiveness while minimising time investment
-
-### Immersive and Experiential Learning
-- **Virtual Reality Training Environments**: Comprehensive VR training environments that provide safe, realistic practice opportunities for complex skills
-- **Gamification and Simulation**: Game-based learning approaches that increase engagement and provide realistic practice environments
-- **Augmented Reality Performance Support**: AR applications that provide real-time coaching and guidance during actual work performance
-
-### Social and Collaborative Learning
-- **Peer-to-Peer Learning Networks**: Platforms that facilitate knowledge sharing, mentoring, and collaborative learning among employees
-- **Expert Knowledge Capture**: Systems that capture and share expert knowledge through video, documentation, and interactive learning experiences
-- **Community of Practice Platforms**: Digital platforms that support communities of practice and expertise sharing across the organisation
-
-### Predictive Analytics and Intelligence
-- **Learning Analytics and Prediction**: Advanced analytics that predict learning success, identify at-risk learners, and recommend interventions
-- **Skill Gap Forecasting**: Predictive models that forecast future skill requirements and recommend proactive development initiatives
-- **Performance Impact Modelling**: Statistical models that predict the performance impact of different training investments and approaches
-
-### Future Learning Technologies
-- **Neurofeedback and Cognitive Enhancement**: Integration of neurofeedback technologies that optimise cognitive performance and accelerate learning
-- **Blockchain Credentialing**: Blockchain-based credentialing systems that provide secure, verifiable records of learning achievements and certifications
-- **Quantum-Enhanced Learning Optimisation**: Future applications of quantum computing for optimising complex learning path design and resource allocation
-
-This training and development skill provides organisations with comprehensive capabilities to build individual and organisational capabilities through systematic learning approaches that drive performance improvement, career development, and competitive advantage through superior human capital development.
+`workforce-planning.md` · `knowledge-management.md` · `change-management-psychology.md` · `employee-engagement.md` · `workshop-facilitation.md`

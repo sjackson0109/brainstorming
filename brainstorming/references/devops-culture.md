@@ -1,153 +1,107 @@
-# DevOps Culture and Implementation Brainstorming Skill
+# DevOps Culture and Delivery
 
-## Purpose
+> **Load when:** improving how software gets from idea to production and stays healthy there: DevOps adoption, DORA metrics, team structure for flow, platform engineering, CI/CD and trunk-based development, SRE practices, or the effect of AI coding tools on delivery.
+> **Not for:** the EU Digital Operational Resilience Act for financial entities (→ `dora-resilience.md`), ML model pipelines (→ `machine-learning-operations.md`), test strategy (→ `quality-assurance.md`), live outage handling (→ `incident-response-strategy.md`), wider culture change (→ `cultural-transformation.md`).
+> **Boundary:** "DORA" here means DevOps Research and Assessment (now part of Google Cloud). If the user means the EU regulation, switch files.
 
-The DevOps Culture and Implementation Brainstorming Skill specialises in organisational transformation toward collaborative development and operations, continuous delivery implementation, and cultural change management. This skill empowers strategic thinking through systematic DevOps adoption frameworks, automation integration, and the creation of high-performing teams that deliver software and services with speed, reliability, and quality.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time; skip any already answered.
 
-### DevOps Culture Transformation Framework
-- **Collaboration Culture Development**: Foster collaborative culture breaking down silos between development, operations, and other functional teams
-- **Continuous Learning and Improvement**: Implement culture of continuous learning, experimentation, and improvement based on data and feedback
-- **Shared Responsibility and Accountability**: Create shared responsibility models where teams take end-to-end ownership of software and service delivery
+1. **What hurts, and who feels it?** Slow releases, painful releases, frequent outages, burnt-out on-call, or developers waiting on other teams. The answer picks the framework.
+2. **What do you measure today?** If nothing, start with the DORA five as a baseline. If plenty, ask what decisions the numbers have changed.
+3. **How is work handed between teams?** Tickets to ops, a separate QA phase, a change advisory board (CAB), a central platform team. Every hand-off is a queue.
+4. **How does code reach production?** Branching model, build time, test confidence, approval steps, deploy mechanism, rollback route.
+5. **What happens after a failure?** Blame, a process added, or a blameless review whose actions get done. This is the fastest culture diagnostic.
+6. **What constraints are real?** Regulated change control (SOX, PCI DSS, medical devices), on-premises estate, vendor packages you cannot deploy often.
 
-### Technical Implementation and Automation
-- **Continuous Integration and Deployment (CI/CD)**: Implement comprehensive CI/CD pipelines enabling rapid, reliable software delivery and deployment
-- **Infrastructure as Code (IaC)**: Apply infrastructure automation techniques enabling consistent, repeatable infrastructure provisioning and management
-- **Monitoring and Observability**: Create comprehensive monitoring and observability frameworks providing real-time insight into system performance and user experience
+## Frameworks and tools
 
-### Organisational Process and Workflow Integration
-- **Agile and DevOps Integration**: Integrate DevOps practices with agile development methodologies for enhanced delivery capability
-- **Feedback Loop Optimisation**: Design rapid feedback loops enabling quick identification and resolution of issues and improvement opportunities
-- **Value Stream Optimisation**: Optimise end-to-end value streams from concept through delivery and operation for maximum efficiency and quality
+### DORA software delivery metrics (current set)
+Use as a team-level baseline and conversation starter, never as individual targets or a league table between teams.
 
-## Implementation Framework
+| Group | Metric | Question it answers |
+|---|---|---|
+| Throughput | Change lead time | How long from commit to running in production? |
+| Throughput | Deployment frequency | How often do we deploy? |
+| Throughput | Failed deployment recovery time | When a deployment fails, how fast do we recover? |
+| Instability | Change failure rate | What share of deployments need a hotfix or rollback? |
+| Instability | Rework rate | What share of deployments are unplanned fixes for production issues? |
 
-### DevOps Transformation Process
+- History to get right: "time to restore service" (MTTR) was renamed and narrowed to **failed deployment recovery time** in the 2023 report; **rework rate** was added in 2024 and recovery time moved into the throughput group. Older vendor dashboards still show the four-metric version.
+- Speed and stability move together in DORA's data; do not frame them as a trade-off.
+- **2024 report:** found AI adoption and internal platforms both associated with gains in individual productivity but with some cost to delivery throughput or stability. Quote direction, not numbers, unless the user has the report.
+- **2025 report (State of AI-assisted Software Development):** frames AI as an amplifier of existing strengths and weaknesses; replaces the low/medium/high/elite clusters with **seven team archetypes** that combine delivery, product outcomes and well-being; introduces the **DORA AI Capabilities Model** (seven capabilities, including a clear AI stance, healthy and AI-accessible internal data, strong version control, small batches, user-centric focus and quality internal platforms). Check dora.dev for the exact wording before quoting.
+- Pair with **SPACE** (Forsgren et al., 2021) or **DevEx** (Noda, Storey, Forsgren, Greiler, 2023) when the question is developer productivity rather than delivery.
 
-**Phase 1: Current State Assessment and Culture Preparation (90 minutes)**
-- Assess current development and operations capabilities including processes, tools, and cultural readiness
-- Identify organisational silos and collaboration barriers affecting software and service delivery effectiveness
-- Evaluate technical infrastructure and toolchain readiness for DevOps implementation
-- Map current value streams and identify optimisation opportunities and bottlenecks
+### Westrum organisational culture (Ron Westrum, 2004)
+DORA uses this typology as its culture measure. Score each row for the team, then ask what would move it one column right.
 
-**Phase 2: DevOps Strategy Design and Pilot Implementation (120 minutes)**
-- Design comprehensive DevOps transformation strategy including culture change and technical implementation
-- Create pilot projects and teams for initial DevOps implementation and learning
-- Implement foundational DevOps tools and practices including version control, automated testing, and deployment automation
-- Design training and skill development programmes for DevOps capability building
+| Behaviour | Pathological (power) | Bureaucratic (rules) | Generative (performance) |
+|---|---|---|---|
+| Co-operation | Low | Modest | High |
+| Messengers | Shot | Neglected | Trained |
+| Responsibilities | Shirked | Narrow | Shared risks |
+| Bridging between teams | Discouraged | Tolerated | Encouraged |
+| Failure leads to | Scapegoating | Justice | Inquiry |
+| Novelty | Crushed | Problematic | Implemented |
 
-**Phase 3: Scaling and Continuous Improvement (90 minutes)**
-- Scale successful DevOps practices across additional teams and projects
-- Implement advanced DevOps practices including infrastructure as code and comprehensive monitoring
-- Create continuous improvement processes based on metrics and feedback from DevOps implementation
-- Build DevOps centre of excellence for ongoing capability development and knowledge sharing
+### CALMS and the Three Ways
+- **CALMS** (Culture, Automation, Lean, Measurement, Sharing): a quick audit; ask for one piece of evidence per letter. CAMS came from John Willis and Damon Edwards; Jez Humble added Lean.
+- **The Three Ways** (Gene Kim, *The Phoenix Project* and *The DevOps Handbook*): flow (left to right), feedback (right to left), continual learning and experimentation. Use to sort proposed initiatives.
+- **Value stream mapping:** map idea → production with process time and wait time per step; the waits, not the work, usually dominate.
 
-### DevOps Practice Integration Areas
+### Team Topologies (Skelton and Pais; 2nd edition 2025)
+- Four team types: **stream-aligned**, **platform**, **enabling**, **complicated-subsystem**. Three interaction modes: **collaboration**, **X-as-a-Service**, **facilitating**.
+- Run it: list teams, type each, draw interactions, then flag any team whose cognitive load is too high or that waits on more than one other team for routine changes.
+- Use Conway's Law deliberately (the "inverse Conway manoeuvre"): shape teams for the architecture you want.
 
-**Development and Quality Assurance Integration**
-- **Test-Driven Development**: Integrate automated testing throughout development process ensuring quality and enabling rapid deployment
-- **Code Quality and Review Practices**: Implement comprehensive code quality processes including automated analysis and peer review
-- **Continuous Integration Workflows**: Create efficient continuous integration workflows enabling rapid code integration and validation
+### Platform engineering and internal developer platforms
+- Treat the platform as a **product**: named users (developers), a roadmap, adoption measured, not mandated. Start with the "thinnest viable platform" (Team Topologies): sometimes a wiki page and a template.
+- Distinguish the **platform** (self-service capabilities: environments, pipelines, observability, secrets) from the **portal** (a front end such as Backstage, a CNCF project).
+- Golden paths: paved, supported routes that are optional but easiest. Ask "what can a new team ship on day one?"
 
-**Infrastructure and Operations Automation**
-- **Container and Orchestration Technologies**: Implement containerisation and orchestration for scalable, consistent application deployment
-- **Cloud Infrastructure Management**: Use cloud-native technologies and practices for infrastructure scalability and management efficiency
-- **Configuration Management**: Implement automated configuration management ensuring consistent environment setup and maintenance
+### CI/CD and trunk-based development
+- **Continuous integration** means everyone merges to trunk at least daily with a fast, trusted build, not "we run Jenkins".
+- **Trunk-based development:** short-lived branches (hours to a day), feature flags to separate deploy from release, branch by abstraction for large changes.
+- **Continuous delivery** (Humble and Farley, 2010): every change is releasable; deployment pipeline as the single route to production; progressive delivery (canary, blue-green) to limit blast radius.
+- Infrastructure as code (Terraform, or OpenTofu after Terraform's 2023 BSL licence change; Pulumi; Bicep rather than raw ARM on Azure), with OpenTelemetry as the vendor-neutral standard for traces, metrics and logs.
 
-**Monitoring and Performance Management**
-- **Application Performance Monitoring (APM)**: Implement comprehensive application performance monitoring providing real-time insight into system health
-- **Log Management and Analysis**: Create centralised log management and analysis capabilities for troubleshooting and performance optimisation
-- **User Experience Monitoring**: Monitor real user experience and satisfaction with software and services
+### SRE practices (Google, *Site Reliability Engineering*, 2016)
+- **SLIs and SLOs:** define user-visible reliability (for example 99.9% of checkout requests succeed in under 500 ms over 28 days).
+- **Error budgets:** 100% minus SLO; when spent, shift effort from features to reliability by prior agreement, not by argument.
+- **Toil:** manual, repetitive, automatable work; cap it and track it.
+- **Blameless post-incident reviews:** focus on system conditions; hand the method to `root-cause-analysis.md`.
 
-## Industry Applications
+## Idea-generation moves
 
-### Technology and Software Development
-- **Software Product Development**: Apply DevOps practices for rapid, reliable software product development and delivery
-- **Platform and Service Development**: Use DevOps for building and maintaining technology platforms and software-as-a-service offerings
-- **Mobile Application Development**: Implement DevOps practices for mobile app development including automated testing and deployment
+- **"Follow one change."** Trace a real one-line change to production and time every wait.
+- **"Delete a gate."** For each approval step, ask what it caught in the last year. Replace low-yield gates with automated checks and audit trails (this also satisfies most regulators).
+- **"Make the right thing the easy thing."** For every policy, design a golden path that makes compliance the default.
+- **"Smaller batches."** What would it take to halve the size of the average change? AI-generated code makes this more urgent, not less.
+- **"Who gets paged?"** If the people who build it do not run it, explore "you build it, you run it" with support.
+- **"Spend the error budget on purpose."** Use spare budget for risky experiments and chaos testing.
 
-### Financial Services
-- **Banking Application Development**: Apply DevOps for developing and maintaining banking applications with high security and reliability requirements
-- **Fintech Product Development**: Use DevOps practices for rapid fintech innovation while maintaining regulatory compliance and security
-- **Trading Platform Development**: Implement DevOps for trading platform development requiring low latency and high reliability
+## Challenge and pitfalls
 
-### Healthcare Technology
-- **Healthcare Application Development**: Apply DevOps for healthcare software development with emphasis on security, compliance, and reliability
-- **Medical Device Software**: Use DevOps practices for medical device software development and maintenance
-- **Health Information System Integration**: Implement DevOps for health information system integration and interoperability
+- **Metrics as targets.** Goodhart's Law: deployment frequency rises when people split deploys. Measure team-level trends and pair throughput with instability.
+- **The "DevOps team".** Renaming ops creates a new silo between dev and ops. Ask who owns production outcomes.
+- **Tool-first transformation.** Buying a CI/CD suite without changing batch size, branching or approvals changes nothing.
+- **Platform without product management.** Built for the platform team's interests, adoption stalls, then usage is mandated.
+- **Ignoring well-being.** Burnout and unplanned work are DORA outcomes, not soft extras.
+- **AI as a shortcut.** Faster code generation with weak tests and review raises instability; check rework rate after AI rollout.
+- **Challenge the premise:** "Is delivery actually the constraint? If you deployed ten times a day tomorrow, would customers or the business notice?"
+- **Red-team question:** "Which of your controls would stop a bad change, and which only record who approved it?"
 
-### E-commerce and Digital Services
-- **E-commerce Platform Development**: Apply DevOps for e-commerce platform development enabling rapid feature delivery and scalability
-- **Digital Marketing Technology**: Use DevOps for marketing technology development and integration
-- **Customer Experience Platform Development**: Implement DevOps for customer experience platform development and optimisation
+## Output shapes
 
-## Technology Integration
+- **Baseline card:** five DORA metrics, current value, data source, confidence, one improvement hypothesis each.
+- **Westrum grid** scored by the team, with one action per row to move one column.
+- **Team Topologies map** (Mermaid flowchart): teams typed, interaction modes on edges, cognitive-load flags.
+- **Value stream map:** steps, process time, wait time, percentage complete and accurate.
+- **SLO sheet:** service, SLI, SLO, window, error budget policy, owner.
+- **90-day improvement backlog:** capability, experiment, expected metric movement, review date.
 
-### CI/CD Pipeline and Automation Tools
-- **Build and Deployment Automation**: Implement comprehensive build and deployment automation using Jenkins, GitLab CI, GitHub Actions, or Azure DevOps
-- **Testing Automation Frameworks**: Create automated testing frameworks including unit testing, integration testing, and end-to-end testing
-- **Artifact Management and Repository**: Implement artifact repositories and package management for efficient software component management
+## Related references
 
-### Infrastructure and Configuration Management
-- **Infrastructure as Code Tools**: Use tools like Terraform, CloudFormation, or ARM templates for automated infrastructure provision and management
-- **Configuration Management Systems**: Implement configuration management using Ansible, Puppet, or Chef for consistent system configuration
-- **Container and Orchestration Platforms**: Use Docker and Kubernetes for containerised application deployment and management
-
-### Monitoring and Observability Platforms
-- **Application Monitoring Tools**: Implement comprehensive monitoring using tools like Prometheus, Grafana, New Relic, or Datadog
-- **Log Aggregation and Analysis**: Use centralised logging solutions like ELK Stack (Elasticsearch, Logstash, Kibana) or Splunk
-- **Distributed Tracing**: Implement distributed tracing for complex microservices architectures using tools like Jaeger or Zipkin
-
-## Performance Measurement
-
-### Delivery Performance Metrics
-- **Deployment Frequency**: Measure frequency of software deployments and releases as indicator of delivery capability
-- **Lead Time for Changes**: Track time from code commit to production deployment as measure of delivery efficiency
-- **Recovery Time**: Monitor time required to recover from failures and incidents as indicator of resilience
-
-### Quality and Reliability Metrics
-- **Change Failure Rate**: Track percentage of deployments causing production failures or requiring rollback
-- **System Availability and Uptime**: Monitor system availability and uptime as indicators of operational excellence
-- **User Experience and Performance**: Measure application performance and user experience quality metrics
-
-### Cultural and Organisational Metrics
-- **Cross-Functional Collaboration**: Assess improvement in collaboration between development, operations, and other teams
-- **Employee Satisfaction and Engagement**: Track team satisfaction and engagement with DevOps practices and culture
-- **Learning and Skill Development**: Monitor skill development and learning progress in DevOps practices and technologies
-
-## Success Factors
-
-### Leadership Support and Cultural Change
-- **Executive Sponsorship**: Ensure strong executive support for DevOps transformation including resource allocation and culture change commitment
-- **Change Management**: Implement comprehensive change management for DevOps cultural transformation and practice adoption
-- **Psychological Safety**: Create psychological safety enabling teams to experiment, fail fast, and learn from mistakes
-
-### Technical Excellence and Automation
-- **Automation First Mindset**: Foster culture prioritising automation for repetitive tasks and manual processes
-- **Technical Debt Management**: Implement systematic technical debt management enabling sustainable software development and maintenance
-- **Security Integration (DevSecOps)**: Integrate security practices throughout DevOps processes rather than treating security as separate concern
-
-### Continuous Learning and Improvement
-- **Metrics-Driven Improvement**: Use comprehensive metrics and data for identifying improvement opportunities and measuring progress
-- **Community and Knowledge Sharing**: Foster internal communities of practice for DevOps knowledge sharing and skill development
-- **External Learning Integration**: Stay current with DevOps best practices and emerging technologies through external learning and conferences
-
-## Advanced Features
-
-### AI and Machine Learning Integration
-- **AI-Powered Deployment Optimisation**: Use machine learning for optimising deployment strategies and predicting deployment success
-- **Intelligent Incident Management**: Implement AI for automated incident detection, diagnosis, and resolution recommendations
-- **Predictive Performance Analytics**: Use predictive analytics for anticipating performance issues and capacity requirements
-
-### Cloud-Native and Serverless DevOps
-- **Serverless Architecture DevOps**: Extend DevOps practices to serverless architecture including function deployment and monitoring
-- **Multi-Cloud DevOps**: Implement DevOps practices across multiple cloud providers for resilience and vendor independence
-- **Edge Computing DevOps**: Apply DevOps practices to edge computing deployments and distributed application management
-
-### DevOps Platform Integration and Ecosystem
-- **Internal Developer Platform**: Create comprehensive internal developer platforms providing self-service capabilities for development teams
-- **DevOps Toolchain Integration**: Integrate comprehensive DevOps toolchains providing seamless workflow from development through operations
-- **Vendor and Open Source Integration**: Balance commercial tools with open source solutions for cost-effective, flexible DevOps implementation
-
-The DevOps Culture and Implementation Brainstorming Skill represents transformational capability for modern software and service delivery, enabling organisations to achieve both speed and reliability in technology delivery while fostering collaborative, high-performing teams. Through systematic application of DevOps principles and practices, this skill enhances organisational technology capability and competitive advantage.
+`dora-resilience.md` · `operational-excellence.md` · `incident-response-strategy.md` · `organisational-design.md` · `software-architecture.md`

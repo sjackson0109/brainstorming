@@ -1,153 +1,98 @@
-# Workforce Planning Brainstorming Skill
+# Workforce Planning
 
-## Purpose
+> **Load when:** planning the workforce an organisation will need over the next one to five years: segmenting critical roles, modelling supply and demand, sizing gaps under scenarios, choosing build/buy/borrow/bot responses, skills-based planning, and assessing AI exposure of roles.
+> **Not for:** running a hiring process (→ `talent-acquisition.md`), designing learning programmes (→ `training-and-development.md`), structure, spans and layers (→ `organisational-design.md`), redesigning specific workflows around AI agents (→ `agentic-organisation-design.md`), building the scenarios themselves (→ `scenario-modelling.md`).
+> **Boundary:** workforce analytics uses personal data. Keep to aggregate planning; do not design individual "flight-risk" scoring, covert monitoring or automated decisions about individuals without a lawful basis, transparency and legal review (see Challenge and pitfalls).
 
-The Workforce Planning Brainstorming Skill specialises in systematic analysis and strategic planning of human capital requirements to ensure organisational capability alignment with business objectives. This skill empowers strategic thinking through talent forecasting, competency gap analysis, and the creation of comprehensive workforce strategies that optimise human resources whilst building sustainable competitive advantage through people capabilities.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time; skip any already answered.
 
-### Workforce Analysis and Demand Forecasting
-- **Workforce Demographics and Analytics**: Analyse current workforce including demographic analysis, skills inventory, performance assessment, and retention patterns
-- **Business-Driven Workforce Demand**: Forecast future workforce needs including business strategy alignment, growth planning, and capability requirement analysis
-- **Skills Gap Analysis and Competency Mapping**: Identify competency gaps including current vs. required skills analysis, capability assessment, and development need identification
+1. **What decision will this plan inform?** Budget, a site or location choice, a transformation, an automation programme, a restructuring. The decision sets horizon and granularity.
+2. **What is the horizon, and what is the business strategy over it?** Growth, new products, markets or channels, cost targets. No strategy, no demand model.
+3. **Which two or three capabilities matter most to that strategy?** These become the pivotal segments; everything else can be planned more coarsely.
+4. **What data do you have?** Headcount by role and location, attrition and retirement history, internal moves, time to fill, contractor use, skills data quality.
+5. **What constraints apply?** Labour markets, pay budgets, union or works council agreements, employment law, immigration rules.
+6. **How much change is likely from automation and AI, and in which tasks?**
 
-### Strategic Talent Planning and Acquisition
-- **Talent Acquisition Strategy and Pipeline Development**: Design recruitment strategies including talent sourcing, employer branding, and pipeline development
-- **Succession Planning and Leadership Development**: Create succession frameworks including leadership pipeline development, critical role planning, and knowledge transfer
-- **Diversity, Equity, and Inclusion Planning**: Implement DEI workforce strategies including diverse talent acquisition, inclusive culture development, and equity planning
+## Frameworks and tools
 
-### Workforce Development and Optimisation
-- **Learning and Development Strategy**: Design capability development including skills training, leadership development, and continuous learning programs
-- **Performance Management and Career Planning**: Implement performance systems including goal alignment, career pathing, and talent development
-- **Workforce Flexibility and Future of Work**: Design flexible workforce models including remote work planning, gig economy integration, and hybrid workforce strategies
+### Segment roles before modelling
+Plan deeply only where it matters. Use pivotal-role thinking (Boudreau & Ramstad, *Beyond HR*, 2007; Huselid, Beatty & Becker, "A players or A positions?", HBR 2005): a role is pivotal where improving performance or availability changes strategic outcomes most.
 
-## Implementation Framework
+| Segment | Test | Planning depth |
+|---|---|---|
+| Pivotal / strategic | Performance variation moves strategy; scarce in the market | Named-role, skills-level modelling, scenarios, succession |
+| Core | Needed at scale; moderate scarcity | Role-family ratios and attrition models |
+| Support / commodity | Readily available or outsourceable | Simple ratio or budget-based planning |
 
-### Workforce Planning Development Process
+### The core loop: supply, demand, gap
+1. **Current supply:** headcount and FTE by role family, location, grade and skill; age profile for retirement exposure.
+2. **Projected supply:** apply attrition (by segment, not one average), retirement, internal mobility and promotion flows over the horizon. A simple stock-and-flow or Markov transition model is enough.
+3. **Demand:** link drivers to roles (revenue per FTE, cases per agent, ratio of engineers to products, regulatory staffing minimums), then adjust for productivity change, automation and new capabilities.
+4. **Gap:** demand minus projected supply, per segment, per year, per scenario, in numbers and skills.
+5. **Response:** choose actions per gap (below), cost them, and set lead times.
+6. **Review:** re-run quarterly or when a driver moves; keep the assumptions log.
 
-**Phase 1: Current State Analysis and Future Demand Assessment (120 minutes)**
-- Conduct comprehensive workforce analysis including current capability assessment, demographic analysis, and performance evaluation
-- Analyse business strategy and growth plans including strategic objectives, expansion plans, and capability requirements
-- Assess external labour market including talent availability, competitive analysis, and industry trend evaluation
-- Create workforce demand forecasting including quantitative projections, skill requirement analysis, and timing assessment
+### Scenario-based planning
+Model demand under two to four plausible futures built from the key uncertainties (demand growth, automation pace, regulation, labour-market tightness). Find **no-regret actions** (useful in every scenario), **options** (cheap to start, scalable later) and **triggers** that tell you which scenario is unfolding. Build the scenarios with `scenario-modelling.md`; do not plan to a single forecast.
 
-**Phase 2: Gap Analysis and Strategic Planning (150 minutes)**
-- Perform detailed gap analysis including skills gaps, capacity gaps, and capability shortfalls identification
-- Develop workforce strategy including talent acquisition planning, development strategies, and retention initiatives
-- Design organisational structure including role design, reporting relationships, and team formation
-- Create succession planning including leadership development, critical role coverage, and knowledge management
+### Response options: build, buy, borrow, bot (and more)
+| Option | Lead time | Use when | Watch for |
+|---|---|---|---|
+| Build (reskill, upskill, redeploy) | Months to years | Adjacent skills exist; culture and context matter | Training without roles to move into |
+| Buy (hire) | Weeks to months | Skill is scarce internally and needed long term | Market scarcity, pay compression |
+| Borrow (contractors, partners, secondment, gig) | Days to weeks | Temporary or uncertain need | Knowledge leaving with them; employment-status law (e.g. IR35 in the UK, misclassification rules elsewhere) |
+| Bot (automate, AI agents) | Variable | Tasks are verifiable and high-volume | Oversight and rework costs; see `agentic-organisation-design.md` |
+| Retain / redeploy | Immediate | Critical skills at risk of leaving | Retention spend on the wrong people |
 
-**Phase 3: Implementation and Performance Management (90 minutes)**
-- Implement workforce plans including recruitment execution, development program launch, and performance system establishment
-- Design workforce analytics including performance measurement, predictive analytics, and workforce dashboard development
-- Create change management including communication strategies, stakeholder engagement, and culture transformation
-- Establish continuous improvement including regular workforce reviews, strategy refinement, and adaptive planning
+Many practitioners add further Bs (bind, bounce); use whichever list helps, but cost and time each option against the gap.
 
-### Workforce Planning Categories and Applications
+### Skills-based approaches, with caveats
+- **Taxonomies:** SFIA 9 (October 2024) for digital and IT skills; ESCO (EU) and O\*NET (US) for broad occupational skills. Pick one backbone and map local job titles to it; do not invent a bespoke taxonomy from scratch.
+- **Uses:** finding adjacent roles for redeployment, spotting skills concentrated in few people, and widening hiring pools.
+- **Caveats:** skills data from self-report or inference tools is noisy; skills inventories go stale fast; and pronouncements outrun practice. The Burning Glass Institute and Harvard Business School report "Skills-Based Hiring: The Long Road from Pronouncements to Practice" (2024) found dropped degree requirements changed hiring in fewer than 1 in 700 hires. Plan for process change, not just a new taxonomy.
 
-**Strategic Workforce Planning**
-- **Executive and Leadership Planning**: Senior leadership workforce planning including succession planning, leadership development, and executive talent management
-- **Critical Role and Core Competency Planning**: Essential role planning including mission-critical positions, specialised expertise, and key capability preservation
-- **Organisational Design and Structure**: Structure planning including organisational architecture, role definition, and reporting relationship optimisation
+### AI exposure analysis, done responsibly
+- Assess **tasks**, not job titles. Use published exposure research as a starting lens, e.g. Eloundou et al., "GPTs are GPTs" (*Science*, 2024) and ILO generative-AI exposure studies (Gmyrek et al., 2023 and later updates), then test against your actual task data.
+- Separate **exposure** from **displacement**: exposure can mean augmentation, changed task mix or new demand. Show ranges, not point estimates.
+- Run pilots and measure before baking headcount reductions into the plan.
+- Remember the legal frame: collective consultation duties on redundancies (e.g. UK TULRCA s.188; EU Collective Redundancies Directive 98/59/EC), works council rights, and EU AI Act rules if AI is used to make or support decisions about workers (Annex III point 4: high-risk; Art. 26(7) informing workers' representatives). Dates are moving; check `eu-ai-act-compliance.md`.
 
-**Functional and Operational Workforce Planning**
-- **Technical and Specialised Skills Planning**: Technical workforce planning including engineering capabilities, IT skills, and specialised expertise development
-- **Sales and Customer-Facing Teams**: Customer team planning including sales force optimisation, customer service capabilities, and client relationship management
-- **Operations and Production Workforce**: Operational workforce planning including production capacity, operational efficiency, and service delivery capabilities
+### Legal caveats on workforce analytics
+- Under GDPR/UK GDPR you need a lawful basis, transparency, minimisation and usually a DPIA for systematic analysis of staff data. The ICO's *Employment practices and data protection: monitoring workers* (2023) applies in the UK.
+- **Individual flight-risk or attrition scoring** is profiling: avoid it unless there is a lawful basis, workers are told, outputs are not used for adverse decisions without human review, and bias is tested. Prefer aggregate, segment-level attrition drivers.
+- Emotion recognition in the workplace is prohibited under the EU AI Act (Art. 5, since 2 February 2025). Do not propose sentiment-from-video, keystroke "engagement" scoring or similar.
+- In the US, check state and city laws on automated employment decisions and privacy (e.g. NYC Local Law 144 for hiring tools, California CCPA/CPRA covering employee data, Colorado's revised AI law reportedly effective 1 January 2027). Verify current status.
 
-**Strategic Talent and Future Workforce**
-- **Digital Transformation and Technology Skills**: Digital workforce planning including technology capabilities, digital skills development, and innovation capacity
-- **Emerging Role and Future Skills Planning**: Future workforce planning including emerging job roles, future skills requirements, and capability evolution
-- **Flexible and Contingent Workforce**: Flexible workforce planning including contractor management, gig worker integration, and hybrid workforce models
+## Idea-generation moves
 
-## Industry Applications
+- **"Which ten roles, if empty for six months, would hurt most?"** That list is your pivotal segment.
+- **"Follow the flows."** Draw where people come from and go to; most supply problems are internal flow problems (blocked promotions, no lateral moves).
+- **"Price each B."** For one gap, cost build, buy, borrow and bot side by side, including lead time and risk.
+- **"Adjacency map."** For each shrinking role, list the growing roles reachable with under six months of learning.
+- **"What if attrition halves?"** Stress-test the plan against the attrition assumption, which usually drives most of the gap.
+- **"Plan for the trigger, not the date."** Tie hiring or redeployment waves to observable business signals.
 
-### Technology and Software
-- **Software Development and Engineering**: Technology workforce planning including developer capabilities, technical architecture skills, and innovation capacity
-- **Data Science and AI Capabilities**: Data workforce planning including analytics expertise, machine learning capabilities, and data management skills
-- **Cybersecurity and Information Protection**: Security workforce planning including security expertise, compliance capabilities, and risk management skills
+## Challenge and pitfalls
 
-### Healthcare and Life Sciences
-- **Clinical and Medical Professionals**: Healthcare workforce planning including clinical capabilities, medical expertise, and patient care optimisation
-- **Research and Development Teams**: R&D workforce planning including scientific expertise, research capabilities, and innovation capacity
-- **Healthcare Administration and Support**: Healthcare support planning including administrative capabilities, operational efficiency, and patient service excellence
+- **Challenge the premise:** is this a headcount problem at all, or a productivity, process, management or retention problem that more people would hide?
+- **Headcount without strategy:** extrapolating last year plus 5% is budgeting, not workforce planning.
+- **One attrition rate for everyone:** attrition differs sharply by segment, tenure and manager; averages hide the critical gaps.
+- **Spurious precision:** five-year role-level forecasts to the decimal. Use ranges and scenarios.
+- **Skills-taxonomy theatre:** buying a skills platform before deciding what decision the skills data will feed.
+- **AI-exposure scores turned into redundancy lists** without task analysis, pilots, consultation or legal review.
+- **Equality effects:** automation and restructuring can fall unevenly by sex, age, disability or ethnicity; run an equality impact assessment (and in UK public bodies, the Public Sector Equality Duty applies).
+- **Red-team question:** "If our two most important assumptions are wrong in the same direction, what does the plan commit us to that we cannot undo?"
 
-### Manufacturing and Industrial
-- **Production and Operations Workforce**: Manufacturing workforce planning including production capabilities, quality expertise, and operational efficiency
-- **Engineering and Technical Roles**: Technical workforce planning including engineering capabilities, maintenance expertise, and technical innovation
-- **Safety and Quality Assurance**: Safety workforce planning including safety expertise, quality capabilities, and regulatory compliance
+## Output shapes
 
-### Financial Services and Banking
-- **Risk Management and Compliance**: Financial risk workforce planning including risk expertise, regulatory compliance, and audit capabilities
-- **Customer Service and Relationship Management**: Customer workforce planning including service excellence, relationship management, and customer experience optimisation
-- **Technology and Digital Transformation**: Financial technology workforce planning including fintech capabilities, digital banking, and innovation capacity
+- **Segmentation table:** role family × segment × rationale × planning depth.
+- **Gap table:** role family × current supply × projected supply × demand per scenario × gap × response (build/buy/borrow/bot/retain) × cost × lead time.
+- **Scenario summary:** scenarios, key drivers, no-regret actions, options and triggers.
+- **AI exposure sheet:** role × top tasks × exposure (range) × likely effect (augment/automate/none) × evidence × pilot planned.
+- **Assumptions log:** each driver, value, source, owner and review date.
 
-## Technology Integration
+## Related references
 
-### Workforce Analytics and Planning Platforms
-- **Human Resources Information Systems (HRIS)**: Use comprehensive HRIS platforms including Workday, SuccessFactors, and BambooHR for workforce data management
-- **Workforce Analytics and Intelligence**: Implement analytics platforms including Visier, OneModel, and Worklytics for workforce intelligence and predictive analytics
-- **Talent Management and Development**: Use talent platforms including Cornerstone OnDemand, Talentsoft, and LinkedIn Learning for talent development and management
-
-### AI and Machine Learning for Workforce Planning
-- **Predictive Workforce Analytics**: Use machine learning for workforce prediction including turnover prediction, skill demand forecasting, and capacity planning
-- **AI-Powered Recruitment and Matching**: Implement AI for talent acquisition including candidate matching, skill assessment, and recruitment optimisation
-- **Natural Language Processing for Skills Analysis**: Use NLP for skills analysis including resume analysis, job description optimisation, and skill gap identification
-
-### Collaboration and Performance Management
-- **Performance Management Systems**: Use performance platforms including 15Five, Lattice, and Culture Amp for performance tracking and employee engagement
-- **Learning Management Systems**: Implement LMS platforms including Coursera for Business, Udemy for Business, and Pluralsight for employee development
-- **Collaboration and Communication**: Use collaboration tools including Microsoft Teams, Slack, and Zoom for remote workforce coordination and communication
-
-## Performance Measurement
-
-### Workforce Efficiency and Productivity Metrics
-- **Employee Productivity and Performance**: Track productivity including performance metrics, productivity indicators, and output measurement
-- **Workforce Utilisation and Capacity**: Monitor utilisation including capacity planning, resource optimisation, and efficiency measurement
-- **Skills Development and Competency Growth**: Measure development including skill advancement, competency improvement, and capability enhancement
-
-### Talent Acquisition and Retention Indicators
-- **Recruitment Effectiveness and Time-to-Fill**: Track recruitment success including time-to-hire, quality of hire, and recruitment cost optimisation
-- **Employee Retention and Turnover**: Monitor retention including turnover rates, retention improvements, and exit analysis
-- **Employee Engagement and Satisfaction**: Assess engagement including satisfaction surveys, engagement scores, and culture metrics
-
-### Strategic Impact and Business Alignment
-- **Business Capability and Strategic Alignment**: Measure strategic alignment including capability delivery, business objective support, and strategic contribution
-- **Innovation and Future Readiness**: Track innovation including innovation capacity, future skill development, and adaptive capability
-- **Diversity and Inclusion Progress**: Monitor diversity including representation metrics, inclusion indicators, and equity advancement
-
-## Success Factors
-
-### Strategic Alignment and Business Integration
-- **Clear Business Strategy Alignment**: Ensure workforce planning aligns with business strategy including objective alignment, capability matching, and strategic coherence
-- **Leadership Commitment and Support**: Secure leadership commitment including executive sponsorship, resource allocation, and strategic prioritisation
-- **Cross-Functional Collaboration**: Foster collaboration including business unit engagement, HR partnership, and cross-functional coordination
-
-### Data-Driven Planning and Analysis
-- **Comprehensive Workforce Data and Analytics**: Maintain quality workforce data including accurate metrics, comprehensive analytics, and predictive insights
-- **Evidence-Based Decision Making**: Use data for decisions including analytical assessment, evidence evaluation, and informed planning
-- **Continuous Monitoring and Adjustment**: Monitor continuously including regular reviews, adaptive planning, and continuous improvement
-
-### Employee-Centric Approach
-- **Employee Development and Career Growth**: Focus on employee development including career planning, skill enhancement, and growth opportunities
-- **Employee Experience and Engagement**: Prioritise experience including engagement improvement, satisfaction enhancement, and culture development
-- **Diversity, Equity, and Inclusion**: Ensure inclusive practices including diverse talent acquisition, equitable treatment, and inclusive culture building
-
-## Advanced Features
-
-### AI-Enhanced Workforce Intelligence and Prediction
-- **Machine Learning Workforce Forecasting**: Use advanced machine learning for workforce prediction including demand forecasting, skill requirement prediction, and capacity optimisation
-- **Natural Language Workforce Analytics**: Implement NLP for workforce analysis including sentiment analysis, feedback processing, and workforce intelligence
-- **Computer Vision Performance Assessment**: Use computer vision for performance analysis including behaviour analysis, engagement assessment, and productivity monitoring
-
-### Predictive Talent Analytics and Optimisation
-- **Predictive Employee Performance**: Implement predictive performance analytics including performance forecasting, potential assessment, and success prediction
-- **Intelligent Workforce Optimisation**: Create intelligent optimisation including automatic workforce allocation, dynamic skill matching, and adaptive planning
-- **Real-Time Workforce Intelligence**: Develop real-time workforce intelligence including immediate insights, dynamic adjustments, and responsive planning
-
-### Integrated Talent Ecosystems and Networks
-- **Cross-Industry Talent Intelligence**: Create cross-industry talent intelligence including talent mobility analysis, skill transfer opportunities, and industry talent trends
-- **Global Workforce Coordination**: Develop global capabilities including international workforce planning, multi-region coordination, and worldwide talent optimisation
-- **Ecosystem Talent Networks**: Implement talent ecosystem including external talent networks, contractor integration, and collaborative talent strategies
-
-The Workforce Planning Brainstorming Skill represents essential capability for building organisational capability and competitive advantage through strategic human capital management. Through systematic workforce analysis and strategic talent planning, this skill enables optimal workforce deployment whilst building sustainable talent capabilities for long-term success.
+`talent-acquisition.md` · `training-and-development.md` · `organisational-design.md` · `agentic-organisation-design.md` · `scenario-modelling.md`

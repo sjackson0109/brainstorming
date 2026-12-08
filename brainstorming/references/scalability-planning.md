@@ -1,162 +1,104 @@
 # Scalability Planning
 
-## Purpose
-Scalability planning provides systematic approaches to designing and implementing business and technology systems that can grow efficiently and effectively to handle increasing demand, complexity, and market expansion. This brainstorming skill enables teams to architect scalable solutions, anticipate growth constraints, and build adaptive infrastructures that support sustainable business growth without proportional increases in costs or complexity.
+> **Load when:** working out whether and how a system will cope with more load (users, transactions, data, tenants, regions): capacity planning, load modelling, finding the first bottleneck, choosing scaling patterns (horizontal, caching, queues, database scaling), setting SLOs and error budgets, load testing and cost-aware scaling.
+> **Not for:** overall application structure and service boundaries (→ `software-architecture.md`), moving workloads to cloud (→ `cloud-migration.md`), data platform design (→ `data-architecture.md`), headcount and skills planning (→ `workforce-planning.md`), process throughput in operations (→ `operational-excellence.md`), scaling a business model or platform economics (→ `platform-strategy.md`).
 
-## Core Capabilities
-- **Growth Architecture Design**: Creating business and technology architectures that can scale efficiently across multiple dimensions including customer base, transaction volume, and geographic expansion
-- **Resource Scaling Strategy**: Developing systematic approaches to resource allocation, capacity planning, and infrastructure scaling that optimise performance while controlling costs
-- **Performance Optimisation**: Implementing performance monitoring, bottleneck identification, and optimisation strategies that maintain system efficiency at scale
-- **Technology Infrastructure Scaling**: Designing technology platforms, cloud architectures, and system configurations that support horizontal and vertical scaling requirements
-- **Business Process Scalability**: Creating business processes, organisational structures, and operational frameworks that remain efficient and effective as business volume grows
-- **Financial Scaling Models**: Developing financial planning and budgeting approaches that account for scaling economies, investment requirements, and profitability optimisation
-- **Quality and Compliance at Scale**: Ensuring quality standards, compliance requirements, and customer experience levels are maintained or improved as operations scale
-- **Change Management for Growth**: Implementing change management capabilities that enable smooth transitions through different growth phases and scaling challenges
+## Opening questions
 
-## Implementation Framework
+Ask one at a time; skip any already answered.
 
-### Scalability Assessment and Planning
-- **Current State Analysis**: Evaluate existing systems, processes, and architectures to identify current capacity limits and scaling constraints across business operations
-- **Growth Projection Modelling**: Develop detailed growth scenarios including customer acquisition, transaction volume, and market expansion projections over multiple time horizons
-- **Constraint Identification**: Systematically identify potential bottlenecks, limitations, and scaling constraints across technology, operations, and organisational dimensions
-- **Scalability Requirements Definition**: Define specific scalability requirements including performance targets, availability standards, and growth accommodation needs
+1. **What load, by when, and how sure are you?** Current peak (requests per second, transactions per hour, concurrent users, data volume) and the forecast. A marketing guess and a signed contract deserve different designs.
+2. **What is the shape of the load?** Steady, daily cycle, seasonal peak, or spiky (launches, ticket sales, batch jobs, bots). Peak-to-average ratio matters more than the average.
+3. **What must stay true under load?** Latency target (p95/p99, not average), availability, correctness (no double-charging), data freshness. These become SLOs.
+4. **What breaks first at 10× today's peak?** Database, a third-party API's rate limit, a single-threaded job, the on-call team, the support desk, the budget. If nobody knows, measure before designing.
+5. **What does it cost per unit now, and how should that change with volume?** Unit cost should fall or hold flat; if it rises, scaling is destroying margin.
+6. **What have you already measured?** Load-test results, production metrics, incident history. Design from evidence, not intuition.
 
-### Architecture and Infrastructure Design
-- **Scalable Technology Architecture**: Design technology architectures that support horizontal scaling, microservices, and cloud-native approaches for maximum scalability flexibility
-- **Infrastructure Capacity Planning**: Implement capacity planning processes that anticipate infrastructure needs and enable proactive scaling decisions based on growth projections
-- **Data Architecture for Scale**: Design data architectures, database strategies, and information management approaches that handle increasing data volumes efficiently
-- **Security and Compliance Scaling**: Implement security frameworks and compliance processes that scale with business growth while maintaining protection standards
+## Frameworks and tools
 
-### Process and Operational Scaling
-- **Business Process Optimisation**: Design and optimise business processes to remain efficient at scale including automation, standardisation, and workflow optimisation
-- **Organisational Structure Planning**: Plan organisational structures, team configurations, and reporting relationships that support effective management at scale
-- **Customer Experience Scaling**: Ensure customer experience standards and service quality are maintained or improved as customer base and transaction volume grow
-- **Vendor and Partner Scaling**: Develop vendor management and partnership strategies that support scaling requirements and maintain service quality
+### Load models (use the arithmetic, not just the names)
+- **Little's Law** (L = λW): items in the system = arrival rate × time in system. Example: 200 requests/s × 0.25 s = 50 concurrent requests in flight. Use it to size thread pools, connection pools and queue depth, and to sanity-check claimed concurrency.
+- **Utilisation and queueing:** as utilisation of a resource approaches 100%, waiting time rises steeply (non-linearly). Set an explicit headroom target per tier at forecast peak (tighter for latency-sensitive tiers) and state the assumption.
+- **Amdahl's Law:** speed-up from parallelism is capped by the serial fraction. If 10% of the work is serial, no number of nodes gives more than 10×.
+- **Universal Scalability Law** (Neil Gunther): adds a coherency (crosstalk) penalty to Amdahl's contention term, so throughput can *fall* as nodes are added. Fit it to three or more load-test points to find where adding capacity stops helping.
 
-### Performance Monitoring and Optimisation
-- **Real-time Performance Monitoring**: Implement comprehensive monitoring systems that track performance metrics, identify bottlenecks, and enable proactive optimisation
-- **Capacity Utilisation Analytics**:  analyse resource utilisation patterns, demand forecasting, and capacity optimisation to maintain efficiency at scale
-- **Performance Benchmarking**: Establish performance benchmarks, service level objectives, and quality metrics that guide scaling decisions and optimisation efforts
-- **Continuous Improvement Processes**: Implement ongoing optimisation processes that adapt systems and processes based on scaling experiences and performance data
+### Capacity planning loop
+1. Pick the **business driver** (orders, active users, API calls) and the **resource ratios** (CPU-seconds, DB IOPS, storage per order).
+2. Measure ratios from production at current load.
+3. Forecast the driver (with a range: base, high, extreme).
+4. Multiply through to resource demand per tier; add headroom and redundancy (N+1, zone failure).
+5. Compare with limits (instance sizes, database maximums, provider quotas, third-party rate limits, licences) and **lead times** (procurement, quota increases, re-architecture).
+6. Revisit quarterly or on any forecast change.
 
-## Industry Applications
+### Scaling patterns chooser
 
-### Technology and Software
-- **SaaS Platform Scaling**: Scaling software-as-a-service platforms to handle millions of users while maintaining performance and adding new features efficiently
-- **Cloud Infrastructure Management**: Designing cloud-native architectures that automatically scale computing resources based on demand patterns and usage spikes
-- **API and Integration Scaling**: Building API architectures that can handle high-volume requests while maintaining response times and reliability standards
+| Pattern | Use when | Watch for |
+|---|---|---|
+| **Vertical scaling** (bigger machine) | Quick relief, stateful component, still well below the largest size | Hard ceiling; single point of failure; cost steps |
+| **Horizontal scaling** (more stateless instances behind a load balancer) | Web/API tiers, workers | State must move out (sessions, caches, files); autoscaling lag |
+| **AKF scale cube** (Abbott and Fisher, *The Art of Scalability*): X = clone, Y = split by function, Z = split by customer/tenant/key | Structuring which axis to scale | Y-axis splits are an architecture and team change, not just an ops change |
+| **Caching** (CDN, application, distributed, database result) | Read-heavy, tolerates some staleness | Invalidation, stampedes on expiry, hit-rate collapse after deploys |
+| **Queues and async processing** | Work that need not finish within the request; smoothing spikes | Backlog growth, poison messages, ordering, idempotency |
+| **Backpressure and load shedding** | Protecting a dependency from overload | Decide what to reject (lowest priority first) and how clients retry (exponential backoff with jitter) |
+| **Rate limiting and quotas** | Multi-tenant fairness, abuse protection | Noisy-neighbour tenants; communicate limits |
 
-### E-commerce and Digital Commerce
-- **E-commerce Platform Scaling**: Scaling online retail platforms to handle traffic surges, inventory management, and order processing at global scale
-- **Payment Processing Scale**: Building payment systems that process millions of transactions while maintaining security, compliance, and sub-second response times
-- **Inventory and Logistics Scaling**: Scaling warehouse operations, inventory management, and shipping logistics to meet growing demand efficiently
+### Database scaling ladder (climb only as far as needed)
+1. Query and index tuning; connection pooling.
+2. Vertical scaling of the primary.
+3. **Read replicas** for read-heavy load (accept replication lag; route read-your-own-writes carefully).
+4. Caching hot reads.
+5. **Partitioning** within one database (by time or key) for manageability.
+6. **Functional split**: separate databases per domain.
+7. **Sharding** by key across nodes or a distributed SQL database. Hard to undo: cross-shard queries, rebalancing, hot keys, operational complexity.
+Name the CAP/PACELC trade-off explicitly when distributing data: under partition, choose consistency or availability; otherwise, latency or consistency.
 
-### Financial Services
-- **Trading Platform Scaling**: Scaling financial trading platforms to handle high-frequency transactions with microsecond latency requirements
-- **Banking System Modernization**: Modernizing legacy banking systems to handle digital transformation while maintaining regulatory compliance and security
-- **Risk Management at Scale**: Implementing risk management systems that can analyse vast amounts of data in real-time for fraud detection and compliance
+### SLOs and error budgets (Google SRE book, 2016; *The Site Reliability Workbook*, 2018)
+- Define **SLIs** from the user's view (successful requests, latency under threshold, freshness).
+- Set **SLOs** (e.g. 99.9% of requests under 300 ms over 28 days) per user journey, not per server.
+- The **error budget** is 100% minus the SLO. When it is spent, prioritise reliability work over features; when plenty remains, take more release risk.
+- Alert on **burn rate** (how fast the budget is being consumed), not on raw CPU.
 
-### Healthcare and Life Sciences
-- **Healthcare Information Systems**: Scaling electronic health records and healthcare information systems to serve large patient populations while maintaining privacy
-- **Telemedicine Platform Scaling**: Building telemedicine platforms that can handle thousands of concurrent consultations with high-quality video and data security
-- **Research Data Management**: Scaling clinical research and genomics data management systems to handle petabyte-scale datasets efficiently
+### Load testing
+- Test types: **load** (expected peak), **stress** (find the breaking point), **soak** (hours, for leaks), **spike** (sudden jumps), **breakpoint** (ramp until SLO fails).
+- Model realistic user journeys and data volumes, including caches cold and warm. Test against production-like data size; small test databases flatter results.
+- Tools: k6, Gatling, Locust, Apache JMeter; pick what the team can script and maintain.
+- Record the knee of the curve (where latency climbs) and the first bottleneck; fit USL if you have several points.
 
-### Manufacturing and IoT
-- **IoT Data Processing**: Scaling Internet of Things data collection and processing systems to handle millions of connected devices and real-time analytics
-- **Smart Manufacturing Scaling**: Implementing Industry 4.0 solutions that scale across multiple facilities while maintaining operational efficiency and quality
-- **Supply Chain Integration**: Scaling supply chain management systems to coordinate global operations with real-time visibility and optimisation
+### Cost-aware scaling
+- Track **unit cost** (cost per order, per active user, per 1,000 API calls) alongside throughput.
+- Autoscale on a demand signal (queue depth, requests) rather than CPU alone; set maximums to cap runaway cost.
+- Use cheaper capacity for interruptible work (spot/preemptible instances for batch).
+- Ask whether scaling the expensive tier can be avoided with caching or async work. FinOps practices → `cloud-migration.md`.
 
-## Technology Integration
+## Idea-generation moves
 
-### Cloud and Infrastructure Technologies
-- **Auto-scaling Cloud Platforms**: Implementation of cloud auto-scaling solutions that automatically adjust resources based on demand patterns and performance metrics
-- **Containerization and Orchestration**: Kubernetes and container technologies that enable efficient resource utilisation and seamless application scaling
-- **Content Delivery Networks**: Global CDN implementation for content distribution, reducing latency and improving user experience at scale
+- **"10× and 100×."** For each tier and each team (tech, support, ops, finance, on-call), ask what breaks at 10× and at 100×. The first non-technical bottleneck often comes before the technical one.
+- **"Find the one big lock."** Look for the single shared resource everyone waits on: a primary database, a global counter, a mutex, a batch job window.
+- **"Make it async."** List every synchronous call in the critical path and ask which could become a message.
+- **"Degrade gracefully."** Decide which features switch off first under load (recommendations, search suggestions) so the core journey survives.
+- **"Shard the customers, not the code."** Consider cell-based or per-tenant isolation (Z-axis) to limit blast radius and noisy neighbours.
+- **"Buy time cheaply."** Which vertical upgrade or cache buys 12 months while the real fix is built?
 
-### Database and Data Management
-- **Distributed Database Systems**: Implementation of distributed databases, sharding strategies, and NoSQL solutions that scale horizontally across multiple nodes
-- **Data Pipeline Scaling**: Building data processing pipelines that can handle increasing data volumes using stream processing and batch processing technologies
-- **Caching and Memory Management**: Implementation of advanced caching strategies, in-memory databases, and data optimisation for high-performance scaling
+## Challenge and pitfalls
 
-### Development and Deployment
-- **DevOps and CI/CD**: Implementation of development operations practices that enable rapid, reliable deployment of scaled applications and infrastructure
-- **Microservices Architecture**: Design and implementation of microservices that can be independently scaled, updated, and managed across distributed systems
-- **Monitoring and Observability**: Comprehensive monitoring, logging, and observability solutions that provide insights into system performance at scale
+- **Scaling before product-market fit.** Engineering for millions of users while the product has hundreds spends runway on the wrong problem.
+- **Premature microservices or sharding:** both add permanent operational cost; exhaust simpler steps first.
+- **Averages hide pain:** design and alert on p95/p99 and the worst-served tenant.
+- **Autoscaling as a strategy:** it cannot help a database primary, a third-party rate limit or a cold start longer than the spike.
+- **Retry storms:** clients retrying without backoff amplify outages; check every retry policy.
+- **Ignoring lead times:** quota increases, hardware and re-architecture take weeks to months; plan from the forecast, not the incident.
+- **Testing on toy data** and declaring victory.
+- **Challenge the premise:** "Do you actually need to scale? Is the forecast real, is the current system actually at its limit, and could a query fix, a cache or a bigger instance solve it for years?"
+- **Red-team question:** "If traffic tripled in the next hour (a viral post, a competitor outage, a bot), which component fails first, what does the user see, and who finds out?"
 
-### Automation and Intelligence
-- **Infrastructure as Code**: Automated infrastructure provisioning and management through code-based configuration and deployment automation
-- **AI-Powered Scaling**: Machine learning algorithms that predict scaling needs, optimise resource allocation, and automate capacity management decisions
-- **Intelligent Load Balancing**: Advanced load balancing algorithms that optimise traffic distribution and resource utilisation across scaled infrastructure
+## Output shapes
 
-## Performance Measurement
+- **Constraint table:** dimension (tier, dependency, team, budget), current peak, measured limit, breaking point, headroom, mitigation, lead time, owner.
+- **Capacity forecast:** driver forecast (base/high/extreme) × resource ratios → demand per tier per quarter, against limits.
+- **SLO sheet:** user journey, SLI, SLO, window, error budget, burn-rate alerts, owner.
+- **Load-test plan and report:** scenarios, data volumes, targets, results curve, first bottleneck, fixes.
+- **Mermaid diagram:** request path with caches, queues and databases, annotated with current and limit throughput.
 
-### Technical Performance Metrics
-- **System Performance**: Response time, throughput, availability, and reliability metrics across scaled systems and increased load conditions
-- **Resource utilisation**: CPU, memory, storage, and network utilisation efficiency as systems scale to handle increased demand
-- **Scalability Efficiency**: Measurement of how efficiently systems scale including linear scalability, scaling overhead, and performance degradation analysis
+## Related references
 
-### Business Performance Indicators
-- **Cost Efficiency**: Cost per transaction, cost per user, and overall cost efficiency as business operations scale to larger volumes
-- **Customer Experience**: Customer satisfaction, user experience metrics, and service quality maintenance during scaling periods
-- **Operational Efficiency**: Process efficiency, automation effectiveness, and operational cost optimisation through scaling initiatives
-
-### Growth and Capacity Management
-- **Growth Accommodation**: Ability to accommodate projected growth in customers, transactions, and business volume without service degradation
-- **Capacity utilisation**: Optimal utilisation of infrastructure capacity while maintaining performance headroom for unexpected demand spikes
-- **Scaling Velocity**: Speed of scaling deployment, time to accommodate growth, and agility in responding to scaling requirements
-
-### Financial and ROI Metrics
-- **Scaling ROI**: Return on investment from scaling infrastructure and process improvements relative to business growth achieved
-- **Cost Predictability**: Accuracy of scaling cost projections and ability to maintain cost predictability during growth phases
-- **Revenue per Infrastructure Unit**: Revenue generation efficiency relative to infrastructure investment and scaling costs
-
-## Success Factors
-
-### Architectural Excellence
-- **Design for Scale**: Systems and processes designed from the beginning with scalability as a primary consideration rather than retrofitted solutions
-- **Modular and Flexible Architecture**: Modular designs that enable independent scaling of different system components based on specific demand patterns
-- **Technology Stack Optimisation**: Selection of technology stacks and platforms that inherently support scaling requirements and growth patterns
-
-### Operational Excellence
-- **Proactive Capacity Planning**: Systematic capacity planning that anticipates scaling needs and enables proactive resource allocation and optimisation
-- **Automation and Orchestration**: High levels of automation that reduce manual intervention and enable efficient scaling operations
-- **Monitoring and Alerting**: Comprehensive monitoring that provides early warning of scaling issues and enables proactive optimisation
-
-### Organisational Capabilities
-- **Scaling Expertise**: Team members with experience in scaling systems, processes, and organisations effectively during growth phases
-- **Cross-functional Coordination**: Strong coordination between technology, operations, and business teams during scaling initiatives
-- **Change Management**: Effective change management capabilities that help organisations adapt to new scaled operating models
-
-### Strategic Planning
-- **Long-term Vision**: Clear long-term scaling vision that guides architecture decisions and investment priorities over multiple growth phases
-- **Risk Management**: Comprehensive risk assessment and mitigation strategies for scaling challenges and potential failure scenarios
-- **Investment Planning**: Strategic investment planning that balances scaling capabilities with financial constraints and business priorities
-
-## Advanced Features
-
-### AI-Enhanced Scaling Intelligence
-- **Predictive Scaling**: Machine learning algorithms that predict scaling needs based on historical patterns, seasonal variations, and business growth indicators
-- **Intelligent Resource Optimisation**: AI-powered optimisation of resource allocation, load distribution, and capacity planning for maximum efficiency
-- **Automated Scaling Decision Making**: Intelligent systems that automatically make scaling decisions based on performance metrics and business objectives
-
-### Edge Computing and Distributed Scaling
-- **Edge Computing Architecture**: Implementation of edge computing solutions that distribute processing closer to users for improved performance and scalability
-- **Geographic Distribution**: Scaling strategies that optimise performance across different geographic regions while managing latency and compliance requirements
-- **Multi-Cloud Scaling**: Implementation of multi-cloud strategies that leverage multiple cloud providers for optimal scaling, redundancy, and cost optimisation
-
-### Advanced Performance Optimisation
-- **Real-time Performance Tuning**: Systems that automatically optimise performance parameters in real-time based on current load conditions and usage patterns
-- **Adaptive Architecture**: Self-adapting architectures that automatically reconfigure based on performance requirements and scaling needs
-- **Intelligent Caching**: Advanced caching strategies that optimise data access patterns and reduce system load through intelligent content distribution
-
-### Future-Ready Scaling Technologies
-- **Quantum Computing Integration**: Preparation for quantum computing capabilities that may revolutionize certain types of computational scaling challenges
-- **5G and Advanced Connectivity**: Leveraging 5G networks and advanced connectivity options for improved scaling performance and capabilities
-- **Sustainable Scaling**: Scaling approaches that optimise energy efficiency and environmental impact while maintaining performance standards
-
-### Innovation and Experimentation
-- **Scaling Experimentation Platforms**: Capabilities for testing different scaling approaches, architectures, and technologies in controlled environments
-- **Chaos Engineering**: Implementation of chaos engineering practices that test system resilience and scaling capabilities under failure conditions
-- **Performance Innovation**: Continuous innovation in scaling techniques, technologies, and methodologies to maintain competitive advantages
-
-This scalability planning skill provides organisations with comprehensive capabilities to design, implement, and manage scalable systems and processes that support sustainable growth while maintaining efficiency, performance, and cost-effectiveness across expanding operations and increasing demand.
+`software-architecture.md` · `cloud-migration.md` · `data-architecture.md` · `operational-excellence.md` · `incident-response-strategy.md` · `workforce-planning.md`

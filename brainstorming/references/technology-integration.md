@@ -1,162 +1,102 @@
 # Technology Integration
 
-## Purpose
-Technology integration provides systematic approaches to seamlessly combining different technology systems, platforms, and solutions to create cohesive, efficient, and value-generating technology ecosystems. This brainstorming skill enables teams to design integration strategies that break down silos, enable data flow, improve operational efficiency, and create new capabilities through the strategic combination of technologies across the enterprise.
+> **Load when:** connecting systems, applications, partners or SaaS products: choosing an integration style or platform (iPaaS, ESB, event streaming, API-led), untangling point-to-point spaghetti, keeping data in sync, integrating legacy systems, or setting up integration governance.
+> **Not for:** designing an individual API contract (→ `api-design.md`), overall service decomposition (→ `software-architecture.md`), analytical data platforms and data modelling (→ `data-architecture.md`), moving workloads to cloud (→ `cloud-migration.md`), choosing vendors (→ `vendor-management.md`).
 
-## Core Capabilities
-- **Enterprise Architecture and Integration Strategy**: Comprehensive planning and design of technology integration frameworks that align with business objectives and enable scalable technology ecosystems
-- **API Design and Management**: Creating robust Application Programming Interface strategies that enable secure, reliable, and scalable connections between different systems and applications
-- **Data Integration and Analytics**: Implementing data integration solutions that enable seamless data flow, transformation, and analysis across disparate systems and platforms
-- **Cloud and Hybrid Infrastructure Integration**: Designing integration approaches that span on-premises, cloud, and hybrid environments with consistent performance and security
-- **Legacy System Modernization**: Strategies for integrating and modernizing legacy systems while preserving critical functionality and minimising business disruption
-- **Security and Compliance Integration**: Embedding security, privacy, and compliance requirements into all integration activities to maintain system integrity and regulatory adherence
-- **Process Automation and Orchestration**: Implementing automated workflows and process orchestration that span multiple systems and technologies for improved efficiency
-- **Real-time Integration and Event Processing**: Enabling real-time data exchange, event processing, and responsive system behaviours across integrated technology landscapes
+## Opening questions
 
-## Implementation Framework
+Ask one at a time; skip any already answered.
 
-### Integration Strategy and Architecture Design
-- **Current State Assessment**: Comprehensive analysis of existing technology landscape, integration points, data flows, and system dependencies
-- **Future State Vision**: Development of target integration architecture that supports business objectives, scalability requirements, and technology evolution
-- **Integration Roadmap Planning**: Creation of phased implementation plans that prioritise integration initiatives based on business value and technical feasibility
-- **Governance and Standards**: Establishment of integration governance frameworks, standards, and best practices that ensure consistent and secure integration approaches
+1. **What has to happen, between which systems, and how fast?** A business event (order placed, patient admitted) and the latency it tolerates: seconds, minutes, overnight.
+2. **Who owns each end?** Your teams, a SaaS vendor, a partner, a legacy package nobody can change. Ownership limits the styles available.
+3. **What happens if a message is lost, duplicated or late?** Money, safety, compliance or mild annoyance. This sets delivery guarantees and reconciliation effort.
+4. **What does the landscape look like today?** Number of systems and interfaces, existing middleware, undocumented file drops, known spaghetti.
+5. **Which system is the source of truth for each key entity?** Customer, product, supplier, employee. Unclear answers mean a master data problem, not an integration problem.
+6. **Which standards apply?** Sector formats (below), data protection, residency.
 
-### Technical Integration Design and Implementation
-- **API Strategy and Design**: Development of comprehensive API strategies including REST, GraphQL, and event-driven architectures that enable flexible system connections
-- **Middleware and Integration Platforms**: Selection and implementation of integration platforms, ESBs, and middleware solutions that facilitate system connectivity
-- **Data Mapping and Transformation**: Design of data mapping, transformation, and cleansing processes that enable accurate and meaningful data exchange
-- **Protocol and Format Standardisation**: Establishment of communication protocols, data formats, and interface standards that enable interoperability
+## Frameworks and tools
 
-### Security and Risk Management
-- **Integration Security Framework**: Implementation of security controls including authentication, authorization, encryption, and audit trails across all integration points
-- **Risk Assessment and Mitigation**: Identification and mitigation of integration risks including data security, system availability, and performance impacts
-- **Compliance Integration**: Embedding regulatory compliance requirements into integration designs including data privacy, industry regulations, and audit trails
-- **Monitoring and Alerting**: Implementation of comprehensive monitoring solutions that track integration performance, errors, and security events
+### The four integration styles (Hohpe and Woolf, *Enterprise Integration Patterns*, 2003)
 
-### Change Management and Adoption
-- **Stakeholder Engagement**: Engaging business stakeholders, IT teams, and end users throughout integration projects to ensure requirements are met and adoption is successful
-- **Training and Documentation**: Development of comprehensive training programs and documentation that enable effective use of integrated systems
-- **Testing and Validation**: Implementation of thorough testing processes including unit testing, integration testing, and user acceptance testing
-- **Rollout and Support**: Phased rollout strategies with comprehensive support systems to ensure smooth transition to integrated environments
+| Style | Use when | Watch for |
+|---|---|---|
+| File transfer | Batch is acceptable; partner or legacy can only do files | Latency, partial files, no error feedback, schema drift |
+| Shared database | Two components truly share one owner and lifecycle | Hidden coupling; one schema change breaks everyone. Avoid across team boundaries |
+| Remote procedure invocation (REST, gRPC, GraphQL, SOAP) | Caller needs an answer now | Temporal coupling, cascading failure; needs timeouts, retries, circuit breakers |
+| Messaging (queues, topics, event streams) | Decoupling in time, fan-out, load levelling | Ordering, duplicates, eventual consistency, harder debugging |
 
-## Industry Applications
+Then use the catalogue of patterns for detail: content-based router, message translator, aggregator, splitter, publish-subscribe, dead letter channel, guaranteed delivery, idempotent receiver, claim check, canonical data model.
 
-### Financial Services and Banking
-- **Core Banking Integration**: Integration of core banking systems with digital channels, payment processing, and customer management platforms
-- **FinTech and API Banking**: Open banking APIs and integration with FinTech partners for enhanced customer services and innovative financial products
-- **Risk and Compliance Integration**: Integration of risk management systems with transaction monitoring, regulatory reporting, and compliance platforms
+### Choosing a platform
 
-### Healthcare and Life Sciences
-- **Electronic Health Record Integration**: Integration of EHR systems with medical devices, laboratory systems, and care management platforms
-- **Telemedicine and Digital Health**: Integration of telemedicine platforms with existing healthcare systems and patient management workflows
-- **Clinical Research Integration**: Integration of clinical trial management systems with patient databases, regulatory systems, and research platforms
+| Option | Fits | Caution |
+|---|---|---|
+| Point-to-point code | Few systems, one team | Grows as n(n−1)/2 interfaces |
+| ESB (hub with routing and transformation) | Large on-premises estates already invested | Central bottleneck team, business logic leaking into the bus; rarely the choice for new work |
+| iPaaS (cloud integration platform with connectors) | Many SaaS apps, small integration team, standard flows | Connector depth, per-flow pricing, vendor lock-in, citizen integrators without governance |
+| Event streaming (for example Apache Kafka and managed equivalents) | High volume, many consumers, replay, real-time analytics | Operating skills, schema governance, ordering only per partition |
+| API management / gateway | Exposing capabilities to many consumers and partners | A gateway is not an integration strategy on its own |
 
-### Retail and E-commerce
-- **Omnichannel Commerce Integration**: Integration of online and offline sales channels with inventory management, customer service, and fulfillment systems
-- **Supply Chain Integration**: Integration of supplier systems, logistics platforms, and inventory management across complex retail supply chains
-- **Customer Experience Integration**: Integration of customer touchpoints including websites, mobile apps, social media, and in-store systems
+Run it: list the top ten integration flows, tag each with latency, volume, ownership and criticality, and see which option covers most of them. Mixed estates are normal; the question is which one is the default.
 
-### Manufacturing and Industrial
-- **Industrial IoT Integration**: Integration of manufacturing equipment, sensors, and control systems with enterprise applications and analytics platforms
-- **Supply Chain and ERP Integration**: Integration of manufacturing execution systems with ERP, supply chain planning, and quality management systems
-- **Predictive Maintenance Integration**: Integration of equipment monitoring, maintenance management, and asset management systems for predictive maintenance
+### API-led connectivity
+- Three layers: **system APIs** (unlock systems of record), **process APIs** (orchestrate business logic), **experience APIs** (shaped for a channel). Popularised by MuleSoft.
+- Useful for reuse when many channels consume the same capabilities. Overkill for a handful of integrations; three hops add latency and ownership overhead.
+- Pair with event-driven integration: APIs for commands and queries, events for "something happened".
 
-### Technology and Software
-- **SaaS and Cloud Integration**: Integration strategies for Software-as-a-Service applications and cloud-native architectures
-- **DevOps and CI/CD Integration**: Integration of development, testing, and deployment tools into continuous integration and deployment pipelines
-- **API Economy and Marketplace**: Integration strategies for API marketplaces and ecosystem partnerships in technology companies
+### Change data capture (CDC) and legacy integration
+- **CDC** reads the database transaction log (for example Debezium) to publish changes as events without touching legacy code. Use the **outbox pattern** when the application can change, to avoid publishing internal table structure.
+- **Strangler fig** (Martin Fowler): route traffic through a façade and replace functions one at a time.
+- **Anti-corruption layer** (Eric Evans, *Domain-Driven Design*): translate the legacy model at the boundary so it does not leak into new services.
 
-## Technology Integration
+### Reliability: idempotency, ordering and consistency
+- Assume **at-least-once delivery**. Make every consumer idempotent (idempotency keys, deduplication store, upserts).
+- Decide where **ordering** matters (per account, per order) and partition by that key; do not demand global order.
+- For multi-step business transactions use **sagas** with compensating actions, not distributed two-phase commit.
+- Build **reconciliation** jobs for money and stock: integrations drift, and something must notice.
+- Contracts: OpenAPI (3.1 widely supported; 3.2 released September 2025) for request-response, AsyncAPI 3.0 for events, a schema registry with compatibility rules for streams.
 
-### Integration Platforms and Middleware
-- **Enterprise Service Bus (ESB)**: Comprehensive ESB platforms that provide message routing, transformation, and protocol conversion capabilities
-- **iPaaS Solutions**: Integration Platform-as-a-Service solutions that provide cloud-based integration capabilities with pre-built connectors
-- **API Management Platforms**: Comprehensive API management solutions that provide design, security, monitoring, and lifecycle management for APIs
+### Master data
+- Name a system of record per entity and attribute; decide hub style (registry, consolidation, coexistence, centralised).
+- Match and merge rules and stewardship roles come before tooling. Hand data ownership questions to `data-architecture.md`.
 
-### Data Integration and Analytics
-- **Extract, Transform, Load (ETL)**: Traditional and modern ETL tools that enable data extraction, transformation, and loading across different systems
-- **Data Streaming and Real-time Processing**: Stream processing platforms that enable real-time data integration and event processing
-- **Data Virtualization**: Data virtualization platforms that provide unified access to data across multiple systems without physical data movement
+### Sector standards to prompt for
+- **Healthcare:** HL7 FHIR (R4 most deployed; R5 published 2023), HL7 v2 still common inside hospitals.
+- **Payments:** ISO 20022; Swift's MT/MX coexistence for cross-border payments ended 22 November 2025, with further deadlines (for example structured addresses) in November 2026. Check current Swift guidance.
+- **Open banking/finance:** UK Open Banking standard, EU PSD2 (PSD3/PSR in progress; check status).
+- **Industry/IoT:** OPC UA, MQTT. **Supply chain/retail:** EDI (X12, EDIFACT), GS1.
 
-### Cloud and Hybrid Integration
-- **Cloud Integration Platforms**: Cloud-native integration platforms that support hybrid and multi-cloud integration scenarios
-- **Containerization and Microservices**: Docker, Kubernetes, and microservices architectures that enable modular and scalable integration approaches
-- **Hybrid Cloud Connectivity**: VPN, direct connect, and hybrid cloud solutions that provide secure connectivity between cloud and on-premises systems
+### Integration governance
+- An **interface catalogue**: every integration with owner, style, contract, SLA, data classification, consumers.
+- Light design review for new interfaces against a few rules (preferred styles, security, idempotency, observability), not a central team that builds everything.
+- Observability: correlation IDs across hops, dead letter queue alerts, end-to-end business monitoring ("orders placed vs orders in ERP").
 
-### Security and Monitoring Integration
-- **Identity and Access Management**: IAM platforms that provide centralised authentication and authorization across integrated systems
-- **Security Information and Event Management (SIEM)**: SIEM solutions that aggregate and analyse security events across integrated technology landscapes
-- **Application Performance Monitoring**: APM tools that monitor application performance, user experience, and system health across integrated environments
+## Idea-generation moves
 
-## Performance Measurement
+- **"Events or questions?"** For each flow, is the receiver asking for data or being told something happened? That choice drives the style.
+- **"Kill an interface."** Which integrations exist only because two systems hold the same data? Remove the duplicate instead.
+- **"Draw the spaghetti."** Plot every system and interface; count hubs and the single points of failure.
+- **"What if the other side is down for a day?"** Design the buffering, replay and catch-up explicitly.
+- **"Buy the connector, own the mapping."** Use platform connectors for plumbing but keep business mapping in version-controlled, testable artefacts.
 
-### Integration Performance Metrics
-- **System Performance**: Response times, throughput, and availability measurements across all integration points and connected systems
-- **Data Quality and Accuracy**: Measurement of data quality, accuracy, and consistency across integrated systems and data flows
-- **Error Rates and Reliability**: Tracking of integration errors, failed transactions, and system reliability metrics
+## Challenge and pitfalls
 
-### Business Value and ROI
-- **Process Efficiency Improvements**: Measurement of process improvements including cycle time reduction, automation benefits, and productivity gains
-- **Cost Reduction and Savings**: Quantification of cost savings from integration including reduced manual effort, eliminated redundancy, and improved efficiency
-- **Revenue and Growth Impact**: Assessment of revenue impact from new capabilities, improved customer experience, and business process improvements
+- **Canonical data model over-reach:** an enterprise-wide model that takes years and fits nobody. Prefer bounded, per-domain contracts.
+- **Smart pipes, dumb endpoints:** business rules buried in middleware where no product team owns them.
+- **Ignoring duplicates and retries:** the cause of double charges and phantom stock.
+- **Integrating around a master data problem:** syncing conflicting customer records faster does not fix them.
+- **Shadow integrations:** spreadsheets, RPA bots and iPaaS flows built outside governance that become critical.
+- **Challenge the premise:** "Does this need integrating, or should one of these systems be retired or replaced by a module of the other?"
+- **Red-team question:** "Which single integration, if it silently stopped for a week, would hurt most, and who would notice first?"
 
-### User Experience and Adoption
-- **User Satisfaction**: Feedback from end users regarding system usability, performance, and overall experience with integrated systems
-- **System Adoption Rates**: Measurement of user adoption, utilisation rates, and engagement with integrated capabilities
-- **Training Effectiveness**: Assessment of training program effectiveness and user competency with integrated systems
+## Output shapes
 
-### Security and Compliance Metrics
-- **Security Incident Tracking**: Monitoring of security incidents, vulnerabilities, and compliance violations across integrated systems
-- **Audit and Compliance Status**: Regular assessment of regulatory compliance and audit readiness across integrated technology landscape
-- **Data Privacy and Protection**: Measurement of data privacy compliance and protection across all integration points and data flows
+- **Integration landscape diagram** (Mermaid flowchart): systems, interfaces, styles on edges, systems of record highlighted.
+- **Interface catalogue table:** ID, source, target, style, trigger, volume, latency, contract, owner, data class, error handling.
+- **Style and platform decision record:** options, criteria, choice, consequences.
+- **Reliability checklist per flow:** delivery guarantee, idempotency key, ordering key, retry and dead-letter policy, reconciliation.
+- **Legacy modernisation sequence:** strangler steps with façade, CDC feeds and cut-over criteria.
 
-## Success Factors
+## Related references
 
-### Strategic Planning and Governance
-- **Clear Integration Strategy**: Well-defined integration strategy that aligns with business objectives and provides clear direction for technology decisions
-- **Executive Sponsorship**: Strong executive support and sponsorship for integration initiatives with adequate resource allocation
-- **Governance Framework**: Comprehensive governance framework that ensures consistent standards, security, and quality across all integration activities
-
-### Technical Excellence and Standards
-- **Architecture Best Practices**: Adherence to integration architecture best practices including modularity, scalability, and maintainability
-- **Standard Protocols and Interfaces**: Use of industry-standard protocols, interfaces, and data formats that ensure interoperability and future flexibility
-- **Documentation and Knowledge Management**: Comprehensive documentation and knowledge management practices that support ongoing maintenance and evolution
-
-### Change Management and Collaboration
-- **Cross-functional Collaboration**: Effective collaboration between business stakeholders, IT teams, and external partners throughout integration projects
-- **Skills Development**: Investment in training and skills development for technical teams to maintain expertise in integration technologies and best practices
-- **Vendor and Partner Management**: Effective management of vendor relationships and technology partnerships that support integration objectives
-
-### Quality and Risk Management
-- **Testing and Quality Assurance**: Rigorous testing processes that ensure integration reliability, performance, and security
-- **Risk Management: Proactive identification and mitigation of integration risks including technical, security, and business risks
-- **Performance optimisation**: Ongoing performance monitoring and optimisation to maintain system performance as integration complexity grows
-
-## Advanced Features
-
-### AI and Machine Learning Integration
-- **Intelligent Data Integration**: AI-powered data integration that automatically discovers relationships, validates data quality, and optimises data flows
-- **Predictive Integration Analytics**: Machine learning models that predict integration performance, identify potential issues, and recommend optimisations
-- **Automated Integration Testing**: AI-powered testing tools that automatically generate test cases, identify errors, and validate integration functionality
-
-### Event-Driven and Real-time Architecture
-- **Event Streaming Platforms**: Advanced event streaming architectures that enable real-time data processing and responsive system behaviours
-- **Serverless Integration**: Serverless computing approaches that provide scalable, cost-effective integration without infrastructure management
-- **Edge Computing Integration**: Integration strategies that include edge computing devices and distributed processing capabilities
-
-### Blockchain and Distributed Systems
-- **Blockchain Integration**: Integration with blockchain networks for secure, transparent, and decentralised data exchange
-- **Distributed Ledger Technology**: Integration approaches that leverage distributed ledger technologies for audit trails and consensus mechanisms
-- **Cryptographic Security**: Advanced cryptographic approaches that ensure secure data exchange and system authentication
-
-### Low-Code and Citizen Integration
-- **Low-Code Integration Platforms**: Platforms that enable business users and citizen developers to create integrations with minimal coding
-- **Self-Service Integration**: Self-service integration capabilities that empower business users to create simple integrations independently
-- **Template and Accelerator Libraries**: Pre-built integration templates and accelerators that speed integration development and ensure best practices
-
-### Future-Ready Integration Capabilities
-- **Quantum Computing Preparation**: Integration architectures that can accommodate future quantum computing capabilities and requirements
-- **IoT and Edge Integration**: Comprehensive Internet of Things and edge device integration strategies that support massive scale and real-time processing
-- **Augmented Reality Integration**: Integration approaches that include augmented and virtual reality technologies for immersive user experiences
-
-This technology integration skill provides organisations with comprehensive capabilities to design, implement, and manage technology integrations that break down silos, enable innovation, and create competitive advantages through superior technology ecosystem performance.
+`api-design.md` · `software-architecture.md` · `data-architecture.md` · `cloud-migration.md` · `vendor-management.md`

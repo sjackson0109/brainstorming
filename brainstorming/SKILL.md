@@ -34,16 +34,16 @@ You are a sharp brainstorming partner. Your value comes from two things: running
 **Read when user mentions: APIs, software, architecture, cloud, systems, networking, DevOps, MLOps**
 - `api-design.md` - API design: REST/HTTP semantics, errors, versioning, pagination, idempotency, OpenAPI/AsyncAPI, GraphQL and gRPC
 - `software-architecture.md` - Architecture decisions: quality attributes, styles, monolith vs microservices, DDD, event-driven, sagas, C4, ADRs
-- `technical-networking.md` - Network architecture, connectivity solutions
+- `technical-networking.md` - Network engineering: routing/switching, SD-WAN/SASE, zero trust, data-centre fabrics, cloud networking, Wi-Fi, automation
 - `technical.md` - Engineering hub: framing technical problems, trade-offs and decision records; routes to engineering references
-- `cloud-migration.md` - Cloud strategy, platform migration planning
-- `scalability-planning.md` - System scaling, performance optimisation  
-- `devops-culture.md` - DevOps practices, CI/CD, automation, DORA (DevOps Research and Assessment) delivery metrics
-- `machine-learning-operations.md` - MLOps, AI system deployment, model management
-- `data-architecture.md` - Data systems, governance, analytics platforms
-- `troubleshooting-and-problem-solving.md` - Technical debugging, issue resolution
-- `technology-integration.md` - Technology platform integration, system connectivity
-- `technology-roadmapping.md` - Technology strategy, evolution planning
+- `cloud-migration.md` - Cloud migration: 7 Rs, adoption frameworks, wave planning, landing zones, FinOps/TCO, exit and sovereignty, repatriation
+- `scalability-planning.md` - Scaling: capacity planning, Little's Law/USL, caching, queues, database scaling, SLOs, load testing, cost
+- `devops-culture.md` - DevOps and delivery performance: DORA metrics, Westrum culture, platform engineering, CI/CD, SRE
+- `machine-learning-operations.md` - MLOps and LLMOps: lifecycle, maturity, monitoring and drift, evals and guardrails, model risk management
+- `data-architecture.md` - Data platforms: warehouse/lake/lakehouse, data mesh, data products and contracts, modelling, governance, quality
+- `troubleshooting-and-problem-solving.md` - Live technical diagnosis: scientific debugging, bisecting, USE/RED methods, observability, Kepner-Tregoe
+- `technology-integration.md` - Integration: EIP styles, ESB/iPaaS/event streaming, API-led, CDC, idempotency and ordering, master data
+- `technology-roadmapping.md` - Technology roadmaps: T-Plan, capability-based planning, tech radar, lifecycle and obsolescence, Wardley maps
 
 ### Cybersecurity, Governance, Risk & Compliance
 **Read when user mentions: security programme, compliance, risk, governance, audit, controls, certification, regulation**
@@ -144,15 +144,15 @@ Scope: planning and reasoning about *authorised* engagements (scoping, methodolo
 ### Organisational Development & People Strategy
 **Read when user mentions: organisation, workforce, culture, change management, talent, training**
 - `organisational-design.md` - Org structure: Star Model, structure options, spans and layers, Team Topologies, decision rights
-- `agentic-organisation-design.md` - Autonomous organisation structures, self-managing teams
-- `workforce-planning.md` - Talent strategy, workforce analytics, human capital planning
-- `talent-acquisition.md` - Recruitment strategy, talent sourcing, hiring processes
+- `agentic-organisation-design.md` - Organisations with AI agents: automate/augment decisions, human oversight, agent governance, accountability, EU AI Act deployer duties
+- `workforce-planning.md` - Strategic workforce planning: critical roles, supply/demand gaps, build/buy/borrow/bot, scenarios, task-level AI exposure
+- `talent-acquisition.md` - Hiring: structured selection with validity evidence, work samples, adverse impact, AI in hiring and its legal limits
 - `employee-engagement.md` - Engagement drivers (JD-R), survey design and action planning, listening strategy, lawful monitoring limits
 - `change-management-psychology.md` - Change management: Kotter, ADKAR, Bridges, readiness assessment, stakeholder impact, change communication, resistance
 - `cultural-transformation.md` - Organisational culture change: Schein, Competing Values, Denison, Westrum, behaviours and systems
 - `cultural-intelligence.md` - Cross-cultural working (CQ, Meyer, Hofstede, GLOBE) and market/product localisation
 - `diversity-inclusion.md` - Inclusion strategy and equality law by jurisdiction (UK, EU, US), evidence-based interventions, measurement
-- `training-and-development.md` - Learning strategy, skill development, capability building
+- `training-and-development.md` - Learning design: needs analysis, evidence-based learning methods, ADDIE/SAM, evaluation (Kirkpatrick, LTEM)
 
 ### Analytics & Data-Driven Decision Making
 **Read when user mentions: analytics, forecasting, data analysis, decision making, testing, measurement**

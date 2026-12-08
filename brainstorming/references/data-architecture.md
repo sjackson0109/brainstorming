@@ -1,153 +1,99 @@
-# Data Architecture Brainstorming Skill
+# Data Architecture
 
-## Purpose
+> **Load when:** designing or rethinking how an organisation stores, models, moves, governs and serves data for analytics, operations or ML: warehouse vs lake vs lakehouse, data mesh and data products, data contracts, modelling approach, streaming vs batch, quality, lineage and privacy by design.
+> **Not for:** application and service design (→ `software-architecture.md`), model training and serving pipelines (→ `machine-learning-operations.md`), throughput and capacity limits (→ `scalability-planning.md`), moving platforms to cloud (→ `cloud-migration.md`), lawful basis and data-subject rights (→ `gdpr-compliance-frameworks.md`), EU data-sharing law (→ `data-governance-act.md`), organisational knowledge practices (→ `knowledge-management.md`).
+> **Boundary:** privacy and data-sharing conclusions need the DPO or legal counsel. Vendor and format features move quickly: name versions and tell the user to check current release notes.
 
-The Data Architecture Brainstorming Skill specialises in comprehensive data system design, data integration strategy, and scalable data infrastructure development. This skill empowers strategic thinking through systematic data architecture planning, data governance integration, and the creation of robust data ecosystems that enable effective data utilisation while ensuring security, quality, and compliance.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time; skip any already answered.
 
-### Enterprise Data Architecture Design
-- **Data Landscape Architecture**: Design comprehensive enterprise data landscapes integrating diverse data sources, systems, and analytical capabilities
-- **Data Flow and Integration Design**: Create sophisticated data flow architectures enabling seamless integration across operational systems, data warehouses, and analytical platforms
-- **Scalability and Performance Optimisation**: Design data architectures that scale effectively with growing data volumes and analytical complexity
+1. **Which decisions or products must the data support?** Name the top three (a monthly regulatory return, real-time fraud scoring, self-service BI, ML features). Architecture follows use, not the other way round.
+2. **How fresh must it be, and how correct?** Seconds, hours or days; "approximately right now" or "exactly right at month-end". This drives streaming vs batch.
+3. **How many domains, teams and source systems?** Three teams and ten sources suggests a central platform; thirty domains with their own engineers may justify mesh-style ownership.
+4. **Who owns data quality today, and what happens when a source changes a column?** The honest answer reveals governance maturity.
+5. **What regulatory, residency or retention constraints apply?** Personal or special-category data, sector rules, legal hold, deletion obligations.
+6. **What exists and what is the budget?** Current platform, skills and contracts. Most work is evolution, not greenfield.
 
-### Modern Data Platform Development
-- **Cloud-Native Data Architecture**: Design cloud-native data platforms leveraging modern cloud services for storage, processing, and analytics
-- **Data Lake and Lakehouse Architecture**: Create comprehensive data lake and lakehouse architectures enabling flexible data storage and processing
-- **Real-time and Batch Processing Integration**: Design hybrid architectures supporting both real-time streaming data and batch data processing requirements
+## Frameworks and tools
 
-### Data Governance and Quality Integration
-- **Data Governance Architecture**: Embed comprehensive data governance capabilities including data lineage, quality monitoring, and access control
-- **Data Security and Privacy Architecture**: Design security and privacy controls ensuring data protection throughout data lifecycle and processing
-- **Metadata Management and Discovery**: Create comprehensive metadata management systems enabling data discovery, understanding, and effective utilisation
+### Storage and serving pattern chooser
 
-## Implementation Framework
+| Pattern | Use when | Costs and risks |
+|---|---|---|
+| **Data warehouse** (columnar, SQL, schema-on-write) | Structured data, BI and reporting, strong consistency, modest data-science needs | Less suited to raw semi-structured data and ML at scale; compute cost on heavy use |
+| **Data lake** (object storage, schema-on-read) | Large raw or semi-structured volumes, data science exploration, cheap retention | Becomes a "swamp" without catalogue, ownership and quality gates |
+| **Lakehouse** (open table format on object storage plus warehouse-style engines; Armbrust et al., CIDR 2021) | One copy of data for BI and ML; want to avoid engine lock-in | Needs mature engineering; table maintenance (compaction, snapshots) is real work |
+| **Operational data store / HTAP** | Near-real-time operational reporting off transactional systems | Mixing workloads can hurt the source system |
 
-### Data Architecture Development Process
+Layering convention: raw → cleaned/conformed → curated/business-ready (Databricks popularised "bronze/silver/gold"). Define what quality guarantee each layer gives, not just its name.
 
-**Phase 1: Data Requirements and Current State Assessment (90 minutes)**
-- Conduct comprehensive assessment of current data systems, sources, and architectural patterns
-- Identify business requirements for data access, analytics, and data-driven decision making
-- Assess data quality, governance, and compliance requirements affecting architectural decisions
-- Map existing data flows, integration patterns, and system dependencies
+### Open table formats (status as of late 2026; check release notes)
+- **Apache Iceberg:** spec v3 ratified in 2025 (deletion vectors, row lineage, VARIANT type); Iceberg 1.11 implements it; v3 support is GA or in preview across major engines in 2026. v4 metadata work has begun.
+- **Delta Lake** (Linux Foundation): 4.x line since Sept 2025; **UniForm** lets Delta tables be read by Iceberg clients.
+- **Apache Hudi:** strong for upsert-heavy, incremental ingestion.
+Advise choosing by **catalogue and engine ecosystem** (which engines must read and write, which catalogue governs access), not by format feature lists. Formats are converging.
 
-**Phase 2: Architecture Design and Technology Selection (120 minutes)**
-- Design target data architecture addressing identified requirements and strategic objectives
-- Select appropriate technology platforms and tools for data storage, processing, and analytics
-- Create data integration patterns and data flow designs connecting operational and analytical systems
-- Design data governance and security frameworks integrated with architectural components
+### Data mesh (Zhamak Dehghani, 2019 article; *Data Mesh*, O'Reilly 2022)
+Four principles: **domain ownership**, **data as a product**, **self-serve data platform**, **federated computational governance**.
+- **Run it as a test, not a slogan:** for each principle, score current state 0–3. Mesh only pays off when domains have engineering capacity and a platform team exists to make publishing cheap.
+- **Critiques to raise:** it is an organisational change more than a technology; small organisations gain little; federated governance can mean nobody governs; duplicated pipelines and inconsistent definitions across domains; heavy platform investment needed before any benefit. Many teams adopt "data products with central platform" without full mesh, which is often the right answer.
 
-**Phase 3: Implementation Planning and Migration Strategy (90 minutes)**
-- Develop phased implementation roadmap balancing business value delivery with technical complexity
-- Create data migration strategies ensuring data integrity and minimal business disruption
-- Design testing and validation approaches for data architecture components and integration patterns
-- Establish monitoring and optimisation frameworks for ongoing data architecture performance
+### Data products and contracts
+- A **data product** has a named owner, a documented purpose and consumers, a schema, quality and freshness SLOs, access policy and a discoverable catalogue entry.
+- A **data contract** is the producer–consumer agreement for one product: schema, semantics, SLOs, change and deprecation policy, contact. Enforce it in CI (schema checks fail the producer's build, not the consumer's dashboard). The Open Data Contract Standard (ODCS, Bitol project under LF AI & Data; v3.1 at late 2026) is one template.
+- Start with the two or three most-broken interfaces, not the whole estate.
 
-### Data Architecture Pattern Integration
+### Modelling approaches
 
-**Data Storage Architecture Patterns**
-- **Multi-Model Data Storage**: Design architectures supporting relational, document, graph, and time-series data storage requirements
-- **Distributed Data Storage**: Implement distributed storage architectures for handling large-scale data volumes and geographic distribution
-- **Data Archival and Lifecycle Management**: Create automated data lifecycle management including archival, retention, and deletion policies
+| Approach | Strength | Use when |
+|---|---|---|
+| **Kimball dimensional modelling** (facts and conformed dimensions, star schemas) | Understandable, fast for BI | Business-process reporting; most analytics teams |
+| **Inmon** (normalised enterprise warehouse feeding data marts) | Single integrated enterprise model | Strong central team, stable domain |
+| **Data Vault 2.0** (Dan Linstedt; hubs, links, satellites) | Auditability, history, absorbing source change | Many volatile sources, regulated audit trails; still needs a dimensional presentation layer |
+| **One Big Table / wide denormalised** | Simplicity for specific dashboards or ML features | Narrow use; avoid as the enterprise model |
 
-**Data Processing Architecture Patterns**
-- **Event-Driven Architecture**: Design event-driven data processing architectures enabling real-time data processing and system integration
-- **Microservices Data Architecture**: Implement microservices patterns for data services enabling modularity and independent scaling
-- **Serverless Data Processing**: Leverage serverless computing patterns for cost-effective, scalable data processing capabilities
+### Streaming vs batch
+Ask "what decision changes if the data arrives in 5 seconds instead of 5 hours?" If none, batch (or micro-batch) is cheaper and simpler. Streaming suits event-driven products (fraud, logistics tracking, personalisation). Change data capture (CDC) from operational databases is often the pragmatic middle path. For streams, decide upfront on ordering, exactly-once or idempotent processing, late-arriving data and replay.
 
-**Analytics and AI Architecture Patterns**
-- **Self-Service Analytics Platforms**: Create self-service analytics architectures enabling business users to access and analyse data independently
-- **ML/AI Pipeline Architecture**: Design machine learning and AI pipeline architectures supporting model development, training, and deployment
-- **Data Science Collaboration Platforms**: Implement platforms supporting collaborative data science and advanced analytics development
+### Governance, lineage and quality
+- **DAMA-DMBOK 2 (2nd edition and its revised edition):** the reference body of knowledge; use its knowledge areas (governance, architecture, modelling, quality, metadata, master and reference data, security, integration, warehousing, document management, storage and operations) as a gap checklist. DMBOK 3.0 is in development, targeted for 2027.
+- **Quality dimensions** (DAMA UK's six, 2013): completeness, uniqueness, timeliness, validity, accuracy, consistency. For each critical data element, pick the dimensions that matter, define a measurable rule and threshold, and an owner who acts on breach.
+- **Lineage:** column-level where regulation or ML explainability needs it (e.g. BCBS 239 for banks' risk data); OpenLineage is an open standard for capturing it from pipelines.
+- **Master and reference data:** decide the system of record for customer, product and organisation before building marts.
 
-## Industry Applications
+### Privacy by design (GDPR Art. 25)
+Minimise at ingestion, classify on arrival, separate identifiers from attributes (pseudonymisation), enforce purpose-based access, design for deletion and retention (including in backups and derived tables), log access. Do this in the platform so every data product inherits it. DPIA triggers → `gdpr-compliance-frameworks.md`.
 
-### Financial Services
-- **Risk Analytics Data Architecture**: Design data architectures supporting comprehensive risk analytics including credit risk, market risk, and operational risk
-- **Regulatory Reporting Architecture**: Create data architectures enabling efficient regulatory reporting and compliance data management
-- **Customer 360 Data Platform**: Implement comprehensive customer data platforms enabling unified customer view and personalised service delivery
+## Idea-generation moves
 
-### Healthcare and Life Sciences
-- **Clinical Data Architecture**: Design architectures supporting clinical data integration including electronic health records, clinical trials, and medical imaging
-- **Population Health Analytics**: Create data platforms supporting population health analysis and public health research
-- **Precision Medicine Data Integration**: Implement data architectures integrating genomic, clinical, and lifestyle data for personalised medicine
+- **"Start from the decision, walk back to the source."** For one key decision, trace every field to its origin; gaps and duplicates appear quickly.
+- **"Who gets paged when this table is wrong?"** No answer means no owner, which means no product.
+- **"Delete a layer."** Ask which copy of the data could disappear without anyone noticing.
+- **"Freshness auction."** Ask each consumer what they would pay (in cost or complexity) for data an hour fresher; most bids are low.
+- **"Contract the worst interface."** Pick the source that breaks most often and draft its contract first.
+- **"Mesh-lite."** Explore domain-owned data products on a central platform before full mesh.
 
-### Retail and E-commerce
-- **Customer Experience Data Platform**: Design architectures enabling comprehensive customer experience analytics and personalisation
-- **Supply Chain Data Integration**: Create data platforms integrating supply chain, inventory, and demand forecasting data
-- **Price Optimisation Architecture**: Implement data architectures supporting dynamic pricing and revenue optimisation analytics
+## Challenge and pitfalls
 
-### Manufacturing and IoT
-- **Industrial IoT Data Architecture**: Design architectures handling industrial IoT data at scale including sensor data, production data, and maintenance data
-- **Predictive Maintenance Platforms**: Create data platforms enabling predictive maintenance analytics and operational optimisation
-- **Quality Management Data Integration**: Implement data architectures supporting comprehensive quality management and process optimisation
+- **Technology-first choices.** Picking a platform before naming the decisions it serves.
+- **Lake without governance** becomes a swamp: no catalogue, no owners, duplicated logic.
+- **Mesh without a platform or without domain engineers** spreads cost and inconsistency.
+- **Modelling neglected** because storage is cheap: unmodelled data shifts the work to every analyst.
+- **Ignoring cost drivers:** query compute, egress, streaming always-on clusters, duplicated copies per layer.
+- **Quality monitored but not owned:** alerts that nobody is accountable for fixing.
+- **Privacy bolted on:** personal data replicated into dozens of derived tables before anyone classifies it.
+- **Challenge the premise:** "Do you need a new platform, or do you need three well-owned tables and a definition of 'active customer' everyone agrees on?"
+- **Red-team question:** "If a source system renamed a column tonight, which reports, models and regulatory returns would silently be wrong tomorrow?"
 
-## Technology Integration
+## Output shapes
 
-### Cloud Data Platform Technologies
-- **Multi-Cloud Data Architecture**: Design data architectures spanning multiple cloud providers for resilience and vendor diversification
-- **Hybrid Cloud Data Integration**: Create seamless integration between on-premises and cloud data systems
-- **Cloud-Native Data Services**: Leverage cloud-native data services including managed databases, data warehouses, and analytics platforms
+- **Mermaid flow:** sources → ingestion (batch/CDC/stream) → storage layers → serving (BI, APIs, features) → consumers, with owners.
+- **Decision record (ADR) list:** pattern choice, table format and catalogue, modelling approach, streaming vs batch, each with context, options, decision and consequences.
+- **Data product canvas:** name, owner, purpose, consumers, schema link, SLOs (freshness, completeness), access policy, contract version, lineage.
+- **Critical data element register:** element, definition, system of record, quality dimensions and thresholds, owner.
+- **Mesh readiness scorecard:** four principles × current score × gap × action.
 
-### Advanced Data Processing Technologies
-- **Stream Processing Platforms**: Implement real-time stream processing using technologies like Apache Kafka, Apache Flink, and cloud stream processing services
-- **Big Data Processing Frameworks**: Utilise big data processing frameworks including Apache Spark, Apache Beam, and cloud-based big data services
-- **Data Virtualisation**: Implement data virtualisation technologies enabling unified data access without physical data movement
+## Related references
 
-### AI and Machine Learning Integration
-- **MLOps Architecture**: Design MLOps architectures supporting machine learning model lifecycle management and deployment
-- **Feature Store Implementation**: Implement feature stores enabling consistent feature engineering and reuse across ML projects
-- **AI/ML Infrastructure Scaling**: Create scalable infrastructure supporting AI and ML workloads including GPU computing and distributed training
-
-## Performance Measurement
-
-### Architecture Performance Metrics
-- **Data Processing Latency**: Monitor end-to-end data processing latency from data ingestion through analytics delivery
-- **System Scalability Achievement**: Track system ability to scale with increasing data volumes and analytical complexity
-- **Data Integration Efficiency**: Measure efficiency of data integration processes including data quality and processing speed
-
-### Data Quality and Governance Metrics
-- **Data Quality Scores**: Monitor comprehensive data quality metrics including completeness, accuracy, consistency, and timeliness
-- **Data Lineage Coverage**: Track completeness and accuracy of data lineage documentation across all data flows
-- **Compliance and Security Posture**: Assess ongoing compliance with data protection regulations and security requirements
-
-### Business Value and User Adoption
-- **Analytics Time-to-Value**: Measure time from data availability to actionable business insights and decision making
-- **Self-Service Analytics Adoption**: Track adoption and utilisation of self-service analytics capabilities by business users
-- **Data-Driven Decision Impact**: Assess business impact and value creation from data-driven decision making and insights
-
-## Success Factors
-
-### Architectural Excellence and Standards
-- **Enterprise Architecture Alignment**: Ensure data architecture aligns with broader enterprise architecture principles and standards
-- **Technology Standard Adoption**: Maintain commitment to industry-standard technologies and patterns while enabling innovation
-- **Future-Proof Design**: Design architectures that can evolve with changing business requirements and emerging technologies
-
-### Cross-Functional Collaboration
-- **Business-IT Partnership**: Foster strong collaboration between business stakeholders and IT in data architecture decisions
-- **Data Stewardship Integration**: Integrate data stewardship roles and responsibilities into architectural governance and operations
-- **Vendor and Technology Partner Management**: Maintain effective relationships with technology vendors and integration partners
-
-### Organisational Change and Adoption
-- **Change Management**: Implement effective change management for data architecture transformation and new capability adoption
-- **Training and Skill Development**: Provide comprehensive training for teams working with new data architecture and technologies
-- **Data Culture Development**: Foster organisational culture that values data-driven decision making and effective data utilisation
-
-## Advanced Features
-
-### Intelligent Data Architecture
-- **Self-Optimising Data Systems**: Implement systems that automatically optimise performance based on usage patterns and data characteristics
-- **AI-Powered Data Management**: Use artificial intelligence for automated data catalogueuing, quality monitoring, and optimisation recommendations
-- **Adaptive Architecture Patterns**: Create architectures that automatically adapt to changing data patterns and business requirements
-
-### Edge and Distributed Computing Integration
-- **Edge Data Processing**: Implement edge computing capabilities for local data processing and reduced data transmission requirements
-- **Distributed Analytics**: Create distributed analytics capabilities enabling analytics processing closer to data sources
-- **Global Data Architecture**: Design architectures supporting global data access and processing while addressing data sovereignty requirements
-
-### Next-Generation Data Technologies
-- **Quantum Computing Integration**: Prepare architectures for quantum computing capabilities in data processing and analytics
-- **Blockchain Data Integrity**: Integrate blockchain technologies for data integrity and trusted data sharing
-- **Extended Reality Data Integration**: Create architectures supporting augmented reality and virtual reality data requirements
-
-The Data Architecture Brainstorming Skill represents fundamental capability for organisations seeking to leverage data as a strategic asset, enabling sophisticated data utilisation while maintaining architectural integrity and operational excellence. Through systematic application of modern data architecture patterns and technologies, this skill transforms organisational data capabilities and enables advanced analytics and AI-driven innovation.
+`machine-learning-operations.md` · `scalability-planning.md` · `cloud-migration.md` · `gdpr-compliance-frameworks.md` · `data-governance-act.md` · `software-architecture.md`
