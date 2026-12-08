@@ -1,153 +1,108 @@
-# Social Media Analytics Brainstorming Skill
+# Social Media Analytics
 
-## Purpose
+> **Load when:** planning what to measure on owned social channels, designing social listening or share-of-voice tracking, working out what platform data can actually be obtained, or judging whether social signals mean anything for a business decision.
+> **Not for:** writing social content and running growth campaigns (→ `writing-and-communication.md`, `e-commerce-growth.md`), broader competitor research (→ `competitive-intelligence.md`), handling a live reputational crisis (→ `crisis-management.md`), customer journey and feedback programmes (→ `customer-experience.md`), EU platform regulation itself (→ `digital-services-act.md`).
+> **Boundary:** collecting and profiling people's posts is personal-data processing. Raise data protection and platform terms before designing scraping, profiling or monitoring of individuals; do not help monitor employees' personal accounts or build tools to target or harass individuals.
 
-The Social Media Analytics Brainstorming Skill specialises in extracting meaningful insights from social media data to inform strategic decision-making, understand customer behaviour, and optimise digital engagement strategies. This skill empowers strategic thinking through social data analysis, sentiment monitoring, and the creation of comprehensive social intelligence systems that drive customer engagement whilst building brand awareness and competitive advantage.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time; skip any already answered.
 
-### Social Data Collection and Management
-- **Multi-Platform Data Aggregation**: Collect comprehensive social data including Facebook, Twitter, Instagram, LinkedIn, YouTube, TikTok, and emerging platform data aggregation
-- **Real-Time Social Monitoring**: Implement real-time social monitoring including live mention tracking, hashtag monitoring, and emerging trend detection
-- **Social Data Quality and Cleansing**: Ensure high-quality social data including spam detection, bot filtering, and data validation processes
+1. **What decision will this data change?** Budget between channels, a product fix, a message, a crisis response or a research question. No decision, no dashboard.
+2. **Owned, paid or earned?** Your own account analytics, ad results, or listening to what others say. They use different data and methods.
+3. **Which platforms does your audience actually use, in which countries and languages?** This decides access, cost and legal regime.
+4. **What access do you have?** Native analytics, an ads account, a listening vendor contract, an approved research programme, or nothing yet.
+5. **Who is asking: a company, an academic, a journalist or a regulator?** Researcher programmes generally exclude commercial use.
+6. **What outcome sits downstream?** Sales, sign-ups, retention, trust, policy change. Social metrics must link to one.
 
-### Social Analytics and Insight Generation
-- **Sentiment Analysis and Emotion Detection**: Implement advanced sentiment analysis including positive/negative/neutral classification, emotion detection, and sentiment trend analysis
-- **Engagement Metrics and Performance Analysis**: Create comprehensive engagement analytics including reach, engagement rates, share-of-voice, and audience growth metrics
-- **Social Network Analysis and Influence Mapping**: Analyse social networks including influencer identification, network topology analysis, and relationship mapping
+## Frameworks and tools
 
-### Content Performance and Optimisation
-- **Content Performance Analytics**: Analyse content effectiveness including post performance, content type analysis, and optimal posting time identification
-- **A/B Testing and Content Optimisation**: Implement social media A/B testing including content variation testing, audience segmentation, and performance optimisation
-- **Viral Content and Trend Prediction**: Identify viral content patterns including trend prediction, content virality analysis, and emerging topic detection
+### Platform data access reality (late 2026; verify before committing)
+Access has narrowed sharply since 2023. Always check current terms and prices.
 
-## Implementation Framework
+| Platform | Current position | Implication |
+|---|---|---|
+| **X** (formerly Twitter) | Self-serve API moved to pay-per-use credits in early 2026; legacy Basic/Pro subscriptions closed to new sign-ups; high volume needs Enterprise. Monthly read caps apply. | Budget per post read; full-archive listening is expensive. Check the official pricing page. |
+| **Meta** (Facebook, Instagram, Threads) | CrowdTangle shut down 14 August 2024. Replacement is the **Meta Content Library** and API, for researchers at qualifying academic or non-profit research institutions, with applications reviewed independently; for-profit media and commercial users are generally ineligible. | Brands rely on native Insights, Graph API for owned accounts and licensed listening vendors. |
+| **Reddit** | Paid commercial API since 2023; commercial use needs a contract. Reported in 2025–26 that new Data API clients need Reddit's approval; academic access runs through Reddit for Researchers. Reports in 2026 of further restrictions on public API access: check current status. | Do not assume free scraping or Pushshift-style archives. |
+| **TikTok** | Research API for non-profit academic researchers in eligible regions, with an application and ethics approval. US operations moved to a US joint venture in early 2026; check whether US research terms changed. Commercial Content API covers ads. | No general commercial firehose; brands use native analytics and vendors. |
+| **Bluesky** | Open AT Protocol: the firehose and Jetstream give public posts in real time without a key; history and search are limited. | Easiest platform for experiments, but small and skewed audience. |
+| **EU: DSA Article 40** | Delegated Regulation (EU) 2025/2050 (adopted July 2025, in force from late October 2025) lets researchers vetted by a Digital Services Coordinator request **non-public** data from very large online platforms and search engines to study systemic risks, via the DSA data access portal. Art. 40(12) separately covers publicly accessible data. | Powerful for academic and civil-society research on systemic risk; not a route for commercial analytics. |
 
-### Social Media Analytics System Development Process
+### Metrics that matter versus vanity
+Use a hierarchy, and tie each level to the next:
 
-**Phase 1: Social Listening Strategy and Data Architecture (120 minutes)**
-- Conduct social media landscape analysis including platform assessment, audience identification, and competitive social presence evaluation
-- Design social analytics framework including KPI definition, measurement strategy, and analytical methodology selection
-- Establish social data architecture including data collection systems, storage infrastructure, and integration capabilities
-- Create social monitoring strategy including keyword lists, hashtag tracking, and mention monitoring protocols
+| Level | Examples | Use |
+|---|---|---|
+| Outputs | Posts, impressions, reach, followers | Activity; never a goal on its own |
+| Outtakes | Engagement rate per reach, saves, shares, comment quality, click-through | Did people notice and care? |
+| Outcomes | Sign-ups, leads, purchases, brand search lift, attitude shift from surveys | Did behaviour or belief change? |
+| Impact | Revenue, retention, reputation, policy change | Organisational result |
 
-**Phase 2: Analytics Implementation and Insight Development (150 minutes)**
-- Implement comprehensive social analytics including sentiment analysis, engagement measurement, and audience analysis
-- Develop social intelligence dashboards including real-time monitoring, performance visualisation, and trend identification
-- Create content analytics systems including content performance measurement, optimal timing analysis, and content effectiveness assessment
-- Establish competitive intelligence including competitor monitoring, share-of-voice analysis, and competitive benchmarking
+This follows AMEC's Integrated Evaluation Framework and the Barcelona Principles (version 3.0, 2020; AMEC has since released Barcelona Principles 4.0, so check the current text): set goals first, measure outcomes not just outputs, never use advertising value equivalents (AVEs), and be transparent about methods.
 
-**Phase 3: Optimisation and Strategic Application (90 minutes)**
-- Implement social media optimisation strategies including content optimisation, posting schedule optimisation, and audience engagement enhancement
-- Create predictive analytics capabilities including trend forecasting, engagement prediction, and audience growth modelling
-- Establish ROI measurement including social commerce tracking, lead generation attribution, and brand impact assessment
-- Design continuous improvement processes including performance review cycles, strategy refinement, and emerging platform adoption
+Vanity signs: follower counts (bought or bot-inflated), raw impressions, "virality" without conversion, engagement totals not normalised by reach.
 
-### Social Media Analytics Categories and Applications
+### Social listening setup
+1. **Question:** e.g. "Why is churn rising among younger customers?" not "monitor the brand".
+2. **Query plan:** brand names, products, misspellings, hashtags, competitor names; exclusions (homonyms, job ads, your own posts); languages and regions.
+3. **Sample and test:** read 100–200 matched posts by hand; measure precision (share relevant) and refine before trusting volumes.
+4. **Coverage statement:** which platforms the vendor actually covers, and how (official API, licensed data, scraping). Coverage gaps are the norm after 2023.
+5. **Analysis:** volume over time with annotated events, themes (manual coding or topic modelling validated by hand), share of voice, top authors (are they real?).
+6. **Action log:** what changed because of it.
 
-**Brand Monitoring and Reputation Management**
-- **Brand Mention and Sentiment Tracking**: Monitor brand mentions including reputation tracking, crisis detection, and sentiment analysis across platforms
-- **Crisis Detection and Response**: Implement crisis detection including negative sentiment alerts, viral negative content identification, and rapid response triggering
-- **Competitive Brand Analysis**: Analyse competitor social presence including share-of-voice comparison, strategy analysis, and competitive positioning
+**Share of voice:** brand mentions ÷ total mentions for a defined competitor set, same query rules, same sources. Report with the query and coverage caveat; compare trends, not single values.
 
-**Customer Insights and Market Research**
-- **Customer Behaviour and Preferences**: Analyse customer behaviour including preference identification, purchase intent analysis, and customer journey mapping
-- **Market Research and Trend Analysis**: Conduct social market research including trend identification, consumer opinion analysis, and market sentiment assessment
-- **Demographic and Psychographic Analysis**: Analyse social audience including demographic breakdown, interest analysis, and lifestyle segmentation
+### Sentiment analysis limits
+- Automated sentiment misreads sarcasm, irony, slang, mixed sentiment, domain terms ("sick", "killer feature") and non-English or code-switched text; accuracy varies widely by domain and language.
+- Most posts are neutral; small shifts in the negative share often reflect classifier noise or a change in sample.
+- Validate: hand-code a random sample, report agreement with the model, and re-check after any model or vendor change.
+- LLM classifiers help with nuance but still need validation and introduce their own drift.
+- Do not use "emotion detection" on identifiable individuals for decisions about them; in the EU, emotion recognition is prohibited in workplace and education settings (AI Act Art. 5(1)(f)).
 
-**Campaign Performance and ROI Analysis**
-- **Social Media Campaign Analytics**: Measure campaign effectiveness including reach, engagement, conversion rates, and campaign ROI assessment
-- **Influencer Marketing Analytics**: Analyse influencer campaigns including influencer effectiveness, audience authenticity, and collaboration ROI
-- **Social Commerce and Conversion Tracking**: Track social commerce including social referral analysis, conversion attribution, and social shopping behaviour
+### Attribution caveats
+- Platform-reported conversions are self-attributed and overlap: summing them overstates impact.
+- Privacy changes (Apple's App Tracking Transparency, cookie consent) cut tracked conversions; modelled figures fill gaps.
+- Use **incrementality tests** (geo holdouts, platform conversion-lift studies) or marketing mix modelling for spend decisions; see `ab-testing-integration.md`.
+- Correlating mention volume with sales is weak evidence; both often follow the same campaigns and seasons.
 
-## Industry Applications
+### Bots and inauthentic activity
+- Check for clusters of new accounts, identical or near-identical text, synchronised posting times, high post rates, stock or AI-generated avatars and follower/following ratios that look automated.
+- Remove or flag suspected inauthentic activity before reporting volumes, sentiment or share of voice. A spike driven by a few hundred accounts is not public opinion.
+- Bot classifiers are imperfect and have suffered from API restrictions; treat scores as leads, not verdicts.
 
-### Retail and E-commerce
-- **Social Commerce Analytics**: Retail social analytics including social shopping behaviour, product discovery analysis, and social referral tracking
-- **Customer Service and Support**: Social customer service including complaint resolution tracking, support effectiveness analysis, and customer satisfaction measurement
-- **Product Launch and Innovation**: Product launch analytics including buzz measurement, sentiment tracking, and market reception analysis
+### Legal limits (GDPR/UK GDPR and platform terms)
+- Public posts are still personal data. You need a lawful basis (usually legitimate interests with a documented balancing test), transparency (Art. 14 notice obligations, with limited exemptions), minimisation and retention limits.
+- Inferring special-category data (health, politics, religion, sexuality) from posts triggers Art. 9; profiling with legal or similarly significant effects triggers Art. 22.
+- Several EU data protection authorities have fined or ordered scrapers (Clearview AI is the leading example) and issued guidance on scraping; check the regulator relevant to the user.
+- Scraping can also breach platform terms and, in some jurisdictions, computer misuse or database rights. Prefer official APIs, licensed vendors or approved research access.
+- Monitoring employees' or candidates' personal social media needs a specific justification and notice; the ICO's employment practices guidance on monitoring workers is the UK reference. Route to `gdpr-compliance-frameworks.md` for detail.
 
-### Entertainment and Media
-- **Content Performance and Audience Engagement**: Entertainment analytics including content engagement, audience retention, and viral content analysis
-- **Celebrity and Talent Management**: Celebrity social analytics including reputation management, fan engagement, and influence measurement
-- **Event and Promotion Analytics**: Event social analytics including event buzz tracking, engagement measurement, and promotional effectiveness
+## Idea-generation moves
 
-### Technology and Software
-- **Product Feedback and Feature Requests**: Technology social analytics including user feedback analysis, feature request tracking, and product sentiment monitoring
-- **Developer Community and Engagement**: Developer community analytics including community health, engagement patterns, and knowledge sharing analysis
-- **Tech Industry and Innovation Trends**: Technology trend analysis including innovation sentiment, technology adoption patterns, and industry discussion analysis
+- **Start from the decision.** "If this metric doubled, what would we do differently?" If nothing, drop it.
+- **Read before you count.** Have someone read 200 posts before any dashboard is built; themes found by reading are usually better than the default categories.
+- **Search for the silent.** Who matters but does not post (B2B buyers, older customers)? Combine listening with surveys or interviews (`user-research.md`).
+- **Competitor complaint mining.** Listen to competitors' unhappy customers for product and positioning ideas.
+- **Event annotation.** Overlay launches, outages, news and campaigns on every time series before interpreting spikes.
+- **Holdout a channel.** Pause one channel in one region to see what it really drives.
 
-### Healthcare and Pharmaceuticals
-- **Health Awareness and Education**: Healthcare social analytics including health conversation analysis, awareness campaign effectiveness, and educational content performance
-- **Patient Advocacy and Support**: Patient community analytics including support group analysis, advocacy tracking, and patient experience insights
-- **Medical Professional Engagement**: Healthcare professional analytics including medical community engagement, knowledge sharing, and professional network analysis
+## Challenge and pitfalls
 
-## Technology Integration
+- **Challenge the premise:** is social data the right source? Social users are not the customer base; for representative views, a survey or behavioural data may serve better.
+- **Platform sample bias:** each platform skews by age, country, politics and profession; X and Reddit opinion is not public opinion.
+- **Coverage drift:** a vendor losing API access looks like a fall in mentions.
+- **Engagement bait:** optimising for engagement rewards outrage and controversy that may damage the brand.
+- **Unvalidated sentiment trends** presented to executives as fact.
+- **Red-team question:** "If 30% of these accounts were bots or our vendor lost a source last month, would our conclusion change?"
 
-### Social Analytics and Monitoring Platforms
-- **Enterprise Social Listening Tools**: Use comprehensive platforms including Hootsuite Insights, Sprout Social, Brandwatch, and Mention for enterprise-scale monitoring
-- **AI-Powered Social Analytics**: Implement AI analytics including natural language processing, image recognition, and automated insight generation
-- **Custom Social Analytics Solutions**: Develop custom analytics including API integration, proprietary algorithms, and specialised analysis capabilities
+## Output shapes
 
-### Data Integration and Business Intelligence
-- **Social CRM Integration**: Integrate social data with CRM including customer profile enhancement, sales attribution, and customer lifecycle analysis
-- **Business Intelligence Dashboards**: Create BI dashboards including executive reporting, performance visualisation, and strategic insight presentation
-- **Marketing Automation Integration**: Connect social analytics with marketing automation including lead scoring, campaign triggering, and personalisation
+- **KPI tree:** business objective → outcome metrics → outtake metrics → channel outputs, each with source and owner.
+- **Listening query plan:** question, keywords, exclusions, languages, platforms, coverage caveats, validation sample result.
+- **Data access map:** platform × data needed × access route × cost × legal basis × status.
+- **Monthly insight note:** three findings, evidence, confidence, recommended action; not a screenshot dump.
 
-### AI and Machine Learning Analytics
-- **Advanced Sentiment and Emotion AI**: Use advanced AI for sentiment including deep learning models, emotion recognition, and context-aware analysis
-- **Predictive Social Analytics**: Implement predictive capabilities including trend forecasting, viral content prediction, and audience behaviour modelling
-- **Computer Vision for Social Media**: Use computer vision including image content analysis, logo detection, and visual brand monitoring
+## Related references
 
-## Performance Measurement
-
-### Engagement and Reach Metrics
-- **Audience Growth and Reach**: Track audience development including follower growth, reach expansion, and audience quality assessment
-- **Engagement Rate and Quality**: Measure engagement effectiveness including engagement rates, interaction quality, and audience response patterns
-- **Share-of-Voice and Market Presence**: Monitor market presence including brand mention volume, competitor comparison, and industry position
-
-### Content Performance and Effectiveness
-- **Content Engagement and Virality**: Track content performance including engagement rates, share patterns, and viral content identification
-- **Content ROI and Value**: Measure content value including cost per engagement, content lifetime value, and performance efficiency
-- **Optimal Content Strategy**: Assess content strategy including posting optimisation, content mix effectiveness, and audience preference alignment
-
-### Business Impact and ROI Measurement
-- **Social Commerce and Revenue Attribution**: Track revenue impact including social referral conversions, social commerce performance, and attribution analysis
-- **Lead Generation and Customer Acquisition**: Measure lead generation including social lead quality, conversion rates, and customer acquisition costs
-- **Brand Health and Reputation Impact**: Monitor brand impact including reputation scores, sentiment trends, and brand advocacy measurement
-
-## Success Factors
-
-### Comprehensive Data Collection and Quality
-- **Multi-Platform Coverage**: Ensure comprehensive coverage including all relevant platforms, emerging channels, and niche community monitoring
-- **High-Quality Data Management**: Maintain data quality including accurate collection, proper filtering, and reliable data processing
-- **Real-Time Monitoring Capabilities**: Implement real-time capabilities including immediate alert systems, live monitoring, and rapid response triggers
-
-### Advanced Analytics and Insight Generation
-- **Sophisticated Analytical Capabilities**: Use advanced analytics including machine learning, predictive modelling, and artificial intelligence
-- **Actionable Insight Generation**: Generate actionable insights including strategic recommendations, tactical adjustments, and specific improvement suggestions
-- **Context-Aware Analysis**: Provide contextual analysis including industry context, temporal factors, and cultural considerations
-
-### Strategic Integration and Business Value
-- **Business Strategy Integration**: Integrate analytics with business strategy including strategic planning, decision-making, and performance management
-- **Cross-Functional Collaboration**: Enable collaboration including marketing alignment, sales integration, and customer service coordination
-- **Continuous Learning and Adaptation**: Foster continuous learning including strategy refinement, emerging trend adoption, and analytical enhancement
-
-## Advanced Features
-
-### AI-Enhanced Social Intelligence and Automation
-- **Conversational AI Social Assistants**: Develop AI assistants for social analysis including natural language query processing and automated insight generation
-- **Multi-Modal Social Content Analysis**: Use multiple AI modalities including text, image, video, and audio analysis for comprehensive content understanding
-- **Autonomous Social Monitoring**: Create autonomous monitoring including self-learning alert systems and automatic insight discovery
-
-### Predictive Social Analytics and Forecasting
-- **Advanced Trend Prediction**: Implement sophisticated trend prediction including early signal detection, trend trajectory forecasting, and impact assessment
-- **Behavioural Prediction and Modelling**: Develop behavioural models including customer action prediction, engagement forecasting, and viral content prediction
-- **Real-Time Predictive Insights**: Create real-time predictive capabilities including immediate trend alerts and proactive opportunity identification
-
-### Integrated Social Intelligence Ecosystems
-- **Cross-Platform Social Intelligence**: Create unified social intelligence including cross-platform analysis, integrated insights, and holistic social understanding
-- **Global Social Monitoring Networks**: Develop global monitoring including multi-language analysis, cultural adaptation, and international social intelligence
-- **Social Media Command Centres**: Implement command centres including real-time monitoring, crisis management, and coordinated social response
-
-The Social Media Analytics Brainstorming Skill represents essential capability for understanding and leveraging social media's vast data resources for strategic advantage. Through systematic application of advanced analytics and intelligence generation, this skill enables data-driven social strategies whilst building deeper customer connections and sustainable competitive positioning.
+`competitive-intelligence.md` · `customer-experience.md` · `crisis-management.md` · `gdpr-compliance-frameworks.md` · `digital-services-act.md`

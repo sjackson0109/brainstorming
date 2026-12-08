@@ -1,6 +1,6 @@
 # Brainstorming Skill
 
-**An intelligent brainstorming orchestration system with 127 specialised domain expertise skills, designed for Claude**
+**An intelligent brainstorming orchestration system with 126 specialised domain expertise skills, designed for Claude**
 
 ---
 
@@ -12,7 +12,7 @@
 
 ## Overview
 
-The Brainstorming Orchestrator is an intelligent system that automatically routes brainstorming requests to the most relevant specialised domain expertise. Rather than providing generic creative thinking, it leverages 127 specialised skills across technical, business, design, innovation, and strategic domains to deliver expert-level guidance tailored to your specific challenge.
+The Brainstorming Orchestrator is an intelligent system that automatically routes brainstorming requests to the most relevant specialised domain expertise. Rather than providing generic creative thinking, it leverages 126 specialised skills across technical, business, design, innovation, and strategic domains to deliver expert-level guidance tailored to your specific challenge.
 
 ## How It Works
 
@@ -29,12 +29,12 @@ brainstorming/
 ├── todo.md                      # Project planning notes
 └── brainstorming/
     ├── SKILL.md                 # Main orchestrator skill
-    └── references/              # 127 specialised domain skills
+    └── references/              # 126 specialised domain skills
         ├── api-design.md
         ├── user-interface-design.md
         ├── strategic-planning.md
         ├── cybersecurity.md
-        └── ... (127 more skills)
+        └── ... (126 more skills)
 ```
 
 ## Usage Examples
@@ -49,7 +49,7 @@ brainstorming/
 
 **Result:** Integrates expertise from `digital-strategy.md`, `cybersecurity.md`, and `change-management-psychology.md`.
 
-## Domain Coverage (127 Skills)
+## Domain Coverage (126 Skills)
 
 ### Technical & Engineering (16 skills)
 - **Software Architecture**: `api-design.md`, `software-architecture.md`, `technical.md`
@@ -101,7 +101,7 @@ brainstorming/
 ### Analytics & Data-Driven Decision Making (13 skills)
 - **Forecasting**: `forecasting-and-prediction-models.md`, `scenario-modelling.md`
 - **Analysis**: `algorithmic-bias-detection.md`, `social-media-analytics.md`, `automated-swot-analysis.md`
-- **Decision Making**: `bayesian-strategy-updating.md`, `evidence-based.md`, `decision-tracking.md`
+- **Decision Making**: `bayesian-strategy-updating.md`, `hypothesis-testing.md`, `decision-tracking.md`
 - **Testing**: `hypothesis-testing.md`, `ab-testing-integration.md`, `impact-measurement.md`
 
 ### Sustainability & Environment (5 skills)
@@ -137,7 +137,7 @@ brainstorming/
 - **Strategic File Access**: Reads only relevant reference files to maintain efficiency
 - **Multi-Domain Integration**: Combines expertise from multiple domains when beneficial  
 - **UK English Standardisation**: All content follows British English conventions
-- **Comprehensive Coverage**: 127 specialised skills across all major business domains
+- **Comprehensive Coverage**: 126 specialised skills across all major business domains
 - **Intelligent Routing**: Automatic domain detection and appropriate skill selection
 
 ## File Organisation

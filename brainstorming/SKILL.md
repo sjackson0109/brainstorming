@@ -1,6 +1,6 @@
 ---
 name: brainstorming
-description: "Brainstorming partner and router to 127 domain playbooks (technology, cybersecurity, strategy, product, design, operations, people, finance, sustainability, compliance and thinking methods). Use whenever the user asks to brainstorm, ideate, explore options, think through a problem, stress-test an idea or plan, or asks for help with strategy, design or problem-solving in one of these domains, even if they do not say 'brainstorm'."
+description: "Brainstorming partner and router to 126 domain playbooks (technology, cybersecurity, strategy, product, design, operations, people, finance, sustainability, compliance and thinking methods). Use whenever the user asks to brainstorm, ideate, explore options, think through a problem, stress-test an idea or plan, or asks for help with strategy, design or problem-solving in one of these domains, even if they do not say 'brainstorm'."
 ---
 
 # Brainstorming
@@ -157,18 +157,17 @@ Scope: planning and reasoning about *authorised* engagements (scoping, methodolo
 ### Analytics & Data-Driven Decision Making
 **Read when user mentions: analytics, forecasting, data analysis, decision making, testing, measurement**
 - `forecasting-and-prediction-models.md` - Forecasting: baselines, time-series and ML methods, prediction intervals, accuracy metrics, superforecasting and calibration
-- `social-media-analytics.md` - Social media measurement, digital analytics, engagement analysis
+- `social-media-analytics.md` - Social analytics: platform data access in 2026, meaningful metrics, listening, sentiment limits, bots, legal limits on scraping
 - `algorithmic-bias-detection.md` - AI bias assessment, fairness evaluation, algorithm auditing
-- `bayesian-strategy-updating.md` - Probabilistic strategy, evidence-based adaptation
+- `bayesian-strategy-updating.md` - Bayesian updating: priors and base rates, Bayes factors, small updates, decision thresholds, value of information, belief logs
 - `game-theory-applications.md` - Strategic interaction analysis, competitive dynamics
 - `automated-swot-analysis.md` - Evidence-based SWOT and TOWS analysis
 - `automated-stakeholder-analysis.md` - Stakeholder analysis: identification, power/interest grid, salience model, influence mapping, engagement planning
 - `scenario-modelling.md` - Scenario planning: plausible futures, 2x2 and other methods, quantifying scenarios, signposts, climate scenario analysis
-- `hypothesis-testing.md` - Scientific method application, experimental validation
-- `evidence-based.md` - Evidence-based decision making, data-driven approaches
+- `hypothesis-testing.md` - Hypotheses and evidence: falsifiable claims, p-values and effect sizes, pre-registration, evidence-based management, GRADE
 - `decision-tracking.md` - Decision management, outcome tracking, decision quality
 - `impact-measurement.md` - Impact assessment, outcome measurement, effectiveness evaluation
-- `ab-testing-integration.md` - A/B testing strategy, experimental design, validation
+- `ab-testing-integration.md` - Online experiments: OEC and guardrails, power and sample size, SRM checks, peeking and sequential tests, CUPED, bandits
 
 ### Digital Strategy & E-commerce
 **Read when user mentions: digital transformation, e-commerce, online strategy, digital platforms**
