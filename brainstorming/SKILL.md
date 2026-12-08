@@ -127,7 +127,7 @@ Scope: planning and reasoning about *authorised* engagements (scoping, methodolo
 **Read when user mentions: pricing, revenue, financial modelling, portfolio management**
 - `pricing-strategies.md` - Value-based pricing, WTP research, packaging, price metrics, discounting, price increases, dynamic pricing, pricing law
 - `revenue-model-design.md` - Revenue model archetypes, unit economics (LTV:CAC, NRR), Business Model Canvas
-- `financial-modelling-stress-testing.md` - Financial analysis, scenario modelling, risk assessment
+- `financial-modelling-stress-testing.md` - Financial models and stress tests: three-statement and driver models, sensitivities, reverse stress, Monte Carlo, covenant headroom, model risk
 - `portfolio-management.md` - Project/product/investment portfolio prioritisation and balancing
 
 ### Operations & Process Optimisation
@@ -156,14 +156,14 @@ Scope: planning and reasoning about *authorised* engagements (scoping, methodolo
 
 ### Analytics & Data-Driven Decision Making
 **Read when user mentions: analytics, forecasting, data analysis, decision making, testing, measurement**
-- `forecasting-and-prediction-models.md` - Predictive analytics, forecasting methodologies
+- `forecasting-and-prediction-models.md` - Forecasting: baselines, time-series and ML methods, prediction intervals, accuracy metrics, superforecasting and calibration
 - `social-media-analytics.md` - Social media measurement, digital analytics, engagement analysis
 - `algorithmic-bias-detection.md` - AI bias assessment, fairness evaluation, algorithm auditing
 - `bayesian-strategy-updating.md` - Probabilistic strategy, evidence-based adaptation
 - `game-theory-applications.md` - Strategic interaction analysis, competitive dynamics
 - `automated-swot-analysis.md` - Evidence-based SWOT and TOWS analysis
 - `automated-stakeholder-analysis.md` - Stakeholder analysis: identification, power/interest grid, salience model, influence mapping, engagement planning
-- `scenario-modelling.md` - Scenario planning, future state modelling, alternative analysis
+- `scenario-modelling.md` - Scenario planning: plausible futures, 2x2 and other methods, quantifying scenarios, signposts, climate scenario analysis
 - `hypothesis-testing.md` - Scientific method application, experimental validation
 - `evidence-based.md` - Evidence-based decision making, data-driven approaches
 - `decision-tracking.md` - Decision management, outcome tracking, decision quality
