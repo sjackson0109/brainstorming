@@ -35,15 +35,19 @@ python skill_counter.py --update
 python skill_counter.py --validate
 ```
 
-### 2. Updated `validate_repository.py`
-- Uses dynamic skill counting via `SkillCounter` class
-- Flexible minimum threshold (100 skills) instead of hard-coded limit
-- Validates README against actual skill count
+### 2. Validators check consistency, not counts
+- `validate_repository.py` counts skills via `SkillCounter`, checks that every reference is routed from `brainstorming/SKILL.md` and that every routed file exists, and checks the README against the actual count. There is no minimum number of skills.
+- `validate_skill.py` checks the built `brainstorming.skill` package: frontmatter present, every reference routed and every routed file packaged, all cross-links resolve, every file has the template's `**Load when:**` header, and the package matches the source folder.
 
-### 3. Updated CI/CD Workflow
-- `.github/workflows/skill-packaging.yml` now uses `skill_counter.py --validate`
-- Eliminates complex one-liner Python validation
-- ASCII-only output for cross-platform compatibility
+### 3. CI/CD workflows
+- `.github/workflows/skill-packaging.yml` uses `skill_counter.py --validate`, builds the package and runs `validate_skill.py`.
+- `.github/workflows/mermaid.yml` renders every ` ```mermaid ` block in `brainstorming/` and `docs/` with Mermaid and headless Chromium (`tools/mermaid-check/`, dependencies pinned in its lockfile). The job fails on any diagram that does not parse or render, and uploads a PNG of every diagram as the `mermaid-renders` artifact so layout can be reviewed by eye. Fences quoted inside a longer (````) or `~~~` fence are treated as examples and skipped.
+
+Run the diagram check locally:
+```bash
+cd tools/mermaid-check && npm ci && npx playwright install chromium && cd ../..
+node tools/mermaid-check/check.js --out mermaid-renders
+```
 
 ## Usage Workflow
 
@@ -71,7 +75,6 @@ The system automatically updates skill count references in:
 
 - **Main orchestrator**: `brainstorming/SKILL.md` description
 - **Documentation**: `docs/index.md`, `docs/user-guide.md`  
-- **Completion message**: `brainstorming/references/systems-thinking.md`
 - **CI/CD validation**: Workflow validates against actual count
 
 ## Implementation Details
@@ -99,7 +102,7 @@ class SkillCounter:
 1. Edit brainstorming/SKILL.md description
 2. Edit docs/index.md references  
 3. Edit docs/user-guide.md references
-4. Edit validate_repository.py thresholds
+4. Edit validator thresholds
 5. Edit workflow validation logic
 6. Update README.md if needed
 # 6+ files, high error risk
