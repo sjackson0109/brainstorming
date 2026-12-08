@@ -107,11 +107,14 @@ Yourdon/DeMarco DFD level 0 is the same picture: one process, external entities,
 flowchart LR
     guest["Guest"] -->|search and booking request| sys(("Booking platform"))
     sys -->|confirmation email| guest
-    staff["Hotel staff"] -->|rates and availability| sys
     sys -->|payment request| pay["Payment provider"]
     pay -->|payment result| sys
     sys -->|reservation| pms["Hotel PMS"]
+    sys ~~~ staff
+    staff["Hotel staff"] -->|rates and availability| sys
 ```
+
+Edge order drives the layout. If labels collide, reorder edges or add an invisible link (`a ~~~ b`) to move a node to the other side.
 
 Mermaid also has a native `C4Context` type (PlantUML-compatible syntax; older docs labelled it experimental, and layout is set by statement order, not automatic). Use it when the reader expects C4 notation and the renderer supports it:
 
@@ -123,7 +126,11 @@ C4Context
     System_Ext(pay, "Payment provider")
     Rel(guest, booking, "Searches and books")
     Rel(booking, pay, "Requests payment", "HTTPS")
+    UpdateRelStyle(guest, booking, $offsetX="-50", $offsetY="-35")
+    UpdateRelStyle(booking, pay, $offsetX="-40", $offsetY="-40")
 ```
+
+C4 relationship labels often sit on top of boxes; nudge them with `UpdateRelStyle(from, to, $offsetX, $offsetY)`.
 
 ### Process, sequence and state
 - **Flowchart:** `TD` for decision trees, `LR` for pipelines and context. Use `{Decision?}` diamonds only for real branches; label both exits.
