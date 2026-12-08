@@ -1,7 +1,7 @@
 # CMMC (Cybersecurity Maturity Model Certification)
 
 > **Load when:** a US defence contractor or subcontractor (or a supplier or service provider to one) is working out which CMMC level applies, how to scope Federal Contract Information (FCI) or Controlled Unclassified Information (CUI), how to prepare for a self-assessment or third-party assessment, or how to plan against the contract rollout.
-> **Not for:** general security programme design (→ `cybersecurity.md`), voluntary baselines (→ `cis-controls.md`), ISO/IEC 27001 (→ `iso-standards-compliance.md`), cloud architecture for its own sake (→ `cloud-migration.md`).
+> **Not for:** general security programme design (→ `cybersecurity.md`), voluntary baselines (→ `cis-controls.md`), ISO/IEC 27001 (→ `iso-standards-compliance.md`), cloud architecture for its own sake (→ `cloud-migration.md`), NIST catalogues in general, including SP 800-171 Rev. 3 (→ `nist-cybersecurity-frameworks.md`), FedRAMP for cloud providers (→ `fedramp-authorisation.md`).
 > **Boundary:** not legal advice. CMMC status and affirmations are representations to the US Government with False Claims Act exposure. For binding scoping, contract and affirmation decisions, recommend government-contracts counsel and, for assessment readiness, a CMMC Registered Practitioner or C3PAO.
 
 ## Opening questions
@@ -57,7 +57,7 @@ Classify every asset:
 
 Scoping levers:
 - **Enclave**: put CUI and the people who need it in a separate, smaller environment (often a government cloud tenant or VDI). Cheaper to assess, but only if the enclave boundary is real.
-- **External Service Providers**: an ESP that handles CUI or security protection data is in scope; it can bring its own CMMC assessment or be assessed within the client's scope. A **cloud service provider** storing CUI must be FedRAMP Moderate authorised or meet FedRAMP Moderate equivalency (DoD memo, December 2023: full Moderate baseline, third-party assessed, with a body of evidence the contractor can produce). Get the provider's customer responsibility matrix.
+- **External Service Providers**: an ESP that handles CUI or security protection data is in scope; it can bring its own CMMC assessment or be assessed within the client's scope. A **cloud service provider** storing CUI must be FedRAMP Moderate authorised (Class C "certified" under FedRAMP's Consolidated Rules for 2026) or meet FedRAMP Moderate equivalency (DoD memo, December 2023: full Moderate baseline, third-party assessed, with a body of evidence the contractor can produce). Get the provider's customer responsibility matrix.
 
 ## Idea-generation moves
 
@@ -88,4 +88,4 @@ Scoping levers:
 
 ## Related references
 
-`cybersecurity.md` · `cis-controls.md` · `cloud-migration.md` · `risk-management-frameworks.md` · `vulnerability-management-strategy.md`
+`cybersecurity.md` · `cis-controls.md` · `cloud-migration.md` · `risk-management-frameworks.md` · `vulnerability-management-strategy.md` · `fedramp-authorisation.md`

@@ -1,7 +1,7 @@
 # CIS Critical Security Controls
 
 > **Load when:** choosing, prioritising or gap-assessing a security baseline using the CIS Critical Security Controls (v8.1), sizing a programme by Implementation Group, or deciding how the CIS Controls relate to CIS Benchmarks and other frameworks.
-> **Not for:** broad security strategy or operating model (→ `cybersecurity.md`), ISO/IEC 27001 certification (→ `iso-standards-compliance.md`), patch and vulnerability programmes in depth (→ `vulnerability-management-strategy.md`), US defence supply-chain certification (→ `cmmc-cybersecurity.md`), enterprise risk frameworks (→ `risk-management-frameworks.md`).
+> **Not for:** broad security strategy or operating model (→ `cybersecurity.md`), ISO/IEC 27001 certification (→ `iso-standards-compliance.md`), patch and vulnerability programmes in depth (→ `vulnerability-management-strategy.md`), US defence supply-chain certification (→ `cmmc-cybersecurity.md`), enterprise risk frameworks (→ `risk-management-frameworks.md`), NIST CSF 2.0 profiles and SP 800-53 (→ `nist-cybersecurity-frameworks.md`).
 > **Boundary:** the CIS Controls are a voluntary best-practice framework, not a law or certification. If the user needs to prove compliance to a regulator, insurer or customer, check what that party actually requires.
 
 ## Opening questions
@@ -78,4 +78,4 @@ Ask one at a time and skip any the user has already answered.
 
 ## Related references
 
-`cybersecurity.md` · `vulnerability-management-strategy.md` · `iso-standards-compliance.md` · `risk-management-frameworks.md` · `security-operations-center.md`
+`cybersecurity.md` · `vulnerability-management-strategy.md` · `iso-standards-compliance.md` · `risk-management-frameworks.md` · `security-operations-center.md` · `nist-cybersecurity-frameworks.md`

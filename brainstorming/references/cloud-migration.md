@@ -1,7 +1,7 @@
 # Cloud Migration
 
 > **Load when:** deciding whether, what and how to move workloads to (or between, or out of) public cloud: portfolio assessment, choosing a migration strategy per workload, wave planning, landing zones, cloud cost and FinOps, exit planning, concentration risk, data residency and repatriation.
-> **Not for:** application design patterns and service decomposition (→ `software-architecture.md`), load and capacity modelling (→ `scalability-planning.md`), data platform design (→ `data-architecture.md`), delivery pipelines and team practices (→ `devops-culture.md`), cloud security testing (→ `cloud-penetration-testing.md`), EU financial-sector ICT third-party rules in depth (→ `dora-resilience.md`), Data Act legal analysis (→ `data-governance-act.md`).
+> **Not for:** application design patterns and service decomposition (→ `software-architecture.md`), load and capacity modelling (→ `scalability-planning.md`), data platform design (→ `data-architecture.md`), delivery pipelines and team practices (→ `devops-culture.md`), cloud security testing (→ `cloud-penetration-testing.md`), EU financial-sector ICT third-party rules in depth (→ `dora-resilience.md`), Data Act legal analysis (→ `data-governance-act.md`), FedRAMP, GovRAMP and government cloud assurance (→ `fedramp-authorisation.md`).
 > **Boundary:** contract, data-transfer and regulatory conclusions need the organisation's legal, procurement and (if regulated) compliance functions. Cloud pricing and provider features change monthly: treat any figure as a prompt to check, not a fact.
 
 ## Opening questions

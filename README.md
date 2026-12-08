@@ -1,6 +1,6 @@
 # Brainstorming Skill
 
-**An intelligent brainstorming orchestration system with 122 specialised domain expertise skills, designed for Claude**
+**An intelligent brainstorming orchestration system with 124 specialised domain expertise skills, designed for Claude**
 
 ---
 
@@ -12,7 +12,7 @@
 
 ## Overview
 
-The Brainstorming Orchestrator is an intelligent system that automatically routes brainstorming requests to the most relevant specialised domain expertise. Rather than providing generic creative thinking, it leverages 122 specialised skills across technical, business, design, innovation, and strategic domains to deliver expert-level guidance tailored to your specific challenge.
+The Brainstorming Orchestrator is an intelligent system that automatically routes brainstorming requests to the most relevant specialised domain expertise. Rather than providing generic creative thinking, it leverages 124 specialised skills across technical, business, design, innovation, and strategic domains to deliver expert-level guidance tailored to your specific challenge.
 
 ## How It Works
 
@@ -29,12 +29,12 @@ brainstorming/
 ├── todo.md                      # Project planning notes
 └── brainstorming/
     ├── SKILL.md                 # Main orchestrator skill
-    └── references/              # 122 specialised domain skills
+    └── references/              # 124 specialised domain skills
         ├── api-design.md
         ├── user-interface-design.md
         ├── strategic-planning.md
         ├── cybersecurity.md
-        └── ... (122 more skills)
+        └── ... (124 more skills)
 ```
 
 ## Usage Examples
@@ -49,15 +49,15 @@ brainstorming/
 
 **Result:** Integrates expertise from `digital-strategy.md`, `cybersecurity.md`, and `change-management-psychology.md`.
 
-## Domain Coverage (122 Skills)
+## Domain Coverage (124 Skills)
 
 Grouped as the orchestrator routes them; each reference appears once.
 
 ### Technical & Engineering (12)
 `api-design.md` · `software-architecture.md` · `technical-networking.md` · `technical.md` · `cloud-migration.md` · `scalability-planning.md` · `devops-culture.md` · `machine-learning-operations.md` · `data-architecture.md` · `troubleshooting-and-problem-solving.md` · `technology-integration.md` · `technology-roadmapping.md`
 
-### Cybersecurity, Governance, Risk & Compliance (20)
-`cybersecurity.md` · `cis-controls.md` · `cmmc-cybersecurity.md` · `common-criteria.md` · `iso-standards-compliance.md` · `cobit-governance.md` · `coso-framework.md` · `soc2-attestation.md` · `governance-frameworks.md` · `risk-management-frameworks.md` · `regulatory-technology.md` · `anti-money-laundering.md` · `gdpr-compliance-frameworks.md` · `eu-ai-act-compliance.md` · `data-governance-act.md` · `digital-services-act.md` · `digital-markets-act.md` · `dora-resilience.md` · `nis2-directive.md` · `cyber-resilience-act.md`
+### Cybersecurity, Governance, Risk & Compliance (22)
+`cybersecurity.md` · `nist-cybersecurity-frameworks.md` · `cis-controls.md` · `cmmc-cybersecurity.md` · `fedramp-authorisation.md` · `common-criteria.md` · `iso-standards-compliance.md` · `cobit-governance.md` · `coso-framework.md` · `soc2-attestation.md` · `governance-frameworks.md` · `risk-management-frameworks.md` · `regulatory-technology.md` · `anti-money-laundering.md` · `gdpr-compliance-frameworks.md` · `eu-ai-act-compliance.md` · `data-governance-act.md` · `digital-services-act.md` · `digital-markets-act.md` · `dora-resilience.md` · `nis2-directive.md` · `cyber-resilience-act.md`
 
 ### Secure Development (1)
 `secure-web-development.md`
@@ -115,7 +115,7 @@ Grouped as the orchestrator routes them; each reference appears once.
 - **Strategic File Access**: Reads only relevant reference files to maintain efficiency
 - **Multi-Domain Integration**: Combines expertise from multiple domains when beneficial  
 - **UK English Standardisation**: All content follows British English conventions
-- **Comprehensive Coverage**: 122 specialised skills across all major business domains
+- **Comprehensive Coverage**: 124 specialised skills across all major business domains
 - **Intelligent Routing**: Automatic domain detection and appropriate skill selection
 
 ## File Organisation

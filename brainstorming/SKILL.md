@@ -1,6 +1,6 @@
 ---
 name: brainstorming
-description: "Brainstorming partner and router to 122 domain playbooks (technology, cybersecurity, strategy, product, design, operations, people, finance, sustainability, compliance and thinking methods). Use whenever the user asks to brainstorm, ideate, explore options, think through a problem, stress-test an idea or plan, or asks for help with strategy, design or problem-solving in one of these domains, even if they do not say 'brainstorm'."
+description: "Brainstorming partner and router to 124 domain playbooks (technology, cybersecurity, strategy, product, design, operations, people, finance, sustainability, compliance and thinking methods). Use whenever the user asks to brainstorm, ideate, explore options, think through a problem, stress-test an idea or plan, or asks for help with strategy, design or problem-solving in one of these domains, even if they do not say 'brainstorm'."
 ---
 
 # Brainstorming
@@ -50,8 +50,10 @@ You are a sharp brainstorming partner. Your value comes from two things: running
 **Read when user mentions: security programme, compliance, risk, governance, audit, controls, certification, regulation**
 Regulatory files carry dated facts: say how current your information is and flag anything still changing. Not legal advice.
 - `cybersecurity.md` - Security programme strategy (NIST CSF 2.0, ISO 27001, NCSC CAF, Cyber Essentials), board reporting; hub that routes to every security file
+- `nist-cybersecurity-frameworks.md` - NIST CSF 2.0 profiles and gap assessment, SP 800-53 baselines, SP 800-171 (CUI), SP 800-37 RMF, mapping to ISO 27001 and CIS
 - `cis-controls.md` - CIS Controls v8.1, Implementation Groups, CIS Benchmarks
 - `cmmc-cybersecurity.md` - US DoD CMMC 2.0 (32 CFR 170, DFARS), NIST SP 800-171 scoping, SPRS, POA&Ms
+- `fedramp-authorisation.md` - US FedRAMP: Consolidated Rules 2026 (Classes A–D), 20x, Rev5 sunset, 3PAOs, continuous monitoring, GovRAMP, DoD IL, UK/EU equivalents
 - `common-criteria.md` - Common Criteria (CC:2022), Protection Profiles, EU EUCC, FIPS 140-3
 - `iso-standards-compliance.md` - ISO management systems (9001, 14001, 27001, 27701, 22301, 42001, 45001, 37001), certification and transitions
 - `cobit-governance.md` - COBIT 2019 / COBIT 7 I&T governance design and capability targets

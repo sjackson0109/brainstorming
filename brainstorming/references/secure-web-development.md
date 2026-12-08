@@ -12,7 +12,7 @@ Ask one at a time and skip any already answered.
 2. **Where is authorisation enforced?** Gateway, middleware, route handler or the data-access layer? "Only in middleware" is a red flag (see Next.js below).
 3. **Who are the users and tenants?** Single-tenant, multi-tenant SaaS, public sign-up, admin back office. Multi-tenancy makes cross-tenant access the top risk.
 4. **What data and what obligations?** Payment data (PCI DSS v4.0.1), personal data (UK/EU GDPR), health or regulated sectors; products sold in the EU with digital elements fall under the Cyber Resilience Act (vulnerability reporting from 11 September 2026; check current guidance).
-5. **What assurance target?** ASVS level (L1, L2 or L3), a customer security questionnaire, a pentest gate before launch, or SSDF attestation for US federal customers.
+5. **What assurance target?** ASVS level (L1, L2 or L3), a customer security questionnaire, a pentest gate before launch, or SSDF alignment for US federal customers (the common attestation form became optional when OMB M-26-05 rescinded M-22-18 in January 2026; some agencies still ask for it).
 6. **Sessions or tokens, and behind what?** Cookie sessions or bearer tokens; CDN, load balancer or reverse proxy in front (affects client IP, scheme and host trust).
 
 ## Frameworks and tools

@@ -22,7 +22,9 @@ Ask one at a time; the first answer often routes to a sibling file.
 |---|---|
 | Control baseline and prioritised safeguards | `cis-controls.md` |
 | ISO/IEC 27001 and other ISO management systems | `iso-standards-compliance.md` |
+| NIST CSF 2.0 profiles, SP 800-53, SP 800-171, RMF | `nist-cybersecurity-frameworks.md` |
 | US defence supply chain (CMMC, CUI) | `cmmc-cybersecurity.md` |
+| US federal cloud (FedRAMP, GovRAMP) | `fedramp-authorisation.md` |
 | Product evaluation (Common Criteria, EUCC) | `common-criteria.md` |
 | EU financial-sector ICT resilience and TLPT | `dora-resilience.md` |
 | EU NIS2 scope, security measures and incident reporting | `nis2-directive.md` |

@@ -1,7 +1,7 @@
 # Cloud Penetration Testing
 
 > **Load when:** planning, scoping or reviewing an authorised security assessment of AWS, Azure, Google Cloud or multi-cloud estates: IAM and identity attack paths, cloud control planes, Kubernetes and containers, serverless, storage exposure, or deciding how pentesting fits alongside CSPM and CIS Benchmark checks.
-> **Not for:** testing the web apps or APIs that run in the cloud (→ `web-application-penetration-testing.md`, `api-security-testing.md`); on-premises and internal network testing (→ `network-penetration-testing.md`); objective-led adversary emulation across people, process and technology (→ `red-team-operations-planning.md`); moving workloads to the cloud (→ `cloud-migration.md`).
+> **Not for:** testing the web apps or APIs that run in the cloud (→ `web-application-penetration-testing.md`, `api-security-testing.md`); on-premises and internal network testing (→ `network-penetration-testing.md`); objective-led adversary emulation across people, process and technology (→ `red-team-operations-planning.md`); moving workloads to the cloud (→ `cloud-migration.md`), compliance certification such as FedRAMP (→ `fedramp-authorisation.md`).
 > **Boundary:** authorised testing only. Confirm written authorisation from the account or tenant owner, scope and rules of engagement before test detail, and check the provider's current penetration testing policy. Unauthorised access is an offence (UK Computer Misuse Act 1990, US CFAA). Stay at methodology level: no working exploit chains or evasion recipes against systems the user does not own.
 
 ## Opening questions
