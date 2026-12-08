@@ -1,6 +1,6 @@
 ---
 name: brainstorming
-description: "Brainstorming partner and router to 124 domain playbooks (technology, cybersecurity, strategy, product, design, operations, people, finance, sustainability, compliance and thinking methods). Use whenever the user asks to brainstorm, ideate, explore options, think through a problem, stress-test an idea or plan, or asks for help with strategy, design or problem-solving in one of these domains, even if they do not say 'brainstorm'."
+description: "Brainstorming partner and router to 127 domain playbooks (technology, cybersecurity, strategy, product, design, operations, people, finance, sustainability, compliance and thinking methods). Use whenever the user asks to brainstorm, ideate, explore options, think through a problem, stress-test an idea or plan, or asks for help with strategy, design or problem-solving in one of these domains, even if they do not say 'brainstorm'."
 ---
 
 # Brainstorming
@@ -55,6 +55,7 @@ Regulatory files carry dated facts: say how current your information is and flag
 - `cmmc-cybersecurity.md` - US DoD CMMC 2.0 (32 CFR 170, DFARS), NIST SP 800-171 scoping, SPRS, POA&Ms
 - `fedramp-authorisation.md` - US FedRAMP: Consolidated Rules 2026 (Classes A–D), 20x, Rev5 sunset, 3PAOs, continuous monitoring, GovRAMP, DoD IL, UK/EU equivalents
 - `common-criteria.md` - Common Criteria (CC:2022), Protection Profiles, EU EUCC, FIPS 140-3
+- `pci-dss.md` - PCI DSS v4.0.1: scoping and segmentation, SAQs vs ROC, payment-page script controls, customised approach, scope reduction
 - `iso-standards-compliance.md` - ISO management systems (9001, 14001, 27001, 27701, 22301, 42001, 45001, 37001), certification and transitions
 - `cobit-governance.md` - COBIT 2019 / COBIT 7 I&T governance design and capability targets
 - `coso-framework.md` - COSO internal control (2013) and ERM (2017), SOX 404, UK Code Provision 29
@@ -64,9 +65,11 @@ Regulatory files carry dated facts: say how current your information is and flag
 - `regulatory-technology.md` - RegTech and SupTech, AML, compliance automation, ML explainability in compliance
 - `anti-money-laundering.md` - AML/CFT programmes: risk-based approach, CDD/EDD, sanctions, transaction monitoring, UK MLRs, EU AMLR/AMLA, US BSA, crypto
 - `gdpr-compliance-frameworks.md` - EU and UK GDPR, Data (Use and Access) Act 2025, DPIAs, breach and DSAR clocks, international transfers
+- `hipaa-compliance.md` - US HIPAA: covered entities and business associates, Privacy/Security/Breach rules, 2026 changes, health apps outside HIPAA, state health-data laws
 - `eu-ai-act-compliance.md` - EU AI Act roles, risk tiers, prohibitions, GPAI, application timeline (incl. 2026 Digital Omnibus)
 - `data-governance-act.md` - EU Data Governance Act and Data Act (data sharing, intermediaries, connected-product data)
 - `digital-services-act.md` - EU DSA obligations by tier (hosting, platforms, VLOPs), content moderation, transparency
+- `uk-online-safety-act.md` - UK Online Safety Act: in-scope services, illegal-harms and child-safety risk assessments, age assurance, categorisation, Ofcom enforcement
 - `digital-markets-act.md` - EU DMA gatekeeper designation and obligations; position of business users and rivals
 - `dora-resilience.md` - EU Digital Operational Resilience Act (financial-sector ICT risk, incident reporting, TLPT, third-party oversight)
 - `nis2-directive.md` - EU NIS2 Directive: scope test, essential vs important entities, Art. 21 measures, 24h/72h reporting, management liability, UK NIS and CS&R Bill

@@ -1,7 +1,7 @@
 # Social Media Analytics
 
 > **Load when:** planning what to measure on owned social channels, designing social listening or share-of-voice tracking, working out what platform data can actually be obtained, or judging whether social signals mean anything for a business decision.
-> **Not for:** writing social content and running growth campaigns (→ `writing-and-communication.md`, `e-commerce-growth.md`), broader competitor research (→ `competitive-intelligence.md`), handling a live reputational crisis (→ `crisis-management.md`), customer journey and feedback programmes (→ `customer-experience.md`), EU platform regulation itself (→ `digital-services-act.md`).
+> **Not for:** writing social content and running growth campaigns (→ `writing-and-communication.md`, `e-commerce-growth.md`), broader competitor research (→ `competitive-intelligence.md`), handling a live reputational crisis (→ `crisis-management.md`), customer journey and feedback programmes (→ `customer-experience.md`), EU platform regulation itself (→ `digital-services-act.md`), UK platform regulation (→ `uk-online-safety-act.md`).
 > **Boundary:** collecting and profiling people's posts is personal-data processing. Raise data protection and platform terms before designing scraping, profiling or monitoring of individuals; do not help monitor employees' personal accounts or build tools to target or harass individuals.
 
 ## Opening questions

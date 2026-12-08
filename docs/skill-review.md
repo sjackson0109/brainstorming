@@ -54,7 +54,7 @@ These are worth fixing before any wider rewrite.
 | Missing current versions | OWASP Top 10:2025, ASVS 5.0, CVSS 4.0, WCAG 2.2, NIST CSF 2.0, OWASP MASVS v2. |
 
 ### Coverage gaps found during cluster 1
-None of these has a reference file, but rewritten files already cite them. Candidates for new references: **NIS2**, the **EU Cyber Resilience Act** (`vulnerability-management-strategy.md` currently carries its reporting duties), **NIST CSF 2.0 / SP 800-171**, **SOC 2**, **FedRAMP**, **AML and financial crime**, and the **UK Online Safety Act**.
+**Resolved (Dec 2026).** Nine new references now fill these gaps, plus two more found while adding them: `nis2-directive.md`, `cyber-resilience-act.md`, `nist-cybersecurity-frameworks.md`, `soc2-attestation.md`, `fedramp-authorisation.md`, `anti-money-laundering.md`, `uk-online-safety-act.md`, `pci-dss.md` and `hipaa-compliance.md`. Each is routed from the router and linked from its neighbours' Not-for and Related lines. The router also has a fallback for any future gap: it says that no playbook exists and builds one live in the template's shape rather than forcing a loose match.
 
 ## Priority 2: consolidation proposal (150 → about 115 files)
 

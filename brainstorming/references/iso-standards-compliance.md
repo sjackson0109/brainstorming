@@ -1,7 +1,7 @@
 # ISO Management System Standards
 
 > **Load when:** choosing, scoping, integrating or planning certification to ISO management system standards (quality, environment, information security, privacy, continuity, AI, health and safety, anti-bribery), or planning a transition to a new edition.
-> **Not for:** security control catalogues (→ `cis-controls.md`), product security evaluation (→ `common-criteria.md`), US defence supply chain (→ `cmmc-cybersecurity.md`), EU AI Act obligations (→ `eu-ai-act-compliance.md`), GDPR duties (→ `gdpr-compliance-frameworks.md`), quality testing practice (→ `quality-assurance.md`), ESG reporting (→ `sustainability-frameworks.md`), SOC reports and attestation scoping (→ `soc2-attestation.md`), NIS2 obligations (→ `nis2-directive.md`), NIST CSF and SP 800-53 (→ `nist-cybersecurity-frameworks.md`).
+> **Not for:** security control catalogues (→ `cis-controls.md`), product security evaluation (→ `common-criteria.md`), US defence supply chain (→ `cmmc-cybersecurity.md`), EU AI Act obligations (→ `eu-ai-act-compliance.md`), GDPR duties (→ `gdpr-compliance-frameworks.md`), quality testing practice (→ `quality-assurance.md`), ESG reporting (→ `sustainability-frameworks.md`), SOC reports and attestation scoping (→ `soc2-attestation.md`), NIS2 obligations (→ `nis2-directive.md`), NIST CSF and SP 800-53 (→ `nist-cybersecurity-frameworks.md`), payment card security (→ `pci-dss.md`).
 > **Boundary:** not certification or legal advice. Editions and transition dates change; tell the user to confirm them with their certification body (CB) or accreditation body before committing to a plan.
 
 ## Opening questions

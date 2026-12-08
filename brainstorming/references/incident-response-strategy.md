@@ -91,4 +91,4 @@ Decide these before an incident, in writing:
 
 ## Related references
 
-`security-operations-center.md` · `digital-forensics-analysis.md` · `dora-resilience.md` · `crisis-management.md` · `gdpr-compliance-frameworks.md`
+`security-operations-center.md` · `digital-forensics-analysis.md` · `dora-resilience.md` · `crisis-management.md` · `gdpr-compliance-frameworks.md` · `hipaa-compliance.md`

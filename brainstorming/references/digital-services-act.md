@@ -1,7 +1,7 @@
 # Digital Services Act
 
 > **Load when:** scoping or designing compliance with the EU Digital Services Act (Regulation (EU) 2022/2065) for an intermediary, hosting service, online platform, marketplace or search engine: notice-and-action, moderation and appeals, ad and recommender transparency, protection of minors, or VLOP/VLOSE systemic-risk work.
-> **Not for:** gatekeeper competition obligations (→ `digital-markets-act.md`), personal-data processing and consent (→ `gdpr-compliance-frameworks.md`), AI system classification (→ `eu-ai-act-compliance.md`), platform business models and growth (→ `platform-strategy.md`).
+> **Not for:** gatekeeper competition obligations (→ `digital-markets-act.md`), personal-data processing and consent (→ `gdpr-compliance-frameworks.md`), AI system classification (→ `eu-ai-act-compliance.md`), platform business models and growth (→ `platform-strategy.md`), UK online safety duties (→ `uk-online-safety-act.md`).
 > **Boundary:** a brainstorming aid, not legal advice. Service classification, VLOP designation challenges and enforcement responses need qualified EU counsel. Enforcement practice and guidance are moving fast: flag date-sensitivity and tell the user to check the Commission's DSA pages for current status.
 
 ## Opening questions
@@ -45,7 +45,7 @@ Notice received (Art. 16) → triage (trusted-flagger priority on platforms) →
 - Check the Commission's current VLOP/VLOSE list before assuming a competitor's status.
 
 ### Neighbouring regimes to check
-- **UK Online Safety Act 2023** (Ofcom): illegal-content duties enforceable from 17 March 2025, children's safety duties from 25 July 2025. Different concepts (risk assessments by harm type, age assurance); do not assume DSA compliance covers it.
+- **UK Online Safety Act 2023** (Ofcom; → `uk-online-safety-act.md`): illegal-content duties enforceable from 17 March 2025, children's safety duties from 25 July 2025. Different concepts (risk assessments by harm type, age assurance); do not assume DSA compliance covers it.
 - **GDPR** for profiling, minors' data and ad targeting; **AVMSD** for video-sharing platforms; **Terrorist Content Online Regulation** (one-hour removal orders); **P2B Regulation** for business-user terms; **DMA** where the provider is also a gatekeeper.
 
 ## Idea-generation moves
@@ -79,4 +79,4 @@ Notice received (Art. 16) → triage (trusted-flagger priority on platforms) →
 
 ## Related references
 
-`digital-markets-act.md` · `gdpr-compliance-frameworks.md` · `eu-ai-act-compliance.md` · `platform-strategy.md` · `regulatory-technology.md`
+`digital-markets-act.md` · `gdpr-compliance-frameworks.md` · `eu-ai-act-compliance.md` · `platform-strategy.md` · `regulatory-technology.md` · `uk-online-safety-act.md`

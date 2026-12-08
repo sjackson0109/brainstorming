@@ -1,7 +1,7 @@
 # Risk Management Frameworks
 
 > **Load when:** building or fixing an enterprise or project risk process: choosing a framework, writing risk statements, setting appetite and tolerances, assessing and quantifying risk, designing key risk indicators (KRIs) and continuous risk monitoring.
-> **Not for:** board structures and decision rights (→ `governance-frameworks.md`), internal control design and testing (→ `coso-framework.md`), financial stress tests and scenario models (→ `financial-modelling-stress-testing.md`, `scenario-modelling.md`), running a live crisis (→ `crisis-management.md`), EU financial-sector ICT risk rules (→ `dora-resilience.md`), financial-crime and AML programme design (→ `anti-money-laundering.md`).
+> **Not for:** board structures and decision rights (→ `governance-frameworks.md`), internal control design and testing (→ `coso-framework.md`), financial stress tests and scenario models (→ `financial-modelling-stress-testing.md`, `scenario-modelling.md`), running a live crisis (→ `crisis-management.md`), EU financial-sector ICT risk rules (→ `dora-resilience.md`), financial-crime and AML programme design (→ `anti-money-laundering.md`), HIPAA Security Rule risk analysis (→ `hipaa-compliance.md`).
 > **Boundary:** "dynamic risk assessment" has a specific UK operational meaning (see below). If the user means on-scene safety decisions, stay with general principles and point them to their service's own procedures and competent safety advisers; do not improvise safety-critical procedures.
 
 ## Opening questions

@@ -31,6 +31,8 @@ Ask one at a time; the first answer often routes to a sibling file.
 | EU Cyber Resilience Act (making products with digital elements) | `cyber-resilience-act.md` |
 | SOC 2 / SOC 1 attestation reports | `soc2-attestation.md` |
 | Personal data protection duties | `gdpr-compliance-frameworks.md` |
+| US health data (HIPAA) | `hipaa-compliance.md` |
+| Payment card security (PCI DSS) | `pci-dss.md` |
 | AI system obligations under EU law | `eu-ai-act-compliance.md` |
 | Enterprise risk methods, appetite, quantification | `risk-management-frameworks.md` |
 | Governance structures; IT governance; internal control | `governance-frameworks.md` · `cobit-governance.md` · `coso-framework.md` |

@@ -1,7 +1,7 @@
 # GDPR and UK GDPR
 
 > **Load when:** designing, reviewing or troubleshooting how an organisation processes personal data under the EU GDPR (Regulation (EU) 2016/679) or the UK GDPR as amended by the Data (Use and Access) Act 2025: lawful basis, DPIAs, breaches, subject requests, international transfers, vendor terms.
-> **Not for:** AI-specific obligations (→ `eu-ai-act-compliance.md`), public-sector data re-use, data intermediaries and connected-device data sharing (→ `data-governance-act.md`), security control design (→ `cybersecurity.md`, `incident-response-strategy.md`), general data-platform design (→ `data-architecture.md`), compliance tooling (→ `regulatory-technology.md`).
+> **Not for:** AI-specific obligations (→ `eu-ai-act-compliance.md`), public-sector data re-use, data intermediaries and connected-device data sharing (→ `data-governance-act.md`), security control design (→ `cybersecurity.md`, `incident-response-strategy.md`), general data-platform design (→ `data-architecture.md`), compliance tooling (→ `regulatory-technology.md`), US health privacy (→ `hipaa-compliance.md`), age-assurance duties under UK online safety law (→ `uk-online-safety-act.md`).
 > **Boundary:** not legal advice. For binding decisions, enforcement contact or litigation, recommend a qualified data protection lawyer or the organisation's DPO. EU and UK rules diverged in 2025–26 and EU reform proposals are live: date your statements and flag them.
 
 ## Opening questions
@@ -94,4 +94,4 @@ RoPA (Art. 30); processor contracts with Art. 28(3) terms and sub-processor appr
 
 ## Related references
 
-`eu-ai-act-compliance.md` · `data-governance-act.md` · `incident-response-strategy.md` · `vendor-management.md` · `regulatory-technology.md`
+`eu-ai-act-compliance.md` · `data-governance-act.md` · `incident-response-strategy.md` · `vendor-management.md` · `regulatory-technology.md` · `hipaa-compliance.md`
