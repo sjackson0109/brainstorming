@@ -1,162 +1,85 @@
 # Zero-Waste Design
 
-## Purpose
-Zero-waste design provides systematic approaches to creating products, services, and systems that eliminate waste throughout their entire lifecycle by designing out waste and pollution, keeping products and materials in use, and regenerating natural systems. This brainstorming skill enables teams to develop circular design solutions that minimise environmental impact, maximise resource efficiency, and create sustainable value through innovative design thinking and regenerative practices.
+> **Load when:** designing products, packaging, services or operations to eliminate waste: circular business models, material choice, design for disassembly and repair, end-of-life ownership, and the EU and UK rules that now drive them (ESPR, Digital Product Passport, packaging EPR, right to repair).
+> **Not for:** corporate reporting and greenwashing law in general (→ `sustainability-frameworks.md`), assessing an energy or industrial technology (→ `cleantech.md`), logistics and supplier network design (→ `supply-chain-optimisation.md`), farm and food waste at source (→ `agtech-agriculture.md`).
+> **Boundary:** regulatory dates are as at December 2026 and many depend on delegated acts still being adopted. Flag them for confirmation before a product or compliance decision.
 
-## Core Capabilities
-- **Circular Design Principles and Philosophy**: Understanding and application of circular economy principles that design out waste and keep materials in continuous productive use
-- **Lifecycle Waste Assessment and Prevention**: Comprehensive analysis of waste generation across product and service lifecycles with strategies for prevention at each stage
-- **Material Selection and Optimisation**: Strategic selection of materials that support zero-waste objectives including renewable, recyclable, and biodegradable options
-- **Design for Disassembly and Circularity**: Creating designs that facilitate easy disassembly, component recovery, and material reuse at end-of-life
-- **Process Redesign and Optimisation**: Redesigning production and service processes to eliminate waste streams and maximise resource efficiency
-- **Regenerative Design Approaches**: Moving beyond sustainability to regenerative design that actively improves environmental and social systems
-- **Stakeholder Engagement and Education**: Building stakeholder awareness and engagement to support zero-waste objectives throughout the value chain
-- **Innovation and Alternative Solution Development**: Developing innovative solutions that replace waste-generating practices with regenerative alternatives
+## Opening questions
 
-## Implementation Framework
+Ask one at a time; skip what is known.
 
-### Waste Assessment and Analysis
-- **Comprehensive Waste Audit**: Thorough assessment of current waste generation across all operations, products, and services
-- **Lifecycle Impact Analysis**: Analysis of environmental impact and waste generation throughout complete product and service lifecycles
-- **Root Cause Identification**: Identification of fundamental causes of waste generation including design flaws, process inefficiencies, and system gaps
-- **Opportunity Mapping and Prioritisation**: Mapping waste elimination opportunities with prioritisation based on impact potential and feasibility
+1. **Which waste stream matters most** by mass, cost, environmental impact or visibility? Start with the biggest, not the easiest.
+2. **Who owns the product at end of life today,** and who could? Ownership drives incentives.
+3. **What is the product's real failure mode:** it breaks, wears out, goes out of fashion, or becomes obsolete through software?
+4. **Which markets do you sell into,** and which product groups? This sets EU ESPR, PPWR, EPR and repair obligations.
+5. **What claim do you want to make** ("zero waste", "recyclable", "compostable")? Claims carry legal risk.
 
-### Design Strategy and Innovation
-- **Circular Design Framework Development**: Creation of design frameworks that embed circular economy principles into all design decisions
-- **Alternative Material Research and Selection**: Research and evaluation of alternative materials that support zero-waste objectives
-- **Innovation and Technology Integration**: Integration of innovative technologies and approaches that enable zero-waste solutions
-- **Regenerative Design Integration**: Incorporation of regenerative design principles that create positive environmental and social impact
+## Frameworks and tools
 
-### Implementation and System Design
-- **Process Redesign and Optimisation**: Comprehensive redesign of processes to eliminate waste generation and maximise resource efficiency
-- **Supply Chain Transformation**: Transformation of supply chains to support zero-waste objectives including supplier engagement and collaboration
-- **Product and Service Redesign**: Redesign of products and services to eliminate waste and enable circular business models
-- **Infrastructure and System Development**: Development of infrastructure and systems that support zero-waste operations
+### Definitions to fix first
+- **Zero Waste International Alliance (ZWIA) definition:** "The conservation of all resources by means of responsible production, consumption, reuse, and recovery of products, packaging, and materials without burning and with no discharges to land, water, or air that threaten the environment or human health." Under it, incineration with energy recovery is **not** zero waste.
+- "Zero waste to landfill" is a narrower operational claim and often relies on incineration. Say which one the user means.
 
-### Measurement and Continuous Improvement
-- **Zero-Waste Performance Measurement**: Implementation of measurement systems that track progress toward zero-waste objectives
-- **Continuous Improvement Process**: Establishment of continuous improvement processes that drive ongoing waste reduction and elimination
-- **Innovation and Learning Integration**: Integration of innovation and learning processes that drive continuous advancement of zero-waste capabilities
-- **Stakeholder Engagement and Education**: Ongoing stakeholder engagement and education that builds support for zero-waste objectives
+### Waste hierarchy and R-ladder
+- **Waste hierarchy** (EU Waste Framework Directive 2008/98/EC; UK equivalent): prevention → preparing for reuse → recycling → other recovery (including energy) → disposal.
+- **R-ladder (9R)**, widely used in Dutch circular-economy policy research: R0 Refuse, R1 Rethink, R2 Reduce, R3 Reuse, R4 Repair, R5 Refurbish, R6 Remanufacture, R7 Repurpose, R8 Recycle, R9 Recover (energy).
+- **How to use:** generate at least one option per rung, highest first. Recycling is the last material option, not the first idea.
 
-## Industry Applications
+### Circular economy: Ellen MacArthur Foundation
+- **Three principles:** eliminate waste and pollution; circulate products and materials at their highest value; regenerate nature.
+- **Butterfly diagram:** a *technical cycle* (share, maintain and prolong, reuse and redistribute, refurbish and remanufacture, recycle; inner loops preserve more value) and a *biological cycle* (cascade, anaerobic digestion or composting, return nutrients). Place every material in one cycle; materials that mix both (coated paper, blended textiles) are a design problem.
+- **ISO 59004:2024, ISO 59010:2024 and ISO 59020:2024** give circular-economy vocabulary and principles, business model guidance, and measurement of circularity.
 
-### Manufacturing and Production
-- **Zero-Waste Manufacturing**: Manufacturing process redesign to eliminate production waste including material waste, energy waste, and by-product elimination
-- **Circular Product Design**: Product design that enables complete material recovery and reuse including modular design and material passports
-- **Industrial Symbiosis**: Creating industrial ecosystems where waste outputs from one process become inputs for another
+### Design for disassembly and repair checklist
+- Reversible fasteners (screws, clips) over adhesives and welds; standard tool types.
+- Mono-materials or easily separated materials; mark polymer types.
+- Modular wear parts and batteries replaceable by users or independent repairers.
+- Spare parts and repair information available for the product's expected life.
+- Software support long enough that the hardware is not obsoleted early.
+- Score each design on time to disassemble key components and the share of mass recoverable as clean streams.
 
-### Food and Agriculture
-- **Zero-Waste Food Systems**: Food system design that eliminates food waste including improved distribution, packaging elimination, and composting systems
-- **Regenerative Agriculture**: Agricultural practices that rebuild soil health, increase biodiversity, and sequester carbon while producing food
-- **Circular Food Packaging**: Packaging design that eliminates single-use materials and enables reuse, recycling, or composting
+### Circular business models
+Product-as-a-service and leasing, take-back and resale, refurbishment, refill and reuse systems, sharing platforms. For each, ask: who owns the asset, who pays for reverse logistics, and does the margin survive the return rate?
 
-### Fashion and Textiles
-- **Circular Fashion Design**: Clothing design that enables endless material loops including design for durability, repairability, and recyclability
-- **Zero-Waste Pattern Making**: Pattern design techniques that eliminate fabric waste during production
-- **Textile Innovation and Alternatives**: Development of innovative textile materials that support circular and regenerative production
+### Regulatory drivers (December 2026; verify)
+- **EU Ecodesign for Sustainable Products Regulation (ESPR)**, Regulation (EU) 2024/1781, in force July 2024: product-group delegated acts set durability, repairability, recycled content and information requirements. **Ban on destroying unsold apparel and footwear** applies to large companies from 19 July 2026 (medium companies later).
+- **Digital Product Passport:** the EU DPP registry became operational on 20 July 2026. The iron and steel delegated act is indicated for late 2026 and textiles, tyres and aluminium for 2027; battery passports become mandatory on 18 February 2027 under the Batteries Regulation (EU) 2023/1542. The Commission calls these dates indicative.
+- **EU Packaging and Packaging Waste Regulation (PPWR)**, Regulation (EU) 2025/40, applying from 12 August 2026, with recyclability, recycled-content, reuse and minimisation targets phasing in to 2030 and beyond.
+- **Right to Repair Directive (EU) 2024/1799:** member states apply it from 31 July 2026. Manufacturers of listed products (e.g. washing machines, phones, vacuum cleaners) must offer repair beyond warranty at a reasonable price and must not block independent repair; the legal guarantee is extended when consumers choose repair.
+- **UK packaging EPR:** producers have paid PackUK disposal fees since 2025; from 2026–27 fees are modulated by recyclability (red at 1.2× amber, rising to 1.6× and 2.0× in following years). A drinks-container deposit return scheme is planned from October 2027; check current status.
+- **Claims:** "recyclable", "biodegradable" and "compostable" claims fall under the EU Empowering Consumers Directive (from 27 September 2026) and the UK CMA Green Claims Code.
 
-### Construction and Built Environment
-- **Zero-Waste Construction**: Construction approaches that eliminate construction and demolition waste through prefabrication, modular design, and material recovery
-- **Circular Building Design**: Building design that enables material recovery and reuse at end-of-life including design for disassembly
-- **Regenerative Architecture**: Architecture that creates positive environmental impact including energy generation, carbon sequestration, and biodiversity enhancement
+### Life-cycle check
+Use ISO 14040/14044 LCA (see `cleantech.md`) when a circular option may shift burden: a reusable container needs enough trips to beat single use; a lighter mixed-material pouch may be less recyclable than a heavier mono-material one.
 
-### Technology and Electronics
-- **Circular Electronics Design**: Electronic product design that enables complete component recovery and material reuse
-- **E-Waste Elimination**: System design that eliminates electronic waste through product-as-a-service models and component standardisation
-- **Green Technology Innovation**: Technology development that supports zero-waste objectives across other industries
+## Idea-generation moves
 
-## Technology Integration
+- **Climb the ladder:** for the target waste stream, one idea per R, starting from Refuse.
+- **Delete the part:** which component could disappear entirely if the product were designed for its actual use?
+- **Own it forever:** "If we owned this product for its whole life and paid for its disposal, what would we change?"
+- **Next user's view:** design for the repairer, refurbisher or recycler as a user; interview one.
+- **Waste as feedstock:** who nearby could use this stream as input (industrial symbiosis)?
+- **Service swap:** could the customer buy the outcome (clean clothes, light, mobility) instead of the product?
 
-### Design and Modelling Tools
-- **Circular Design Software**:  specialised design tools that incorporate circular economy principles and waste elimination guidelines
-- **Lifecycle Assessment Platforms**: LCA software that evaluates environmental impact and waste generation across product lifecycles
-- **Material Database and Selection**: Comprehensive databases of sustainable materials with waste impact analysis and selection guidance
+## Challenge and pitfalls
 
-### Waste Tracking and Analytics
-- **Waste Management Analytics**: Analytics platforms that track waste generation and identify elimination opportunities
-- **Material Flow Analysis**: Systems that analyse material flows and identify opportunities for circular resource utilisation
-- **Performance Monitoring Dashboard**: Real-time tracking of zero-waste performance including waste elimination progress and resource efficiency
+- **Recycling-first thinking.** It preserves the least value and depends on infrastructure that may not exist.
+- **Biodegradable is not circular.** Many "compostable" plastics need industrial composting, contaminate recycling streams and break down poorly in the open.
+- **Take-back without volumes.** Reverse logistics at low return rates can cost more and emit more than the waste saved.
+- **Durability nobody values.** Long-life products fail commercially if fashion or software drives replacement; tackle the obsolescence driver.
+- **Shifting burden** from waste to energy, water or transport; check with LCA.
+- **Claims exposure:** "zero waste" or "100% recyclable" without evidence of real-world collection and recycling.
+- **Challenge the premise:** is the product needed at all, or is the waste a symptom of the business model?
+- **Red-team question:** "Where does this product physically end up in five years, and who will have paid for that?"
 
-### Innovation and Collaboration Platforms
-- **Innovation Management Systems**: Platforms that facilitate innovation development for zero-waste solutions including ideation and testing
-- **Collaboration and Partnership Platforms**: Tools that enable collaboration with suppliers, customers, and partners for circular economy implementation
-- **Knowledge Sharing and Learning**: Platforms that share zero-waste best practices and enable continuous learning across organisations
+## Output shapes
 
-### Automation and Optimisation
-- **Process Optimisation Software**: Automation tools that optimise processes for zero-waste performance including resource utilisation and waste prevention
-- **Supply Chain Optimisation**: Supply chain management tools that optimise for circular resource flows and waste elimination
-- **Smart Systems and IoT**: IoT integration that enables real-time monitoring and optimisation of resource utilisation and waste prevention
+- **Material flow map** (Mermaid flowchart or Sankey-style table) from inputs to every end-of-life route, with tonnages.
+- **R-ladder option table:** rung, idea, waste avoided, cost, feasibility, owner.
+- **Design-for-disassembly scorecard** per product variant.
+- **Regulatory timeline:** obligation, product group, market, date, status (adopted / indicative).
+- **Claims risk check:** claim, evidence, rule, verdict.
 
-## Performance Measurement
+## Related references
 
-### Waste Elimination Metrics
-- **Waste Diversion Rates**: Measurement of waste diverted from landfills including recycling, composting, and reuse rates
-- **Zero-Waste Achievement**: Progress toward true zero-waste including elimination of landfill disposal and incineration
-- **Material Recovery and Circularity**: Measurement of material recovery rates and circular material utilisation
-
-### Resource Efficiency and Conservation
-- **Resource Efficiency Ratios**: Assessment of resource utilisation efficiency including material efficiency, energy efficiency, and water efficiency
-- **Material Footprint Reduction**: Measurement of overall material footprint reduction including virgin material consumption
-- **Regenerative Impact Assessment**: Assessment of positive environmental impact including carbon sequestration, biodiversity enhancement, and ecosystem restoration
-
-### Economic and Business Impact
-- **Cost Savings and Value Creation**: Financial benefits achieved through zero-waste design including cost savings and new revenue opportunities
-- **Circular Business Model Performance**: Performance of circular business models including product-as-a-service and material recovery revenues
-- **Innovation and Competitive Advantage**: Assessment of innovation achievements and competitive advantages gained through zero-waste design
-
-### Stakeholder and Social Impact
-- **Stakeholder Engagement and Satisfaction**: Engagement levels and satisfaction of stakeholders including customers, employees, and communities
-- **Social Impact and Community Benefits**: Assessment of social benefits including job creation, community development, and social equity
-- **Brand and Reputation Enhancement**: Brand value and reputation improvement achieved through zero-waste leadership
-
-## Success Factors
-
-### Design Thinking and Innovation Culture
-- **Systems Thinking and Holistic Approach**: Systems thinking approach that considers entire lifecycles and ecosystem impacts
-- **Innovation and Experimentation Culture**: Organisational culture that supports innovation and experimentation with zero-waste solutions
-- **Cross-Disciplinary Collaboration**: Collaboration across disciplines including design, engineering, environmental science, and business
-
-### Leadership and Strategic Commitment
-- **Executive Leadership and Vision**: Strong executive leadership with clear vision and commitment to zero-waste objectives
-- **Long-term Strategic Planning**: Long-term strategic planning that integrates zero-waste objectives into core business strategy
-- **Resource Investment and Allocation**: Adequate investment in zero-waste initiatives including technology, research, and capability development
-
-### Stakeholder Engagement and Partnerships
-- **Supply Chain Collaboration**: Strong collaboration with suppliers and partners to implement circular economy principles throughout value chains
-- **Customer Education and Engagement**: Effective customer education and engagement that builds support for zero-waste products and services
-- **Community and Ecosystem Development**: Development of broader community and ecosystem support for circular economy implementation
-
-### Technical Capabilities and Expertise
-- **Circular Design Expertise**: Deep expertise in circular design principles and zero-waste design methodologies
-- **Material Science and Innovation**: Understanding of materials science and material innovation that enables circular solutions
-- **Technology Integration and Automation**: Capabilities for integrating technology solutions that support zero-waste objectives
-
-## Advanced Features
-
-### AI-Enhanced Circular Design Intelligence
-- **Intelligent Material Optimisation**: AI-powered systems that optimise material selection and usage for zero-waste performance
-- **Predictive Waste Prevention**: Machine learning models that predict waste generation and recommend prevention strategies
-- **Automated Circular Design**: AI systems that automatically generate design alternatives optimised for circular economy principles
-
-### Advanced Material Innovation
-- **Bio-Based Material Development**: Development of bio-based and biodegradable materials that support zero-waste objectives
-- **Molecular Recycling and Recovery**: Advanced recycling technologies that enable molecular-level material recovery and reuse
-- **Smart Materials and Adaptive Design**: Smart materials that adapt to usage conditions and enable extended product lifecycles
-
-### Ecosystem Integration and Platforms
-- **Circular Economy Platforms**: Digital platforms that connect circular economy participants and enable resource sharing and exchange
-- **Blockchain Material Tracking**: Blockchain technology for tracking materials throughout circular economy systems and ensuring authenticity
-- **Global Circular Networks**: International networks and platforms that enable global circular economy participation and resource optimisation
-
-### Regenerative Technology Integration
-- **Carbon Capture and Sequestration**: Integration of carbon capture technologies that turn products into carbon sinks
-- **Biodiversity Enhancement Technologies**: Technologies that actively enhance biodiversity and ecosystem health through design
-- **Renewable Energy Integration**: Full integration of renewable energy systems that support zero-waste and positive impact objectives
-
-### Future Zero-Waste Technologies
-- **Nanotechnology Applications**: Application of nanotechnology for precision material control and waste elimination
-- **Biotechnology and Synthetic Biology**: Use of biotechnology for creating materials and processes that actively regenerate natural systems
-- **Quantum-Enhanced optimisation**: Future applications of quantum computing for optimising complex circular economy systems
-
-This zero-waste design skill provides organisations with comprehensive capabilities to eliminate waste, create circular value loops, and design regenerative solutions that create positive environmental and social impacts while maintaining economic viability and competitive advantage.
+`sustainability-frameworks.md` · `cleantech.md` · `supply-chain-optimisation.md` · `design-thinking.md` · `value-chain-analysis.md`

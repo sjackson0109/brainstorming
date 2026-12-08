@@ -1,6 +1,6 @@
 ---
 name: brainstorming
-description: "Brainstorming partner and router to 122 domain playbooks (technology, cybersecurity, strategy, product, design, operations, people, finance, sustainability, compliance and thinking methods). Use whenever the user asks to brainstorm, ideate, explore options, think through a problem, stress-test an idea or plan, or asks for help with strategy, design or problem-solving in one of these domains, even if they do not say 'brainstorm'."
+description: "Brainstorming partner and router to 120 domain playbooks (technology, cybersecurity, strategy, product, design, operations, people, finance, sustainability, compliance and thinking methods). Use whenever the user asks to brainstorm, ideate, explore options, think through a problem, stress-test an idea or plan, or asks for help with strategy, design or problem-solving in one of these domains, even if they do not say 'brainstorm'."
 ---
 
 # Brainstorming
@@ -128,17 +128,17 @@ Scope: planning and reasoning about *authorised* engagements (scoping, methodolo
 - `pricing-strategies.md` - Value-based pricing, WTP research, packaging, price metrics, discounting, price increases, dynamic pricing, pricing law
 - `revenue-model-design.md` - Revenue model archetypes, unit economics (LTV:CAC, NRR), Business Model Canvas
 - `financial-modelling-stress-testing.md` - Financial models and stress tests: three-statement and driver models, sensitivities, reverse stress, Monte Carlo, covenant headroom, model risk
-- `portfolio-management.md` - Project/product/investment portfolio prioritisation and balancing
+- `portfolio-management.md` - Project and programme portfolios: strategic scoring, capacity-constrained selection, stage gates, lean portfolio management, kill decisions
 
 ### Operations & Process Optimisation
 **Read when user mentions: operations, processes, workflow, quality, supply chain, continuous improvement**
 - `operational-excellence.md` - Operational excellence and continuous improvement: Lean, value streams, DMAIC, Toyota Kata, OEE and yield, daily management, transferring best practice
 - `workflow-optimisation.md` - Process and workflow improvement: SIPOC, BPMN, flow metrics, Theory of Constraints, Kanban, automation choices, process mining
 - `yield-optimisation.md` - Revenue and yield management for perishable capacity: segmentation, booking limits, overbooking, dynamic pricing and its legal limits
-- `supply-chain-optimisation.md` - Supply chain strategy, logistics optimisation, procurement
-- `quality-assurance.md` - Quality management, testing frameworks, quality control
-- `vendor-management.md` - Supplier relationship management, vendor strategy, procurement
-- `root-cause-analysis.md` - Problem analysis, issue investigation, systematic diagnosis
+- `supply-chain-optimisation.md` - Supply chains: SCOR, S&OP/IBP, inventory policy, bullwhip, resilience, supplier due-diligence law (CSDDD, EUDR, forced labour), Scope 3
+- `quality-assurance.md` - Quality: ISO 9001, SPC, FMEA, cost of quality, CAPA, supplier quality; and software QA (test strategy, automation, flaky tests)
+- `vendor-management.md` - Vendors and third parties: Kraljic, RFx, TCO, contract essentials, third-party risk, DORA register, performance and exit
+- `root-cause-analysis.md` - Post-incident causal analysis: 5 Whys and its limits, fishbone, fault trees, blameless reviews, just culture, action hierarchy
 
 ### Organisational Development & People Strategy
 **Read when user mentions: organisation, workforce, culture, change management, talent, training**
@@ -175,16 +175,14 @@ Scope: planning and reasoning about *authorised* engagements (scoping, methodolo
 
 ### Sustainability & Environmental Strategy
 **Read when user mentions: sustainability, environment, green technology, clean tech, agriculture**
-- `sustainability-frameworks.md` - Sustainability strategy, ESG frameworks, environmental planning
-- `cleantech.md` - Clean technology development, environmental technology solutions
-- `green-technology-assessment.md` - Environmental technology evaluation, green innovation
-- `zero-waste-design.md` - Circular economy, waste elimination, sustainable design
-- `agtech-agriculture.md` - Agricultural technology, farming innovation, food systems
+- `sustainability-frameworks.md` - Sustainability reporting and claims: CSRD/ESRS after Omnibus, ISSB and UK SRS, GHG Protocol, SBTi, TNFD, double materiality, greenwashing rules
+- `cleantech.md` - Clean technology assessment: TRL and commercial readiness, LCA, levelised cost, learning curves, policy drivers, bankability
+- `zero-waste-design.md` - Circular and zero-waste design: waste hierarchy, design for disassembly, ESPR and digital product passports, EPR, right to repair
+- `agtech-agriculture.md` - Agtech: precision agriculture, controlled-environment economics, regenerative claims, farm data rights, UK and EU farm policy, EUDR
 
 ### Crisis Management & Strategic Challenges
 **Read when user mentions: crisis, risk, threats, adversarial situations, red team, brand protection**
-- `crisis-management.md` - Crisis response, emergency planning, business continuity
-- `brand-crisis-management.md` - Brand protection, reputation management, crisis communications
+- `crisis-management.md` - Crisis management and crisis communication: activation, crisis team, ISO 22361, SCCT, first-hour checklist, holding statements, regulatory clocks
 - `challenge-red-team.md` - Red team exercises, adversarial testing, security challenges
 - `adversarial.md` - Adversarial analysis, competitive threats, hostile environment strategy
 

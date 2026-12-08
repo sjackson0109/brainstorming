@@ -1,153 +1,86 @@
-# Sustainability Frameworks Brainstorming Skill
+# Sustainability Frameworks
 
-## Purpose
+> **Load when:** choosing or applying sustainability reporting and target frameworks: GHG accounting, science-based targets, ISSB / UK SRS, CSRD and ESRS, the EU Taxonomy, nature (TNFD), double materiality, or checking environmental claims for greenwashing risk.
+> **Not for:** measuring social or programme outcomes (→ `impact-measurement.md`), assessing a specific clean technology (→ `cleantech.md`), product circularity and packaging (→ `zero-waste-design.md`), farm-level practice (→ `agtech-agriculture.md`), board structures (→ `governance-frameworks.md`).
+> **Boundary:** this field changed repeatedly in 2025–26. Every date below is as at December 2026; tell the user to confirm current status before relying on it for a filing, and route legal interpretation to advisers.
 
-The Sustainability Frameworks Brainstorming Skill specialises in developing comprehensive environmental, social, and governance (ESG) strategies that create long-term value whilst addressing global sustainability challenges. This skill empowers strategic thinking through sustainability integration, impact measurement, and the creation of holistic frameworks that balance economic prosperity with environmental stewardship and social responsibility.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time; skip what is known.
 
-### Environmental Sustainability and Climate Action
-- **Carbon Management and Climate Strategy**: Develop comprehensive carbon strategies including carbon footprint assessment, net-zero planning, and climate risk mitigation
-- **Circular Economy and Resource Efficiency**: Design circular economy models including waste reduction, material efficiency, and sustainable resource management
-- **Environmental Impact Assessment and Management**: Implement environmental management including biodiversity conservation, environmental monitoring, and ecosystem impact reduction
+1. **What is driving this?** Mandatory reporting, investor or lender requests, a customer's supplier questionnaire, a target commitment, or a product claim. The driver picks the framework.
+2. **Where are you incorporated and listed, and how large are you** (employees, turnover, EU turnover)? This decides CSRD, UK SRS and US state scope.
+3. **Do you already have a GHG inventory, and does it include Scope 3?** Most other work depends on it.
+4. **Who will sign off and assure it?** Limited assurance changes data quality requirements.
+5. **Are you making, or planning, public environmental claims** about products or the company? This triggers consumer-protection rules regardless of reporting scope.
 
-### Social Responsibility and Stakeholder Engagement
-- **Social Impact Measurement and Management**: Create social impact frameworks including community development, stakeholder engagement, and social return on investment
-- **Diversity, Equity, and Inclusion (DEI) Integration**: Develop comprehensive DEI strategies including inclusive leadership, equitable practices, and diverse representation
-- **Human Rights and Labour Standards**: Implement human rights frameworks including supply chain labour standards, worker protection, and ethical business practices
+## Frameworks and tools
 
-### Governance and Ethical Business Practices
-- **ESG Governance and Oversight**: Establish ESG governance including board oversight, sustainability committees, and accountability mechanisms
-- **Ethical Business and Transparency**: Create ethical frameworks including business ethics, transparency reporting, and stakeholder accountability
-- **Regulatory Compliance and Standards Alignment**: Ensure compliance with sustainability regulations including international standards, reporting requirements, and regulatory frameworks
+### Regime chooser (status December 2026)
 
-## Implementation Framework
+| Regime | Who | Status to flag |
+|---|---|---|
+| **ISSB IFRS S1 / S2** (June 2023) | Global baseline adopted by jurisdictions | IFRS S2 targeted amendments issued December 2025. SASB Standards are now maintained by the ISSB and used for industry metrics. TCFD disbanded in 2023; its recommendations live on in IFRS S2. |
+| **UK SRS S1 / S2** | UK entities when mandated | Final standards published 25 February 2026 for voluntary use; based on IFRS S1/S2 with minor UK amendments. Mandatory application (FCA rules for listed companies, government for others) is being phased in: check the latest FCA policy statement and Companies Act changes. |
+| **CSRD / ESRS** after **Omnibus I** (Directive (EU) 2026/470) | EU undertakings with **>1,000 employees and >€450m turnover**; non-EU groups with >€450m EU turnover and an EU subsidiary or branch above €200m | Member states transpose within 12 months of entry into force (March 2026). Revised, simplified ESRS adopted as a delegated act on 3 July 2026, applying from financial years starting 1 January 2027, subject to scrutiny. A voluntary standard exists for smaller companies. |
+| **CSDDD** (due diligence) | After Omnibus I: >5,000 employees and >€1.5bn turnover | Application delayed; confirm dates. |
+| **EU Taxonomy** | CSRD reporters | Simplification delegated act (EU) 2026/73 in force January 2026: 10% materiality threshold per KPI, reduced templates, optional one-year deferral. |
+| **US** | The SEC stopped defending its federal climate rule in March 2025 | California SB 253 (emissions) and SB 261 (climate risk) are the live drivers; both have been subject to litigation and CARB rule-making. Check current deadlines. |
 
-### Sustainability Framework Development Process
+### GHG Protocol
+- **Corporate Standard** for Scopes 1 and 2; **Scope 2 Guidance (2015)**: report both location-based and market-based figures; **Corporate Value Chain (Scope 3) Standard**: 15 categories.
+- **Scope 2 revision:** consulted October 2025 to January 2026 on hourly matching, deliverability and incrementality for market-based claims. Feedback showed low support as proposed; in late 2026 the Independent Standards Board was considering a dual market-based framework and transition timing. No final revision at December 2026: tell users that annual-matched certificates may not support market-based claims in future.
+- **How to run Scope 3 hotspotting:** list the 15 categories; estimate each with spend-based factors; rank by tonnes and by influence; move the top three to supplier-specific data. Purchased goods (cat. 1) and use of sold products (cat. 11) dominate for many firms.
 
-**Phase 1: Sustainability Assessment and Strategy Foundation (120 minutes)**
-- Conduct sustainability baseline assessment including current state analysis, impact evaluation, and stakeholder assessment
-- Develop sustainability strategy framework including vision setting, goal establishment, and priority determination
-- Establish sustainability governance including governance structures, accountability mechanisms, and decision-making frameworks
-- Create sustainability business case including value proposition, investment requirements, and return on investment analysis
+### Science Based Targets initiative (SBTi)
+- **Corporate Net-Zero Standard V2.0** published 11 June 2026. New commitments can validate against the previous version until 31 January 2027; after that, V2 applies. Firms with renewals in 2026–27 may stay on the earlier version until their next cycle; check SBTi guidance.
+- V2 emphasises an action hierarchy (cut your own inventory emissions first), stricter scope 2 transparency, and treats carbon credits as a supplement, not a substitute for reductions.
+- **Target-setting outline:** base year → near-term (5–10 years) 1.5°C-aligned Scopes 1+2 → Scope 3 coverage → long-term net-zero → neutralisation of residuals only.
 
-**Phase 2: ESG Integration and Program Development (150 minutes)**
-- Implement environmental sustainability programs including carbon management, resource efficiency, and environmental protection initiatives
-- Develop social responsibility initiatives including community engagement, employee wellbeing, and social impact programs
-- Create governance and ethics programs including transparent reporting, ethical practices, and stakeholder engagement
-- Establish sustainability measurement including KPI development, impact metrics, and performance monitoring systems
+### Double materiality (CSRD / ESRS)
+Run it as a workshop:
+1. **Value-chain map:** upstream, own operations, downstream.
+2. **Long-list of sustainability matters** from the ESRS topical list (climate, pollution, water, biodiversity, resources, own workforce, value-chain workers, communities, consumers, business conduct).
+3. **Impact materiality:** score actual and potential impacts on people and environment by scale, scope, irremediability and (for potential impacts) likelihood.
+4. **Financial materiality:** score risks and opportunities by likelihood and size of financial effect.
+5. **Thresholds:** a matter is material if it crosses *either* threshold. Document the rationale and stakeholder input.
+ISSB is single (financial) materiality; do not reuse a CSRD matrix for ISSB without saying so.
 
-**Phase 3: Implementation Execution and Continuous Improvement (90 minutes)**
-- Execute sustainability implementation including program launch, team formation, and operational integration
-- Create sustainability reporting including disclosure frameworks, stakeholder communication, and transparency practices
-- Establish continuous improvement including performance monitoring, strategy refinement, and adaptive management
-- Design stakeholder engagement including investor relations, customer communication, and community partnership
+### Nature: TNFD and ISSB
+- **TNFD recommendations (2023)** use the four TCFD pillars plus the **LEAP** approach: Locate interfaces with nature, Evaluate dependencies and impacts, Assess risks and opportunities, Prepare to respond and report.
+- ISSB published an **exposure draft on nature-related disclosures** (Practice Statement 1) in October 2026, drawing on TNFD; comments close 19 February 2027.
 
-### Sustainability Framework Categories and Applications
+### Greenwashing and claims rules
+- **EU Empowering Consumers for the Green Transition Directive (EU) 2024/825**, applying from **27 September 2026**: bans generic claims ("eco-friendly", "green") without recognised excellent performance, product claims of being climate-neutral or reduced-impact **based on offsetting**, self-created sustainability labels without certification, and whole-product claims based on one aspect.
+- **EU Green Claims Directive:** the Commission listed it for withdrawal in its 2027 Work Programme (November 2026); formally still pending. Do not plan around it.
+- **UK:** **CMA Green Claims Code** (2021) principles: truthful, clear, not omitting material information, fair comparisons, whole life cycle, substantiated. Since 6 April 2025 the **Digital Markets, Competition and Consumers Act 2024** lets the CMA fine directly, up to 10% of global turnover. **FCA anti-greenwashing rule** (in force 31 May 2024) applies to all authorised firms' sustainability references; ASA rulings cover advertising.
 
-**Environmental Sustainability Frameworks**
-- **Climate Action and Carbon Management**: Climate frameworks including Science Based Targets, Paris Agreement alignment, and carbon neutrality strategies
-- **Circular Economy and Waste Management**: Circular frameworks including Ellen MacArthur Foundation principles, waste-to-value models, and resource efficiency
-- **Biodiversity and Ecosystem Conservation**: Biodiversity frameworks including nature-positive strategies, ecosystem services, and conservation partnerships
+## Idea-generation moves
 
-**Social Sustainability and Impact**
-- **Community Development and Social Impact**: Social frameworks including community investment, social enterprise development, and local economic development
-- **Employee Wellbeing and Human Capital**: Human capital frameworks including employee engagement, wellbeing programs, and talent development
-- **Supply Chain and Human Rights**: Supply chain frameworks including responsible sourcing, human rights due diligence, and supplier sustainability
+- **Driver first:** "If no regulator asked, which single metric would your largest customer or lender want?" Start there.
+- **Top three Scope 3 categories, three levers each:** supplier engagement, product redesign, procurement policy.
+- **Claim inversion:** write the claim you want to make, then the evidence a regulator would ask for. Cut the claim until the evidence covers it.
+- **Disclose once, use many:** map one data set to ISSB, ESRS and the customer questionnaire.
+- **Transition plan back-cast:** from the net-zero year back to this year's capital allocation decisions.
 
-**Governance and Ethical Leadership**
-- **Corporate Governance and ESG Integration**: Governance frameworks including board diversity, ESG oversight, and executive compensation alignment
-- **Business Ethics and Integrity**: Ethics frameworks including anti-corruption measures, ethical decision-making, and integrity programs
-- **Stakeholder Capitalism and Value Creation**: Stakeholder frameworks including multi-stakeholder value creation, purpose-driven business, and shared value
+## Challenge and pitfalls
 
-## Industry Applications
+- **Reporting theatre.** Good disclosure of a business that is not changing; ask what capital allocation changed.
+- **Offsets as reductions.** SBTi V2 and EU consumer law both separate them; "carbon neutral" product claims based on offsets are now banned in the EU.
+- **Spend-based Scope 3 forever.** It cannot show supplier improvement; plan the move to activity and supplier data.
+- **Stale scope assumptions.** Many companies prepared for CSRD and are now out of scope after Omnibus I; others are in scope through customers' value-chain requests.
+- **Market-based Scope 2 built on unbundled certificates** that may not survive the GHG Protocol revision.
+- **Challenge the premise:** does the organisation need a framework at all, or one credible decarbonisation decision and an honest number?
+- **Red-team question:** "Which of our published claims would we least like a regulator to ask us to substantiate next month?"
 
-### Energy and Utilities
-- **Renewable Energy and Clean Technology**: Energy transition frameworks including renewable investment, grid modernisation, and clean technology deployment
-- **Energy Efficiency and Demand Management**: Efficiency frameworks including demand response, energy conservation, and smart energy systems
-- **Just Transition and Community Impact**: Transition frameworks including worker retraining, community support, and equitable energy access
+## Output shapes
 
-### Manufacturing and Industrial
-- **Sustainable Manufacturing and Production**: Industrial sustainability including clean production, industrial symbiosis, and sustainable supply chains
-- **Product Lifecycle and Design**: Product sustainability including eco-design, lifecycle assessment, and sustainable innovation
-- **Industrial Decarbonisation and Efficiency**: Industrial transformation including process decarbonisation, energy efficiency, and technological innovation
+- **Regime applicability table:** entity, regime, threshold test, first reporting year, assurance level, owner.
+- **Double materiality matrix** with impact and financial scores, thresholds and rationale log.
+- **Scope 3 hotspot table:** category, method, tCO2e, data quality, influence, next action.
+- **Decarbonisation lever table:** lever, scope, abatement, cost, timing, dependency.
+- **Claims register:** claim, channel, jurisdiction, evidence, rule tested against, status.
 
-### Financial Services and Investment
-- **Sustainable Finance and ESG Integration**: Financial sustainability including ESG investment, sustainable finance products, and impact investing
-- **Climate Risk and Scenario Analysis**: Financial risk frameworks including climate stress testing, scenario planning, and transition risk assessment
-- **Responsible Banking and Insurance**: Financial responsibility including responsible lending, sustainable insurance, and ESG risk management
+## Related references
 
-### Technology and Digital Services
-- **Digital Sustainability and Green IT**: Technology sustainability including energy-efficient computing, sustainable data centres, and green software development
-- **Digital Inclusion and Access**: Digital equity including technology access, digital literacy, and inclusive innovation
-- **Responsible AI and Technology Ethics**: Technology ethics including AI governance, algorithmic fairness, and data privacy protection
-
-## Technology Integration
-
-### ESG Management and Reporting Platforms
-- **ESG Data Management Systems**: Use ESG platforms including Workiva, Sustainalytics, and Enablon for comprehensive sustainability data management
-- **Carbon Management and Climate Software**: Implement carbon platforms including Watershed, Plan A, and Persefoni for carbon footprint tracking and management
-- **Sustainability Reporting and Disclosure**: Use reporting platforms including CDP reporting, GRI standards integration, and SASB framework implementation
-
-### AI and Analytics for Sustainability
-- **AI-Powered Sustainability Analytics**: Use artificial intelligence for sustainability insights including predictive environmental modelling and impact analytics
-- **Satellite and IoT Environmental Monitoring**: Implement monitoring systems including satellite imagery, IoT sensors, and real-time environmental tracking
-- **Blockchain Sustainability Tracking**: Use blockchain for sustainability including supply chain traceability, carbon credit tracking, and transparency verification
-
-### Stakeholder Engagement and Communication
-- **Stakeholder Engagement Platforms**: Use engagement platforms including stakeholder management systems, community feedback tools, and investor relations platforms
-- **Sustainability Communication Tools**: Implement communication platforms including sustainability websites, impact storytelling, and transparent reporting
-- **Collaboration and Partnership Platforms**: Use collaboration tools including multi-stakeholder platforms, partnership management, and collective action coordination
-
-## Performance Measurement
-
-### Environmental Impact and Performance Metrics
-- **Carbon Footprint and Climate Impact**: Track carbon emissions including Scope 1, 2, and 3 emissions, carbon intensity, and climate risk metrics
-- **Resource Efficiency and Circular Economy**: Monitor resource usage including waste reduction, water efficiency, and material circularity indicators
-- **Biodiversity and Ecosystem Impact**: Measure environmental impact including biodiversity metrics, ecosystem services, and nature-positive indicators
-
-### Social Impact and Stakeholder Value
-- **Community Development and Social Return**: Track social impact including community investment, social return on investment, and stakeholder value creation
-- **Employee Engagement and Wellbeing**: Monitor human capital including employee satisfaction, diversity metrics, and wellbeing indicators
-- **Supply Chain and Human Rights**: Assess supply chain impact including supplier sustainability, human rights compliance, and ethical sourcing metrics
-
-### Governance and Business Performance
-- **ESG Governance and Oversight**: Track governance effectiveness including board diversity, ESG integration, and accountability measures
-- **Financial Performance and Sustainable Value**: Measure financial impact including sustainable revenue growth, cost savings, and investment returns
-- **Stakeholder Trust and Reputation**: Monitor reputation including stakeholder trust surveys, ESG ratings, and brand reputation metrics
-
-## Success Factors
-
-### Leadership Commitment and Cultural Integration
-- **Executive Leadership and Vision**: Ensure strong leadership commitment including CEO engagement, executive accountability, and strategic integration
-- **Sustainability Culture and Values**: Build sustainability culture including employee engagement, value alignment, and behavioural change
-- **Board Governance and Oversight**: Establish effective governance including board sustainability expertise, oversight mechanisms, and strategic guidance
-
-### Comprehensive Strategy and Implementation
-- **Holistic Sustainability Approach**: Implement comprehensive approaches including environmental, social, and governance integration
-- **Science-Based Targets and Goals**: Set ambitious targets including science-based goals, measurable objectives, and time-bound commitments
-- **Stakeholder Engagement and Collaboration**: Foster engagement including multi-stakeholder dialogue, partnership development, and collaborative action
-
-### Measurement, Transparency and Continuous Improvement
-- **Robust Measurement and Reporting**: Establish measurement systems including reliable metrics, transparent reporting, and third-party verification
-- **Continuous Learning and Adaptation**: Foster learning culture including performance review, strategy refinement, and adaptive management
-- **Innovation and Future Preparedness**: Invest in innovation including sustainable technology development, emerging solution adoption, and future resilience building
-
-## Advanced Features
-
-### AI-Enhanced Sustainability Intelligence and Optimisation
-- **Machine Learning Environmental Modelling**: Use machine learning for environmental prediction including climate impact modelling, resource optimisation, and ecosystem analysis
-- **Computer Vision Sustainability Monitoring**: Implement computer vision for sustainability tracking including environmental monitoring, waste identification, and biodiversity assessment
-- **Natural Language Sustainability Analytics**: Use NLP for sustainability intelligence including regulatory analysis, stakeholder sentiment, and impact assessment
-
-### Predictive Sustainability and Future Scenario Planning
-- **Predictive Environmental Analytics**: Implement predictive analytics for environmental forecasting including climate impact prediction and resource availability modelling
-- **Scenario-Based Sustainability Planning**: Create scenario planning including climate scenarios, transition pathways, and future state preparation
-- **Real-Time Impact Monitoring**: Develop real-time monitoring including continuous impact assessment, automatic alert systems, and immediate response capabilities
-
-### Integrated Sustainability Ecosystems and Networks
-- **Cross-Industry Sustainability Collaboration**: Create sustainability networks including industry collaboration, best practice sharing, and collective action initiatives
-- **Global Sustainability Coordination**: Develop global capabilities including international coordination, cross-border collaboration, and worldwide sustainability alignment
-- **Circular Economy Networks**: Implement circular economy systems including material flow networks, waste-to-value partnerships, and resource sharing platforms
-
-The Sustainability Frameworks Brainstorming Skill represents critical capability for creating long-term value whilst addressing global sustainability challenges. Through systematic application of comprehensive ESG frameworks and sustainable business practices, this skill enables responsible growth whilst building resilience and contributing to a sustainable future for all stakeholders.
+`impact-measurement.md` · `cleantech.md` · `zero-waste-design.md` · `governance-frameworks.md` · `supply-chain-optimisation.md`

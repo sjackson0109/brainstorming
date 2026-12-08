@@ -1,153 +1,86 @@
-# Quality Assurance Brainstorming Skill
+# Quality Assurance
 
-## Purpose
+> **Load when:** designing or fixing how an organisation assures quality, in either of two different worlds: (A) **product, process and service quality** — QMS, cost of quality, SPC, FMEA, supplier quality, CAPA; or (B) **software quality** — test strategy, test automation, shift-left. Decide which world first.
+> **Not for:** choosing or certifying ISO management system standards (→ `iso-standards-compliance.md`), investigating a specific failure (→ `root-cause-analysis.md`), lean flow and waste (→ `operational-excellence.md`), delivery pipeline and DORA metrics (→ `devops-culture.md`), usability testing with users (→ `user-research.md`), managing a supplier relationship beyond quality (→ `vendor-management.md`).
+> **Boundary:** regulated products (medical devices, pharma, aerospace, automotive, food) have sector rules that override general advice. Name them and send the user to their regulatory or quality function.
 
-The Quality Assurance Brainstorming Skill specialises in systematic quality management, defect prevention, and comprehensive quality control systems that ensure consistent delivery of high-quality products and services. This skill empowers strategic thinking through quality frameworks, testing methodologies, and the creation of robust quality assurance systems that prevent defects, improve customer satisfaction, and build sustainable operational excellence.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time; skip any already answered.
 
-### Quality Management System Design and Implementation
-- **Quality Policy and Objective Setting**: Develop comprehensive quality policies including quality objectives, standards, and measurement criteria aligned with organisational goals
-- **Process Quality Control and Standardisation**: Design process control systems including standard operating procedures, quality checkpoints, and process validation
-- **Quality Documentation and Traceability**: Create comprehensive quality documentation including procedures, records, and traceability systems supporting quality control and improvement
+1. **Is this about physical products or services, software, or both?** The two worlds share principles but not tools; do not blend them.
+2. **What escaped to customers in the last quarter, and how was it found?** Escapes tell you where the system leaks.
+3. **Where is inspection or testing doing a job that design should do?** This is where the biggest prevention gains are.
+4. **Is there a sector or customer standard in play?** ISO 9001, IATF 16949, ISO 13485 / FDA QMSR, AS9100, GMP, or a customer's supplier manual.
+5. **What does poor quality cost you today, and does anyone track it?** Without a cost, quality competes badly for budget.
+6. **Who can stop the line or the release?** Authority to stop tells you whether quality is owned or just measured.
 
-### Testing Strategy and Defect Prevention
-- **Test Planning and Strategy Development**: Create comprehensive testing strategies including test coverage, methodology, and resource planning across different testing phases
-- **Automated Testing and Continuous Quality**: Implement automated testing frameworks including unit testing, integration testing, and continuous quality monitoring
-- **Risk-Based Testing and Defect Prevention**: Design risk-based testing approaches identifying high-risk areas and implementing targeted defect prevention measures
+## Frameworks and tools: A. product, process and service quality
 
-### Quality Metrics and Continuous Improvement
-- **Quality Metrics and KPI Development**: Establish quality metrics including defect rates, customer satisfaction, and process performance indicators
-- **Root Cause Analysis and Corrective Action**: Implement systematic root cause analysis and corrective action processes ensuring sustainable quality improvement
-- **Customer Feedback and Quality Enhancement**: Create customer feedback systems integrating customer input into quality improvement and product enhancement
+### ISO 9001 and the QMS
+- **ISO 9001:2026** was published on 16 September 2026, replacing ISO 9001:2015. Certification bodies report a three-year transition to 30 September 2029 (confirm the IAF rules). The changes are evolutionary: stronger leadership and change-management emphasis, new defined terms, climate change considerations built in (after the 2024 amendment), and an expanded informative annex. Process approach, PDCA and risk-based thinking remain.
+- Sector variants: **IATF 16949:2016** (automotive), **ISO 13485:2016** (medical devices; the US FDA **Quality Management System Regulation** incorporating it took effect on 2 February 2026), **AS9100D** (aerospace). Transition planning sits in `iso-standards-compliance.md`.
+- Test any QMS by asking: "Show me a process where the documented way and the real way differ."
 
-## Implementation Framework
+### Cost of quality (PAF)
+Classify costs as **prevention** (training, design reviews, FMEA, supplier development), **appraisal** (inspection, testing, audits), **internal failure** (scrap, rework, downtime) and **external failure** (returns, warranty, recalls, lost customers). The model traces to Feigenbaum and Juran; Crosby framed it as the price of nonconformance. **How:** build a one-page estimate from finance data, show the ratio, and argue for moving spend leftwards. Flag that external failure is undercounted because lost business rarely appears in the ledger.
 
-### Quality Assurance System Development Process
+### Statistical process control
+- **Pick the chart:** variables data — I-MR (individual values), X̄-R or X̄-S (subgroups); attributes data — p or np (defectives), c or u (defects).
+- **Read it:** control limits come from the process (±3σ), not from the specification. Use the Western Electric or Nelson run rules to spot special causes.
+- **Act correctly:** investigate special causes; reduce common-cause variation only by changing the system. Adjusting a stable process after each point (tampering, Deming's funnel experiment) increases variation.
+- **Capability:** only for a process in control: Cp (spread versus tolerance), Cpk (also centring). Common customer minimums are 1.33 to 1.67; check the actual requirement.
 
-**Phase 1: Quality Assessment and Framework Design (120 minutes)**
-- Conduct current quality state assessment including process analysis, defect analysis, and customer satisfaction evaluation
-- Design quality management framework including quality standards, policies, and organisational structure
-- Establish quality objectives including measurable targets, success criteria, and improvement goals
-- Create quality planning framework including resource allocation, training requirements, and implementation timeline
+### FMEA (AIAG-VDA handbook, 2019)
+**When:** new design or process, or a change to either. **How:** follow the seven steps: (1) planning and preparation, (2) structure analysis, (3) function analysis, (4) failure analysis (failure mode, effect, cause), (5) risk analysis — rate severity, occurrence and detection, then use **Action Priority (AP: high, medium, low)**, which replaced RPN in this handbook, (6) optimisation (actions, owners, dates), (7) results documentation. Severity drives priority; never let high detection mask a severe failure. Pair process FMEA with a **control plan**.
 
-**Phase 2: Testing and Quality Control Implementation (150 minutes)**
-- Develop comprehensive testing strategy including test types, coverage requirements, and automation frameworks
-- Implement quality control checkpoints including inspection procedures, acceptance criteria, and validation processes
-- Create defect tracking and management systems including defect classification, priority levels, and resolution workflows
-- Establish quality assurance procedures including review processes, audit mechanisms, and compliance verification
+### Prevention over inspection
+Deming's third point: cease dependence on inspection. Work the hierarchy: design out the failure → **poka-yoke** (error-proofing that prevents or detects at source) → automatic detection → human inspection. Each step down catches less and costs more per defect.
 
-**Phase 3: Monitoring and Continuous Improvement (90 minutes)**
-- Implement quality monitoring systems including real-time quality metrics and performance dashboards
-- Create continuous improvement processes including quality reviews, lessons learned, and improvement initiatives
-- Establish customer feedback integration including satisfaction surveys, complaint resolution, and quality enhancement
-- Design quality culture development including training programmes and quality awareness initiatives
+### Supplier quality
+Set requirements up front (supplier quality manual), qualify new parts through **APQP** and **PPAP** (AIAG) or the sector equivalent, monitor with incoming quality and PPM defect rates, and develop weak suppliers rather than only inspecting their output. Contract and relationship management sits in `vendor-management.md`.
 
-### Quality Assurance Categories and Applications
+### CAPA
+ISO 9001 clause 10 (nonconformity and corrective action) and FDA QMSR expect: contain → correct → find root cause → corrective action → **verify effectiveness** → update risk analysis and documents. ISO 9001 folds preventive action into risk-based thinking; ISO 13485 keeps a separate preventive-action requirement. Close a CAPA only when evidence shows recurrence stopped. Investigation method sits in `root-cause-analysis.md`; 8D is the common automotive report format.
 
-**Software Quality Assurance**
-- **Software Testing and Validation**: Comprehensive software testing including functional testing, performance testing, and security testing
-- **Code Quality and Review Processes**: Code quality assurance including code reviews, static analysis, and coding standards enforcement
-- **Test Automation and Continuous Integration**: Automated testing integration including CI/CD pipeline testing and continuous quality monitoring
+## Frameworks and tools: B. software quality
 
-**Manufacturing Quality Control**
-- **Production Quality Management**: Manufacturing quality control including inspection procedures, statistical process control, and defect prevention
-- **Supplier Quality Management**: Supplier quality assurance including vendor qualification, incoming inspection, and supplier development
-- **Quality Certification and Standards**: Quality certification including ISO 9001, industry-specific standards, and regulatory compliance
+### Test strategy
+- **Test pyramid** (Mike Cohn, *Succeeding with Agile*, 2009): many fast unit tests, fewer service or integration tests, few end-to-end UI tests. The **testing trophy** (Kent C. Dodds) weights integration tests more for front-end code. Ask: "Where do your failures actually occur, and where are your tests?" The shape should follow risk, not dogma.
+- **Risk-based testing:** score features by likelihood of failure × impact, and spend test effort accordingly. Use **ISO/IEC 25010:2023** quality characteristics (functional suitability, performance efficiency, compatibility, interaction capability, reliability, security, maintainability, flexibility, safety) as a checklist of what "quality" means for this system.
+- **Shift-left:** reviews, static analysis, unit tests and contract tests run before merge; testers help write acceptance criteria. **Shift-right** complements it: feature flags, canary releases, monitoring and synthetic checks in production.
 
-**Service Quality Assurance**
-- **Customer Service Quality**: Service quality management including service level agreements, customer satisfaction measurement, and service improvement
-- **Professional Service Quality**: Professional service quality including deliverable quality, client satisfaction, and service excellence
-- **Healthcare Quality and Patient Safety**: Healthcare quality assurance including patient safety protocols, clinical quality improvement, and regulatory compliance
+### Test automation
+Automate what is repeated, stable and deterministic. Keep the suite fast enough to run on every commit; quarantine and fix **flaky tests** quickly, because ignored failures train people to ignore all failures. Measure value by escaped defects and change failure rate, not by coverage percentage alone; mutation testing shows whether tests actually catch faults. Exploratory testing stays manual and finds what scripts do not.
 
-## Industry Applications
+## Idea-generation moves
 
-### Technology and Software Development
-- **Software Development Quality**: Implement comprehensive software quality assurance including code quality, testing automation, and deployment quality
-- **Agile Quality Assurance**: Create agile quality practices including sprint-based testing, continuous integration, and iterative quality improvement
-- **DevOps Quality Integration**: Integrate quality assurance into DevOps pipelines including automated testing and quality gates
+- **Escape walk-back.** "Take the last five escapes. At which step could each have been prevented, not just detected?"
+- **Move one inspection upstream.** "Which inspection could become a poka-yoke, a design rule or an automated check?"
+- **Cost of quality flip.** "If we doubled prevention spend for a year, which failure costs would fall first?"
+- **Severity-first FMEA.** "List every failure that could harm a person or breach a law, regardless of likelihood."
+- **Test the tests.** "If we inserted a bug here, which test would fail?"
+- **Customer's eye.** "What do customers call a defect that our specifications do not?"
 
-### Manufacturing and Production
-- **Lean Manufacturing Quality**: Implement lean quality practices including just-in-time quality control, error-proofing, and continuous improvement
-- **Six Sigma Quality Management**: Apply Six Sigma methodologies including DMAIC, statistical process control, and defect reduction
-- **Total Quality Management**: Implement total quality management including customer focus, continuous improvement, and employee involvement
+## Challenge and pitfalls
 
-### Healthcare and Life Sciences
-- **Clinical Quality Assurance**: Implement clinical quality including patient safety protocols, clinical process improvement, and outcome measurement
-- **Pharmaceutical Quality Control**: Create pharmaceutical quality including Good Manufacturing Practices, batch release testing, and regulatory compliance
-- **Medical Device Quality**: Implement medical device quality including design controls, risk management, and regulatory compliance
+- **Certificate equals quality.** ISO 9001 certification shows a system exists; it does not show the product is good.
+- **Control limits confused with specification limits.** They answer different questions.
+- **RPN arithmetic.** Multiplying ordinal ratings ranks risks inconsistently; that is why AIAG-VDA moved to Action Priority.
+- **CAPA closed on action, not effect.** Ask for evidence that recurrence stopped.
+- **Coverage as a target.** High coverage with weak assertions is false comfort.
+- **Blending the two worlds.** SPC language applied to software releases, or test pyramids applied to a factory, confuses everyone.
+- **Challenge the premise:** "Is this a quality problem, or an unclear requirement, an unrealistic specification or a capacity problem?"
+- **Red-team question:** "What is the most severe defect that could reach a customer next month without any of our checks catching it?"
 
-### Financial Services and Banking
-- **Financial Process Quality**: Implement financial services quality including transaction accuracy, compliance verification, and risk management
-- **Customer Service Quality**: Create financial service quality including customer satisfaction, service level management, and complaint resolution
-- **Regulatory Compliance Quality**: Implement compliance quality including audit preparation, regulatory reporting, and documentation management
+## Output shapes
 
-## Technology Integration
+- **Cost of quality table:** category, items, annual cost, data source, confidence.
+- **FMEA worksheet:** item or step, function, failure mode, effect, severity, cause, occurrence, current controls, detection, AP, action, owner, date.
+- **Control plan:** characteristic, specification, measurement method, sample size and frequency, control method, reaction plan.
+- **Test strategy one-pager:** risk ranking, test levels and their share, environments, automation scope, exit criteria, quality gates.
+- **CAPA log:** ID, source, containment, root cause, action, owner, due date, effectiveness check and result.
 
-### Quality Management and Testing Platforms
-- **Quality Management Systems (QMS)**: Use comprehensive QMS platforms including ISO 9001 compliance tools and quality management software
-- **Test Management and Automation**: Implement test management tools including test case management, automated testing frameworks, and test reporting
-- **Defect Tracking and Management**: Use defect tracking systems including bug reporting, defect lifecycle management, and resolution tracking
+## Related references
 
-### Analytics and Performance Monitoring
-- **Quality Analytics and Dashboards**: Create quality analytics platforms including real-time quality metrics and performance dashboards
-- **Statistical Process Control**: Use statistical software for process control including control charts, capability analysis, and trend monitoring
-- **Customer Feedback Analytics**: Implement customer feedback analytics including sentiment analysis, satisfaction tracking, and improvement identification
-
-### Automation and Continuous Quality
-- **Automated Quality Control**: Implement automated quality control including inspection automation, measurement systems, and quality robotics
-- **Continuous Integration Quality Gates**: Create quality gates in CI/CD pipelines including automated testing, code quality checks, and deployment validation
-- **AI-Powered Quality Detection**: Use artificial intelligence for quality detection including visual inspection, anomaly detection, and predictive quality
-
-## Performance Measurement
-
-### Quality Performance and Defect Metrics
-- **Defect Rate and Quality Metrics**: Track defect rates including defect density, escape rates, and quality trends over time
-- **First-Time Right and Process Capability**: Monitor first-time right performance including process capability and yield improvements
-- **Customer Quality and Satisfaction**: Measure customer quality perception including satisfaction scores and quality-related complaints
-
-### Testing Effectiveness and Coverage
-- **Test Coverage and Effectiveness**: Monitor test coverage including code coverage, requirements coverage, and test effectiveness metrics
-- **Test Automation and Efficiency**: Track test automation progress including automation coverage and testing efficiency improvements
-- **Defect Detection and Prevention**: Measure defect detection effectiveness including defect detection rates and prevention success
-
-### Cost of Quality and Business Impact
-- **Cost of Quality Measurement**: Calculate cost of quality including prevention costs, appraisal costs, and failure costs
-- **Return on Quality Investment**: Assess return on quality investment including productivity improvements and cost savings
-- **Customer Retention and Loyalty**: Track customer retention and loyalty improvements attributable to quality enhancement
-
-## Success Factors
-
-### Quality Culture and Leadership
-- **Leadership Commitment to Quality**: Ensure strong leadership commitment including quality vision, resource allocation, and active participation
-- **Quality Culture Development**: Build quality culture including employee quality awareness, quality pride, and continuous improvement mindset
-- **Training and Competency Development**: Invest in quality training including technical skills, quality tools, and quality mindset development
-
-### Systematic Quality Approach
-- **Process-Based Quality Management**: Implement process-based quality management including process mapping, control points, and improvement opportunities
-- **Risk-Based Quality Planning**: Use risk-based approaches for quality planning including risk assessment, mitigation strategies, and prevention focus
-- **Data-Driven Quality Decisions**: Make quality decisions based on data analysis including quality metrics, trend analysis, and evidence-based improvement
-
-### Customer-Focused Quality Excellence
-- **Customer-Centric Quality Definition**: Define quality based on customer needs and expectations rather than internal specifications only
-- **Voice of Customer Integration**: Integrate customer voice into quality planning including feedback systems and satisfaction measurement
-- **Continuous Quality Improvement**: Implement continuous quality improvement including regular reviews, improvement projects, and innovation
-
-## Advanced Features
-
-### AI-Enhanced Quality Assurance and Automation
-- **Machine Learning Quality Prediction**: Use machine learning for quality outcome prediction including defect prediction and quality forecasting
-- **Computer Vision Quality Inspection**: Implement computer vision for automated quality inspection including visual defect detection and measurement
-- **Natural Language Processing for Quality**: Use NLP for quality feedback analysis including customer complaint analysis and quality report generation
-
-### Predictive Quality and Preventive Systems
-- **Predictive Quality Analytics**: Implement predictive analytics for quality issues including early warning systems and preventive maintenance
-- **Real-Time Quality Monitoring**: Create real-time quality monitoring including sensor-based quality control and immediate feedback systems
-- **Self-Healing Quality Systems**: Develop self-healing systems automatically detecting and correcting quality issues
-
-### Integrated Quality Ecosystems
-- **Supply Chain Quality Integration**: Integrate quality management across supply chains including supplier quality and end-to-end traceability
-- **Digital Quality Twin**: Create digital twins for quality management including virtual quality testing and simulation-based quality optimisation
-- **Blockchain Quality Traceability**: Use blockchain for quality traceability including immutable quality records and supply chain transparency
-
-The Quality Assurance Brainstorming Skill represents essential capability for ensuring consistent delivery of high-quality products and services that meet customer expectations. Through systematic application of quality management frameworks and continuous improvement processes, this skill builds customer trust while achieving operational excellence and sustainable competitive advantage.
+`iso-standards-compliance.md` · `root-cause-analysis.md` · `operational-excellence.md` · `devops-culture.md` · `vendor-management.md`

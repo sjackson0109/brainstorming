@@ -1,153 +1,91 @@
-# Root Cause Analysis Brainstorming Skill
+# Root Cause Analysis
 
-## Purpose
+> **Load when:** investigating why something went wrong after the fact (a defect, outage, safety event, failed project, customer complaint) and turning the findings into actions that prevent recurrence; also when designing a post-incident review process or a just culture.
+> **Not for:** diagnosing a live fault right now (→ `troubleshooting-and-problem-solving.md`), running a cyber incident while it is happening (→ `incident-response-strategy.md`), designing the quality system that tracks CAPA (→ `quality-assurance.md`), modelling feedback loops in general (→ `systems-thinking.md`).
+> **Boundary:** investigations into serious harm, regulated incidents or possible misconduct may have legal, regulatory or disciplinary consequences. Keep learning reviews separate from disciplinary processes, and point the user to their legal, safety or HR function where those apply.
 
-The Root Cause Analysis Brainstorming Skill specialises in systematic investigation and identification of fundamental causes underlying problems, failures, and undesirable events. This skill empowers strategic thinking through investigative methodologies, causal analysis frameworks, and the creation of comprehensive solutions that address core issues rather than symptoms, ensuring sustainable problem resolution and prevention of recurrence.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time; skip any already answered.
 
-### Systematic Problem Investigation and Analysis
-- **Problem Definition and Scoping**: Clearly define problems including problem statements, boundary setting, and stakeholder impact assessment
-- **Evidence Collection and Data Gathering**: Systematic evidence gathering including data collection, witness interviews, and documentation review
-- **Timeline and Sequence Analysis**: Reconstruct event sequences including chronological analysis, dependency mapping, and critical path identification
+1. **What exactly happened, and what should have happened?** A specific problem statement (what, where, when, how big) prevents the investigation from wandering.
+2. **How serious is it, and is it a one-off or a pattern?** This sets the depth: a 30-minute 5 Whys or a multi-week investigation.
+3. **What evidence exists?** Logs, data, records, physical parts, timelines, witnesses. Evidence decays fast; preserve it first.
+4. **Why are you investigating: learning, accountability, a regulator or a customer?** Mixed purposes poison learning; agree the purpose.
+5. **What has changed recently?** New people, process, supplier, software, volume or season.
+6. **Who will own and fund the actions?** Investigations that end with no owner produce reports, not change.
 
-### Causal Analysis Methodologies and Techniques
-- **5 Whys and Iterative Questioning**: Implement iterative questioning techniques including progressive why analysis and logical chain development
-- **Fishbone Diagram and Ishikawa Analysis**: Create cause-and-effect diagrams including systematic category analysis and comprehensive cause identification
-- **Fault Tree Analysis and Logic Models**: Develop logic-based analysis including fault tree construction and probabilistic failure analysis
+## Frameworks and tools
 
-### Solution Development and Implementation
-- **Corrective Action Planning**: Design comprehensive corrective actions including immediate fixes, long-term solutions, and systemic improvements
-- **Preventive Measures and Controls**: Implement preventive controls including process changes, system improvements, and risk mitigation strategies
-- **Solution Validation and Effectiveness**: Validate solution effectiveness including implementation monitoring, outcome assessment, and recurrence prevention
+### Run sheet for any investigation
+1. **Contain** the harm and preserve evidence.
+2. **Problem statement:** what, where, when, extent. Add **IS / IS NOT** (Kepner-Tregoe): where does it occur and where could it but does not? The contrast points at causes.
+3. **Timeline** of events and conditions, built from evidence, not memory alone.
+4. **Causal analysis** with one or more of the methods below.
+5. **Verify** each proposed cause against the evidence: could it explain the IS and the IS NOT? Can you reproduce or switch the effect on and off?
+6. **Actions** ranked by strength (see action hierarchy), each with owner, date and success measure.
+7. **Effectiveness check** after an agreed period: did recurrence stop?
 
-## Implementation Framework
+### Method chooser
+| Method | Use when | How | Weakness |
+|---|---|---|---|
+| **5 Whys** (Toyota production system, Taiichi Ohno) | Simple, local problems; quick team sessions | Ask "why?" from the problem until you reach a cause you can act on; write each answer as a fact you can check | Single path, stops where the team's knowledge stops, often ends at "human error". Card (*BMJ Quality & Safety*, 2017) argues it is unfit for complex safety events. Branch it into a tree and verify each link. |
+| **Fishbone / Ishikawa** (Kaoru Ishikawa) | Brainstorming many possible causes in a group | Problem at the head; bones such as people, methods, machines, materials, measurement, environment (or policies, procedures, systems for services). Then vote on likely causes and test them | Generates candidates, proves nothing; categories can become a checklist |
+| **Fault tree analysis** (Bell Labs, 1960s) | Safety-critical or technical systems; combinations of failures | Top event → AND/OR gates → basic events. Find minimal cut sets; add probabilities if data exists | Effort; needs system knowledge; weak on human and organisational factors |
+| **Apollo RCA / RealityCharting** (Dean Gano) | Contested events where people hold different stories | Every effect has at least one **action** and one **condition** cause; build a cause-and-effect chart where each cause needs evidence | Charts grow large; needs a facilitator who enforces evidence |
+| **Events and causal factor charting** | Complex sequences, multiple actors | Timeline of events (boxes) with conditions (ovals) beneath; mark causal factors where removing them would have prevented or reduced the outcome | Shows sequence well, explains "why" less well without another method |
+| **Change analysis** | Something used to work and now does not | Compare the problem situation with a similar one without the problem; list every difference and every change; test which explains the effect | Misses latent conditions that were always there |
+| **Barrier analysis / Swiss cheese** (James Reason) | Several defences should have stopped it | List each barrier, whether it existed, worked, failed or was bypassed, and why | Linear picture of a non-linear system |
+| **8D** (Ford) | Customer-facing manufacturing problems needing a standard report | Team, describe, contain, root cause, corrective action, validate, prevent, recognise | A report format; still needs a real causal method inside D4 |
 
-### Root Cause Analysis Investigation Process
+### Blameless post-incident reviews
+- **Google SRE** (*Site Reliability Engineering*, 2016, chapter on postmortem culture): write a postmortem for defined triggers, assume good intentions, focus on systems, share widely, track action items.
+- **Learning from Incidents (LFI)** community and resilience engineering: ask how the work normally succeeds and what made sense to people at the time; capture the messy detail of real work rather than compliance with procedure.
+- **"There is no root cause."** Richard Cook's *How Complex Systems Fail* (1998) and John Allspaw's writing argue that incidents in complex systems arise from several contributing factors combining, and that naming one root cause is a social choice that ends inquiry. Use "contributing factors" for complex sociotechnical events; keep "root cause" for simpler technical failures where it fits.
+- **Just culture** (Sidney Dekker, *Just Culture*): separate honest mistakes and at-risk behaviour from reckless conduct; ask "who is hurt, what do they need, whose obligation is it to meet that need?" rather than "who broke the rule?". Restorative, not retributive.
+- **Healthcare:** NHS England replaced the Serious Incident Framework with the **Patient Safety Incident Response Framework (PSIRF)**, introduced from 2022, which favours system-based learning responses (for example SEIPS, after-action reviews) over traditional RCA. Check the current version for clinical contexts.
 
-**Phase 1: Problem Definition and Investigation Planning (90 minutes)**
-- Conduct problem clarification and definition including problem statement development, scope boundary setting, and impact assessment
-- Develop investigation strategy including methodology selection, resource allocation, and investigation timeline
-- Establish investigation team including role assignments, expertise requirements, and stakeholder engagement
-- Create investigation framework including data collection protocols, analysis procedures, and reporting standards
+### Action hierarchy
+Rank actions by how much they depend on people remembering to do the right thing (after the US VA National Center for Patient Safety; NPSF's *RCA²*, 2015):
+| Strength | Examples |
+|---|---|
+| **Stronger** | Remove the hazard, forcing functions and interlocks, simplify the process, standardise equipment, physical or architectural change |
+| **Intermediate** | Checklists and cognitive aids, redundancy, more staff, software enhancements, reduce distractions, simulation training |
+| **Weaker** | Double checks, warnings, new procedures or policies, training, "be more careful" memos, disciplinary action |
+Every serious finding needs at least one stronger or intermediate action, or a stated reason why none is possible.
 
-**Phase 2: Evidence Collection and Causal Analysis (120 minutes)**
-- Implement comprehensive data collection including quantitative data gathering, qualitative information collection, and physical evidence examination
-- Conduct systematic causal analysis including multiple methodology application, hypothesis development, and cause verification
-- Perform stakeholder interviews including witness statements, expert consultations, and subject matter expert engagement
-- Create comprehensive cause mapping including direct causes, contributing factors, and underlying systemic issues
+### Turning findings into tracked actions
+Write each action as: action, contributing factor it addresses, strength, owner, due date, measure of success, verification date. Put them in the same tracker as other work, not a separate document. Review overdue actions at a standing meeting and report closure **with effectiveness evidence**, not just completion.
 
-**Phase 3: Solution Development and Implementation Planning (90 minutes)**
-- Design multi-layered solutions including immediate corrective actions, intermediate improvements, and long-term systemic changes
-- Develop implementation strategies including action plans, resource requirements, and timeline development
-- Create monitoring and validation systems including effectiveness measurement, progress tracking, and success criteria
-- Establish continuous improvement processes including lessons learned capture, knowledge sharing, and prevention enhancement
+## Idea-generation moves
 
-### Root Cause Analysis Categories and Applications
+- **Second story.** "What made this action reasonable to the person at the time?"
+- **IS / IS NOT.** "Where could this have happened but did not? What is different there?"
+- **Branch the why.** "What else, together with this cause, was needed for the outcome?"
+- **Normal work.** "How does this usually go right, and what was different this time?"
+- **Three incidents test.** "Would this action have prevented the last three similar incidents?"
+- **Strengthen the action.** "Can we turn this training action into a design change?"
 
-**Technical and Engineering Analysis**
-- **Equipment Failure Analysis**: Technical failure investigation including component analysis, wear patterns, and design deficiency identification
-- **Process Failure and System Analysis**: Process breakdown investigation including workflow analysis, system integration issues, and procedural gaps
-- **Software and IT System Analysis**: Software defect analysis including code review, system integration issues, and user experience problems
+## Challenge and pitfalls
 
-**Human Factors and Organisational Analysis**
-- **Human Error and Performance Issues**: Human factor analysis including error classification, competency gaps, and training deficiencies
-- **Communication and Coordination Failures**: Communication breakdown analysis including information flow, decision-making processes, and coordination gaps
-- **Organisational and Cultural Analysis**: Organisational factor investigation including cultural influences, management systems, and structural issues
+- **Stopping at "human error".** Treat it as a symptom: ask what in the system made the error likely or undetected.
+- **Hindsight and outcome bias.** Judging decisions by what is now known, or by how bad the outcome was.
+- **Confirmation bias.** The first plausible cause stops the search. Require evidence for each link and test at least one rival explanation.
+- **Counterfactual language.** "Should have", "failed to" and "could have" describe what did not happen and explain nothing.
+- **Weak actions only.** Retraining and new procedures feel decisive and rarely change outcomes.
+- **Blameless in name only.** If anyone is disciplined after a "blameless" review, reporting will stop.
+- **Challenge the premise:** "Is this one incident worth a deep dive, or are we missing the pattern across many small ones?"
+- **Red-team question:** "Which of our existing defences failed silently here, and where else do we rely on it?"
 
-**Quality and Customer Experience Analysis**
-- **Product Quality and Defect Analysis**: Quality issue investigation including manufacturing defects, design flaws, and quality control failures
-- **Customer Complaint and Service Analysis**: Customer issue investigation including service failures, expectation gaps, and experience breakdowns
-- **Safety Incident and Risk Analysis**: Safety incident investigation including hazard identification, risk control failures, and safety system analysis
+## Output shapes
 
-## Industry Applications
+- **Problem statement and IS / IS NOT table.**
+- **Timeline:** time, event, source of evidence, conditions, decision points.
+- **Fishbone diagram** (Mermaid mindmap or flowchart) or a **branched cause tree** with evidence on each link.
+- **Post-incident review:** summary, impact, timeline, contributing factors, what went well, where we got lucky, actions.
+- **Action tracker:** action, factor addressed, strength, owner, due date, success measure, effectiveness result.
+- **8D report** skeleton for automotive or customer-mandated formats.
 
-### Manufacturing and Production
-- **Production Quality and Defect Investigation**: Manufacturing defect analysis including process variation, equipment malfunction, and quality control failures
-- **Equipment Failure and Maintenance**: Equipment breakdown analysis including predictive maintenance insights, failure pattern identification, and maintenance optimisation
-- **Safety Incident and Workplace Analysis**: Workplace safety investigation including accident analysis, hazard identification, and safety system improvement
+## Related references
 
-### Healthcare and Patient Safety
-- **Medical Error and Patient Safety**: Patient safety incident investigation including clinical error analysis, system failure identification, and patient harm prevention
-- **Clinical Process and Workflow Analysis**: Healthcare process analysis including workflow breakdowns, communication failures, and care coordination issues
-- **Healthcare Quality and Outcome Analysis**: Healthcare quality investigation including treatment effectiveness, patient outcome analysis, and care improvement
-
-### Financial Services and Risk Management
-- **Operational Risk and Loss Analysis**: Financial operational loss investigation including process failures, control breakdowns, and risk materialisation
-- **Cybersecurity Incident and Breach Analysis**: Security incident investigation including attack vector analysis, vulnerability identification, and control failure assessment
-- **Customer Service and Complaint Analysis**: Financial service complaint investigation including service breakdown analysis and customer experience improvement
-
-### Technology and Software Development
-- **Software Defect and Bug Analysis**: Software issue investigation including code defect analysis, design flaw identification, and performance problem resolution
-- **System Outage and Performance Analysis**: System failure investigation including infrastructure issues, integration problems, and performance degradation
-- **User Experience and Usability Analysis**: User experience issue investigation including usability problems, user journey analysis, and interface design issues
-
-## Technology Integration
-
-### Data Analytics and Investigation Platforms
-- **Advanced Data Analytics for RCA**: Use advanced analytics platforms including statistical analysis, pattern recognition, and correlation analysis
-- **Timeline and Event Reconstruction Tools**: Implement event reconstruction tools including timeline visualisation, sequence analysis, and dependency mapping
-- **Evidence Management and Documentation**: Use evidence management systems including digital evidence collection, documentation systems, and audit trail maintenance
-
-### AI and Machine Learning for Causal Analysis
-- **Machine Learning Pattern Recognition**: Use machine learning for pattern identification including anomaly detection, trend analysis, and causal relationship discovery
-- **Natural Language Processing for Investigation**: Implement NLP for investigation including document analysis, witness statement processing, and knowledge extraction
-- **Predictive Analysis for Risk Identification**: Use predictive analytics for risk identification including failure prediction and proactive issue identification
-
-### Collaboration and Communication Platforms
-- **Collaborative Investigation Platforms**: Implement collaborative platforms including team investigation tools, shared workspaces, and distributed analysis capabilities
-- **Visual Analysis and Mapping Tools**: Use visual analysis tools including cause mapping software, flowchart creation, and interactive investigation boards
-- **Communication and Reporting Systems**: Create communication platforms including investigation updates, stakeholder communication, and findings dissemination
-
-## Performance Measurement
-
-### Investigation Quality and Effectiveness Metrics
-- **Analysis Accuracy and Completeness**: Track investigation quality including cause identification accuracy, analysis completeness, and methodology effectiveness
-- **Investigation Timeliness and Efficiency**: Measure investigation efficiency including time to completion, resource utilisation, and process effectiveness
-- **Solution Implementation Success**: Monitor solution effectiveness including implementation success rates and problem resolution outcomes
-
-### Problem Resolution and Prevention Performance
-- **Recurrence Prevention Effectiveness**: Track recurrence prevention including repeat problem rates, prevention measure effectiveness, and long-term solution stability
-- **Corrective Action Implementation**: Monitor corrective action success including implementation completion rates and action effectiveness
-- **Knowledge Transfer and Learning**: Measure knowledge transfer effectiveness including lessons learned application and organisational learning
-
-### Organisational Learning and Improvement
-- **Process Improvement Impact**: Track process improvement including efficiency gains, quality improvements, and cost reduction outcomes
-- **Safety and Risk Reduction**: Measure safety improvements including incident reduction, risk mitigation effectiveness, and safety culture enhancement
-- **Stakeholder Satisfaction and Confidence**: Monitor stakeholder satisfaction including customer satisfaction improvements and internal confidence building
-
-## Success Factors
-
-### Systematic Investigation Approach
-- **Structured Investigation Methodology**: Use proven investigation methodologies including systematic approaches, comprehensive analysis, and rigorous testing
-- **Evidence-Based Analysis**: Base analysis on solid evidence including objective data collection, factual assessment, and verified information
-- **Multi-Perspective Investigation**: Include multiple perspectives including diverse stakeholder input, cross-functional analysis, and comprehensive viewpoint consideration
-
-### Skilled Investigation Teams
-- **Competent Investigation Teams**: Develop skilled investigation capabilities including analytical skills, technical expertise, and investigation training
-- **Cross-Functional Collaboration**: Enable cross-functional investigation including diverse expertise, collaborative analysis, and integrated problem-solving
-- **Continuous Learning and Development**: Invest in continuous learning including investigation skill development, methodology training, and best practice sharing
-
-### Organisational Support and Culture
-- **Management Commitment to RCA**: Ensure strong management support including resource allocation, investigation authority, and implementation commitment
-- **Blame-Free Investigation Culture**: Foster blame-free investigation culture including learning focus, open communication, and improvement orientation
-- **Systematic Problem-Solving Approach**: Embed systematic problem-solving including process integration, methodology standardisation, and continuous improvement
-
-## Advanced Features
-
-### AI-Enhanced Investigation and Analysis
-- **Machine Learning Causal Discovery**: Use machine learning for causal relationship discovery including automated cause identification and pattern recognition
-- **Natural Language Investigation Assistants**: Implement AI assistants for investigation including automated questioning, evidence analysis, and finding synthesis
-- **Computer Vision for Physical Evidence**: Use computer vision for physical evidence analysis including visual inspection automation and pattern detection
-
-### Predictive and Preventive Analysis
-- **Predictive Failure Analysis**: Implement predictive analysis for failure prevention including early warning systems and proactive issue identification
-- **Real-Time Monitoring and Detection**: Create real-time monitoring for issue detection including automated alerting and immediate investigation triggers
-- **Preventive Analysis Systems**: Develop preventive analysis including risk assessment automation and proactive improvement identification
-
-### Integrated Investigation Ecosystems
-- **Cross-Industry Learning Networks**: Create cross-industry learning including shared investigation databases and collaborative analysis platforms
-- **Global Investigation Coordination**: Develop global investigation capabilities including distributed analysis, international collaboration, and knowledge sharing
-- **Continuous Learning Integration**: Implement continuous learning systems including automatic knowledge extraction, pattern recognition, and improvement suggestions
-
-The Root Cause Analysis Brainstorming Skill represents essential capability for achieving sustainable problem resolution and continuous improvement. Through systematic application of investigative methodologies and comprehensive causal analysis, this skill prevents problem recurrence whilst building organisational learning capabilities and improving overall system reliability.
+`troubleshooting-and-problem-solving.md` · `incident-response-strategy.md` · `quality-assurance.md` · `systems-thinking.md` · `decision-tracking.md`

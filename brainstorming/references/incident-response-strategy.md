@@ -1,7 +1,7 @@
 # Incident Response Strategy
 
 > **Load when:** building or reviewing a cyber incident response capability: IR plan and governance, severity model, playbooks, tabletop exercises, regulatory notification, ransomware decision-making, or a post-incident review.
-> **Not for:** running the SOC's day-to-day detection and triage (→ `security-operations-center.md`); evidence handling and forensic method (→ `digital-forensics-analysis.md`); DORA major-incident classification and templates (→ `dora-resilience.md`); enterprise crisis structures beyond cyber (→ `crisis-management.md`); reputational messaging (→ `brand-crisis-management.md`).
+> **Not for:** running the SOC's day-to-day detection and triage (→ `security-operations-center.md`); evidence handling and forensic method (→ `digital-forensics-analysis.md`); DORA major-incident classification and templates (→ `dora-resilience.md`); enterprise crisis structures beyond cyber (→ `crisis-management.md`); reputational messaging (→ `crisis-management.md`).
 > **Boundary:** a brainstorming aid, not legal advice. Notification, sanctions and ransom-payment decisions need counsel and, where relevant, regulators and law enforcement. Reporting rules are moving fast: flag date-sensitivity.
 
 ## Opening questions

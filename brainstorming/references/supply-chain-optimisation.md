@@ -1,162 +1,94 @@
 # Supply Chain Optimisation
 
-## Purpose
-Supply chain optimisation provides systematic approaches to designing, managing, and improving supply chain operations to maximise efficiency, reduce costs, and enhance customer satisfaction while maintaining resilience and sustainability. This brainstorming skill enables teams to analyse complex supply networks, identify improvement opportunities, and implement optimisation strategies that create competitive advantages through superior supply chain performance.
+> **Load when:** improving or redesigning a physical supply chain: network and sourcing footprint, S&OP or IBP, inventory policy, service versus cost versus working capital trade-offs, the bullwhip effect, resilience and supplier risk, supply-chain due-diligence law, or Scope 3 emissions in the chain.
+> **Not for:** choosing, contracting and governing individual suppliers (→ `vendor-management.md`), where value is created across the firm (→ `value-chain-analysis.md`), process waste inside one site (→ `operational-excellence.md`, `workflow-optimisation.md`), statistical forecasting method (→ `forecasting-and-prediction-models.md`), ESG reporting standards (→ `sustainability-frameworks.md`).
+> **Boundary:** due-diligence and trade law is changing fast and varies by jurisdiction. Give the shape of each regime and its date, flag that it must be checked, and send scope or liability questions to counsel.
 
-## Core Capabilities
-- **Supply Chain Analysis and Mapping**: Comprehensive analysis of supply chain networks including supplier relationships, logistics flows, and process dependencies to identify optimisation opportunities
-- **Demand Forecasting and Planning**: Advanced forecasting methodologies and demand planning strategies that optimise inventory levels, production schedules, and resource allocation
-- **Inventory optimisation**: Implementing inventory management strategies that balance carrying costs, service levels, and operational efficiency across multiple locations and product categories
-- **Logistics and Distribution Optimisation**:  optimising transportation, warehousing, and distribution networks to reduce costs while improving delivery performance and customer satisfaction
-- **Supplier Relationship Management**: Developing strategic supplier partnerships, performance monitoring, and collaboration frameworks that enhance supply chain reliability and innovation
-- **Risk Management and Resilience**: Building supply chain resilience through risk assessment, contingency planning, and diversification strategies that maintain operations during disruptions
-- **Technology Integration and Automation**: Leveraging technology solutions including IoT, AI, and automation to improve supply chain visibility, efficiency, and decision-making capabilities
-- **Sustainability and Circular Economy**: Implementing sustainable supply chain practices that reduce environmental impact while improving cost efficiency and brand reputation
+## Opening questions
 
-## Implementation Framework
+Ask one at a time; skip any already answered.
 
-### Supply Chain Assessment and Strategy
-- **Current State Analysis**: Comprehensive analysis of existing supply chain performance including cost structure, service levels, and operational efficiency metrics
-- **Strategic Alignment**: Ensure supply chain strategy aligns with business objectives, customer requirements, and competitive positioning goals
-- **Benchmark Analysis**: Compare supply chain performance against industry benchmarks and best-in-class performers to identify improvement opportunities
-- **Future State Design**: Design optimal supply chain configuration based on business requirements, market conditions, and technological capabilities
+1. **Where do you lose most: cost, service level or working capital?** The answer decides whether this is an inventory, network, planning or sourcing problem.
+2. **What does the network look like?** Number of SKUs, sites, tiers of suppliers you can name, lead times, make-to-stock versus make-to-order.
+3. **Which single supplier, site or lane would stop you within two weeks if it failed?** This finds the resilience gap faster than any risk register.
+4. **How is the plan made today?** Is there one agreed demand number that finance, sales and operations all use, and who owns it?
+5. **Which markets do you sell into and source from, and how big are you?** This decides which due-diligence and forced-labour laws apply.
+6. **Is there a customer or regulator asking for emissions or traceability data?** Scope 3 and origin evidence change sourcing choices.
 
-### Process Optimisation and Design
-- **End-to-End Process Mapping**: Map complete supply chain processes from raw materials to end customers, identifying bottlenecks and inefficiencies
-- **Demand Planning Optimisation**: Implement advanced demand planning processes using statistical forecasting, market intelligence, and collaborative planning
-- **Production Planning Enhancement**:  optimise production scheduling, capacity planning, and resource allocation to meet demand efficiently
-- **Order Fulfillment Improvement**: Design order fulfillment processes that optimise speed, accuracy, and cost across different customer segments
+## Frameworks and tools
 
-### Network Optimisation and Design
-- **Facility Location Optimisation**: Determine optimal locations for manufacturing, distribution, and service facilities based on cost, service, and strategic considerations
-- **Transportation Network Design**: Design transportation networks that minimise costs while meeting service level requirements across all markets
-- **Inventory Positioning**:  optimise inventory placement across network locations to balance service levels with inventory carrying costs
-- **Distribution Strategy**: Develop distribution strategies that leverage multiple channels and fulfillment options for different customer segments
+### SCOR Digital Standard (ASCM)
+**When:** mapping a chain end to end, benchmarking, or agreeing a shared vocabulary across functions.
+**How:** ASCM's SCOR Digital Standard (SCOR DS) replaced SCOR 12.0 and is maintained online by ASCM, so check its site for the current metric set. Map each node against the seven processes: **Orchestrate, Plan, Order, Source, Transform, Fulfil, Return**. Pick a handful of metrics across its performance attributes (reliability, responsiveness, agility, cost, profit, assets, and environmental and social), for example perfect order fulfilment, order fulfilment cycle time and cash-to-cash cycle time. **Wrong tool when** the problem is one site's flow; use lean tools instead.
 
-### Technology Implementation and Integration
-- **Supply Chain Visibility Systems**: Implement technology solutions that provide real-time visibility into supply chain operations and performance
-- **Automation and Robotics**: Deploy automation technologies in warehousing, manufacturing, and logistics operations to improve efficiency and reduce costs
-- **Analytics and AI Integration**: Leverage advanced analytics and artificial intelligence for demand forecasting, optimisation, and predictive maintenance
-- **Digital Integration**: Create seamless digital integration across supply chain partners through APIs, EDI, and collaborative platforms
+### S&OP and integrated business planning (IBP)
+**When:** functions plan to different numbers, or there is chronic firefighting.
+**How:** run a monthly cycle with a fixed order: (1) data and product review, (2) demand review (unconstrained demand, with bias and forecast error reported), (3) supply review (capacity and constraints), (4) pre-S&OP reconciliation (gaps, scenarios, options with costs), (5) executive meeting that **decides**. IBP extends this to finance and strategy over an 18–24 month horizon in money as well as units. Test: "Name the last decision the executive meeting changed."
 
-## Industry Applications
+### Inventory policy
+| Tool | Use | How |
+|---|---|---|
+| **ABC/XYZ** | Segment before setting policy | ABC by annual consumption value (Pareto); XYZ by demand variability (coefficient of variation). AX: tight continuous review. CZ: make to order, consolidate or delist. |
+| **EOQ** (Harris, 1913) | Order quantity for stable demand | EOQ = √(2DS/H): D annual demand, S cost per order, H holding cost per unit per year. The cost curve is flat near the optimum, so round to pack sizes. Wrong for lumpy, seasonal or capacity-limited items. |
+| **Safety stock** | Buffer for variability | Demand variability only: SS = z × σ_d × √L. With lead-time variability: SS = z × √(L·σ_d² + d̄²·σ_L²). z comes from the cycle service level (95% ≈ 1.65). Report what each extra point of service costs. |
+| **Decoupling point / postponement** | Variety with short lead times | Hold generic stock upstream and customise late (packaging, labelling, configuration). Ask where the customer order can enter the chain. |
 
-### Manufacturing and Industrial
-- **Automotive Supply Chains**: Complex multi-tier supply chains with just-in-time delivery, quality requirements, and global supplier coordination
-- **Electronics Manufacturing**: Electronics supply chains with rapid product lifecycles, component availability challenges, and precision manufacturing requirements
-- **Aerospace and Defense**: High-reliability supply chains with stringent quality standards, long lead times, and specialised supplier certification requirements
+### Bullwhip effect
+Order variability amplifies as it moves upstream (Forrester's industrial dynamics; Lee, Padmanabhan and Whang, 1997). Their four causes are demand-signal processing, order batching, price fluctuations, and rationing and shortage gaming. For each, ask which applies: share point-of-sale data, reduce batch sizes, use everyday pricing instead of promotions, allocate shortages by past sales. Compare the variance of orders against the variance of sales at each tier to measure it.
 
-### Retail and Consumer Goods
-- **Fast Fashion Retail**: Rapid response supply chains that enable quick product development, short lead times, and global distribution
-- **Grocery and Perishables**: Cold chain management, inventory turnover optimisation, and distribution network design for perishable products
-- **E-commerce Fulfillment**: Omnichannel fulfillment strategies that support online sales, same-day delivery, and customer return management
+### Resilience versus efficiency
+- **Time to recover (TTR) and time to survive (TTS)** (Simchi-Levi and colleagues): for each critical node, estimate how long it takes to restore supply, and how long you can keep serving customers from stock and alternatives. TTR > TTS marks an exposure. This prioritises without probability guesses.
+- **Options and their price:** dual or multi-sourcing (qualification cost, lower volume leverage), nearshoring or friend-shoring (landed cost, capability gaps), strategic buffers (working capital), and design for substitution (approved alternative parts).
+- **Multi-tier mapping:** most disruptions start at tier 2 or deeper. Map at least the critical parts down to the raw-material source.
 
-### Healthcare and Pharmaceuticals
-- **Pharmaceutical Supply Chains**: Temperature-controlled distribution, regulatory compliance, serialization, and counterfeit prevention
-- **Medical Device Distribution**: Medical device supply chains with regulatory requirements, inventory management, and emergency supply capabilities
-- **Hospital Supply Management**: Healthcare supply chain optimisation including inventory management, cost control, and clinical integration
+### Supplier risk
+Score suppliers on financial health, concentration (share of your spend and you of theirs), geography (single region, chokepoint lanes), cyber and ESG. Use Kraljic positioning from `vendor-management.md` to decide where risk work is worth the effort.
 
-### Energy and Resources
-- **Oil and Gas Supply Chains**: Energy supply chains with commodity price volatility, infrastructure constraints, and environmental considerations
-- **Mining and Metals**: Raw material supply chains with geographic constraints, processing requirements, and market volatility management
-- **Renewable Energy**: Green energy supply chains including component sourcing, project logistics, and maintenance supply networks
+### Due-diligence and forced-labour law (check current status)
+| Regime | Status as of December 2026 |
+|---|---|
+| **EU CSDDD** (Directive 2024/1760, amended by Omnibus I, Directive (EU) 2026/470) | Scope cut to EU companies over 5,000 employees and €1.5bn turnover (separate non-EU thresholds). Transposition by 26 July 2028; companies comply from 26 July 2029. |
+| **EU Deforestation Regulation (EUDR)** | Delayed again by Regulation (EU) 2025/2650: applies from 30 December 2026 for large and medium operators, 30 June 2027 for micro and small operators. Further simplification measures have followed; check before relying on details. |
+| **EU Forced Labour Regulation** (2024/3015) | Market ban on products made with forced labour applies from 14 December 2027. No knowledge test. |
+| **German LkSG** (in force since 2023) | Government bill (Drucksache 21/2474) removes the reporting duty retroactively and narrows fines. BAFA stopped checking reports in 2025. Confirm whether the bill has passed. |
+| **UK Modern Slavery Act 2015, s54** | Annual statement for organisations with turnover of £36m or more. A 2026 bill proposes mandatory content areas and financial penalties. Check its progress. |
+| **US UFLPA** (since June 2022) | Rebuttable presumption that goods made wholly or partly in Xinjiang, or by listed entities, use forced labour. CBP detains shipments unless importers prove otherwise with supply-chain tracing. |
 
-### Food and Agriculture
-- **Food Processing and Distribution**: Farm-to-table supply chains with quality preservation, traceability requirements, and seasonal variations
-- **Fresh Produce Distribution**: Agricultural supply chains with freshness requirements, weather dependencies, and global sourcing strategies
-- **Restaurant and Foodservice**: Foodservice supply chains with menu variety, portion control, and multi-location distribution requirements
+Also check: the EU CBAM definitive period (from 2026) for steel, aluminium, cement, fertilisers, hydrogen and electricity imports, and current US tariff measures, which have changed repeatedly since 2025.
 
-## Technology Integration
+### Scope 3
+Use the **GHG Protocol Corporate Value Chain (Scope 3) Standard**: 15 categories; category 1 (purchased goods and services) and category 4 (upstream transport) usually dominate for manufacturers and retailers. Start with spend-based estimates to find hotspots, then replace the top suppliers' figures with supplier-specific data. Reporting rules sit in `sustainability-frameworks.md`.
 
-### Supply Chain Planning and Optimisation
-- **Advanced Planning Systems**: Comprehensive supply chain planning platforms that integrate demand planning, production scheduling, and inventory optimisation
-- **Optimisation Algorithms**: Mathematical optimisation tools for network design, inventory positioning, and transportation routing
-- **Simulation and Modelling**: Digital twin technology and simulation platforms for testing supply chain scenarios and optimisation strategies
+## Idea-generation moves
 
-### Visibility and Tracking Technologies
-- **IoT and Sensor Networks**: Internet of Things devices for real-time tracking of shipments, inventory levels, and environmental conditions
-- **RFID and Barcode Systems**: Automatic identification technologies for inventory tracking, asset management, and process automation
-- **Blockchain for Traceability**: Blockchain technology for supply chain transparency, product authentication, and regulatory compliance
+- **TTR/TTS sweep.** "List the ten nodes with the longest recovery time. Which ones recover slower than we run out?"
+- **Segment, then differentiate.** "Which of our products should have a lean chain and which an agile one?" (Fisher's functional versus innovative products, HBR 1997.)
+- **Move the decoupling point.** "What could we make generic and finish later, closer to the customer?"
+- **Kill the batch.** "Which order, production or shipping batch exists only because of a fixed cost we could cut?"
+- **One number.** "What if sales, finance and operations had to plan from one forecast with bias published monthly?"
+- **Supplier's view.** "What does our ordering pattern look like from tier 1? Are we causing their bullwhip?"
+- **Regulatory map.** "For each sourcing country and commodity, which law needs evidence from us, and do we have it today?"
 
-### Analytics and Intelligence
-- **Big Data Analytics**: Advanced analytics platforms for processing large volumes of supply chain data and generating actionable insights
-- **Machine Learning and AI**: Artificial intelligence applications for demand forecasting, predictive maintenance, and anomaly detection
-- **Real-time Dashboards**: Interactive dashboards and reporting tools that provide real-time visibility into supply chain performance
+## Challenge and pitfalls
 
-### Automation and Robotics
-- **Warehouse Automation**: Automated storage and retrieval systems, robotic picking, and conveyor systems for warehouse operations
-- **Transportation Management**: Transportation management systems with route optimisation, carrier selection, and freight cost management
-- **Robotic Process Automation**: RPA for automating routine supply chain processes including order processing and inventory updates
+- **Chain-wide versus local optima.** Procurement savings that raise inventory or expediting costs elsewhere. Insist on total landed cost and cash-to-cash.
+- **Service level confusion.** Cycle service level, fill rate and on-time-in-full are different measures. Ask which one the target means.
+- **Safety stock on the wrong variable.** Buffering for demand variability when lead-time variability or supplier reliability is the real driver.
+- **Forecast accuracy without bias.** A forecast can be accurate on average and consistently high. Track bias separately.
+- **Resilience theatre.** A second source that was never qualified, or that uses the same tier-2 supplier, is not a second source.
+- **Nearshoring by headline.** Compare full landed cost, capability, lead time and risk; it is often right for some SKUs, not for the range.
+- **Due diligence as paperwork.** Regulators and courts look for risk-based action and remediation, not questionnaires.
+- **Challenge the premise:** "Is this a supply chain problem, or a product-range, pricing or promotion problem showing up in the supply chain?"
+- **Red-team question:** "If our top supplier's region were shut for eight weeks from tomorrow, what would we ship, to whom, and who decides?"
 
-## Performance Measurement
+## Output shapes
 
-### Cost and Efficiency Metrics
-- **Total Supply Chain Cost**: Comprehensive measurement of supply chain costs including procurement, manufacturing, logistics, and inventory carrying costs
-- **Cost per Transaction**: Unit cost measurements for key supply chain activities including cost per shipment, cost per order, and cost per delivery
-- **Productivity Metrics**: Operational productivity measures including throughput rates, labour efficiency, and asset utilisation
+- **Network map** (Mermaid flowchart: suppliers by tier → plants → DCs → customers, with lead times on edges and single points of failure highlighted).
+- **TTR/TTS table:** node, part or product, TTR, TTS, gap, revenue at risk, mitigation, owner.
+- **Inventory policy table:** segment (ABC/XYZ), review policy, service-level target, safety-stock formula, reorder point, owner.
+- **S&OP calendar:** steps, owners, inputs, decisions, dates in the monthly cycle.
+- **Regulatory exposure matrix:** law, trigger (size, market, commodity), obligation, evidence held, gap, date.
 
-### Service Level and Quality
-- **Customer Service Metrics**: Order fulfillment rates, on-time delivery performance, order accuracy, and customer satisfaction scores
-- **Inventory Service Levels**: Inventory availability metrics including stock-out rates, fill rates, and backorder levels
-- **Quality Performance**: Quality metrics including defect rates, returns, and supplier quality performance
+## Related references
 
-### Agility and Responsiveness
-- **Lead Time Performance**: End-to-end lead times from order to delivery, including manufacturing lead times and supplier response times
-- **Demand Response Capability**: Ability to respond to demand changes including forecast accuracy and capacity flexibility
-- **Change Management Speed**: Speed of implementing supply chain changes including new product introductions and process improvements
-
-### Sustainability and Risk Management
-- **Environmental Impact**: Carbon footprint, waste reduction, energy efficiency, and other sustainability metrics across supply chain operations
-- **Risk Mitigation Effectiveness**: Supply chain risk assessment, contingency plan effectiveness, and disruption recovery times
-- **Supplier Performance**: Supplier reliability, quality performance, compliance scores, and relationship strength metrics
-
-## Success Factors
-
-### Strategic Alignment and Leadership
-- **Executive Support**: Strong leadership commitment to supply chain optimisation with adequate resource allocation and organisational priority
-- **Strategic Integration**: Supply chain strategy aligned with overall business strategy, customer requirements, and competitive positioning
-- **Performance Culture**:  organisation culture that prioritises supply chain performance, continuous improvement, and customer service excellence
-
-### Technology and Analytics Capabilities
-- **Advanced Technology Infrastructure**: Modern technology platforms that support supply chain optimisation including planning systems, visibility tools, and analytics
-- **Data Quality and Integration**: High-quality data integration across supply chain systems enabling accurate analysis and decision-making
-- **Analytics Capabilities**: Strong analytical capabilities including demand forecasting, optimisation modelling, and performance analysis
-
-### Collaboration and Relationships
-- **Supplier Partnerships**: Strong collaborative relationships with key suppliers including joint improvement initiatives and information sharing
-- **Cross-functional Collaboration**: Effective collaboration between supply chain, sales, marketing, finance, and other business functions
-- **Customer Integration**: Close integration with customers including demand visibility, service level agreements, and collaborative planning
-
-### Operational Excellence
-- **Process Standardisation**:  standardised supply chain processes that enable consistent performance and continuous improvement
-- **Quality Management**: Robust quality management systems that ensure product quality and supplier performance
-- **Risk Management**: Comprehensive risk management including supplier assessment, contingency planning, and supply chain diversification
-
-## Advanced Features
-
-### AI-Enhanced Supply Chain Intelligence
-- **Predictive Analytics**: Machine learning algorithms that predict demand patterns, supply disruptions, and optimisation opportunities
-- **Autonomous Decision Making**: AI-powered systems that automatically adjust inventory levels, routing decisions, and supplier selections
-- **Intelligent Automation**: Smart automation that adapts to changing conditions and optimises performance in real-time
-
-### Digital Supply Chain Transformation
-- **Digital Twins**: Digital representations of physical supply chain networks that enable scenario testing and optimisation
-- **Blockchain Integration**: Blockchain technology for supply chain transparency, smart contracts, and automated compliance
-- **Edge Computing**: Edge computing capabilities that enable real-time decision-making at supply chain nodes
-
-### Sustainable and Circular Supply Chains
-- **Circular Economy Integration**: Supply chain designs that support circular economy principles including recycling, reuse, and waste reduction
-- **Carbon Footprint Optimisation**: Supply chain optimisation that minimises carbon emissions while maintaining cost and service objectives
-- **Ethical Sourcing**: Supply chain practices that ensure ethical sourcing, fair trade, and social responsibility
-
-### Resilience and Risk Management
-- **Dynamic Risk Assessment**: Real-time risk monitoring and assessment capabilities that identify potential disruptions before they occur
-- **Adaptive Supply Networks**: Supply chain networks that can rapidly reconfigure in response to disruptions or market changes
-- **Multi-sourcing Strategies**: Sophisticated supplier diversification strategies that balance risk, cost, and performance objectives
-
-### Future-Ready Capabilities
-- **Quantum Computing Applications**: Preparation for quantum computing applications in supply chain optimisation and complex problem solving
-- **Advanced Robotics**: Integration of advanced robotics including autonomous vehicles and drone delivery for last-mile optimisation
-- **Global Trade Intelligence**: AI-powered analysis of global trade patterns, regulations, and geopolitical factors affecting supply chains
-
-This supply chain optimisation skill provides organisations with comprehensive capabilities to design, implement, and manage supply chains that deliver superior performance through cost efficiency, service excellence, and operational resilience while adapting to changing market conditions and customer requirements.
+`vendor-management.md` · `value-chain-analysis.md` · `forecasting-and-prediction-models.md` · `sustainability-frameworks.md` · `risk-management-frameworks.md`
