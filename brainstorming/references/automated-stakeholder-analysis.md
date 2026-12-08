@@ -1,203 +1,95 @@
-# Automated Stakeholder Analysis - Brainstorming Skill
+# Stakeholder Analysis
 
-## Purpose
-Develop automated systems to identify, analyse, map, and engage with organisational stakeholders using AI, data analytics, and systematic frameworks to optimise stakeholder management and strategic decision-making.
+> **Load when:** identifying who affects or is affected by a project, decision, change or organisation; mapping their power, interest, attitude and relationships; and planning how to engage each one.
+> **Not for:** the psychology of resistance to change (→ `change-management-psychology.md`), choosing and structuring partners (→ `strategic-partnerships.md`), modelling strategic interaction between parties (→ `game-theory-applications.md`), crafting the messages themselves (→ `writing-and-communication.md`), sustainability materiality and reporting (→ `sustainability-frameworks.md`).
+> **Boundary:** profiling named individuals from personal data (social media, communications metadata) is processing under GDPR/UK GDPR and needs a lawful basis and transparency. Work from what the user knows and from public, role-level information; do not recommend covert monitoring or scraping.
 
-## Core Capabilities
+## Opening questions
 
-### Stakeholder Identification and Discovery
-- **Network Analysis**: Automatically map organisational networks and relationships
-- **Digital Footprint Mining**: Extract stakeholder information from digital interactions
-- **Communication Pattern Analysis**: Identify stakeholders through communication flows
-- **Influence Detection**: Discover hidden influencers and power brokers
+Ask one at a time; skip any already answered.
 
-### Automated Classification Systems
+1. **What is the decision, project or change, and what does success look like?** Stakeholders exist relative to an objective.
+2. **What stage are you at?** Before a decision (shape it), during delivery (keep support), or in a dispute (repair).
+3. **Who can stop this, and who must say yes?** Formal approvers, vetoes, regulators, funders, unions or works councils.
+4. **Who will bear the costs or risks, including people with no voice in the room?** Affected communities, end users, future staff, the environment.
+5. **What do you already know about each party's position, and how reliable is it?** Distinguish evidence from assumption.
+6. **Are there obligations to engage?** Consultation duties (e.g. collective consultation in employment, planning law, sustainability reporting) set minimum standards.
 
-#### Stakeholder Categorisation
-- **Primary Stakeholders**: Directly affected by organisational decisions
-- **Secondary Stakeholders**: Indirectly influenced or influential groups
-- **Key Players**: High influence and high interest stakeholders
-- **Context Keepers**: Information holders and institutional memory carriers
-- **Shadow Stakeholders**: Informal but influential network participants
+## Frameworks and tools
 
-#### Multi-Dimensional Mapping
-```
-Stakeholder Analysis Dimensions:
-- Influence Level (High/Medium/Low)
-- Interest Level (High/Medium/Low)
-- Support Level (Supporter/Neutral/Opponent)
-- Urgency (High/Medium/Low)
-- Legitimacy (High/Medium/Low)
-- Knowledge Level (Expert/Informed/Unaware)
-```
+### 1. Identification
+Brainstorm wide before you prioritise.
+- **Categories:** internal (board, executives, teams, unions), value chain (customers, suppliers, partners, distributors), capital (investors, lenders, insurers), oversight (regulators, auditors, standards bodies), society (communities, NGOs, media, future generations).
+- **Prompts:** who decides, funds, delivers, uses, is harmed, advises, blocks, and who has been affected by similar projects before?
+- **Freeman** (*Strategic Management: A Stakeholder Approach*, 1984) defines a stakeholder as any group or individual who can affect or is affected by the achievement of the organisation's objectives. Use both halves: include the affected, not just the powerful.
+- Split broad groups until each entry has a coherent interest ("staff" → "night-shift operators", "engineering managers").
 
-### AI and Machine Learning Integration
+### 2. Power/interest grid
+Attributed to **Mendelow** (1991) and popularised by Johnson and Scholes. Plot each stakeholder on power (ability to influence the outcome) and interest (how much they care or are affected).
 
-#### Natural Language Processing
-- **Sentiment Analysis**: Automated detection of stakeholder attitudes and emotions
-- **Topic Modelling**: Identify key concerns and interests from stakeholder communications
-- **Intent Recognition**: Understand stakeholder goals and motivations
-- **Relationship Extraction**: Parse text to identify relationships between stakeholders
+| | Low interest | High interest |
+|---|---|---|
+| **High power** | Keep satisfied | Manage closely (key players) |
+| **Low power** | Monitor | Keep informed |
 
-#### Predictive Analytics
-- **Behaviour Prediction**: Forecast stakeholder responses to strategic initiatives
-- **Influence Modelling**: Predict how stakeholder influence might change over time
-- **Coalition Formation**: Anticipate likely alliances and opposition groups
-- **Risk Assessment**: Identify potential stakeholder-related risks and opportunities
+Add a third dimension with colour or a symbol: **attitude** (supporter, neutral, opponent). Then ask "who might move quadrant?": an uninterested regulator can become a key player overnight.
 
-### Data Sources and Integration
+### 3. Salience model
+**Mitchell, Agle and Wood (1997)**: salience depends on **power**, **legitimacy** and **urgency**. Score each yes/no:
 
-#### Internal Data Sources
-- **Organisational Charts**: Formal reporting structures and role hierarchies
-- **Communication Systems**: Email, chat, and meeting participation patterns
-- **Project Management Tools**: Collaboration patterns and decision participation
-- **HR Systems**: Employee roles, responsibilities, and performance data
+| Attributes | Type | Implication |
+|---|---|---|
+| One only | Dormant (power), discretionary (legitimacy), demanding (urgency) | Latent; watch, do not ignore |
+| Two | Dominant (power + legitimacy), dangerous (power + urgency), dependent (legitimacy + urgency) | Expectant; dangerous ones may act coercively; dependent ones need an advocate |
+| All three | Definitive | Priority attention now |
 
-#### External Data Sources
-- **Social Media**: Public stakeholder opinions and network connections
-- **News and Media**: Stakeholder mentions and public positions
-- **Regulatory Filings**: Official stakeholder declarations and relationships
-- **Industry Databases**: Professional networks and industry associations
+Use it when the grid hides that a low-power group has a legitimate, urgent claim that could gain power (via media, regulators or alliances).
 
-### Dynamic Stakeholder Mapping
+### 4. Influence mapping
+1. Draw stakeholders as nodes; arrows for "influences" (labelled formal/informal, strong/weak).
+2. Find **brokers** who connect otherwise separate groups, and **gatekeepers** who control access.
+3. Mark coalitions: who moves together on this issue?
+4. Plan indirect routes: reach a hard-to-access key player through someone they trust.
+Keep it to what participants know; for large organisations, an organisational network analysis survey with consent and aggregate reporting is the rigorous version.
 
-#### Real-Time Updates
-- **Live Data Streams**: Continuous integration of new stakeholder information
-- **Event-Triggered Analysis**: Automatic stakeholder reassessment during major events
-- **Temporal Tracking**: Monitor how stakeholder positions evolve over time
-- **Situation Awareness**: Context-sensitive stakeholder analysis
+### 5. Engagement planning
+- **Current vs desired engagement:** for each key stakeholder, rate where they are and where you need them (PMI's *PMBOK Guide* uses unaware, resistant, neutral, supportive, leading). The gap drives the plan.
+- **Level of participation:** use the **IAP2 Spectrum of Public Participation** (inform, consult, involve, collaborate, empower) to choose, and say honestly which level is on offer. Promising "collaborate" and delivering "inform" destroys trust.
+- **Interests behind positions:** for each key player, note what they say they want, why they want it, and what they fear losing.
+- **RACI** to make internal roles explicit once decisions are agreed.
 
-#### Visual Analytics
-- **Interactive Networks**: Dynamic, explorable stakeholder network visualisations
-- **Influence Heatmaps**: Visual representation of stakeholder influence distributions
-- **Timeline Analysis**: Historical view of stakeholder relationship evolution
-- **Scenario Modelling**: Visual what-if analysis of stakeholder responses
+### 6. Engagement quality standards
+- **AA1000 Stakeholder Engagement Standard** (AccountAbility, AA1000SES 2015): a process for planning, preparing, implementing and reviewing engagement, built on the AA1000 principles of inclusivity, materiality and responsiveness (the AA1000 AccountAbility Principles 2018 add impact). AccountAbility has consulted on an AA1000SES v3; check whether it has replaced the 2015 edition.
+- For sustainability reporting, engagement with affected stakeholders feeds materiality assessments (GRI 1: Foundation 2021; ESRS under CSRD): route to `sustainability-frameworks.md`.
 
-### Engagement Optimisation
+## Idea-generation moves
 
-#### Communication Strategy
-- **Message Personalisation**: Tailor communications to individual stakeholder preferences
-- **Channel optimisation**: Select optimal communication channels for each stakeholder
-- **Timing Analysis**: Identify best times for stakeholder engagement
-- **Frequency Management**:  optimise communication frequency to avoid overload
+- **"Who is not in the room?"** List three groups affected by the decision who have no representative in the conversation.
+- **Quadrant movers.** For each stakeholder, ask what event would raise their power or interest, and prepare for it.
+- **Steelman the opponent.** Write the strongest version of the main opponent's case; find one thing you could concede.
+- **Coalition of the willing.** Which supporters could bring along neutrals who trust them more than you?
+- **Win for each key player.** Name a concrete benefit per key player; if you cannot, expect resistance.
+- **Engagement pre-mortem.** "Six months on, a stakeholder group has gone public against us. Which one, and what did they say?"
 
-#### Influence Strategies
-- **Coalition Building**: Identify opportunities for stakeholder alliance formation
-- **Opposition Management**: Strategies for addressing stakeholder resistance
-- **Advocacy Development**: Cultivate stakeholder advocates and champions
-- **Neutral Engagement**: Convert neutral stakeholders to supporters
+## Challenge and pitfalls
 
-### Risk and Opportunity Assessment
+- **Challenge the premise:** is the real problem stakeholder resistance, or a weak proposal that engagement cannot fix? Sometimes the right response to opposition is to change the plan.
+- **Mapping once.** Positions shift; review the map at each milestone.
+- **Grouping too broadly.** "Customers" or "the community" hides conflicting interests.
+- **Power-only focus.** Ignoring legitimate, low-power groups invites ethical failure and later surprise.
+- **Manipulation dressed as engagement.** Consultation after the decision is made is noticed and resented.
+- **Assumption as fact.** Mark each attitude as known, inferred or guessed; verify the critical ones by asking.
+- **Sensitive maps.** A document labelling named people as "opponents" can leak; write it as you would want them to read it, and store it accordingly.
+- **Red-team question:** "If our most powerful opponent saw this stakeholder map, what would they say we got wrong?"
 
-#### Stakeholder Risk Analysis
-- **Resistance Probability**: Likelihood of stakeholder opposition to initiatives
-- **Escalation Potential**: Risk of stakeholder conflicts becoming public or severe
-- **Resource Impact**: Potential resource allocation changes due to stakeholder pressure
-- **Reputation Risk**: Stakeholder-related threats to organisational reputation
+## Output shapes
 
-#### Opportunity Identification
-- **Collaboration Potential**: Identify opportunities for stakeholder partnerships
-- **Resource Access**: Stakeholder-provided resources and capabilities
-- **Market Access**: Stakeholder connections that enable market expansion
-- **Innovation Partnerships**: Potential R&D and innovation collaborations
+- **Stakeholder register:** name or group, category, interest, power, legitimacy, urgency, attitude (with confidence), current and desired engagement, owner, next action.
+- **Power/interest grid** with attitude markers and arrows for expected movement.
+- **Influence map** (Mermaid graph: nodes as stakeholders, labelled edges as influence).
+- **Engagement plan:** stakeholder, objective, IAP2 level, method, message themes, frequency, owner, feedback loop.
+- **Issues log:** concern raised, by whom, response, status.
 
-### Industry-Specific Applications
+## Related references
 
-#### Corporate Strategy
-- **Investor Relations**: Automated analysis of shareholder positions and preferences
-- **Regulatory Engagement**: Track regulatory stakeholder views and positions
-- **Community Relations**: Monitor local community sentiment and concerns
-- **Supply Chain Stakeholders**:  analyse vendor and partner stakeholder networks
-
-#### Public Sector
-- **Citizen Engagement**: Automated analysis of public opinion and sentiment
-- **Interest Group Mapping**: Identify and analyse advocacy and lobby groups
-- **Inter-Agency Coordination**: Map stakeholder relationships across government
-- **Political Stakeholder Analysis**: Track political support and opposition
-
-#### Non-Profit Organisations
-- **Donor Analysis**: Understand donor motivations and engagement patterns
-- **Beneficiary Feedback**: Automated analysis of program recipient perspectives
-- **Volunteer Coordination**:  optimise volunteer engagement and retention
-- **Partner organisations**: Manage relationships with collaborative organisations
-
-### Technology Architecture
-
-#### Data Integration Platform
-- **API Integrations**: Connect to various data sources and systems
-- **Data Warehousing**:  centralised storage for stakeholder information
-- **Real-Time Processing**: Stream processing for live stakeholder updates
-- **Data Quality Management**: Automated data cleaning and validation
-
-#### Analytics Engine
-- **Machine Learning Models**: Advanced algorithms for stakeholder prediction and classification
-- **Graph Databases**:  optimised storage and querying of network relationships
-- **Statistical Analysis**: Quantitative methods for stakeholder assessment
-- **Simulation Capabilities**: Model stakeholder reactions to scenarios
-
-### Privacy and Ethics
-
-#### Data Protection
-- **Privacy Compliance**: Ensure adherence to data protection regulations
-- **Consent Management**: Track and respect stakeholder consent preferences
-- **Data Minimisation**: Collect only necessary stakeholder information
-- **Secure Storage**: Protect sensitive stakeholder data from unauthorized access
-
-#### Ethical Considerations
-- **Transparency**: Clear communication about stakeholder analysis practices
-- **Fair Representation**: Avoid bias in stakeholder categorisation and analysis
-- **Consent and Control**: Provide stakeholders control over their data and analysis
-- **Beneficial Use**: Ensure stakeholder analysis serves positive organisational and social purposes
-
-### Performance Metrics
-
-#### Analysis Quality
-- **Accuracy Metrics**: Correctness of stakeholder identification and classification
-- **Coverage Assessment**: Completeness of stakeholder mapping
-- **Prediction Validation**: Accuracy of stakeholder behaviour predictions
-- **Update Timeliness**: Speed of stakeholder information updates
-
-#### Business Impact
-- **Engagement Effectiveness**: Improved stakeholder satisfaction and support
-- **Risk Reduction**: Decreased stakeholder-related strategic risks
-- **Opportunity Capture**: Increased collaboration and partnership opportunities
-- **Decision Quality**: Better informed strategic decisions through stakeholder insights
-
-### Implementation Framework
-
-#### Pilot Development
-```
-Phase 1: Foundation Building
-- Data source identification and integration
-- Basic stakeholder identification and mapping
-- Initial classification and analysis
-
-Phase 2: Intelligence Enhancement
-- Advanced analytics and prediction capabilities
-- Automated insight generation
-- Integration with decision-making processes
-
-Phase 3: optimisation and Scale
-- Real-time analysis and updates
-- Advanced visualization and interaction
-- Organisation-wide stakeholder intelligence
-```
-
-#### Change Management
-- **User Training**: Educate teams on stakeholder analysis tools and insights
-- **Process Integration**: Embed stakeholder analysis into existing workflows
-- **Cultural Adoption**: Promote stakeholder-centric thinking and decision-making
-- **Continuous Improvement**: Regular refinement based on user feedback and results
-
-### Success Factors
-- **Data Quality**: Accurate, complete, and timely stakeholder information
-- **User Adoption**: Widespread use and integration of stakeholder insights
-- **Strategic Alignment**: Clear connection between stakeholder analysis and business objectives
-- **Actionable Insights**: Analysis that leads to concrete stakeholder engagement actions
-- **Continuous Learning**: System improvement based on stakeholder feedback and outcomes
-
-## Advanced Features
-- **AI-Powered Stakeholder Discovery**: Machine learning systems that automatically identify hidden or emerging stakeholders
-- **Predictive Stakeholder Modelling**: Advanced forecasting of stakeholder behaviour and relationship changes
-- **Cross-Platform Intelligence**: Integration of stakeholder data across multiple organisational systems
-- **Stakeholder Journey Mapping**: Automated tracking of stakeholder experiences and touchpoints
+`change-management-psychology.md` · `strategic-partnerships.md` · `game-theory-applications.md` · `sustainability-frameworks.md` · `governance-frameworks.md`

@@ -1,153 +1,83 @@
-# Cultural Intelligence System Brainstorming Skill
+# Cultural Intelligence and Cross-Cultural Adaptation
 
-## Purpose
+> **Load when:** working across cultures: leading or joining a multinational team, preparing a negotiation or partnership abroad, developing people's cross-cultural capability, or adapting a product, service, brand or go-to-market for another country (localisation).
+> **Not for:** changing one organisation's culture (→ `cultural-transformation.md`), equality law and inclusion programmes (→ `diversity-inclusion.md`), remote-team tooling and rituals (→ `virtual-collaboration.md`), choosing which market to enter and how (→ `market-entry-strategies.md`), interface design detail (→ `user-experience-design.md`).
 
-The Cultural Intelligence System Brainstorming Skill specialises in systematic cultural competency development, cross-cultural relationship building, and intelligent cultural navigation frameworks. This skill empowers strategic thinking through enhanced cultural awareness, adaptive communication strategies, and sophisticated understanding of cultural dynamics in business and social contexts.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time; skip any already answered.
 
-### Cultural Competency Assessment and Development
-- **Cultural Intelligence Measurement**: Systematically assess cultural intelligence across cognitive, emotional, physical, and motivational dimensions
-- **Cultural Knowledge Integration**: Build comprehensive understanding of cultural systems, values, practices, and communication patterns
-- **Cross-Cultural Skill Development**: Develop practical skills for effective interaction, communication, and collaboration across cultural contexts
+1. **Is this about people working together or a product going to market?** Team and negotiation work uses CQ and culture maps; product work uses the localisation sections. Many cases need both.
+2. **Which cultures, specifically?** Countries, regions, generations, professions or company cultures. A "Brazil team" may be São Paulo engineers trained in the US.
+3. **What has gone wrong or might?** Missed deadlines, silent meetings, feedback that hurt, a deal that stalled, a campaign that flopped.
+4. **What is fixed globally and what can flex locally?** Brand, product core, pricing, values, legal entity.
+5. **Do you have people in or from the target culture to test ideas with?** Without them, every insight is a hypothesis.
 
-### Intelligent Cultural Navigation Framework
-- **Cultural Context Recognition**: Quickly identify and interpret cultural cues, communication styles, and behavioural expectations in different contexts
-- **Adaptive Communication Strategy**: Develop sophisticated communication approaches that adapt to different cultural communication preferences and styles
-- **Cultural Relationship Building**: Create effective strategies for building trust, rapport, and meaningful relationships across cultural differences
+## Frameworks and tools
 
-### Cultural Conflict Resolution and Bridge Building
-- **Cultural Misunderstanding Prevention**: Proactively identify potential cultural misunderstandings and implement prevention strategies
-- **Cultural Conflict Mediation**: Develop skills for mediating and resolving conflicts arising from cultural differences and misunderstandings
-- **Cultural Synthesis and Integration**: Create approaches for synthesising different cultural perspectives into unified strategies and solutions
+### Cultural intelligence (CQ)
+Introduced by Earley and Ang (*Cultural Intelligence*, 2003); measured by the 20-item Cultural Intelligence Scale (Ang, Van Dyne and colleagues, 2007). Four factors, which the Cultural Intelligence Center (Livermore) labels Drive, Knowledge, Strategy and Action:
 
-## Implementation Framework
+| Factor | Meaning | Brainstorm prompt |
+|---|---|---|
+| **Motivational** (CQ Drive) | Interest and confidence in cross-cultural work | "What makes this person want to adapt, and what makes it feel risky?" |
+| **Cognitive** (CQ Knowledge) | Knowledge of cultural systems, norms, values | "What do we actually know about how decisions are made there, and from what source?" |
+| **Metacognitive** (CQ Strategy) | Awareness and checking of one's own assumptions, planning, adjusting | "What am I assuming about how this person gives feedback? How would I test it?" |
+| **Behavioural** (CQ Action) | Adapting verbal and non-verbal behaviour | "What exactly will I do differently in the meeting: pace, directness, who speaks first?" |
 
-### Cultural Intelligence Development Process
+Use CQ to plan development and preparation; Earley and Mosakowski's "head, body, heart" (*HBR*, 2004) is a separate, simpler framing of the same idea. Do not use CQ scores for selection without validation for that purpose.
 
-**Phase 1: Cultural Self-Assessment and Awareness (75 minutes)**
-- Conduct comprehensive assessment of current cultural intelligence levels across multiple dimensions
-- Identify cultural biases, assumptions, and blind spots affecting cross-cultural effectiveness
-- Map personal cultural background and its influence on worldview and communication style
-- Establish cultural intelligence development goals and learning priorities
+### Comparative culture models (use as hypotheses, not facts)
 
-**Phase 2: Cultural Knowledge and Skill Building (120 minutes)**
-- Develop systematic knowledge of specific cultures relevant to strategic objectives and relationships
-- Practice adaptive communication skills through role-playing and simulation exercises
-- Build cultural observation and interpretation skills for reading cultural context and cues
-- Create cultural relationship building strategies and relationship maintenance approaches
+| Model | Contents | Best use |
+|---|---|---|
+| **Meyer, *The Culture Map* (2014)** | Eight scales: communicating (low vs high context), evaluating (direct vs indirect negative feedback), persuading (principles-first vs applications-first), leading (egalitarian vs hierarchical), deciding (consensual vs top-down), trusting (task vs relationship), disagreeing (confrontational vs avoids confrontation), scheduling (linear vs flexible time) | Team and negotiation work. Plot each culture *relative to the other*: what matters is the gap, not the absolute position. |
+| **Hofstede** six dimensions | Power distance, individualism–collectivism, masculinity–femininity, uncertainty avoidance, long- vs short-term orientation, indulgence–restraint | Broad market and organisation comparisons. **Critiques:** original data from one company (IBM, late 1960s–70s); nations treated as cultures; ecological fallacy when applied to individuals (McSweeney, 2002). |
+| **Trompenaars and Hampden-Turner** seven dimensions | Universalism–particularism, individualism–communitarianism, specific–diffuse, neutral–affective, achievement–ascription, sequential–synchronic time, internal–external control | Contracts, rules and relationships (universalism–particularism is especially useful in deal-making). |
+| **GLOBE** (House et al., 2004) | Nine cultural dimensions, measured separately as practices ("as is") and values ("should be"); leadership styles linked to culture clusters | Leadership expectations; spotting where stated values differ from practice. |
+| **Hall** high- vs low-context communication (1976) | How much meaning is carried by context vs explicit words | A quick first lens on written vs spoken communication. |
 
-**Phase 3: Applied Cultural Intelligence and Integration (90 minutes)**
-- Apply cultural intelligence skills in real-world cross-cultural interactions and projects
-- Develop cultural mentoring and coaching capabilities for supporting others' cultural intelligence
-- Create cultural intelligence integration strategies for teams and organisational processes
-- Establish continuous cultural learning and improvement frameworks
+**How to run a culture-gap session:** (1) pick 3–4 scales relevant to the problem; (2) place each party, ideally with input from people of each culture; (3) for each large gap, write the likely misreading each side makes ("They are rude" / "They are evasive"); (4) agree a team protocol or adaptation for each; (5) note individual exceptions.
 
-### Cultural Intelligence Application Areas
+### Localisation for products and markets
+Distinguish: **internationalisation** (i18n: engineering so the product *can* be adapted: Unicode, locale formats, text expansion, right-to-left layouts), **localisation** (L10n: adapting for a locale), **translation** (words) and **transcreation** (recreating a message's intent and emotion, for brand and marketing).
 
-**Strategic Leadership and Management**
-- **Cross-Cultural Team Leadership**: Lead and manage teams comprising members from diverse cultural backgrounds
-- **International Business Development**: Navigate complex cultural dynamics in international business relationships and negotiations
-- **Cultural Change Management**: Manage organisational change initiatives that cross cultural boundaries and affect diverse stakeholder groups
+Localisation checklist (brainstorm each for the target market):
+- **Language and tone:** formality (tu/vous, du/Sie), humour, naming checks for brand and product names, local-language legal requirements (e.g. France's Loi Toubon; Quebec's Charter of the French Language as amended by Bill 96).
+- **Formats:** dates, numbers, currency, addresses, names (order, single names), phone numbers; use Unicode CLDR locale data, not hand-rolled rules.
+- **Payments and pricing:** dominant methods differ (e.g. UPI in India, Pix in Brazil, Alipay and WeChat Pay in China, bank transfer or cash on delivery elsewhere); price endings and tax-inclusive display.
+- **Imagery, colour and symbols:** gestures, numbers and colours with local meanings; representation of local people.
+- **Regulation:** consumer law, labelling, data protection and residency (e.g. GDPR, China's PIPL), accessibility (European Accessibility Act applies from 28 June 2025), sector licences. Check per market.
+- **Cultural fit of the proposition:** purchase journey (marketplace vs direct, social commerce), trust signals, service expectations, relationship vs transaction selling.
+- **Operations:** support hours and language, returns, delivery norms, local partners.
 
-**Customer and Market Engagement**
-- **Cross-Cultural Customer Relations**: Build effective relationships with customers from diverse cultural backgrounds
-- **International Market Development**: Develop and implement market strategies that are culturally appropriate and effective
-- **Cultural Customer Experience Design**: Design customer experiences that are welcoming and effective across different cultural contexts
+## Idea-generation moves
 
-**Partnership and Collaboration Development**
-- **Cross-Cultural Partnership Building**: Develop strategic partnerships that effectively bridge cultural differences and leverage cultural diversity
-- **International Alliance Management**: Manage complex international alliances and joint ventures involving multiple cultural contexts
-- **Cultural Stakeholder Engagement**: Engage effectively with stakeholders from diverse cultural backgrounds in strategic initiatives
+- **Reverse the lens.** "How does our home culture look from theirs on each Culture Map scale?" Your 'normal' is their outlier.
+- **Name the misreading.** For each gap, write what each side will wrongly conclude about the other's competence or honesty.
+- **Global core, local edge.** Split the offer into non-negotiables and locally adaptable elements; brainstorm only the edge.
+- **Borrow a local analogue.** "Which local company already solves this job well, and what do they do that we do not?"
+- **Protocol not personality.** Turn friction into explicit team rules (how we disagree, decide, give feedback, handle deadlines).
+- **Pre-mortem the launch.** "Our launch in this market flopped. What did local customers say about us?"
 
-## Industry Applications
+## Challenge and pitfalls
 
-### International Business and Consulting
-- **Global Strategy Development**: Apply cultural intelligence to develop strategies that are effective across multiple international markets
-- **Cross-Cultural Consulting**: Provide consulting services that effectively bridge cultural differences and leverage cultural insights
-- **International Merger and Acquisition**: Navigate cultural integration challenges in international M&A and partnership activities
+- **Challenge the premise:** is the problem cultural at all, or is it incentives, time zones, language proficiency, power or a bad process? "Culture" can become an excuse.
+- **Stereotyping.** Models describe central tendencies of large groups; variation within a country often exceeds variation between countries. Use them to generate questions, then check with the individuals.
+- **Nation equals culture.** Regions, generations, professions, companies and diasporas differ; multicultural people switch frames.
+- **Over-adapting.** Copying local behaviour badly can seem inauthentic; aim for respectful adjustment, not imitation.
+- **Literal translation and English-only testing.** Test messaging and usability with native speakers in market.
+- **Outdated or single-source country "facts".** Cultural norms shift; models are decades old.
+- **Red-team question:** "If a colleague from that culture read our plan, which line would make them wince?"
 
-### Technology and Digital Services
-- **Global Product Development**: Apply cultural intelligence to develop technology products and services that are culturally appropriate and effective
-- **Cross-Cultural User Experience**: Design digital experiences that work effectively across different cultural contexts and user expectations
-- **International Technology Transfer**: Manage technology transfer and implementation across different cultural and regulatory contexts
+## Output shapes
 
-### Healthcare and Social Services
-- **Multicultural Healthcare Delivery**: Provide healthcare services that are culturally sensitive and effective for diverse patient populations
-- **Cross-Cultural Mental Health Services**: Deliver mental health services that are culturally appropriate and responsive to diverse community needs
-- **International Health Programme Development**: Develop public health programmes that are culturally adapted and effective across different contexts
+- **Culture gap map:** chosen scales with both parties plotted, misreadings, agreed adaptations.
+- **Cross-cultural team charter:** language, meeting norms, feedback, decision rules, escalation, time zones.
+- **Negotiation preparation sheet:** counterpart's likely positions on relevant scales, relationship-building steps, decision-making process, red lines, interpreter plan.
+- **CQ development plan:** per person, the weakest factor and one practice per factor.
+- **Localisation matrix:** element × market → keep / adapt / replace / legal check, with owner and validation source.
 
-### Education and Training
-- **International Education Programme**: Design and deliver educational programmes that are effective across different cultural learning styles and expectations
-- **Cross-Cultural Training Development**: Create training programmes that effectively address cultural intelligence development needs
-- **Global Academic Collaboration**: Manage international academic collaboration and exchange programmes involving multiple cultural contexts
+## Related references
 
-## Technology Integration
-
-### AI-Enhanced Cultural Intelligence
-- **Cultural Pattern Recognition**: Use artificial intelligence for recognising cultural patterns and providing cultural intelligence recommendations
-- **Real-time Cultural Coaching**: Implement AI systems providing real-time cultural coaching and communication advice
-- **Cultural Context Analysis**: Use machine learning for analysing cultural context and providing culturally appropriate response recommendations
-
-### Cultural Learning and Development Platforms
-- **Interactive Cultural Training**: Create interactive digital platforms for cultural intelligence skill development and practice
-- **Virtual Cultural Immersion**: Use virtual reality for creating immersive cultural learning experiences and cultural scenario practice
-- **Cultural Mentoring Networks**: Build digital platforms connecting cultural mentors with individuals developing cultural intelligence
-
-### Cultural Communication and Collaboration Tools
-- **Cross-Cultural Communication Enhancement**: Implement tools that enhance cross-cultural communication through translation, context provision, and cultural cue explanation
-- **Cultural Collaboration Platforms**: Create collaboration platforms designed to facilitate effective cross-cultural teamwork and project management
-- **Cultural Feedback Systems**: Implement systems for receiving and providing cultural feedback to improve cross-cultural interaction effectiveness
-
-## Performance Measurement
-
-### Cultural Intelligence Development Metrics
-- **Cultural Competency Assessment Scores**: Measure improvement in cultural intelligence across cognitive, emotional, physical, and motivational dimensions
-- **Cross-Cultural Interaction Effectiveness**: Track effectiveness of cross-cultural communications and relationship building efforts
-- **Cultural Adaptation Speed**: Measure improvement in speed of cultural adaptation when entering new cultural contexts
-
-### Relationship and Collaboration Quality
-- **Cross-Cultural Relationship Strength**: Assess quality and sustainability of relationships built across cultural contexts
-- **Cultural Team Performance**: Measure performance improvement in culturally diverse teams through cultural intelligence application
-- **Cultural Conflict Resolution Success**: Track effectiveness in preventing and resolving cultural conflicts and misunderstandings
-
-### Strategic Business Impact
-- **International Business Success**: Measure improvement in international business outcomes through enhanced cultural intelligence
-- **Cross-Cultural Innovation Enhancement**: Track innovation improvement through effective cultural diversity integration
-- **Cultural Market Penetration**: Assess success in entering and succeeding in new cultural markets through cultural intelligence application
-
-## Success Factors
-
-### Authentic Cultural Curiosity and Respect
-- **Genuine Cultural Interest**: Maintain authentic curiosity and respect for different cultural perspectives and approaches
-- **Cultural Humility**: Approach cross-cultural interactions with humility and willingness to learn from different cultural perspectives
-- **Cultural Value Appreciation**: Develop genuine appreciation for the value and insights provided by different cultural approaches
-
-### Systematic Cultural Learning Approach
-- **Structured Cultural Education**: Engage in systematic cultural learning rather than relying on assumptions or stereotypes
-- **Cultural Experience Seeking**: Actively seek direct cross-cultural experiences and learning opportunities
-- **Cultural Reflection and Integration**: Regularly reflect on cross-cultural experiences and integrate insights into improved cultural intelligence
-
-### Adaptive and Flexible Cultural Application
-- **Context-Sensitive Cultural Application**: Adapt cultural intelligence application to specific contexts rather than applying generic cultural knowledge
-- **Cultural Nuance Recognition**: Develop ability to recognise and respond to cultural nuances and individual differences within cultural groups
-- **Cultural Evolution Awareness**: Stay current with cultural evolution and changes rather than relying on static cultural understanding
-
-## Advanced Features
-
-### Predictive Cultural Intelligence
-- **Cultural Trend Analysis**: Use predictive analytics for anticipating cultural evolution and changing cultural dynamics
-- **Cultural Scenario Modelling**: Create sophisticated models for predicting cultural responses and cultural interaction outcomes
-- **Cultural Risk Assessment**: Develop predictive capabilities for identifying potential cultural risks and challenges in strategic initiatives
-
-### Dynamic Cultural Adaptation Systems
-- **Real-time Cultural Intelligence**: Create systems providing real-time cultural intelligence and adaptation recommendations
-- **Contextual Cultural Adjustment**: Implement systems that automatically adjust recommendations based on specific cultural contexts and situations
-- **Personal Cultural Preference Learning**: Develop systems that learn and adapt to individual cultural preferences and communication styles
-
-### Meta-Cultural Intelligence Development
-- **Cultural Intelligence about Cultural Intelligence**: Develop understanding of how different cultures approach cultural intelligence and cross-cultural learning
-- **Cultural Learning Style Adaptation**: Adapt cultural intelligence development approaches to different cultural learning preferences and styles
-- **Cross-Cultural Intelligence Synthesis**: Create frameworks for synthesising cultural intelligence insights across multiple cultural perspectives
-
-The Cultural Intelligence System Brainstorming Skill represents fundamental capability for thriving in our interconnected global environment, enabling effective navigation of cultural complexity while building meaningful relationships and achieving strategic objectives across diverse cultural contexts. Through systematic cultural competency development and intelligent cultural navigation, this skill enhances both individual effectiveness and organisational cultural capability.
+`virtual-collaboration.md` · `market-entry-strategies.md` · `diversity-inclusion.md` · `cultural-transformation.md` · `user-experience-design.md`

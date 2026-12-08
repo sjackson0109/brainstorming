@@ -1,153 +1,81 @@
-# Employee Engagement Brainstorming Skill
+# Employee Engagement
 
-## Purpose
+> **Load when:** diagnosing low engagement, high attrition or absence; designing or acting on an engagement survey; building a listening strategy; improving manager effectiveness; or generating retention ideas for a team or organisation.
+> **Not for:** whole-organisation culture change (→ `cultural-transformation.md`), headcount and skills planning (→ `workforce-planning.md`), learning programmes (→ `training-and-development.md`), equity and representation (→ `diversity-inclusion.md`), structure and role design (→ `organisational-design.md`), distributed-team practices (→ `virtual-collaboration.md`).
+> **Boundary:** monitoring employees and predicting who will leave raise data protection, employment and (in the EU) AI Act issues. Do not recommend covert monitoring, emotion recognition, or individual "flight-risk" scoring; see the caveats below and suggest legal review.
 
-The Employee Engagement Brainstorming Skill specialises in creating strategies and initiatives that foster deep employee connection, commitment, and motivation within organisations. This skill empowers strategic thinking through engagement assessment, experience design, and the creation of comprehensive frameworks that enhance employee satisfaction, productivity, and retention whilst building a thriving workplace culture and sustainable competitive advantage.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time; skip any already answered.
 
-### Employee Engagement Assessment and Analytics
-- **Engagement Measurement and Survey Design**: Implement comprehensive engagement assessment including survey development, pulse surveys, and engagement index creation
-- **Employee Experience Journey Mapping**: Map employee experiences including onboarding journeys, career progression, and lifecycle touchpoint analysis
-- **Engagement Driver Analysis and Correlation**: Analyse engagement drivers including factor identification, correlation analysis, and predictive engagement modelling
+1. **What symptom prompted this?** Survey scores, regretted attrition, absence, Glassdoor-style reviews, grievances, productivity. Which population: a team, a role family, a site, new joiners?
+2. **What did the last survey say, and what visibly changed afterwards?** If nothing changed, that is the first problem.
+3. **Who leaves, when, and why, according to exit and stay conversations?** Regretted vs non-regretted, and tenure at exit.
+4. **How much discretion do line managers have** over workload, schedules, recognition and development?
+5. **What constraints are fixed?** Pay budget, hybrid policy, restructuring, union or works council agreements.
+6. **Which jurisdictions?** This sets what listening and analytics are lawful and what employee representatives must be consulted.
 
-### Engagement Strategy and Program Development
-- **Holistic Engagement Strategy Design**: Develop engagement strategies including strategic framework, initiative prioritisation, and value proposition creation
-- **Recognition and Reward System Development**: Design recognition programs including performance acknowledgment, career advancement, and rewards optimisation
-- **Communication and Feedback System Creation**: Create communication frameworks including two-way communication, feedback mechanisms, and transparent dialogue systems
+## Frameworks and tools
 
-### Workplace Culture and Experience Excellence
-- **Positive Workplace Culture Development**: Build engaging culture including psychological safety, inclusion, and collaborative environment creation
-- **Career Development and Growth Opportunities**: Design development programs including learning pathways, mentoring systems, and advancement opportunities
-- **Work-Life Integration and Well-being**: Implement well-being initiatives including work-life balance, wellness programs, and stress management support
+### Choose a model to structure the diagnosis
 
-## Implementation Framework
+| Model | Use it when | How to apply |
+|---|---|---|
+| **Job Demands-Resources (JD-R)** (Demerouti, Bakker, Nachreiner and Schaufeli, 2001; Bakker and Demerouti, 2007) | You need to explain burnout *and* engagement in one picture | List demands (workload, time pressure, emotional load, role conflict) and resources (autonomy, support, feedback, development). High demands with low resources predicts strain; resources predict engagement. Generate ideas to cut hindrance demands and add resources. |
+| **Kahn (1990)** psychological conditions | Engagement feels like a "people bring themselves to work or not" issue | Test meaningfulness, psychological safety and availability for each group. |
+| **MacLeod and Clarke, *Engaging for Success* (UK, 2009)** four enablers | Building an organisation-wide plan | Strategic narrative, engaging managers, employee voice, organisational integrity (say-do gap). Score each red/amber/green. |
+| **Self-determination theory** (Deci and Ryan) | Designing recognition, incentives or autonomy changes | Check each idea against autonomy, competence and relatedness. Beware incentives that crowd out intrinsic motivation. |
+| **Job embeddedness** (Mitchell et al., 2001) | Retention | Links (relationships), fit (with job and community), sacrifice (what is lost by leaving). Generate ideas per dimension. |
 
-### Employee Engagement Development Process
+Measurement instruments: Gallup Q12 (proprietary, benchmarked), the Utrecht Work Engagement Scale (UWES, Schaufeli and Bakker; vigour, dedication, absorption), or a validated vendor index. Treat eNPS as a single-item pulse, not a diagnosis: it is volatile, culture-sensitive and says nothing about cause.
 
-**Phase 1: Current State Assessment and Baseline Establishment (120 minutes)**
-- Conduct comprehensive engagement assessment including current engagement measurement, employee satisfaction evaluation, and culture baseline establishment
-- Analyse engagement drivers including factor identification, correlation analysis, and engagement barrier assessment
-- Map employee experience journey including touchpoint analysis, pain point identification, and moment-of-truth evaluation
-- Establish engagement objectives including target engagement levels, success criteria, and measurement frameworks
+### Survey design and action planning
+1. **Purpose first:** decide what decisions the survey will inform. Drop items no one will act on.
+2. **Instrument:** a validated engagement outcome index plus 15–40 driver items, two or three open questions. Keep items stable year to year for trend.
+3. **Confidentiality:** set a minimum reporting group size (commonly 5–10) and state who sees what. Say "confidential", not "anonymous", if responses are linkable to HR data.
+4. **Driver analysis:** plot each driver by score (x) against its relationship with the outcome index (y). High-impact, low-score drivers are the priorities. Correlation is not cause; test with conversations.
+5. **Action planning at team level:** managers share results within weeks, pick one or two themes with their team, and commit to visible actions.
+6. **Close the loop:** "You said, we did, we could not because..." Survey fatigue comes from inaction, not frequency.
 
-**Phase 2: Engagement Strategy Design and Program Development (150 minutes)**
-- Develop comprehensive engagement strategy including initiative design, program planning, and intervention development
-- Create recognition and reward systems including achievement recognition, career advancement, and benefit optimisation
-- Design communication and feedback systems including dialogue mechanisms, transparency enhancement, and listening systems
-- Implement leadership engagement including manager effectiveness, leadership development, and engagement modelling
+### Listening strategy
+Combine channels so you are not reliant on one annual survey: annual census, short pulses on specific changes, lifecycle surveys (onboarding at 30/90 days, exit), stay interviews, focus groups, employee forums or works councils, and skip-level meetings. Decide for each: question, cadence, owner, who sees results, how action is shown.
 
-**Phase 3: Implementation and Continuous Enhancement (90 minutes)**
-- Execute engagement initiatives including program launch, manager training, and employee communication
-- Establish monitoring and measurement including engagement tracking, feedback analysis, and program effectiveness assessment
-- Create continuous improvement including feedback integration, program refinement, and engagement evolution
-- Design sustainability planning including long-term engagement, culture reinforcement, and ongoing development
+### Manager role
+Managers account for much of the variance in team engagement (Gallup's widely cited figure is about 70%; treat as indicative). Brainstorm manager levers: regular one-to-ones, clear expectations, recognition, workload protection, development conversations. Then ask what stops managers doing them: span of control, admin load, no training, no time.
 
-### Employee Engagement Categories and Applications
+### Monitoring and people analytics: legal caveats
+- **UK:** ICO *Employment practices and data protection: monitoring workers* (October 2023): monitoring must be necessary, proportionate and transparent; do a DPIA; covert monitoring only in exceptional cases such as suspected crime. Consent is rarely a valid lawful basis in employment.
+- **EU:** GDPR Art. 88 and national employment law; works councils often have co-determination rights over monitoring tools (e.g. Germany). The **EU AI Act** has prohibited emotion recognition in the workplace since 2 February 2025 (Art. 5(1)(f)), and treats AI for monitoring, evaluating or deciding on workers as high-risk (Annex III; application now expected December 2027 after the Digital Omnibus, check).
+- **US:** state laws vary (e.g. notice requirements for electronic monitoring in New York and Connecticut); NYC Local Law 144 covers automated tools used in hiring and promotion.
+- Aggregate, transparent analytics to find at-risk *groups and drivers* is defensible; scoring named individuals for "flight risk" is high-risk legally and corrosive to trust. If the user wants it, route to `eu-ai-act-compliance.md` and `gdpr-compliance-frameworks.md`.
 
-**Recognition and Performance Engagement**
-- **Performance Recognition and Achievement Celebration**: Recognition programs including performance acknowledgment, milestone celebration, and success sharing
-- **Career Development and Advancement**: Development programs including career pathing, skill building, and promotion opportunities
-- **Performance Management and Feedback**: Performance systems including continuous feedback, goal alignment, and development planning
+## Idea-generation moves
 
-**Communication and Inclusion Engagement**
-- **Transparent Communication and Information Sharing**: Communication programs including open communication, information transparency, and leader accessibility
-- **Employee Voice and Feedback Systems**: Voice programs including suggestion systems, feedback mechanisms, and employee surveys
-- **Diversity, Equity, and Inclusion**: Inclusion programs including diverse representation, equitable treatment, and inclusive culture building
+- **Remove a demand before adding a perk.** "Which meeting, approval or report could we kill this quarter?"
+- **Resource swap.** For each top demand in the JD-R map, name a resource that buffers it.
+- **Stay interviews.** "What keeps you here? What would tempt you away? What one thing would you change?" Ask before people resign.
+- **Say-do audit.** List the values on the wall and find one recent decision that contradicted each.
+- **Steal from the best team.** Find the highest-engagement team in similar conditions; ask what its manager does differently.
+- **Pre-mortem the action plan.** "A year on, scores dropped again. Why?"
 
-**Well-being and Work Environment Engagement**
-- **Work-Life Balance and Flexibility**: Flexibility programs including remote work, flexible scheduling, and personal time respect
-- **Wellness and Health Support**: Wellness programs including health initiatives, mental health support, and stress management
-- **Physical and Digital Work Environment**: Environment optimisation including workspace design, technology provision, and resource availability
+## Challenge and pitfalls
 
-## Industry Applications
+- **Challenge the premise:** is low engagement the problem, or the symptom of pay, workload, poor management or job insecurity? Would fixing the work beat any engagement programme?
+- **Engagement as HR's job.** If line managers do not own the action plan, nothing changes.
+- **Perks instead of work design.** Wellbeing apps do not fix chronic overload.
+- **Survey without action.** Worse than no survey; it teaches people that voice is pointless.
+- **Benchmark obsession.** Beating an external norm matters less than the trend and the drivers you can move.
+- **Small-group exposure.** Cutting results too finely breaks confidentiality and suppresses honesty.
+- **Red-team question:** "If our most valued employee resigned tomorrow, what would their exit interview say, and do we already know it?"
 
-### Technology and Software Companies
-- **Innovation and Creative Engagement**: Technology engagement including innovation time, creative projects, and technical challenge opportunities
-- **Learning and Skills Development**: Tech skill development including continuous learning, technology training, and certification programs
-- **Flexible Work and Remote Culture**: Remote engagement including virtual collaboration, distributed team building, and digital culture development
+## Output shapes
 
-### Healthcare and Life Sciences
-- **Patient Impact and Purpose Connection**: Healthcare engagement including purpose alignment, patient impact visibility, and meaningful work emphasis
-- **Professional Development and Clinical Excellence**: Clinical development including continuing education, clinical skill enhancement, and professional growth
-- **Safety and Well-being Priority**: Healthcare safety including workplace safety, employee health, and stress management in clinical environments
+- **Driver-impact matrix:** drivers plotted by score × impact, with the top three priorities named.
+- **JD-R map:** demands and resources per role family, with actions against each.
+- **"You said, we did" plan:** theme, evidence, action, owner, date, how communicated, measure.
+- **Listening calendar:** channel, question, cadence, population, owner, feedback route.
+- **Retention plan:** regretted-attrition segments, root causes, embeddedness levers, owner.
 
-### Financial Services and Banking
-- **Customer Service Excellence and Impact**: Financial service engagement including customer impact, service excellence, and client relationship building
-- **Professional Growth and Expertise Development**: Financial expertise including professional development, certification support, and career advancement
-- **Ethical Purpose and Community Impact**: Purpose engagement including ethical banking, community impact, and social responsibility
+## Related references
 
-### Manufacturing and Industrial
-- **Safety Culture and Pride in Production**: Manufacturing engagement including safety excellence, production pride, and quality craftsmanship
-- **Skills Development and Technical Training**: Industrial training including technical skills, safety training, and equipment mastery
-- **Team Collaboration and Operational Excellence**: Team engagement including collaboration enhancement, operational pride, and continuous improvement
-
-## Technology Integration
-
-### Employee Engagement and Survey Platforms
-- **Employee Engagement Survey Tools**: Use engagement platforms including Culture Amp, Glint, and 15Five for comprehensive engagement measurement and analysis
-- **Pulse Survey and Feedback Systems**: Implement feedback tools including TINYpulse, Officevibe, and Bonusly for real-time engagement monitoring
-- **Employee Net Promoter Score (eNPS)**: Use eNPS platforms including specialised tools for employee advocacy and satisfaction measurement
-
-### Recognition and Performance Management
-- **Recognition and Reward Platforms**: Use recognition systems including Kudos, Workhuman, and Bonusly for peer recognition and reward management
-- **Performance Management Systems**: Implement performance tools including Lattice, BambooHR, and SuccessFactors for performance tracking and development
-- **Learning and Development Platforms**: Use learning systems including Cornerstone OnDemand, LinkedIn Learning, and Coursera for Business for skill development
-
-### Communication and Collaboration Technologies
-- **Internal Communication Platforms**: Use communication tools including Slack, Microsoft Teams, and Workplace by Meta for employee communication and collaboration
-- **Employee Intranet and Information Sharing**: Implement intranet platforms including SharePoint, Confluence, and custom employee portals for information access
-- **Social Recognition and Community Building**: Use social platforms including Yammer, Workplace groups, and custom community platforms for employee connection
-
-## Performance Measurement
-
-### Engagement Level and Satisfaction Metrics
-- **Employee Engagement Score and Index**: Track engagement including overall engagement scores, engagement index trends, and satisfaction measurement
-- **Employee Net Promoter Score (eNPS)**: Monitor advocacy including employee recommendation likelihood and advocacy strength
-- **Job Satisfaction and Happiness Indicators**: Measure satisfaction including job satisfaction surveys, happiness metrics, and contentment assessment
-
-### Retention and Performance Indicators
-- **Employee Retention and Turnover Rates**: Track retention including turnover reduction, retention improvement, and exit interview insights
-- **Absenteeism and Productivity Metrics**: Monitor productivity including attendance rates, productivity indicators, and performance enhancement
-- **Internal Mobility and Career Progression**: Assess development including promotion rates, internal movement, and career advancement success
-
-### Cultural and Organisational Health
-- **Organisational Culture and Values Alignment**: Measure culture including value alignment, cultural strength, and culture evolution
-- **Psychological Safety and Trust Indicators**: Track safety including psychological safety scores, trust levels, and open communication metrics
-- **Innovation and Initiative Participation**: Monitor innovation including employee-driven initiatives, suggestion implementation, and creative contribution
-
-## Success Factors
-
-### Leadership Commitment and Modelling
-- **Visible Leadership Engagement**: Ensure leadership commitment including visible participation, authentic engagement, and consistent modelling
-- **Manager Effectiveness and Support**: Develop manager capability including engagement training, coaching skills, and supportive management practices
-- **Executive Communication and Transparency**: Maintain transparency including open communication, honest feedback, and accessible leadership
-
-### Authentic and Meaningful Programs
-- **Authentic Recognition and Appreciation**: Provide genuine recognition including meaningful appreciation, personalised acknowledgment, and authentic celebration
-- **Purpose-Driven Work and Impact**: Connect purpose including mission alignment, impact visibility, and meaningful work emphasis
-- **Employee Voice and Input Integration**: Listen authentically including feedback integration, suggestion implementation, and employee influence
-
-### Continuous Improvement and Evolution
-- **Regular Engagement Measurement**: Monitor continuously including regular surveys, pulse checks, and feedback collection
-- **Data-Driven Improvement**: Use data for enhancement including analytics-based decisions, trend analysis, and evidence-based improvements
-- **Adaptive and Responsive Programs**: Evolve programs including feedback responsiveness, program adaptation, and continuous enhancement
-
-## Advanced Features
-
-### AI-Enhanced Engagement Intelligence and Personalisation
-- **Machine Learning Engagement Prediction**: Use machine learning for engagement prediction including turnover risk assessment, engagement forecasting, and intervention recommendation
-- **Natural Language Processing for Feedback Analysis**: Implement NLP for engagement analysis including sentiment analysis, feedback categorisation, and insight generation
-- **Personalised Engagement Recommendations**: Create personalised engagement including individual development plans, customised recognition, and tailored career paths
-
-### Predictive Engagement Analytics and Intervention
-- **Predictive Turnover and Risk Modelling**: Implement predictive analytics for retention including flight risk identification, intervention timing, and retention optimisation
-- **Real-Time Engagement Monitoring**: Create real-time monitoring including continuous engagement tracking, immediate feedback, and proactive intervention
-- **Intelligent Engagement Optimisation**: Develop intelligent optimisation including automated recognition, smart career recommendations, and adaptive program delivery
-
-### Integrated Employee Experience Ecosystems
-- **Cross-Functional Engagement Integration**: Create integrated experiences including HR integration, management alignment, and organisational coherence
-- **Global Engagement Coordination**: Develop global capabilities including multi-cultural engagement, international coordination, and worldwide consistency
-- **Ecosystem Partner Engagement**: Implement ecosystem engagement including contractor engagement, partner involvement, and extended workforce inclusion
-
-The Employee Engagement Brainstorming Skill represents essential capability for building high-performing organisations through human capital optimisation. Through systematic engagement enhancement and authentic employee experience creation, this skill enables organisational excellence whilst building sustainable competitive advantage through engaged, motivated, and committed workforce.
+`cultural-transformation.md` · `workforce-planning.md` · `training-and-development.md` · `diversity-inclusion.md` · `organisational-design.md`

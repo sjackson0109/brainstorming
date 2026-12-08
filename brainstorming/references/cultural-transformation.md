@@ -1,153 +1,91 @@
-# Cultural Transformation Brainstorming Skill
+# Cultural Transformation
 
-## Purpose
+> **Load when:** diagnosing an organisation's culture, defining a target culture, or designing how to shift it: values that do not match behaviour, culture clashes after a merger, a safety or speak-up problem, or a strategy the current culture will block.
+> **Not for:** running a specific change programme, readiness or change comms (→ `change-management-psychology.md`), structure and decision rights (→ `organisational-design.md`), engineering and DevOps culture practices (→ `devops-culture.md`), national and cross-cultural differences (→ `cultural-intelligence.md`), engagement surveys and retention (→ `employee-engagement.md`), inclusion programmes (→ `diversity-inclusion.md`).
+> **Boundary:** culture diagnosis uses consented surveys, interviews, observation and operational data. Do not suggest monitoring messages, sentiment scraping, facial or emotion analysis (workplace emotion recognition is prohibited under EU AI Act Art. 5 since 2 February 2025; GDPR/UK GDPR and local labour law also apply). Linking pay or dismissal to "values" ratings carries legal and fairness risk; involve HR and counsel.
 
-The Cultural Transformation Brainstorming Skill specialises in systematically reshaping organisational culture to align with strategic objectives, enhance performance, and drive sustainable change. This skill empowers strategic thinking through cultural assessment, transformation planning, and the creation of comprehensive frameworks that evolve organisational values, behaviours, and practices whilst building adaptive capacity and competitive advantage.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time.
 
-### Cultural Assessment and Diagnostic Analysis
-- **Current Culture Analysis and Mapping**: Assess existing culture including cultural values, behaviours, norms, and underlying assumptions through comprehensive diagnostic evaluation
-- **Cultural Alignment and Gap Analysis**: Evaluate cultural alignment including strategy-culture fit, desired culture identification, and transformation gap assessment
-- **Stakeholder Culture Perception and Impact Analysis**: Analyse stakeholder perspectives including employee perceptions, leadership views, and external cultural reputation assessment
+1. **What business problem does the culture cause?** "Decisions take months", "near-misses are not reported", "teams hoard information". Culture change without a performance link becomes a values poster.
+2. **What would we see people doing differently?** Get three to five observable behaviours, with who does them and when.
+3. **What do leaders reward, tolerate and punish today?** Real examples: who got promoted, what happened after the last failure.
+4. **Whose culture?** Whole organisation, a function, an acquired company, a site. Subcultures often matter more than the corporate one.
+5. **What evidence do you already have?** Surveys, exit interviews, incident reviews, grievance data, customer complaints.
+6. **Are the top team willing to change their own behaviour first?** If not, scope down or stop.
 
-### Transformation Strategy and Design
-- **Desired Culture Definition and Vision**: Define target culture including cultural vision, core values, desired behaviours, and cultural success criteria
-- **Cultural Change Strategy and Roadmap**: Develop transformation strategy including change approach, intervention design, and implementation roadmap
-- **Intervention Planning and Experience Design**: Design cultural interventions including experience creation, touchpoint modification, and cultural reinforcement mechanisms
+## Frameworks and tools
 
-### Implementation and Embedding Excellence
-- **Cultural Implementation and Change Management**: Execute transformation including change management, communication strategies, and stakeholder engagement
-- **Cultural Reinforcement and System Integration**: Embed culture including system alignment, process integration, and structural reinforcement
-- **Measurement and Continuous Evolution**: Monitor progress including cultural metrics, feedback integration, and adaptive transformation management
+### Schein's three levels (*Organizational Culture and Leadership*)
+- **Artefacts:** what you see and hear (office layout, meetings, dress, jargon, processes). Easy to observe, hard to interpret.
+- **Espoused beliefs and values:** what people say they value (strategy, values statements).
+- **Basic underlying assumptions:** taken-for-granted beliefs that actually drive behaviour.
+- **How:** for each stated value, list artefacts that support it and artefacts that contradict it. Where they contradict, ask "what must people believe for this behaviour to make sense?" That is the assumption to work on.
+- **Embedding mechanisms (Schein's primary ones):** what leaders pay attention to, measure and control; how they react to crises and critical incidents; how they allocate resources; deliberate role modelling and coaching; how they allocate rewards and status; how they recruit, select, promote and remove people. Use these as the intervention checklist; they outweigh any communications campaign.
 
-## Implementation Framework
+### Competing Values Framework and OCAI (Quinn & Rohrbaugh; Cameron & Quinn)
+Two axes (flexibility vs stability; internal vs external focus) give four culture types: **Clan** (collaborate), **Adhocracy** (create), **Market** (compete), **Hierarchy** (control).
+- **How:** the OCAI asks respondents to split 100 points across the four types on six dimensions, for "now" and "preferred". Plot both profiles; discuss the biggest gaps and what each type would *lose* if you shifted.
+- **Caveats:** scores are ipsative (a gain in one type is a loss elsewhere), so they show relative emphasis, not absolute strength. All four types are needed somewhere; a "move everything to Adhocracy" target is a red flag.
 
-### Cultural Transformation Development Process
+### Denison model (Daniel Denison)
+Four traits linked in Denison's research to performance: **mission**, **adaptability**, **involvement**, **consistency**, each with three indices. The survey is proprietary (Denison Consulting) and benchmarked. Use the four traits as a conversation frame even without the survey: "Where are we strong on consistency but weak on adaptability?"
 
-**Phase 1: Cultural Discovery and Assessment (120 minutes)**
-- Conduct comprehensive cultural assessment including culture surveys, focus groups, ethnographic observations, and stakeholder interviews
-- Analyse current culture including value identification, behaviour mapping, and cultural artefact evaluation
-- Assess cultural alignment including strategy alignment analysis, performance impact evaluation, and transformation necessity assessment
-- Establish transformation rationale including business case development, change urgency creation, and stakeholder buy-in building
+### Westrum typology (Ron Westrum, 2004)
+Classifies culture by how information flows: **pathological** (power-oriented: messengers shot, failure leads to scapegoating), **bureaucratic** (rule-oriented: messengers neglected, failure leads to "justice"), **generative** (performance-oriented: messengers trained, failure leads to inquiry, novelty implemented). Widely used in safety-critical settings and in DORA's software-delivery research, which uses short Likert survey items based on it.
+- **How:** take the last significant failure. Walk through what happened to the person who raised it, who was blamed, and what changed. Place it on the typology.
 
-**Phase 2: Target Culture Design and Strategy Development (150 minutes)**
-- Define desired culture including vision articulation, value definition, behaviour specification, and success criteria establishment
-- Design transformation strategy including intervention planning, change approach selection, and implementation methodology
-- Create cultural architecture including organisational design, system alignment, and structural reinforcement planning
-- Develop communication and engagement strategy including messaging frameworks, stakeholder engagement, and cultural storytelling
+### Cultural web (Gerry Johnson, with Scholes)
+Six elements around a central **paradigm**: stories, rituals and routines, symbols, power structures, organisational structures, control systems.
+- **How:** draw two webs, current and desired. For each element, write two or three concrete items. The gaps become the intervention list (e.g. "control systems: approvals over £5k need three signatures" → "budget holders approve to £50k").
 
-**Phase 3: Implementation and Embedding Excellence (90 minutes)**
-- Execute transformation initiatives including intervention implementation, experience creation, and behaviour reinforcement
-- Establish cultural reinforcement systems including recognition programs, performance alignment, and system integration
-- Implement measurement and tracking including cultural metrics, progress monitoring, and feedback mechanisms
-- Create sustainability planning including continuous reinforcement, evolution planning, and long-term cultural maintenance
+### Culture as behaviours and systems
+Treat culture as the pattern of behaviour that systems and leaders make rational. Build a **from/to behaviour table**, then trace each behaviour to the systems that sustain it:
 
-### Cultural Transformation Categories and Applications
+| From (now) | To (target) | Sustaining systems to change | Leader signal |
+|---|---|---|---|
+| Problems hidden until escalation | Problems raised within a day | Blameless reviews; targets that do not punish red status | CEO thanks the first person to report a red |
+| Decisions escalated to the top | Decided by the team closest to the work | Decision rights, delegated budgets | Executives push decisions back down |
 
-**Performance and Innovation Culture**
-- **High-Performance Culture Development**: Performance culture including excellence mindset, accountability culture, and achievement orientation
-- **Innovation and Entrepreneurial Culture**: Innovation culture including creativity cultivation, risk-taking encouragement, and entrepreneurial behaviours
-- **Continuous Learning and Growth Culture**: Learning culture including growth mindset, knowledge sharing, and development orientation
+### Measurement caveats
+- Surveys capture climate and espoused values more than underlying assumptions; triangulate with interviews, observation and operational data (time to decision, escalation rates, incident reporting, internal mobility).
+- Engagement scores are not culture scores.
+- Before averaging survey scores into a team or unit "culture", check that respondents agree; high variance means there are subcultures, not one culture.
+- Set a minimum group size for reporting and say how results will be used. Anonymity breaches destroy the candour you are measuring.
+- Any behavioural metric you target will be gamed (Goodhart's law). Pair each one with a qualitative check.
+- Expect years, not quarters, for shifts in assumptions; set interim behaviour milestones instead of a single "culture score" target.
 
-**Collaboration and Inclusion Culture**
-- **Collaborative and Team-Oriented Culture**: Collaboration culture including teamwork enhancement, cross-functional cooperation, and collective achievement
-- **Diversity, Equity, and Inclusion Culture**: Inclusion culture including diverse representation, equitable treatment, and inclusive behaviours
-- **Psychological Safety and Trust Culture**: Safety culture including open communication, error tolerance, and trust building
+## Idea-generation moves
 
-**Customer-Centric and Agile Culture**
-- **Customer-Centric and Service Excellence**: Customer culture including customer obsession, service excellence, and customer value orientation
-- **Agile and Adaptive Culture**: Agility culture including flexibility cultivation, rapid adaptation, and change resilience
-- **Digital and Technology-Enabled Culture**: Digital culture including technology adoption, digital literacy, and innovation embrace
+- **"Follow the promotion."** List the last ten promotions; what behaviours did they reward? That is the real values statement.
+- **"Last crisis replay."** What did leaders do in the last crisis, and what did everyone learn from it?
+- **"One system, one behaviour."** Pick one target behaviour and change one system (a meeting, a metric, an approval) that blocks it. Run it as a 90-day experiment in one unit.
+- **"Kill a ritual."** Which meeting, report or sign-off most embodies the old culture? What happens if it stops?
+- **"Symbol audit."** Car parks, offices, who speaks first, whose calendar wins. Which symbols contradict the target?
+- **"Preserve list."** Before changing anything, name what in the current culture must be protected.
+- **"Merger web."** For two merging companies, draw both cultural webs and identify the three collisions most likely to hit customers.
 
-## Industry Applications
+## Challenge and pitfalls
 
-### Technology and Software
-- **Innovation and Startup Culture**: Technology culture transformation including innovation cultivation, startup mentality, and rapid experimentation
-- **Engineering Excellence and Quality Culture**: Technical culture including engineering excellence, quality obsession, and technical craftsmanship
-- **Agile and DevOps Culture**: Development culture including agile mindset, DevOps collaboration, and continuous delivery
+- **Challenge the premise:** is this really culture, or is it unclear strategy, broken incentives, bad structure or one leader? "Culture" is often blamed for problems systems can fix faster.
+- **Values poster syndrome.** New values with no change to rewards, promotions or controls increase cynicism.
+- **Leader exemption.** Senior people who do not change their behaviour cancel the programme, whatever is said.
+- **Copying another company's culture.** Cultures fit strategies and histories; imported slogans do not carry their systems.
+- **One culture assumption.** Sales, engineering and operations may legitimately differ; target shared core behaviours, not uniformity.
+- **Culture fit as a hiring filter.** It tends to reproduce sameness; assess against specific target behaviours instead.
+- **Surveillance as measurement.** Monitoring staff for "culture signals" damages the trust you are trying to build and may be unlawful.
+- **Red-team question:** "What would a cynical employee say this programme is really about, and what evidence would prove them wrong in six months?"
 
-### Healthcare and Life Sciences
-- **Patient Safety and Care Excellence Culture**: Healthcare culture including patient-centricity, care quality, and safety excellence
-- **Research and Scientific Excellence Culture**: Scientific culture including research excellence, evidence-based practice, and scientific rigor
-- **Compassion and Empathy Culture**: Care culture including empathy development, compassionate care, and human-centred approach
+## Output shapes
 
-### Financial Services and Banking
-- **Customer Trust and Service Excellence**: Financial culture including customer trust, service excellence, and integrity culture
-- **Risk Awareness and Compliance Culture**: Risk culture including risk consciousness, regulatory compliance, and ethical behaviour
-- **Digital Innovation and Transformation Culture**: Financial transformation culture including digital adoption, innovation mindset, and change agility
+- **Schein gap table:** espoused value × supporting artefacts × contradicting artefacts × inferred assumption.
+- **OCAI profile:** now vs preferred plot on the four quadrants, with the three largest gaps explained.
+- **Cultural web:** current and desired, side by side, with gap actions.
+- **From/to behaviour table:** behaviour, sustaining systems, leader signals, owner.
+- **Embedding-mechanism plan:** Schein's six primary mechanisms × specific actions × owner.
+- **Measurement plan:** indicators (survey, operational, qualitative), reporting thresholds, cadence.
 
-### Manufacturing and Industrial
-- **Safety and Quality Excellence Culture**: Manufacturing culture including safety consciousness, quality excellence, and operational discipline
-- **Continuous Improvement and Lean Culture**: Operational culture including continuous improvement, waste elimination, and efficiency focus
-- **Sustainability and Environmental Culture**: Environmental culture including sustainability consciousness, environmental responsibility, and green practices
+## Related references
 
-## Technology Integration
-
-### Cultural Assessment and Analytics Platforms
-- **Culture Survey and Assessment Tools**: Use culture platforms including Culture Amp, Glint, and Denison Consulting for comprehensive cultural assessment
-- **Employee Engagement and Pulse Platforms**: Implement engagement tools including 15Five, TINYpulse, and Officevibe for ongoing cultural monitoring
-- **People Analytics and Insight Platforms**: Use people analytics including Workday, SuccessFactors, and Visier for cultural data analysis
-
-### Communication and Engagement Technologies
-- **Digital Communication and Collaboration**: Use collaboration platforms including Microsoft Teams, Slack, and Zoom for cultural communication and engagement
-- **Internal Communication and Storytelling**: Implement communication tools including intranet platforms, digital newsletters, and video platforms for cultural messaging
-- **Social Recognition and Reward Systems**: Use recognition platforms including Bonusly, Kudos, and Workhuman for cultural reinforcement
-
-### Learning and Development Integration
-- **Learning Management and Development**: Use LMS platforms including Cornerstone OnDemand, Coursera for Business, and LinkedIn Learning for cultural learning
-- **Leadership Development and Coaching**: Implement coaching platforms including BetterUp, Coach.me, and internal coaching systems for cultural leadership
-- **Performance Management and Feedback**: Use performance platforms including Lattice, Culture Amp Performance, and continuous feedback tools
-
-## Performance Measurement
-
-### Cultural Change and Transformation Metrics
-- **Cultural Assessment and Evolution Scores**: Track cultural change including culture survey results, transformation progress, and evolution measurement
-- **Behaviour Change and Adoption Rates**: Monitor behaviour adoption including new behaviour demonstration, practice adoption, and cultural consistency
-- **Value Alignment and Embodiment**: Measure value integration including value demonstration, alignment assessment, and cultural authenticity
-
-### Employee Experience and Engagement Indicators
-- **Employee Engagement and Satisfaction**: Track engagement including satisfaction scores, engagement levels, and cultural experience quality
-- **Employee Retention and Attraction**: Monitor retention including turnover rates, retention improvement, and talent attraction enhancement
-- **Psychological Safety and Trust Metrics**: Assess safety including psychological safety scores, trust levels, and open communication indicators
-
-### Business Impact and Performance Outcomes
-- **Performance Improvement and Excellence**: Track performance including productivity enhancement, quality improvement, and business excellence
-- **Innovation and Creativity Indicators**: Measure innovation including innovation rates, creative output, and breakthrough achievements
-- **Customer Satisfaction and Stakeholder Value**: Monitor stakeholder impact including customer satisfaction, stakeholder value, and reputation enhancement
-
-## Success Factors
-
-### Leadership Commitment and Modelling
-- **Visible Leadership Commitment**: Ensure leadership commitment including executive sponsorship, visible participation, and consistent modelling
-- **Leadership Authenticity and Credibility**: Maintain authenticity including genuine commitment, consistent behaviour, and credible leadership
-- **Change Leadership and Communication**: Provide change leadership including clear communication, inspiring vision, and cultural advocacy
-
-### Systematic and Holistic Approach
-- **Comprehensive Transformation Strategy**: Use systematic approaches including holistic planning, integrated interventions, and coordinated execution
-- **System Alignment and Integration**: Align systems including HR systems, processes, structures, and governance with cultural objectives
-- **Consistent and Persistent Application**: Maintain consistency including persistent effort, sustained focus, and long-term commitment
-
-### Employee Engagement and Participation
-- **Employee Involvement and Co-Creation**: Engage employees including participation in design, feedback integration, and co-creation opportunities
-- **Communication Excellence and Transparency**: Communicate effectively including transparent communication, regular updates, and feedback responsiveness
-- **Recognition and Reinforcement**: Reinforce culture including recognition systems, positive reinforcement, and celebration of cultural demonstrations
-
-## Advanced Features
-
-### AI-Enhanced Cultural Intelligence and Analysis
-- **Machine Learning Cultural Pattern Recognition**: Use machine learning for cultural analysis including pattern recognition, behaviour prediction, and cultural trend identification
-- **Natural Language Processing for Cultural Insight**: Implement NLP for cultural intelligence including sentiment analysis, feedback processing, and cultural communication analysis
-- **Computer Vision for Behaviour Analysis**: Use computer vision for cultural observation including behaviour analysis, interaction assessment, and cultural demonstration monitoring
-
-### Predictive Cultural Analytics and Modelling
-- **Predictive Cultural Evolution Modelling**: Implement predictive modelling including cultural change prediction, transformation success forecasting, and outcome optimisation
-- **Real-Time Cultural Monitoring**: Create real-time monitoring including continuous cultural assessment, immediate feedback, and dynamic cultural adjustment
-- **Intelligent Cultural Reinforcement**: Develop intelligent reinforcement including personalised cultural development, adaptive coaching, and intelligent cultural guidance
-
-### Integrated Cultural Ecosystem Networks
-- **Cross-Industry Cultural Intelligence**: Create cultural learning networks including best practice sharing, cross-industry cultural exchange, and innovation diffusion
-- **Global Cultural Coordination**: Develop global capabilities including multi-cultural transformation, international cultural alignment, and worldwide cultural harmonization
-- **Ecosystem Cultural Influence**: Implement ecosystem cultural development including partner cultural alignment, supplier cultural integration, and stakeholder cultural engagement
-
-The Cultural Transformation Brainstorming Skill represents fundamental capability for achieving sustainable organisational change and competitive advantage through cultural evolution. Through systematic cultural assessment and transformation implementation, this skill enables organisational alignment whilst building adaptive capacity and cultural resilience for long-term success.
+`change-management-psychology.md` · `organisational-design.md` · `employee-engagement.md` · `devops-culture.md` · `diversity-inclusion.md`

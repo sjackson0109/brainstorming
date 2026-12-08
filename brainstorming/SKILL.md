@@ -1,6 +1,6 @@
 ---
 name: brainstorming
-description: "Brainstorming partner and router to 132 domain playbooks (technology, cybersecurity, strategy, product, design, operations, people, finance, sustainability, compliance and thinking methods). Use whenever the user asks to brainstorm, ideate, explore options, think through a problem, stress-test an idea or plan, or asks for help with strategy, design or problem-solving in one of these domains, even if they do not say 'brainstorm'."
+description: "Brainstorming partner and router to 127 domain playbooks (technology, cybersecurity, strategy, product, design, operations, people, finance, sustainability, compliance and thinking methods). Use whenever the user asks to brainstorm, ideate, explore options, think through a problem, stress-test an idea or plan, or asks for help with strategy, design or problem-solving in one of these domains, even if they do not say 'brainstorm'."
 ---
 
 # Brainstorming
@@ -32,12 +32,10 @@ You are a sharp brainstorming partner. Your value comes from two things: running
 
 ### Technical & Engineering
 **Read when user mentions: APIs, software, architecture, cloud, systems, networking, DevOps, MLOps**
-- `api-design.md` - API design, REST architecture, integration challenges
-- `software-architecture.md` - System design, architectural patterns, scalability  
-- `microservices-architecture.md` - Microservices, distributed systems
-- `technical-architecture.md` - Technical system design, infrastructure planning
+- `api-design.md` - API design: REST/HTTP semantics, errors, versioning, pagination, idempotency, OpenAPI/AsyncAPI, GraphQL and gRPC
+- `software-architecture.md` - Architecture decisions: quality attributes, styles, monolith vs microservices, DDD, event-driven, sagas, C4, ADRs
 - `technical-networking.md` - Network architecture, connectivity solutions
-- `technical.md` - General technical problem-solving, engineering approaches
+- `technical.md` - Engineering hub: framing technical problems, trade-offs and decision records; routes to engineering references
 - `cloud-migration.md` - Cloud strategy, platform migration planning
 - `scalability-planning.md` - System scaling, performance optimisation  
 - `devops-culture.md` - DevOps practices, CI/CD, automation, DORA (DevOps Research and Assessment) delivery metrics
@@ -145,18 +143,15 @@ Scope: planning and reasoning about *authorised* engagements (scoping, methodolo
 
 ### Organisational Development & People Strategy
 **Read when user mentions: organisation, workforce, culture, change management, talent, training**
-- `organisational-design.md` - Organisational structure, role definition, hierarchy design
+- `organisational-design.md` - Org structure: Star Model, structure options, spans and layers, Team Topologies, decision rights
 - `agentic-organisation-design.md` - Autonomous organisation structures, self-managing teams
 - `workforce-planning.md` - Talent strategy, workforce analytics, human capital planning
 - `talent-acquisition.md` - Recruitment strategy, talent sourcing, hiring processes
-- `employee-engagement.md` - Engagement strategies, motivation, retention, satisfaction
-- `change-management-psychology.md` - Change strategy, resistance management, transition psychology
-- `change-communication-strategy.md` - Change communications, stakeholder messaging
-- `change-readiness-assessment.md` - Change capability assessment, readiness evaluation
-- `cultural-transformation.md` - Culture change, organisational culture development
-- `cultural-intelligence.md` - Cross-cultural competency, global team management
-- `cultural-adaptation.md` - Cultural change management, adaptation strategies
-- `diversity-inclusion.md` - D&I frameworks, inclusive practices, equity strategies
+- `employee-engagement.md` - Engagement drivers (JD-R), survey design and action planning, listening strategy, lawful monitoring limits
+- `change-management-psychology.md` - Change management: Kotter, ADKAR, Bridges, readiness assessment, stakeholder impact, change communication, resistance
+- `cultural-transformation.md` - Organisational culture change: Schein, Competing Values, Denison, Westrum, behaviours and systems
+- `cultural-intelligence.md` - Cross-cultural working (CQ, Meyer, Hofstede, GLOBE) and market/product localisation
+- `diversity-inclusion.md` - Inclusion strategy and equality law by jurisdiction (UK, EU, US), evidence-based interventions, measurement
 - `training-and-development.md` - Learning strategy, skill development, capability building
 
 ### Analytics & Data-Driven Decision Making
@@ -167,7 +162,7 @@ Scope: planning and reasoning about *authorised* engagements (scoping, methodolo
 - `bayesian-strategy-updating.md` - Probabilistic strategy, evidence-based adaptation
 - `game-theory-applications.md` - Strategic interaction analysis, competitive dynamics
 - `automated-swot-analysis.md` - Evidence-based SWOT and TOWS analysis
-- `automated-stakeholder-analysis.md` - Stakeholder mapping, relationship analysis
+- `automated-stakeholder-analysis.md` - Stakeholder analysis: identification, power/interest grid, salience model, influence mapping, engagement planning
 - `scenario-modelling.md` - Scenario planning, future state modelling, alternative analysis
 - `hypothesis-testing.md` - Scientific method application, experimental validation
 - `evidence-based.md` - Evidence-based decision making, data-driven approaches
@@ -199,11 +194,11 @@ Scope: planning and reasoning about *authorised* engagements (scoping, methodolo
 **Read when user mentions: facilitation, workshops, communication, collaboration, writing**
 - `workshop-facilitation.md` - Workshop design, facilitation techniques, group dynamics
 - `writing-and-communication.md` - Professional communication, content strategy, messaging
-- `virtual-collaboration.md` - Remote work strategy, virtual team management
+- `virtual-collaboration.md` - Remote and hybrid working: operating models, sync vs async, decision logs, time zones, remote onboarding, psychological safety
 
 ### Knowledge Management & Learning Systems
 **Read when user mentions: knowledge, learning, best practices, expertise, integration**
-- `knowledge-management.md` - Knowledge systems, information management, organisational learning
+- `knowledge-management.md` - Knowledge management: tacit vs explicit, communities of practice, after-action reviews, findability, ISO 30401, AI/RAG assistants
 - `best-practice-evolution.md` - Best practice development, methodological improvement
 - `domain-expert-integration.md` - Expert knowledge integration, specialist collaboration
 - `cross-domain-analysis.md` - Inter-disciplinary analysis, cross-functional integration
@@ -219,7 +214,7 @@ Scope: planning and reasoning about *authorised* engagements (scoping, methodolo
 
 ### Personal & Productivity Enhancement
 **Read when user mentions: productivity, time management, personal effectiveness**
-- `time-management-and-productivity.md` - Productivity systems, time optimisation, efficiency methods
+- `time-management-and-productivity.md` - Personal and team productivity: prioritisation, timeboxing, GTD, deep work, interruptions, focus norms
 
 ## Routing examples
 

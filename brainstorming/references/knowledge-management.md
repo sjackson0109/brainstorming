@@ -1,162 +1,99 @@
 # Knowledge Management
 
-## Purpose
-Knowledge management provides systematic approaches to capturing, organising, sharing, and leveraging organisational knowledge to improve decision-making, accelerate learning, foster innovation, and create competitive advantages through the effective utilisation of intellectual capital. This brainstorming skill enables teams to build knowledge systems that preserve institutional memory, facilitate knowledge transfer, and enable continuous organisational learning and improvement.
+> **Load when:** designing how an organisation captures, finds, shares and reuses what it knows: tacit expertise, lessons learned, communities of practice, handovers when people leave, taxonomy and search, a KM system against ISO 30401, or a generative-AI (RAG) knowledge assistant.
+> **Not for:** recording and revisiting individual decisions (→ `decision-tracking.md`), designing training programmes (→ `training-and-development.md`), eliciting expert judgement for a specific problem (→ `domain-expert-integration.md`), data platforms, master data and lineage (→ `data-architecture.md`), remote working norms (→ `virtual-collaboration.md`).
+> **Boundary:** knowledge bases hold personal data, confidential and privileged material. Flag data protection (GDPR / UK GDPR, including erasure and subject-access requests that reach search indexes and vector stores), access control and records-retention duties. Do not recommend inferring staff expertise or sentiment from their email or chat without a lawful basis and transparency.
 
-## Core Capabilities
-- **Knowledge Capture and Documentation**: Systematic approaches to identifying, capturing, and documenting explicit and tacit knowledge from experts, processes, and organisational experiences
-- **Knowledge Organisation and Taxonomies**: Creation of knowledge organisation systems including taxonomies, categorisation schemes, and metadata structures that enable efficient knowledge discovery
-- **Knowledge Sharing and Collaboration**: Implementation of platforms and processes that facilitate knowledge sharing, collaboration, and collective intelligence across organisational boundaries
-- **Expertise Location and Networks**: Systems for identifying subject matter experts and building knowledge networks that connect people with relevant expertise
-- **Knowledge Retention and Succession**: Strategies for retaining critical knowledge during employee transitions and ensuring knowledge continuity through succession planning
-- **Learning Organisation Development**: Building organisational capabilities and cultures that support continuous learning, knowledge creation, and adaptive capacity
-- **Knowledge Analytics and Intelligence**: Application of analytics to understand knowledge usage patterns, identify knowledge gaps, and measure knowledge management effectiveness
-- **Innovation and Knowledge Creation**: Processes that transform information and experience into new knowledge, insights, and innovative solutions
+## Opening questions
 
-## Implementation Framework
+Ask one at a time; skip any already answered.
 
-### Knowledge Strategy and Governance
-- **Knowledge Strategy Development**: Creation of comprehensive knowledge strategies that align with business objectives and organisational learning goals
-- **Governance Structure and Policies**: Establishment of governance frameworks that guide knowledge management activities and ensure quality and compliance
-- **Knowledge Asset Identification**: Systematic identification and classification of knowledge assets including critical knowledge areas and expertise domains
-- **Resource Allocation and Investment**: Strategic allocation of resources for knowledge management including technology, personnel, and process development
+1. **What symptom brought you here?** People cannot find things, teams repeat mistakes, a key person is leaving, onboarding is slow, an AI assistant gives wrong answers, or an auditor wants a KM system. Each points to a different starting move.
+2. **Which knowledge is critical?** Name the decisions or capabilities where a gap would hurt safety, revenue, compliance or customers. Do not try to manage everything.
+3. **What knowledge walks out of the door if a named person leaves next month?**
+4. **Where do people actually look first?** Usually a colleague or chat, not the intranet. Design around observed behaviour.
+5. **Who owns content, and when was it last reviewed?** Unowned content decays and poisons search and AI answers alike.
+6. **Is the knowledge mostly codifiable (procedures, specs) or mostly in people's judgement?** This sets the strategy (see below).
 
-### Knowledge Capture and Creation
-- **Explicit Knowledge Documentation**: Systematic documentation of explicit knowledge including procedures, best practices, lessons learned, and technical specifications
-- **Tacit Knowledge Elicitation**: Techniques for capturing tacit knowledge through interviews, storytelling, mentoring, and observational methods
-- **Knowledge Creation Process**: Structured processes for generating new knowledge through research, experimentation, and collaborative problem-solving
-- **Community of Practice Development**: Building communities of practice that generate and share knowledge around specific domains or interests
+## Frameworks and tools
 
-### Knowledge Organisation and Access
-- **Knowledge Architecture Design**: Design of knowledge architectures that organise information and enable efficient navigation and discovery
-- **Search and Discovery Systems**: Implementation of search and discovery systems that help users find relevant knowledge quickly and easily
-- **Knowledge Repository Management**: Management of knowledge repositories including content organisation, version control, and access permissions
-- **Metadata and Tagging Systems**: Development of metadata schemas and tagging systems that enhance knowledge discoverability and organisation
+### Tacit versus explicit, and the strategy choice
+Michael Polanyi (*The Tacit Dimension*, 1966): "we can know more than we can tell." Explicit knowledge can be written down; tacit knowledge lives in skill, judgement and context. Hansen, Nohria and Tierney ("What's your strategy for managing knowledge?", HBR, 1999) distinguish a **codification** strategy (reusable documents, repositories) from a **personalisation** strategy (connecting people, mentoring). They suggest leaning roughly 80/20 one way rather than splitting evenly. Ask: is our value in repeatable answers or in expert judgement on novel problems?
 
-### Knowledge Sharing and Application
-- **Knowledge Sharing Platform**: Implementation of platforms and tools that facilitate knowledge sharing including wikis, forums, and collaboration systems
-- **Knowledge Transfer Process**: Structured processes for transferring knowledge between individuals, teams, and organisational units
-- **Learning and Training Integration**: Integration of knowledge management with learning and training programs to accelerate capability development
-- **Decision Support Systems**: Knowledge-enabled decision support systems that provide relevant information and expertise for decision-making
+### SECI model (Nonaka and Takeuchi, *The Knowledge-Creating Company*, 1995)
+Four conversions, run as a spiral:
 
-## Industry Applications
+| Mode | From → to | Practical activities |
+|---|---|---|
+| **Socialisation** | Tacit → tacit | Shadowing, apprenticeship, pairing, site visits |
+| **Externalisation** | Tacit → explicit | Metaphors, models, storytelling, expert interviews, writing playbooks |
+| **Combination** | Explicit → explicit | Synthesising documents, building guides, dashboards |
+| **Internalisation** | Explicit → tacit | Learning by doing with the guide, simulations, practice |
 
-### Consulting and Professional Services
-- **Project Knowledge Management**: Capture and reuse of project knowledge including methodologies, templates, and lessons learned across client engagements
-- **Expertise Network Development**: Building networks of subject matter experts and facilitating knowledge sharing across practice areas
-- **Proposal and Solution Development**: Knowledge systems that support rapid proposal development and solution customisation using organisational knowledge assets
+How to use it in a session: map current KM activities onto the four modes and look for the empty quadrant. Most organisations over-invest in combination (repositories) and under-invest in socialisation. Nonaka and Konno (1998) added *ba*, the shared space (physical, virtual or mental) where conversion happens; ask where that space exists for this team.
+**Critique:** Gourlay (2006, *Journal of Management Studies*) argues the four modes lack empirical support and blur tacit knowledge with knowledge not yet articulated; Tsoukas (2003) argues truly tacit knowledge cannot be "converted" at all, only shown and practised. Use SECI as a diagnostic lens, not as proof that tacit knowledge can be fully written down.
 
-### Healthcare and Medical Research
-- **Clinical Knowledge Management**: Management of clinical knowledge including best practices, treatment protocols, and medical research findings
-- **Medical Research Collaboration**: Knowledge sharing platforms that facilitate collaboration among researchers and accelerate medical discovery
-- **Evidence-Based Medicine**: Systems that capture and disseminate evidence-based medical knowledge to support clinical decision-making
+### Communities of practice (Lave and Wenger, 1991; Wenger, 1998)
+A group that shares a **domain** (what they care about), a **community** (relationships) and a **practice** (shared repertoire of methods and stories). Wenger, McDermott and Snyder (*Cultivating Communities of Practice*, 2002) give the design principles: design for evolution, mix public and private spaces, allow different levels of participation, build a rhythm. In practice: a named coordinator with time allocated, a sponsor who removes blockers, a regular cadence, and a visible output (shared patterns, FAQs, reviews). Communities cannot be mandated into existence; they can be supported or starved.
 
-### Technology and Software Development
-- **Technical Documentation and Knowledge Base**: Comprehensive technical knowledge bases including code documentation, architecture decisions, and troubleshooting guides
-- **DevOps Knowledge Sharing**: Knowledge management for DevOps practices including deployment procedures, configuration management, and operational knowledge
-- **Innovation and R&D Knowledge**: Management of research and development knowledge including experimental data, innovation processes, and technology roadmaps
+### Learning from experience
+- **After-action review** (originated in the US Army): four questions straight after an event: What did we expect to happen? What actually happened? Why was there a difference? What will we sustain or change? Keep it short, blameless and led by participants.
+- **Before, during and after:** BP's practice, described by Collison and Parcell (*Learning to Fly*, 2001), adds a **peer assist** before a project (borrow from those who did it) and a **retrospect** at the end.
+- **Blameless post-incident reviews** for operational failures: focus on conditions and decisions, not culprits.
+- Test: a lesson is "learned" only when a process, checklist, design standard or training changes. Track each lesson to that change.
 
-### Manufacturing and Engineering
-- **Process Knowledge and Best Practices**: Capture and sharing of manufacturing knowledge including process optimisation, quality improvement, and safety procedures
-- **Engineering Design Knowledge**: Knowledge management for engineering designs including design patterns, standards, and lessons learned from previous projects
-- **Maintenance and Operational Knowledge**: Management of maintenance knowledge including equipment specifications, troubleshooting procedures, and operational best practices
+### Knowledge capture at transitions
+1. **Critical-knowledge register:** for each role or expert, score criticality of their knowledge (1–5: how hard to replace, how much depends on it) and likelihood of loss (1–5: retirement, resignation risk, single point of failure). Act first on high × high. DeLong (*Lost Knowledge*, 2004) covers the retention problem in depth.
+2. **Elicit, do not just ask for documents:** structured interviews around real cases (the critical decision method, Klein, Calderwood and MacGregor, 1989), "walk me through the last time this went wrong", shadowing, and teach-back sessions with a successor.
+3. **Leonard and Swap's "deep smarts"** (2005): experience-based judgement transfers mainly through guided experience (practice, observation, problem-solving with the expert), so start the handover months before the exit, not in the last week.
+4. **Handover pack:** key contacts, recurring decisions and how they are made, known problems, where things live, and "what I wish I had known".
 
-### Financial Services and Banking
-- **Risk Management Knowledge**: Knowledge systems that capture and share risk management expertise including risk assessment methodologies and mitigation strategies
-- **Regulatory Knowledge Management**: Management of regulatory knowledge including compliance requirements, audit procedures, and regulatory updates
-- **Investment and Market Intelligence**: Knowledge systems that capture and analyse market intelligence and investment expertise
+### Taxonomy and findability
+- Start from tasks and search logs, not an org chart. Review top queries and **zero-result** searches monthly.
+- Run **card sorting** to learn users' categories, then **tree testing** to check people find things in the proposed structure.
+- Keep metadata minimal and mandatory: owner, content type, topic, audience, last reviewed, review-by date.
+- For documentation, the Diátaxis framework (Daniele Procida) separates tutorials, how-to guides, reference and explanation; mixing them is a common cause of unusable docs.
+- Set a **review cadence** per content type and archive what fails review. Fewer, current pages beat many stale ones.
 
-## Technology Integration
+### ISO 30401:2018 Knowledge management systems: Requirements
+A certifiable management-system standard using the ISO harmonised structure (context, leadership, planning, support, operation, performance evaluation, improvement). It requires a KM policy, defined scope, knowledge development and conversion activities, culture and roles, and measured performance. Amended in 2024 (the climate-change wording added across ISO management-system standards). A second edition is in development; check its stage before quoting clause numbers. Use it when the organisation already runs ISO management systems or needs external assurance; otherwise borrow its structure without certifying.
 
-### Knowledge Management Platforms
-- **Enterprise Knowledge Management Systems**: Comprehensive platforms that provide knowledge capture, organisation, search, and sharing capabilities
-- **Wiki and Collaboration Platforms**: Wiki systems and collaboration platforms that enable collective knowledge creation and editing
-- **Content Management Systems**: CMS platforms optimised for knowledge management including version control and workflow capabilities
+### KM with generative AI and retrieval-augmented generation (RAG)
+RAG assistants answer from the organisation's own content, so they amplify its quality and its access mistakes.
+- **Readiness check before build:** Is there a source of truth per topic? Are owners and review dates set? How much duplicate or contradictory content exists? Retrieval cannot fix bad content.
+- **Permissions:** the assistant must enforce the same access rights as the source systems, at query time. Over-broad sharing ("everyone in the company" links, old project sites) becomes instantly searchable. Audit permissions before indexing.
+- **Accuracy:** require citations to source documents, test against a golden set of real questions with known answers, measure groundedness and refusal on unanswerable questions, and re-test after every content or model change.
+- **Freshness:** index updates, deletion propagation (including vector stores and caches), and visible "last reviewed" dates in answers.
+- **Governance:** a named owner for the assistant, a feedback route for wrong answers, logging that respects privacy, a DPIA where personal data is involved, and AI-literacy duties under EU AI Act Art. 4 (applies since 2 February 2025; see `eu-ai-act-compliance.md` for current obligations).
+- **Cautionary example:** Microsoft retired Viva Topics (auto-generated topic pages) in February 2025 in favour of Copilot. Tools change fast; invest in owned, well-structured content that any tool can use.
 
-### Search and Discovery Technologies
-- **Enterprise Search Platforms**: Advanced search technologies that provide intelligent search across all organisational knowledge repositories
-- **AI-Powered Knowledge Discovery**: Artificial intelligence systems that automatically discover patterns and relationships in knowledge repositories
-- **Recommendation Systems**: Recommendation engines that suggest relevant knowledge based on user context and behaviour
+## Idea-generation moves
 
-### Analytics and Intelligence
-- **Knowledge Analytics Platform**: Analytics systems that measure knowledge usage, identify trends, and assess knowledge management effectiveness
-- **Social Network Analysis**: Tools that analyse knowledge networks and expertise relationships to optimise knowledge flow
-- **Text Mining and Natural Language Processing**: NLP technologies that extract insights and relationships from unstructured knowledge content
+- **"Find the empty SECI quadrant":** map what exists, then design one activity for the missing mode.
+- **"Who do people ring?":** run a quick network survey to find the real experts, then support them rather than routing around them.
+- **"Zero-result safari":** read last month's failed searches aloud; each one is a missing page or a vocabulary mismatch.
+- **"Retire half":** archive every page not viewed or reviewed in 18 months; restore only what someone asks for.
+- **"Lessons to changes":** for the last five lessons-learned reports, trace what changed. If nothing did, redesign the loop, not the template.
+- **Challenge the premise:** "Is this a knowledge problem, or a process, decision-rights or staffing problem? Would simplifying the work remove the need to know this?"
 
-### Integration and Automation
-- **System Integration Platforms**: Integration tools that connect knowledge management systems with other business applications
-- **Workflow Automation**: Automated workflows that streamline knowledge capture, review, and publishing processes
-- **API and Data Integration**: APIs that enable knowledge sharing and integration across different systems and platforms
+## Challenge and pitfalls
 
-## Performance Measurement
+- **Build it and they will come:** repositories without owners, incentives or workflow integration become graveyards.
+- **Capturing everything:** effort goes to the easy, low-value explicit stuff; the critical tacit knowledge stays uncaptured.
+- **Vanity metrics:** page views and document counts. Measure time to answer, reuse, repeated incidents avoided, zero-result rate and time to competence for new joiners.
+- **Expecting tacit knowledge to be fully written down:** it transfers mainly through practice and relationships.
+- **AI on unmanaged content:** confident wrong answers, leaked restricted documents, and personal data that cannot be erased from the index.
+- **Expertise profiling by surveillance:** mining email and chat to infer who knows what is high-risk under data-protection law and damages trust; use opt-in profiles and observable contributions.
+- **Red-team question:** "If our assistant gave a confident, cited, wrong answer to a safety or compliance question tomorrow, how would we find out and who would fix the source?"
 
-### Knowledge Utilisation and Access
-- **Knowledge Access and Usage Metrics**: Measurement of knowledge repository usage including search frequency, content views, and download rates
-- **Knowledge Discovery Effectiveness**: Assessment of how effectively users can find relevant knowledge when needed
-- **Knowledge Application and Impact**: Measurement of how knowledge is applied in decision-making and problem-solving activities
+## Output shapes
 
-### Knowledge Quality and Currency
-- **Content Quality and Accuracy**: Assessment of knowledge content quality including accuracy, completeness, and relevance
-- **Knowledge Currency and Updates**: Measurement of how current and up-to-date knowledge content remains
-- **Expert Validation and Review**: Level of expert review and validation of knowledge content
+- **Critical-knowledge register:** knowledge area, holder(s), criticality, likelihood of loss, score, capture method, successor, deadline.
+- **SECI activity map:** four quadrants with current activities, gaps and one new activity each.
+- **Content governance table:** content type, owner, source of truth, review cadence, retention rule, access level, indexed by AI (yes/no).
+- **RAG readiness checklist and evaluation plan:** source quality, permissions audit, golden question set, accuracy thresholds, feedback route.
+- **Knowledge map** (Mermaid graph of people, communities and repositories for one capability, showing single points of failure).
 
-### Organisational Learning and Innovation
-- **Learning Acceleration Metrics**: Measurement of how knowledge management accelerates organisational learning and capability development
-- **Innovation and Knowledge Creation**: Assessment of new knowledge creation and innovation resulting from knowledge management activities
-- **Knowledge Retention and Continuity**: Measurement of knowledge retention during employee transitions and organisational changes
+## Related references
 
-### Business Impact and ROI
-- **Decision-Making Improvement**: Assessment of knowledge management impact on decision quality and speed
-- **Productivity and Efficiency Gains**: Measurement of productivity improvements resulting from better knowledge access and sharing
-- **Cost Savings and Value Creation**: Financial benefits achieved through reduced duplication, faster problem-solving, and improved efficiency
-
-## Success Factors
-
-### Leadership and Cultural Support
-- **Executive Sponsorship and Support**: Strong leadership commitment to knowledge management including resource allocation and strategic priority
-- **Knowledge Sharing Culture**: Organisational culture that values and rewards knowledge sharing and collaborative learning
-- **Change Management and Adoption**: Effective change management that supports knowledge management adoption and behavioural change
-
-### Process Integration and Standardisation
-- **Process Integration**: Integration of knowledge management into core business processes and workflows
-- **Standardised Approaches**:  standardised methods and tools for knowledge capture, organisation, and sharing
-- **Quality Assurance and Governance**: Quality assurance processes that maintain knowledge accuracy and relevance
-
-### Technology Infrastructure and Usability
-- **User-Friendly Technology Platform**: Intuitive and easy-to-use knowledge management technologies that encourage adoption
-- **Robust Technical Infrastructure**: Reliable technical infrastructure that supports knowledge management activities and scales with organisational growth
-- **Mobile and Remote Access**: Mobile and remote access capabilities that enable knowledge access from anywhere
-
-### Expertise and Community Development
-- **Subject Matter Expert Engagement**: Active engagement of subject matter experts in knowledge capture and sharing activities
-- **Community Building and Networking**: Development of knowledge communities and networks that foster collaboration and learning
-- **Knowledge Management Skills**: Development of knowledge management skills and capabilities across the organisation
-
-## Advanced Features
-
-### AI-Enhanced Knowledge Intelligence
-- **Intelligent Knowledge Extraction**: AI systems that automatically extract knowledge from documents, conversations, and activities
-- **Automated Knowledge Organisation**: Machine learning algorithms that automatically organise and categorise knowledge content
-- **Contextual Knowledge Recommendation**: AI-powered systems that provide contextual knowledge recommendations based on user activity and needs
-
-### Advanced Analytics and Insights
-- **Knowledge Network Analysis**: Advanced analytics that map and optimise knowledge networks and expertise relationships
-- **Predictive Knowledge Modelling**: Models that predict knowledge needs and proactively suggest relevant expertise and content
-- **Knowledge Gap Analysis**: Automated analysis that identifies knowledge gaps and opportunities for knowledge development
-
-### Immersive Knowledge Sharing
-- **Virtual Reality Training Environments**: VR platforms that enable immersive knowledge transfer and experiential learning
-- **Augmented Reality Knowledge Overlay**: AR applications that provide contextual knowledge overlay in real-world work situations
-- **Interactive Knowledge Experiences**: Interactive simulations and experiences that facilitate knowledge transfer and application
-
-### Collaborative Knowledge Creation
-- **Crowdsourced Knowledge Development**: Platforms that enable crowdsourced knowledge creation and validation from large communities
-- **Real-time Collaborative Editing**: Real-time collaboration tools that enable simultaneous knowledge creation and editing
-- **Expert Network Orchestration**: Automated systems that orchestrate expert networks and facilitate knowledge collaboration
-
-### Future Knowledge Technologies
-- **Quantum Knowledge Processing**: Future applications of quantum computing for complex knowledge analysis and pattern recognition
-- **Neural Interface Knowledge Transfer**: Potential applications of brain-computer interfaces for direct knowledge transfer and augmented cognition
-- **Autonomous Knowledge Agents**: AI agents that autonomously discover, capture, and organise knowledge without human intervention
-
-This knowledge management skill provides organisations with comprehensive capabilities to capture, organise, share, and leverage intellectual capital for competitive advantage, accelerated learning, and continuous innovation through superior knowledge utilisation and organisational intelligence.
+`decision-tracking.md` · `training-and-development.md` · `domain-expert-integration.md` · `eu-ai-act-compliance.md` · `gdpr-compliance-frameworks.md`

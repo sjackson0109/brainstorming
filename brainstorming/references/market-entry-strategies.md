@@ -1,7 +1,7 @@
 # Market Entry and Growth Options
 
 > **Load when:** choosing where to grow next (Ansoff: penetrate, develop new markets, develop new products, diversify), entering a new country or customer segment, picking an entry mode, sizing a market, choosing a beachhead, or growing share in a market you already serve.
-> **Not for:** the go-to-market plan inside a chosen segment (ICP, positioning, sales motion, unit economics → `commercial-strategy.md`), price-setting (→ `pricing-strategies.md`), deal valuation and integration (→ `merger-and-acquisition-analysis.md`), partner selection and alliance design (→ `strategic-partnerships.md`), cultural adaptation of product and teams (→ `cultural-adaptation.md`).
+> **Not for:** the go-to-market plan inside a chosen segment (ICP, positioning, sales motion, unit economics → `commercial-strategy.md`), price-setting (→ `pricing-strategies.md`), deal valuation and integration (→ `merger-and-acquisition-analysis.md`), partner selection and alliance design (→ `strategic-partnerships.md`), cultural adaptation of product and teams (→ `cultural-intelligence.md`).
 > **Boundary:** foreign investment screening, merger control and sector licensing decide what is possible and when. Treat regulatory points here as prompts to check with local counsel, and flag anything dated.
 
 ## Opening questions
@@ -111,4 +111,4 @@ Model the likely competitor response before committing (→ `game-theory-applica
 
 ## Related references
 
-`commercial-strategy.md` · `cultural-adaptation.md` · `strategic-partnerships.md` · `merger-and-acquisition-analysis.md` · `game-theory-applications.md`
+`commercial-strategy.md` · `cultural-intelligence.md` · `strategic-partnerships.md` · `merger-and-acquisition-analysis.md` · `game-theory-applications.md`

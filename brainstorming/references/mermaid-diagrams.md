@@ -1,7 +1,7 @@
 # Mermaid Diagrams
 
 > **Load when:** turning a brainstorm into a diagram (idea tree, 2×2 prioritisation, roadmap, journey, process, system context, state or data model), or fixing Mermaid that will not render.
-> **Not for:** deciding the architecture itself (→ `software-architecture.md`, `technical-architecture.md`), journey research and service design (→ `customer-experience.md`, `user-experience-design.md`), causal-loop and stock-flow modelling (→ `systems-thinking.md`), data model design (→ `data-architecture.md`).
+> **Not for:** deciding the architecture itself (→ `software-architecture.md`), journey research and service design (→ `customer-experience.md`, `user-experience-design.md`), causal-loop and stock-flow modelling (→ `systems-thinking.md`), data model design (→ `data-architecture.md`).
 > **Boundary:** syntax below is checked against the official Mermaid docs (mermaid.js.org, v12 line). Renderers (GitHub, IDEs, wikis) often run older versions; if a diagram type fails, fall back to `flowchart`.
 
 ## Opening questions

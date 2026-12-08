@@ -1,162 +1,107 @@
 # Organisational Design
 
-## Purpose
-Organisational design provides systematic approaches to structuring organisations for optimal performance, efficiency, and strategic alignment. This brainstorming skill enables teams to design, evaluate, and implement organisational structures, processes, and systems that support strategic objectives while adapting to changing business environments and market conditions.
+> **Load when:** designing or reviewing an organisation's structure: choosing between functional, divisional, matrix or product models, setting spans and layers, clarifying decision rights, designing technology team structures, or planning a reorganisation.
+> **Not for:** designing work around AI agents (→ `agentic-organisation-design.md`), headcount and skills forecasting (→ `workforce-planning.md`), leading people through the change (→ `change-management-psychology.md`), changing culture (→ `cultural-transformation.md`), software system boundaries (→ `software-architecture.md`), board and corporate governance (→ `governance-frameworks.md`).
+> **Boundary:** reorganisations that change roles, terms or headcount can trigger information and consultation duties (UK collective consultation and TUPE, EU Collective Redundancies Directive 98/59/EC, works councils, US WARN Act) and equality-law risk in selection. Treat design options as proposals until consultation is done; involve HR and employment counsel per jurisdiction.
 
-## Core Capabilities
-- **Structural Design**: Creating optimal organisational structures including hierarchies, reporting relationships, and coordination mechanisms that support strategic objectives and operational efficiency
-- **Process Architecture**: Designing business processes, workflows, and operational systems that enable effective execution and cross-functional collaboration
-- **Role Definition and Clarity**: Defining clear roles, responsibilities, and accountability structures that eliminate ambiguity and improve performance effectiveness
-- **Governance and Decision-Making**: Establishing decision-making frameworks, authority structures, and governance mechanisms that enable rapid and effective organisational decisions
-- **Cultural Integration**: Aligning organisational design with desired culture, values, and behavioural expectations to support sustained performance and engagement
-- **Change Management**: Planning and implementing organisational transitions that minimise disruption while maximising adoption and performance improvement
-- **Performance Systems**: Integrating performance management, incentive structures, and measurement systems that reinforce desired behaviours and outcomes
-- **Technology Enablement**: Leveraging technology platforms and digital tools to support organisational structures and enhance operational effectiveness
+## Opening questions
 
-## Implementation Framework
+Ask one at a time.
 
-### Assessment and Analysis
-- **Current State Analysis**: Evaluate existing organisational structure, processes, and performance to identify strengths, weaknesses, and improvement opportunities
-- **Strategic Alignment Review**: Assess alignment between current organisation design and strategic objectives, market requirements, and future aspirations
-- **Stakeholder Analysis**: Identify key stakeholders, their needs, expectations, and influence on organisational design decisions and implementation success
-- **Performance Gap Analysis**: Quantify performance gaps between current and desired organisational effectiveness across key metrics and outcomes
+1. **What strategy must this structure serve, and what is failing today?** Slow decisions, duplicated work, customers passed between teams, no owner for outcomes. No problem statement, no reorg.
+2. **Which decisions are slow, contested or made at the wrong level?** This usually points to decision rights, not boxes.
+3. **What are the current spans of control and number of layers?** Get the numbers, not the chart.
+4. **What must the design optimise for?** Customer focus, cost, speed of innovation, control and compliance, scale efficiency, local responsiveness. You cannot maximise all of them.
+5. **What can't change?** Regulators, unions and works councils, a founder's role, legal entities, key talent, budget.
+6. **Is this for a technology organisation?** If so, ask what software architecture exists, since team structure and system structure shape each other.
 
-### Design Development
-- **Structural Design**: Create optimal organisational hierarchy, reporting relationships, and departmental structures that support strategy execution and operational efficiency
-- **Process Design**: Map and design key business processes, decision-making workflows, and coordination mechanisms across organisational units
-- **Role Architecture**: Define roles, responsibilities, competency requirements, and performance expectations for all organisational positions
-- **Governance Framework**: Establish decision-making authority, escalation procedures, and governance structures that enable effective organisational management
+## Frameworks and tools
 
-### Implementation and Transition
-- **Change Planning**: Develop comprehensive change management plans including communication strategies, training programs, and transition timelines
-- **Pilot Implementation**: Execute pilot programs to test design elements, gather feedback, and refine approaches before full-scale implementation
-- **Systems Integration**: Implement supporting systems including HR processes, technology platforms, and performance management tools
-- **Communication and Engagement**: Execute stakeholder communication plans, employee engagement initiatives, and feedback mechanisms
+### Galbraith Star Model (Jay Galbraith)
+Five design policies that must align: **strategy** (direction and criteria), **structure** (where power and authority sit), **processes and lateral capability** (how information and decisions flow across units), **rewards** (what motivates the right behaviour), **people** (skills, selection, development).
+- **How:** start from strategy, derive design criteria, then check each point of the star against them. A new structure with old rewards and processes usually reverts. Kates & Galbraith's *Designing Your Organization* (2007) gives working tools for each point.
 
-### Optimisation and Evolution
-- **Performance Monitoring**: Track organisational effectiveness metrics, employee engagement, and strategic objective achievement against design intentions
-- **Continuous Improvement**: Implement feedback loops, regular assessment processes, and continuous refinement of organisational design elements
-- **Adaptation Planning**: Build flexibility into organisational design to enable rapid adaptation to changing market conditions and strategic priorities
-- **Learning Integration**: Capture lessons learned from design implementation and integrate insights into future organisational design initiatives
+### Design criteria and option scoring
+1. Turn strategy into four to seven **design criteria** ("one accountable owner per customer segment", "shared platform cost falls 15%").
+2. Draw at least three genuinely different options.
+3. Score each option 1–5 against each criterion; discuss the scores rather than the totals.
+4. Stress-test the leader with Goold & Campbell's tests (*Designing Effective Organizations*, 2002): market advantage, parenting advantage, people, feasibility, specialist cultures, difficult links, redundant hierarchy, accountability, flexibility.
 
-## Industry Applications
+### Structure options
 
-### Technology and Software
-- **Agile Organisations**: Matrix structures with cross-functional teams, product-focused organisations, and rapid iteration capability for software development
-- **Scale-up Structures**: Organisational designs that support rapid growth from startup to enterprise scale while maintaining innovation and agility
-- **Platform Organisations**: Structures that support platform business models with ecosystem management, API development, and partnership coordination
+| Model | Groups by | Strong at | Weak at | Choose when |
+|---|---|---|---|---|
+| Functional | Expertise (sales, ops, finance) | Depth, scale efficiency, standards | Cross-functional speed, customer ownership | Single product, stable market |
+| Divisional (product, geography, customer) | Outputs or markets | Accountability, market focus | Duplication, inconsistent standards | Distinct markets or products |
+| Matrix | Two axes at once | Balancing global scale with local or product focus | Slow, conflict-prone without clear decision rights | Both dimensions are strategically critical |
+| Product or value-stream teams | Customer outcome or product | Speed, end-to-end ownership | Functional depth, duplication | Digital products, fast change |
+| Platform plus product teams | Shared capabilities offered as a service to product teams | Reuse with autonomy | Platform becomes a bottleneck if not run as a product | Many teams need the same capabilities |
 
-### Financial Services
-- **Regulatory Alignment**: Organisational structures that ensure compliance with financial regulations while maintaining operational efficiency and customer focus
-- **Digital Transformation**: Hybrid structures that integrate traditional banking operations with digital innovation capabilities and fintech partnerships
-- **Risk Management Integration**: Embedded risk management structures that integrate risk considerations into all business decisions and processes
+Hybrids are normal. Name which axis wins a tie; that is the real structure.
 
-### Healthcare and Pharmaceuticals
-- **Patient-Centric Design**: Organisational structures that prioritise patient outcomes through integrated care teams and cross-functional collaboration
-- **Research and Development**: Matrix organisations that support complex R&D projects with scientific expertise, regulatory knowledge, and commercial insight
-- **Quality and Compliance**: Structures that embed quality assurance and regulatory compliance throughout development and delivery processes
+### Spans and layers
+- Count layers from chief executive to front line, and each manager's direct reports. Flag managers with one or two reports and chains where layers add no decisions.
+- There is no universal ideal span. Narrower suits complex, novel or coaching-heavy work and inexperienced teams; wider suits standardised work with good tools and experienced people. Player-coach roles need narrower spans.
+- Cutting layers removes career steps and moves decision load. Redesign decision rights and development paths at the same time.
 
-### Manufacturing and Industrial
-- **Lean Operations**: Organisational designs that support lean manufacturing principles with continuous improvement, waste elimination, and operational excellence
-- **Supply Chain Integration**: Structures that optimise supply chain coordination, vendor management, and operational efficiency across global operations
-- **Digital Manufacturing**: Hybrid organisations that integrate traditional manufacturing with Industry 4.0 technologies and data-driven operations
+### Team Topologies (Skelton & Pais, 2019; 2nd edition 2025)
+For technology and product organisations designed around fast flow and team **cognitive load**.
+- **Four team types:** stream-aligned (owns a flow of change for a product, service or user journey), platform (provides internal services that reduce stream-aligned load), enabling (helps teams adopt new capabilities, then steps away), complicated-subsystem (owns a component needing deep specialist knowledge).
+- **Three interaction modes:** collaboration (time-boxed joint discovery), X-as-a-Service (consume with minimal coordination), facilitating (coaching).
+- **Conway's Law:** systems mirror the communication structure of the organisation. The **inverse Conway manoeuvre** designs teams to match the architecture you want.
+- **How:** list value streams; assign each a stream-aligned team; check whether each team's cognitive load is manageable (domains owned, on-call, dependencies); move undifferentiated load into platform teams; declare the interaction mode between each pair and when it should change.
+- **Wrong tool when:** the organisation is not mainly building and running software or digital services.
 
-### Retail and Consumer
-- **Omnichannel Structures**: Organisational designs that integrate online and offline channels with unified customer experience and operational coordination
-- **Customer-Centric Teams**: Cross-functional teams organised around customer segments, journey stages, and experience optimisation
-- **Agile Merchandising**: Flexible organisational structures that enable rapid response to market trends and consumer preference changes
+### Decision rights
+- **RACI** (Responsible, Accountable, Consulted, Informed): one A per activity; many Rs or Cs is a symptom of unclear design.
+- **RAPID** (Bain; Rogers & Blenko, *HBR* 2006): Recommend, Agree (veto), Perform, Input, Decide. Better than RACI for contested strategic decisions; keep "Agree" rare.
+- **How:** list the ten to fifteen decisions that matter most (pricing, hiring, budget reallocation, product launch). Fill the grid for current and proposed designs. Disagreement about who holds the D is the finding.
 
-## Technology Integration
+### Org design process
+1. **Case for change:** problems, strategy, design criteria, constraints.
+2. **Diagnose:** current structure, spans and layers, decision bottlenecks, informal networks (who actually goes to whom; organisational network analysis only with transparency, purpose limits and a data protection impact assessment where required).
+3. **Macro design:** options, scoring, choose the top-level shape.
+4. **Micro design:** teams, roles, decision rights, interfaces, processes, metrics, rewards.
+5. **People and transition:** role mapping, selection, consultation, communication, sequencing.
+6. **Review:** check against design criteria after six to twelve months; adjust.
 
-### Organisational Design Tools
-- **Organisation Charting Platforms**: Digital tools for creating, visualising, and managing organisational structures with role definition and reporting relationships
-- **Process Mapping Software**: Comprehensive platforms for designing, documenting, and optimising business processes and workflow automation
-- **Role Management Systems**: Technology solutions for defining roles, competencies, and performance expectations with skill gap analysis
+### Transition risks
+- **Productivity dip and attrition:** key people leave during uncertainty; identify critical roles and talk to them early.
+- **Consultation and selection law:** in the UK, collective consultation applies where 20 or more redundancies are proposed at one establishment within 90 days (30 days minimum before the first dismissal; 45 days for 100 or more). The Employment Rights Act 2025 doubles the maximum protective award to 180 days' pay (reported in force from April 2026) and provides for an additional organisation-wide threshold; check commencement status. Elsewhere, check works council co-determination, the EU directive's national transposition and US federal and state WARN rules.
+- **Interfaces dropped:** work that sat between old boxes gets lost. Map hand-offs before go-live.
+- **Endless reorg:** frequent reorganisations reset relationships and learning; set a review date and resist tinkering before it.
 
-### Collaborative Platforms
-- **Team Collaboration Tools**: Digital platforms that support cross-functional collaboration, project coordination, and knowledge sharing across organisational units
-- **Communication Systems**: Integrated communication platforms that align with organisational structure and support effective information flow
-- **Decision Support Tools**: Digital platforms that support decision-making processes, approval workflows, and governance structures
+## Idea-generation moves
 
-### Performance Management
-- **Performance Analytics**: Advanced analytics platforms for measuring organisational effectiveness, team performance, and individual contribution
-- **Employee Engagement Platforms**: Technology solutions for measuring employee satisfaction, engagement, and organisational culture alignment
-- **Feedback Systems**: Digital tools for collecting stakeholder feedback, conducting surveys, and supporting continuous improvement
+- **"Three options minimum."** Always draw a functional, a market-facing and a hybrid option before choosing.
+- **"Design for the role, not the incumbent."** Draw the structure with no names, then place people.
+- **"Follow one decision."** Trace a real decision (a price change, a hire) through the proposed structure. Count hand-offs and approvals.
+- **"Inverse Conway."** Sketch the target architecture or customer journey first; then draw the teams that would build it.
+- **"Where does the tie go?"** For a matrix, write five real conflicts and who decides each.
+- **"Cognitive load audit."** Ask each team what they own, run and support; anything over its capacity is a design input.
+- **"Fix without moving boxes."** Could decision rights, a forum or a shared metric solve this without restructuring?
 
-### HR Technology Integration
-- **Talent Management Systems**: Comprehensive platforms for recruitment, performance management, and career development aligned with organisational design
-- **Learning Management**: Technology solutions for employee development, skill building, and organisational capability enhancement
-- **Workforce Analytics**: Advanced analytics for workforce planning, talent optimisation, and organisational design effectiveness measurement
+## Challenge and pitfalls
 
-## Performance Measurement
+- **Challenge the premise:** is a reorganisation the answer? Many structural problems are unclear strategy, weak processes or a few people. Reorgs are expensive and slow to pay back.
+- **Reorg as strategy substitute.** Changing boxes because strategy is unclear.
+- **Matrix without decision rights.** Two bosses and no tie-break produce escalation and paralysis.
+- **Designing around incumbents.** Structures built to fit current leaders outlive their purpose.
+- **Ignoring the informal organisation.** Breaking the network that actually gets work done.
+- **Star misalignment.** New structure, old rewards, old processes.
+- **Platform as bottleneck.** A platform team without a product mindset becomes a ticket queue.
+- **Team Topologies as relabelling.** Renaming teams without reducing cognitive load or changing interactions.
+- **Red-team question:** "Which customer or decision gets worse under this design, and who will notice first?"
 
-### Organisational Effectiveness
-- **Strategic Alignment**: Degree of alignment between organisational design and strategic objectives, measured through goal achievement and performance indicators
-- **Operational Efficiency**: Productivity measures, process efficiency, and resource utilisation improvements resulting from organisational design changes
-- **Decision Speed**: Time required for key organisational decisions, decision quality, and implementation effectiveness across organisational levels
+## Output shapes
 
-### Employee and Culture Metrics
-- **Employee Engagement**: Satisfaction levels, engagement scores, and retention rates as indicators of organisational design effectiveness
-- **Cultural Alignment**: Measurement of cultural values integration, behavioural consistency, and cultural transformation progress
-- **Collaboration Effectiveness**: Cross-functional collaboration quality, knowledge sharing frequency, and team performance metrics
+- **Design criteria scoring table:** options × criteria (1–5) with rationale.
+- **Star alignment check:** each Star point × current state × required change.
+- **Spans and layers summary:** layer count, span distribution, outliers.
+- **Decision rights grid:** key decisions × roles (RACI or RAPID), current vs proposed.
+- **Team Topologies map:** team types, value streams, interaction modes (Mermaid diagram).
+- **Transition plan:** sequencing, consultation steps per jurisdiction, critical roles, risk log, review date.
 
-### Adaptability and Innovation
-- **Change Readiness**: Organisation's ability to adapt to market changes, implement strategic pivots, and respond to competitive threats
-- **Innovation Capability**: Rate of innovation, new idea generation, and successful innovation implementation across organisational units
-- **Learning Velocity**: Speed of organisational learning, best practice adoption, and capability development
+## Related references
 
-### Business Performance
-- **Financial Performance**: Revenue growth, profitability improvement, and cost efficiency gains attributable to organisational design changes
-- **Customer Outcomes**: Customer satisfaction, retention rates, and service quality improvements resulting from organisational transformation
-- **Market Position**: Competitive advantage creation, market share growth, and strategic positioning enhancement through organisational capabilities
-
-## Success Factors
-
-### Leadership and Vision
-- **Executive Commitment**: Strong leadership support for organisational design initiatives with clear vision and consistent messaging
-- **Change Leadership**: Skilled change management capabilities throughout leadership ranks with effective communication and engagement skills
-- **Cultural Champions**: Leaders who exemplify desired cultural behaviours and actively support organisational transformation
-
-### Design Quality
-- **Strategic Alignment**: Close alignment between organisational design and strategic objectives with clear connection to business outcomes
-- **Stakeholder Integration**: Comprehensive stakeholder input and buy-in throughout the design process with ongoing engagement and feedback
-- **Practical Implementation**: Realistic design approaches that consider implementation constraints and organisational change capacity
-
-### Implementation Excellence
-- **Change Management**: Effective change management processes including communication, training, and support for affected employees
-- **System Integration**: Seamless integration of supporting systems including HR processes, technology platforms, and performance management tools
-- **Performance Tracking**: Robust measurement and monitoring systems that track progress and enable continuous improvement
-
-### Cultural Foundation
-- **Value Alignment**: Clear alignment between organisational design and cultural values with consistent reinforcement and measurement
-- **Employee Engagement**: High levels of employee engagement and support for organisational changes with proactive communication and involvement
-- **Trust and Transparency**: Open communication, transparent decision-making, and trust-building throughout the transformation process
-
-## Advanced Features
-
-### AI-Enhanced Design Intelligence
-- **Organisational Analytics**: Machine learning algorithms that analyse organisational performance patterns and recommend structural optimisations
-- **Predictive Modelling**: AI models that predict the impact of organisational design changes on performance, culture, and business outcomes
-- **Dynamic Structure Optimisation**: Algorithms that continuously optimise organisational structures based on performance data and changing requirements
-
-### Adaptive Organisational Structures
-- **Network-Based Organisations**: Flexible network structures that adapt to project needs, market conditions, and strategic priorities
-- **Self-Organising Teams**: Autonomous teams with adaptive structures that evolve based on work requirements and performance feedback
-- **Ecosystem Integration**: Organisational designs that seamlessly integrate external partners, contractors, and ecosystem participants
-
-### Digital-First Design Principles
-- **Virtual Organisation Capabilities**: Structures optimised for remote work, digital collaboration, and virtual team coordination
-- **API-Based Structures**: Organisational designs that mirror software architecture principles with modular, interoperable organisational units
-- **Platform Organisation Models**: Structures that enable platform-based business models with ecosystem orchestration and value creation
-
-### Future-Ready Capabilities
-- **Anticipatory Design**: Organisational structures that anticipate future challenges and opportunities with built-in adaptation capabilities
-- **Sustainability Integration**: Designs that embed environmental and social responsibility throughout organisational structure and processes
-- **Innovation Ecosystems**: Structures that foster innovation through internal and external collaboration, experimentation, and knowledge sharing
-
-### Measurement and Intelligence
-- **Real-time Organisation Health**: Continuous monitoring of organisational effectiveness with AI-powered insights and recommendations
-- **Predictive People Analytics**: Advanced analytics that predict employee performance, engagement, and retention within different organisational structures
-- **Dynamic Resource Allocation**: Intelligent systems that optimise resource allocation and organisational capacity based on real-time demand and performance
-
-This organisational design skill provides leaders and teams with comprehensive capabilities to create, implement, and evolve organisational structures that drive performance, support strategic objectives, and enable sustainable success in dynamic business environments.
+`agentic-organisation-design.md` · `workforce-planning.md` · `change-management-psychology.md` · `cultural-transformation.md` · `software-architecture.md`

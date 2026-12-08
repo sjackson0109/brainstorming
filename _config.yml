@@ -2,7 +2,7 @@ theme: jekyll-theme-cayman
 
 title: Brainstorming Skill for Claude
 description: >
-  An intelligent brainstorming orchestration system with 132 specialised
+  An intelligent brainstorming orchestration system with 127 specialised
   domain expertise skills — powered by Claude.
 
 # Exclude skill content from Jekyll processing

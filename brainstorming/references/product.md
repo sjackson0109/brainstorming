@@ -1,7 +1,7 @@
 # Product Management
 
 > **Load when:** shaping product strategy, choosing outcomes, running product discovery, prioritising a backlog or bets, building or communicating a roadmap, choosing product metrics, or drafting a PRD or one-pager.
-> **Not for:** startup validation and MVP experiments (→ `lean-startup-methodology.md`), value proposition and positioning work (→ `value-proposition-design.md`), research methods and interview planning (→ `user-research.md`), experiment statistics (→ `ab-testing-integration.md`, `hypothesis-testing.md`), multi-year technology roadmaps (→ `technology-roadmapping.md`), portfolio-level investment balancing (→ `portfolio-management.md`), go-to-market (→ `commercial-strategy.md`), system architecture (→ `technical-architecture.md`).
+> **Not for:** startup validation and MVP experiments (→ `lean-startup-methodology.md`), value proposition and positioning work (→ `value-proposition-design.md`), research methods and interview planning (→ `user-research.md`), experiment statistics (→ `ab-testing-integration.md`, `hypothesis-testing.md`), multi-year technology roadmaps (→ `technology-roadmapping.md`), portfolio-level investment balancing (→ `portfolio-management.md`), go-to-market (→ `commercial-strategy.md`), system architecture (→ `software-architecture.md`).
 
 ## Opening questions
 
