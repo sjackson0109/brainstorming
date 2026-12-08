@@ -1,153 +1,104 @@
-# Ethical Decision Making Brainstorming Skill
+# Ethical Decision-Making
 
-## Purpose
+> **Load when:** the user faces a specific ethical dilemma at work, wants to test a decision against ethical lenses, needs to weigh harms to stakeholders, is designing or deploying AI responsibly, or is deciding whether and how to raise a concern or blow the whistle.
+> **Not for:** EU AI Act obligations and risk classes (→ `eu-ai-act-compliance.md`), testing models for bias (→ `algorithmic-bias-detection.md`), board oversight and ethics committees (→ `governance-frameworks.md`), data protection law (→ `gdpr-compliance-frameworks.md`), recurring trade-offs between two goods with no wrongdoing (→ `dialectical-thinking.md`).
+> **Boundary:** help the user reason; do not give legal advice. Whistleblowing protection depends on jurisdiction, who receives the report and how it is made, so anyone considering an external or public disclosure should get independent advice first (a lawyer, a union, or in the UK the charity Protect). If someone is in immediate danger, the first step is emergency services, not a framework.
 
-The Ethical Decision Making Brainstorming Skill specialises in developing systematic approaches to navigating complex moral and ethical challenges whilst creating frameworks that ensure responsible business practices, stakeholder consideration, and long-term value creation. This skill empowers strategic thinking through ethical analysis, moral reasoning, and the creation of comprehensive frameworks that balance competing interests whilst maintaining integrity and building sustainable trust.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time; skip any already answered.
 
-### Ethical Framework Development and Moral Analysis
-- **Ethical Theory Application and Moral Reasoning**: Apply ethical frameworks including deontological ethics, consequentialism, virtue ethics, and care ethics for comprehensive moral analysis
-- **Stakeholder Impact Assessment and Consideration**: Evaluate stakeholder implications including impact analysis, stakeholder prioritisation, and ethical obligation assessment
-- **Value Conflict Resolution and Priority Setting**: Navigate value conflicts including competing priorities, ethical dilemma resolution, and value hierarchy establishment
+1. **What decision is actually in front of you, and by when?** One sentence. Separate "what should I do?" from "what should the organisation do?"
+2. **What are the facts, and what is unknown?** Which unknowns would change the answer, and can any be checked before deciding?
+3. **Who is affected, including people not in the room?** Customers, staff, contractors, communities, future users, people the data is about.
+4. **What is your role and power here?** Decider, adviser, witness or subordinate under instruction. It changes the options.
+5. **What options have you considered?** If only two, the first job is to find a third.
+6. **What makes this hard?** A conflict of loyalties, a pressure to hit a target, fear of retaliation, or genuine uncertainty about right and wrong. Each needs a different kind of help.
 
-### Ethical Risk Assessment and Compliance Integration
-- **Ethical Risk Identification and Impact Analysis**: Identify ethical risks including reputational risks, compliance violations, and moral hazard assessment
-- **Regulatory Compliance and Legal Framework Integration**: Integrate compliance including regulatory requirements, legal obligations, and ethical standard alignment
-- **Corporate Governance and Accountability Framework**: Establish governance including ethical oversight, accountability mechanisms, and transparency requirements
+## Frameworks and tools
 
-### Ethical Culture Development and Implementation
-- **Ethical Culture Building and Value Integration**: Build ethical culture including value articulation, behaviour modelling, and ethical norm establishment
-- **Ethical Training and Awareness Development**: Implement training including ethics education, awareness building, and decision-making skill development
-- **Ethical Communication and Stakeholder Engagement**: Create communication including transparent dialogue, stakeholder engagement, and ethical disclosure
+### Six-step dilemma walkthrough
+1. **Recognise the issue:** could this harm someone, or is it a choice between goods or between wrongs?
+2. **Get the facts** and list stakeholders and their interests.
+3. **Generate at least three options**, including a creative middle path and the option of escalating.
+4. **Test each option** against the lenses below.
+5. **Choose and justify:** write the reasons you would give the most affected person.
+6. **Act, then review:** what will you watch to see if the choice was wrong, and when will you revisit it?
+Steps 1–2 and 5–6 follow the shape of the Markkula Center framework below.
 
-## Implementation Framework
+### Ethical lenses
+| Lens | Core question | Watch out for |
+|---|---|---|
+| Consequentialist (utilitarian) | Which option produces the most good and least harm for everyone affected? | Sacrificing a minority for the total; harms that are hard to count |
+| Deontological (rights and duties) | Which option respects everyone's rights and keeps our duties and promises, whatever the outcome? | Rigid rules when duties conflict |
+| Virtue | What would a person of good character (honest, fair, courageous) do? Who do we become by doing this? | Vague without examples |
+| Care | Which option responds best to the relationships and vulnerabilities involved? | Favouring people close to us |
+| Justice (Rawls) | Would you accept this rule if you did not know which stakeholder you would be (veil of ignorance)? Does it benefit the least advantaged (difference principle)? | Ignoring merit and desert |
+Run all lenses; agreement across them builds confidence, and disagreement shows where the real dilemma lies.
 
-### Ethical Decision Making Development Process
+### Markkula Center framework (Santa Clara University)
+Uses six lenses: rights, justice, utilitarian, common good, virtue and care. Its steps: recognise an ethical issue; get the facts; evaluate alternative actions through the lenses; choose an option and test it; implement and reflect on the outcome. Its tests for the chosen option include asking what a respected person would say and how you would feel if it were made public. The framework says it does not dictate the answer; the user weighs conflicts between lenses.
 
-**Phase 1: Ethical Context Analysis and Framework Establishment (120 minutes)**
-- Conduct ethical landscape assessment including ethical challenges identification, stakeholder mapping, and value system analysis
-- Establish ethical framework including moral principles, decision-making criteria, and ethical standard definition
-- Analyse organisational values including value clarification, ethical culture assessment, and integrity baseline establishment
-- Create ethical governance including oversight structure, accountability mechanisms, and decision-making authority
+### Stakeholder harm mapping (ethical matrix)
+Ben Mepham's **ethical matrix**: rows are stakeholder groups; columns are principles of **wellbeing**, **autonomy** and **fairness**. In each cell, write how the option affects that group on that principle (+, −, ?). Fill one matrix per option. Then score harms by **severity, likelihood, reversibility and number affected**; an irreversible harm to a vulnerable group outweighs a reversible inconvenience to many.
 
-**Phase 2: Ethical Analysis and Decision Support Development (150 minutes)**
-- Develop ethical decision-making process including systematic analysis, stakeholder consultation, and ethical evaluation criteria
-- Create ethical dilemma resolution framework including conflict analysis, alternative evaluation, and solution development
-- Implement stakeholder consideration including impact assessment, rights evaluation, and obligation analysis
-- Design ethical risk management including risk identification, mitigation strategies, and monitoring systems
+### Moral intensity (Thomas Jones, 1991)
+People notice an issue as ethical when moral intensity is high. Six components: **magnitude of consequences**, **social consensus** that it is wrong, **probability of effect**, **temporal immediacy**, **proximity** to those affected, and **concentration of effect**. Use it two ways: to explain why a team is not seeing a problem (harm is distant, delayed, spread thin), and to raise attention by making the harm concrete, near and named. Rest's four-component model (awareness, judgement, motivation, action) shows where in that chain a team is failing.
 
-**Phase 3: Implementation and Ethical Culture Integration (90 minutes)**
-- Execute ethical integration including policy implementation, training delivery, and cultural reinforcement
-- Establish ethical monitoring including compliance tracking, ethical behaviour assessment, and culture measurement
-- Create feedback and improvement systems including ethical feedback, learning integration, and continuous enhancement
-- Design communication and transparency including stakeholder communication, ethical reporting, and transparent disclosure
+### Ethical fading and rationalisation
+- **Ethical fading** (Tenbrunsel and Messick, 2004): framing a choice as a "business decision", "a numbers issue" or "just a technical setting" removes the ethics from view. Euphemisms are a warning sign.
+- **Moral disengagement** (Albert Bandura): moral justification, euphemistic labelling, advantageous comparison, displacement or diffusion of responsibility, distorting the consequences, dehumanising or blaming the victim.
+- **Rationalisation tactics** (Anand, Ashforth and Joshi, 2004): denial of responsibility ("I had no choice"), denial of injury ("no one is really hurt"), denial of victim ("they had it coming"), social weighting ("others are worse"), appeal to higher loyalties ("for the team"), metaphor of the ledger ("I've earned this").
+When you hear one of these phrases, name it gently and ask the user to restate the decision without it.
 
-### Ethical Decision Making Categories and Applications
+### AI ethics principles
+- **OECD AI Principles** (adopted 2019, updated May 2024 to address general-purpose and generative AI, information integrity, intellectual property, safety and interoperable governance). Five values-based principles: inclusive growth, sustainable development and wellbeing; respect for the rule of law, human rights and democratic values, including fairness and privacy; transparency and explainability; robustness, security and safety; accountability. Use them as a checklist for any AI use case.
+- **UNESCO Recommendation on the Ethics of AI** (2021) adds human oversight, environmental impact and awareness.
+- For EU legal duties, including the Article 5 prohibitions (such as emotion recognition in the workplace) and high-risk uses in employment, hand off to `eu-ai-act-compliance.md`. Principles are not compliance.
 
-**Business Ethics and Corporate Responsibility**
-- **Corporate Social Responsibility and Stakeholder Capitalism**: CSR ethics including stakeholder consideration, social impact, and responsible business practice
-- **Environmental Ethics and Sustainability**: Environmental responsibility including sustainability ethics, environmental stewardship, and intergenerational equity
-- **Financial Ethics and Fiduciary Responsibility**: Financial responsibility including fiduciary duty, financial transparency, and investor protection
+### Speaking up and whistleblowing (check current law before relying on this)
+- **EU Whistleblowing Directive (2019/1937):** protects people reporting breaches of EU law in listed areas (e.g. procurement, financial services, product and transport safety, environment, public health, consumer protection, privacy and data, competition). Legal entities with 50 or more workers must run internal channels, acknowledge reports within 7 days and give feedback within 3 months. Reporters can go to a competent authority without reporting internally first; public disclosure is protected only in narrower conditions. National laws transpose it and may go further, so check the member state's law.
+- **UK Public Interest Disclosure Act 1998** (in the Employment Rights Act 1996): protects workers making a "qualifying disclosure" they reasonably believe is in the public interest and shows a crime, breach of legal obligation, miscarriage of justice, danger to health and safety, environmental damage or concealment of these. Since 6 April 2026 (Employment Rights Act 2025), sexual harassment is also a category. Disclosure to the employer or a "prescribed person" (a listed regulator) is easier to protect than disclosure to the media.
+- **Elsewhere** (e.g. US federal and state programmes): rules differ by sector and regulator; tell the user to check.
 
-**Technology Ethics and Digital Responsibility**
-- **AI Ethics and Algorithmic Fairness**: Technology ethics including AI bias prevention, algorithmic transparency, and automated decision accountability
-- **Data Ethics and Privacy Protection**: Data responsibility including privacy protection, data stewardship, and information ethics
-- **Digital Platform Ethics and Content Responsibility**: Platform ethics including content moderation, misinformation prevention, and user protection
+### Escalation scripts
+Start with the lowest step that could work, and keep notes (dates, what was said, to whom).
+1. **Clarify:** "Can you help me understand how this fits with [policy / law / what we told customers]?"
+2. **Name the concern:** "I'm not comfortable with this because [specific harm]. Can we look at [alternative]?"
+3. **Escalate internally in writing:** "I'm raising a concern about [fact]. I believe it may [breach X / harm Y]. I'd like it reviewed by [compliance / legal / ethics line]. Please confirm receipt."
+4. **External or regulator route:** only after advice, unless there is immediate danger or internal routes are compromised.
+Help the user rehearse the conversation, including the likely pushback.
 
-**Professional Ethics and Workplace Responsibility**
-- **Employee Ethics and Workplace Fairness**: Workplace ethics including fair treatment, discrimination prevention, and employee protection
-- **Professional Standards and Integrity**: Professional responsibility including professional conduct, competency maintenance, and ethical practice
-- **Leadership Ethics and Moral Leadership**: Leadership responsibility including ethical leadership, moral modelling, and integrity demonstration
+## Idea-generation moves
 
-## Industry Applications
+- **"Find the third option."** Delay, pilot, add safeguards, ask for consent, disclose, or escalate.
+- **"Front-page test."** How would this read in an accurate news story? Who would be quoted?
+- **"Explain it to the most affected person"** face to face. What would you be tempted to leave out?
+- **"Reverse the roles."** Would you accept this if you were the customer, the junior employee or the data subject?
+- **"Remove the euphemism."** Restate the decision in plain words.
+- **"Who isn't here?"** Future users, non-users, the environment, the next generation.
+- **"Make it reversible."** Can the decision be staged so that harm can be undone if the facts change?
 
-### Technology and Software
-- **AI Ethics and Responsible Technology Development**: Technology ethics including responsible AI development, bias prevention, and ethical technology design
-- **Data Privacy and User Protection**: Digital ethics including privacy protection, user consent, and data responsibility
-- **Platform Responsibility and Content Ethics**: Platform ethics including content moderation, misinformation management, and user safety
+## Challenge and pitfalls
 
-### Healthcare and Life Sciences
-- **Medical Ethics and Patient Care**: Healthcare ethics including patient autonomy, beneficence, non-maleficence, and justice principles
-- **Research Ethics and Clinical Trials**: Research responsibility including informed consent, research integrity, and participant protection
-- **Healthcare Access and Equity**: Healthcare justice including access equity, treatment fairness, and healthcare distribution
+- **Challenge the premise:** is this really an ethical dilemma (two genuine goods or duties in conflict), or a temptation where the right answer is clear but costly? The second needs courage and support, not more analysis.
+- **Legal = ethical.** Compliance is a floor, not a ceiling; some lawful actions are wrong and some laws lag behind technology.
+- **Analysis after the decision.** Using frameworks to justify a choice already made. Ask what result would make the user change their mind.
+- **Only counting what is easy to count.** Dignity, trust and autonomy vanish from cost-benefit tables.
+- **Diffused responsibility.** "Legal signed it off" or "the model decided". Someone still chose.
+- **Ethics-washing.** Principles published without changes to incentives, budgets or the power to stop a launch.
+- **Underestimating retaliation risk.** Do not tell anyone to "just report it" without helping them weigh personal risk and protection.
+- **Red-team question:** "If the people harmed by this decision could see our reasoning, which sentence would they object to first?"
 
-### Financial Services and Banking
-- **Fiduciary Responsibility and Client Protection**: Financial ethics including fiduciary duty, client protection, and financial advisor responsibility
-- **Fair Lending and Financial Inclusion**: Banking ethics including fair lending practices, financial inclusion, and discrimination prevention
-- **Investment Ethics and ESG Integration**: Investment responsibility including sustainable investing, ESG consideration, and ethical investment practices
+## Output shapes
 
-### Energy and Utilities
-- **Environmental Ethics and Climate Responsibility**: Energy ethics including climate responsibility, environmental stewardship, and sustainability commitment
-- **Energy Justice and Access Equity**: Utility ethics including energy access, affordability consideration, and distributive justice
-- **Safety Ethics and Community Protection**: Safety responsibility including community safety, environmental protection, and stakeholder well-being
+- **Dilemma brief:** decision, facts and unknowns, stakeholders, options, lens results, choice, reasons, review trigger.
+- **Lens table:** options × five lenses, with a one-line verdict per cell.
+- **Ethical matrix:** stakeholders × wellbeing, autonomy, fairness, one per option.
+- **Harm register:** harm, who, severity, likelihood, reversibility, mitigation, owner.
+- **AI principles checklist:** use case × OECD principles, with evidence and gaps.
+- **Escalation plan:** steps, recipients, scripts, records to keep, advice sources.
 
-## Technology Integration
+## Related references
 
-### Ethics Assessment and Decision Support Platforms
-- **Ethical Decision Support Systems**: Use ethics platforms including ethical decision trees, moral reasoning tools, and compliance assessment systems
-- **Stakeholder Impact Assessment Tools**: Implement impact analysis tools including stakeholder mapping software and impact evaluation frameworks
-- **Ethics Training and Education Platforms**: Use training platforms including ethics learning management systems and awareness building tools
-
-### Compliance and Governance Technologies
-- **Compliance Management Systems**: Use compliance platforms including regulatory tracking, compliance monitoring, and violation prevention systems
-- **Risk Management and Ethics Monitoring**: Implement risk tools including ethical risk assessment, monitoring systems, and alert mechanisms
-- **Governance and Oversight Platforms**: Use governance systems including board management, committee coordination, and oversight tracking
-
-### Communication and Transparency Tools
-- **Stakeholder Engagement Platforms**: Use engagement tools including stakeholder communication, feedback collection, and dialogue facilitation
-- **Transparency and Reporting Systems**: Implement reporting platforms including sustainability reporting, ethics disclosure, and transparency communication
-- **Ethics Communication and Policy Management**: Use communication tools including policy distribution, ethics communication, and value reinforcement
-
-## Performance Measurement
-
-### Ethical Performance and Compliance Metrics
-- **Ethics Compliance and Violation Tracking**: Track compliance including ethics violation rates, compliance adherence, and ethical behaviour measurement
-- **Ethical Decision Quality and Consistency**: Monitor decision quality including decision consistency, ethical reasoning quality, and moral coherence
-- **Stakeholder Trust and Reputation Indicators**: Measure reputation including stakeholder trust surveys, reputation assessment, and credibility evaluation
-
-### Cultural Integration and Awareness Indicators
-- **Ethical Culture Strength and Integration**: Track culture including ethical culture surveys, value alignment, and culture evolution
-- **Ethics Training and Awareness Levels**: Monitor awareness including training completion, knowledge assessment, and awareness measurement
-- **Employee Ethics Engagement and Reporting**: Assess engagement including ethics reporting rates, concern escalation, and ethical dialogue
-
-### Stakeholder Impact and Social Performance
-- **Stakeholder Satisfaction and Value Creation**: Track stakeholder value including satisfaction assessment, value delivery, and stakeholder benefit
-- **Social Impact and Community Benefit**: Monitor social impact including community benefit, social value creation, and positive contribution
-- **Environmental and Sustainability Performance**: Measure sustainability including environmental impact, sustainability metrics, and stewardship effectiveness
-
-## Success Factors
-
-### Clear Ethical Framework and Values Integration
-- **Well-Defined Ethical Principles**: Establish clear principles including moral foundations, ethical standards, and value articulation
-- **Consistent Ethical Application**: Apply consistently including uniform standards, fair treatment, and consistent decision-making
-- **Values-Based Decision Making**: Make values-based decisions including moral reasoning, principle application, and integrity maintenance
-
-### Leadership Commitment and Modelling
-- **Authentic Leadership Commitment**: Demonstrate commitment including leader authenticity, moral courage, and ethical modelling
-- **Transparent Communication and Accountability**: Maintain transparency including open communication, honest dialogue, and accountability acceptance
-- **Ethical Leadership Development**: Develop leaders including ethics training, moral reasoning development, and leadership accountability
-
-### Stakeholder Engagement and Transparency
-- **Meaningful Stakeholder Consultation**: Engage stakeholders including genuine consultation, input consideration, and dialogue facilitation
-- **Transparent Decision Process**: Maintain transparency including decision transparency, reasoning disclosure, and process openness
-- **Responsive Feedback Integration**: Respond to feedback including feedback consideration, adaptive decision-making, and continuous improvement
-
-## Advanced Features
-
-### AI-Enhanced Ethical Intelligence and Analysis
-- **Machine Learning Ethical Pattern Recognition**: Use machine learning for ethical analysis including pattern recognition, bias detection, and ethical risk identification
-- **Natural Language Processing for Ethical Content Analysis**: Implement NLP for ethical analysis including policy analysis, ethical content review, and moral reasoning support
-- **Predictive Ethics Risk Assessment**: Use predictive analytics for ethical risk including risk forecasting, violation prediction, and prevention optimisation
-
-### Intelligent Ethical Decision Support and Automation
-- **AI-Powered Ethical Decision Trees**: Implement intelligent decision support including ethical decision automation, moral reasoning assistance, and conflict resolution guidance
-- **Real-Time Ethical Monitoring**: Create real-time monitoring including continuous ethical assessment, immediate alert systems, and proactive intervention
-- **Personalised Ethics Training and Development**: Develop personalised ethics including customised training, role-specific guidance, and adaptive learning
-
-### Global Ethics Integration and Cultural Adaptation
-- **Cross-Cultural Ethics Integration**: Create cross-cultural frameworks including cultural sensitivity, ethical universalism, and cultural adaptation
-- **Global Ethics Coordination**: Develop global capabilities including international standards, cross-border consistency, and worldwide ethical alignment
-- **Ecosystem Ethics Networks**: Implement ecosystem ethics including partner ethical standards, supply chain responsibility, and stakeholder ethical coordination
-
-The Ethical Decision Making Brainstorming Skill represents fundamental capability for building trust and sustainable value through responsible business practices. Through systematic ethical analysis and moral reasoning, this skill enables principled decision-making whilst building stakeholder confidence and long-term organisational integrity.
+`eu-ai-act-compliance.md` · `algorithmic-bias-detection.md` · `governance-frameworks.md` · `dialectical-thinking.md` · `gdpr-compliance-frameworks.md`

@@ -1,162 +1,100 @@
-# Yield Optimisation
+# Yield and Revenue Management
 
-## Purpose
-Yield optimisation provides systematic approaches to maximising output, efficiency, and profitability across various business operations by identifying and implementing strategies that increase productive capacity, reduce waste, and improve resource utilisation. This brainstorming skill enables teams to analyse performance bottlenecks, optimise resource allocation, and implement improvements that enhance overall yield while maintaining quality standards and operational sustainability.
+> **Load when:** maximising revenue from fixed, perishable capacity: seats, rooms, tickets, parking spaces, appointment slots, ad inventory, rental fleets or compute capacity. That covers demand segmentation, fare or rate classes, booking limits, overbooking, dynamic pricing, forecasting inputs and ancillaries, and the fairness and legal limits on all of them.
+> **Not for:** setting price levels, packaging and price metrics in general (→ `pricing-strategies.md`); how the business makes money at all (→ `revenue-model-design.md`); manufacturing or process yield, OEE and first-pass yield (→ `operational-excellence.md`); crop yield (→ `agtech-agriculture.md`); demand forecasting methods in depth (→ `forecasting-and-prediction-models.md`).
+> **Boundary:** consumer pricing law changes quickly and varies by country. Flag the date of anything legal below, and tell the user to take legal advice before launching dynamic or personalised pricing.
 
-## Core Capabilities
-- **Performance Analysis and Bottleneck Identification**: Comprehensive analysis of operational performance to identify constraints, bottlenecks, and optimisation opportunities across the value chain
-- **Resource Allocation and Capacity Optimisation**: Strategic optimisation of resources including equipment, personnel, materials, and capital to maximise productive output and efficiency
-- **Process Efficiency and Lean Improvement**: Implementation of process improvements that reduce waste, eliminate non-value-added activities, and streamline operations for higher yield
-- **Quality-Yield Balance Optimisation**: Balancing yield maximisation with quality maintenance to ensure increased output doesn't compromise product or service standards
-- **Technology Integration and Automation**: Leveraging technology and automation to improve operational efficiency and increase yield through enhanced precision and reduced variability
-- **Demand-Supply optimisation**: Aligning production and service delivery capacity with demand patterns to optimise yield while avoiding overproduction or underutilization
-- **Continuous Improvement and Monitoring**: Implementing ongoing monitoring and improvement systems that maintain optimal yield performance and adapt to changing conditions
-- **Cost-Yield Relationship Management**: Understanding and optimising the relationship between costs and yield to maximise profitability while maintaining operational efficiency
+## Opening questions
 
-## Implementation Framework
+Ask one at a time.
 
-### Current State Assessment and Analysis
-- **Yield Performance Baseline**: Comprehensive measurement of current yield performance across all relevant operations and processes
-- **Constraint and Bottleneck Analysis**: Systematic identification of constraints that limit yield including equipment, process, and resource bottlenecks
-- **Waste Analysis and Loss Identification**: Detailed analysis of waste sources and yield losses including material waste, time waste, and efficiency gaps
-- **Resource Utilisation Assessment**: Evaluation of current resource utilisation including capacity utilisation, efficiency rates, and productivity levels
+1. **Does revenue management apply?** Check the four conditions: capacity is **fixed** in the short run; inventory is **perishable** (an empty seat cannot be sold tomorrow); demand **varies** over time; customers can be **segmented** and fenced. Missing two or more means `pricing-strategies.md` is the better file.
+2. **What is the unit and the horizon?** Seat on a flight, room-night, slot, impression, GPU-hour; and how far ahead customers book.
+3. **Who are the segments, and what fences separate them?** Advance purchase, refundability, time of day, length of stay, channel, membership.
+4. **What data exists?** Booking curves, cancellations, no-shows, denied-service costs, competitor rates, and whether past demand was **censored** by sell-outs.
+5. **What are the cost asymmetries?** Cost of an empty unit versus cost of turning a customer away (compensation, goodwill, regulation).
+6. **Who sees the price, and in which jurisdiction?** Consumers or businesses; UK, EU or US. This sets the legal constraints.
 
-### Optimisation Strategy Development
-- **Yield Improvement Opportunity Identification**: Prioritisation of yield improvement opportunities based on impact potential and implementation feasibility
-- **Technology and Process Optimisation**: Evaluation and implementation of technology solutions and process improvements that enhance yield performance
-- **Resource Reallocation and Capacity Planning**: Strategic reallocation of resources and capacity planning to optimise yield across operations
-- **Quality Assurance Integration**: Integration of quality assurance measures that maintain standards while implementing yield improvements
+## Frameworks and tools
 
-### Implementation and Execution
-- **Phased Implementation Planning**: Development of phased implementation plans that minimise operational disruption while achieving yield improvements
-- **Performance Monitoring and Control**: Implementation of real-time monitoring systems that track yield performance and enable rapid response to deviations
-- **Training and Change Management**: Training programs and change management initiatives that support yield optimisation implementation
-- **Risk Management and Mitigation**: Risk assessment and mitigation strategies that protect yield improvements and maintain operational stability
+### Where RM applies
 
-### Continuous Improvement and Optimisation
-- **Performance Analytics and Intelligence**: Advanced analytics that provide insights into yield performance patterns and optimisation opportunities
-- **Feedback Loop Integration**: Integration of feedback loops that enable continuous adjustment and optimisation of yield improvement measures
-- **Best Practice Development**: Development and sharing of yield optimisation best practices across operations and teams
-- **Innovation and Technology Evolution**: Ongoing innovation and technology adoption that drives continuous yield improvement
+| Sector | Capacity unit | Main levers | Watch-outs |
+|---|---|---|---|
+| Airlines | Seat on a flight leg or itinerary | Fare classes, booking limits, overbooking, network bid prices | Denied-boarding rules and compensation (UK261 / EU261) |
+| Hotels | Room-night | Rate plans, length-of-stay controls, overbooking, channel mix | OTA commission, rate parity terms, mandatory resort fees |
+| Events and ticketing | Seat at an event | Tiered release, dynamic pricing, resale controls | High public and regulator scrutiny (see legal section) |
+| Parking, venues, appointments | Space-hour or slot | Time-of-day pricing, pre-booking discounts, no-show fees | Accessibility, local authority rules |
+| Car rental, fleets | Vehicle-day | Length-of-rent controls, fleet repositioning | One-way demand imbalance |
+| SaaS, cloud, AI usage | Compute or capacity unit | Committed-use discounts, on-demand and interruptible tiers, usage caps | Bill shock, customer trust, contract terms |
+| Advertising | Impression or slot | Floor prices, guaranteed versus auction inventory | Fill rate versus price trade-off |
 
-## Industry Applications
+### Segmentation and fences
+Design rate classes so that each fence is (a) meaningful to one segment and a real cost to another, (b) enforceable, and (c) easy to explain. Classic fences: advance purchase, non-refundable, minimum stay, Saturday-night stay, off-peak time, bundle or channel. Test each fence: "Would a high-value customer cross this fence to get the lower price?" If yes, the fence leaks and you are discounting your best customers.
 
-### Manufacturing and Production
-- **Manufacturing Yield Optimisation**: Production line optimisation including equipment efficiency, material utilisation, and quality yield improvement
-- **Semiconductor and Electronics**: Wafer yield optimisation, defect reduction, and process parameter optimisation in semiconductor manufacturing
-- **Chemical and Process Industries**: Chemical process optimisation including reaction efficiency, catalyst utilisation, and product recovery maximisation
+### Capacity control: booking limits and protection levels
+- **Littlewood's rule (1972), two classes:** keep protecting capacity for the high fare while P(high-fare demand > protected units) ≥ low fare ÷ high fare. Example: fares £300 and £100. Protect the y-th seat while the chance of selling it at £300 is at least 1/3. With demand forecast as normal (mean 40, sd 10), that is about the 67th percentile, so protect roughly 44 seats.
+- **EMSR (Belobaba, 1987; EMSR-b, 1989):** a heuristic extension to many nested classes. Aggregate the higher classes into one weighted-average fare and demand, then apply Littlewood's rule class by class. EMSR-b is the common default; it is not optimal but is robust.
+- **Nesting:** higher classes can always use seats left for lower ones, never the reverse.
+- **Network and bid-price control:** when units span several resources (connecting flights, multi-night stays), accept a request only if its fare exceeds the sum of the bid prices (opportunity costs) of the resources it uses. Talluri and van Ryzin, *The Theory and Practice of Revenue Management* (2004), is the standard reference.
+- **Buy-down and spiral-down risk:** classic models assume independent demand by class. When customers buy the cheapest open class, protecting less leads to lower observed high-fare demand, then even less protection. Use choice-based or "fare-adjusted" methods, or at least monitor it.
 
-### Agriculture and Food Production
-- **Crop Yield Optimisation**: Agricultural yield optimisation including soil management, irrigation optimisation, and pest management strategies
-- **Food Processing and Manufacturing**: Food production yield optimisation including ingredient utilisation, processing efficiency, and waste reduction
-- **Livestock and Aquaculture**: Animal production optimisation including feed conversion efficiency, growth optimisation, and health management
+### Overbooking
+Set the authorisation level above capacity to offset no-shows and cancellations. Newsvendor logic: overbook one more unit while P(shows ≤ capacity) × marginal revenue ≥ P(shows > capacity) × cost of denying service. Count the full denied-service cost: compensation required by law, rebooking, walking a hotel guest, complaints and lost lifetime value. Set a hard cap by segment and route; never overbook where denial causes harm you cannot compensate (medical appointments, accessibility needs).
 
-### Energy and Utilities
-- **Energy Generation and Distribution**: Power generation efficiency optimisation including fuel utilisation, equipment performance, and distribution losses
-- **Oil and Gas Production**: Drilling and extraction yield optimisation including reservoir management and production optimisation
-- **Renewable Energy Systems**: Solar, wind, and other renewable energy yield optimisation including capacity factor improvement and maintenance optimisation
+### Dynamic pricing
+- **Time-based:** price ladders that move with days-to-departure or event date.
+- **Demand-based:** prices that move with the booking pace against the forecast curve.
+- **Personalised** (price set from data about the individual): the highest legal and reputational risk. Treat it as a separate decision, not a feature switch.
+- Guardrails: price floors and ceilings, maximum change per period, no rises during emergencies, publish the basis ("prices change with demand"), and test the customer reaction before full roll-out.
 
-### Technology and Software Development
-- **Software Development Productivity**: Development process optimisation including coding efficiency, testing optimisation, and deployment automation
-- **Data Centre and Cloud Operations**: Infrastructure yield optimisation including server utilisation, cooling efficiency, and resource allocation
-- **Network and Telecommunications**: Network capacity optimisation including bandwidth utilisation, routing efficiency, and service quality optimisation
+### Fairness
+People judge price rises against a reference transaction (Kahneman, Knetsch and Thaler, 1986): rises that pass on cost increases are seen as fair, while rises that exploit a demand spike are seen as unfair. Discounts for off-peak use are accepted far more readily than surcharges at the peak, even when the economics are the same. Public examples of backlash include the Oasis reunion ticket sale (2024) and the reaction to a US fast-food chain's 2024 talk of "dynamic pricing", which it then clarified as discounting.
 
-### Financial Services and Investment
-- **Investment Portfolio Yield**: Portfolio optimisation including asset allocation, risk-return optimisation, and performance enhancement
-- **Banking Operations Efficiency**: Banking process optimisation including transaction processing, loan processing, and service delivery efficiency
-- **Trading and Market Making**: Trading strategy optimisation including execution efficiency, liquidity management, and profit optimisation
+### Legal constraints (verify locally; as of December 2026)
+- **UK, DMCC Act 2024:** the CMA can fine directly for consumer-law breaches (up to 10% of global turnover). Drip pricing (mandatory fees revealed late) is banned. The CMA's final price transparency guidance under the Act (CMA209) was published in November 2025; check for updates.
+- **UK, dynamic pricing:** the CMA's June 2025 dynamic pricing update found it can work for consumers but harms them when they do not know it is in use or how prices may move, and published tips for businesses (say upfront that prices may change, do not create false urgency). Ticketmaster gave undertakings in September 2025 after the Oasis sale, including notice when tiered pricing is used.
+- **EU:** under the Price Indication Directive Art. 6a (added by the Omnibus Directive 2019/2161), an announced price reduction must be measured against the lowest price in the prior 30 days or more (CJEU *Aldi Süd*, C-330/23, 2024). The Consumer Rights Directive requires disclosure when a price is personalised by automated decision-making. Air fares must show the final price including unavoidable charges (Regulation 1008/2008, Art. 23). Check the status of the proposed EU Digital Fairness Act.
+- **US:** the FTC fees rule (16 CFR Part 464, in force May 2025) requires total-price display for live-event tickets and short-term lodging. State laws on junk fees and algorithmic pricing are expanding; check the states concerned.
+- **Competition law:** never feed competitors' non-public prices or capacity into a shared pricing tool or vendor. This can be treated as price-fixing (→ `pricing-strategies.md` for detail).
 
-## Technology Integration
+### Forecasting inputs
+Forecast demand **unconstrained**: sell-outs hide true demand, so "unconstrain" history before using it. Inputs: booking curves by days-out, seasonality and day-of-week, events, cancellation and no-show rates by segment, price elasticity, competitor rates, and channel mix. Track forecast error by segment; a wrong forecast with a sophisticated optimiser is worse than a good forecast with a simple rule.
 
-### Performance Monitoring and Analytics
-- **Real-time Performance Monitoring**: Comprehensive monitoring systems that track yield performance across all operational parameters
-- **Advanced Analytics and Machine Learning**: AI-powered analytics that identify patterns, predict performance, and recommend optimisation strategies
-- **Statistical Process Control**: SPC systems that monitor process performance and identify yield optimisation opportunities
+### Ancillaries and total revenue
+Optimise total revenue per unit, not just the base fare or rate: bags, seats, upgrades, parking, breakfast, priority access, data add-ons. Unbundling widens the price ladder, but mandatory or near-mandatory fees must appear in the headline price under drip-pricing rules. Measure **RevPAR** (revenue per available room) or **RASK** (revenue per available seat-kilometre) rather than occupancy or load factor alone, plus total revenue per customer.
 
-### Optimisation and Automation Platforms
-- **Process Optimisation Software**: Comprehensive platforms that model processes and identify optimisation opportunities for yield improvement
-- **Automation and Control Systems**: Automated systems that implement and maintain optimal operating conditions for maximum yield
-- **Enterprise Resource Planning Integration**: ERP integration that coordinates yield optimisation across all business processes and resources
+## Idea-generation moves
 
-### Data Integration and Intelligence
-- **Data Warehousing and Integration**: Comprehensive data integration that provides complete visibility into yield performance across operations
-- **Business Intelligence and Dashboard**: BI platforms that provide real-time insights and visualisation of yield performance and optimisation opportunities
-- **Predictive Analytics and Modelling**: Predictive models that forecast yield performance and identify proactive optimisation strategies
+- **"Which unit goes empty, and which customer gets turned away?"** Both are revenue lost; find where each happens.
+- **"Discount the trough, don't surcharge the peak."** Recast any price rise as an off-peak saving and test it.
+- **"Design one new fence."** What condition would a price-sensitive segment accept and a premium one refuse?
+- **"Price the flexibility."** Make refundability, changes or guaranteed availability the thing customers pay for.
+- **"What would a no-show fee or deposit do?"** For slots and appointments, compare it with overbooking.
+- **"Sell the capacity twice."** Interruptible tiers, standby or day-use rooms.
+- **"Explain it in one sentence on the booking page."** If you cannot, regulators and customers will not accept it.
 
-### Quality and Compliance Management
-- **Quality Management Systems**: QMS integration that ensures yield optimisation maintains or improves product and service quality
-- **Compliance Monitoring and Reporting**: Systems that ensure yield optimisation activities comply with regulatory requirements and industry standards
-- **Risk Management and Control**: Risk management systems that monitor and mitigate risks associated with yield optimisation initiatives
+## Challenge and pitfalls
 
-## Performance Measurement
+- **Challenge the premise:** "Is capacity really fixed?" If you can add capacity cheaply, or demand is steady, RM adds complexity for little gain.
+- **Leaky fences** that let high-value customers buy down.
+- **Censored history** used as true demand, so the model under-protects.
+- **Spiral-down** from independent-demand models in markets where customers pick the cheapest open fare.
+- **Optimising load factor or occupancy** instead of revenue per available unit.
+- **Overbooking without counting the full denial cost** and the regulatory compensation.
+- **Algorithms no one can explain** to customers, staff or a regulator.
+- **Ignoring channel costs:** a higher rate sold through a high-commission channel may net less.
+- **Red-team question:** "If a journalist or the CMA reconstructed how this price was set for one customer, could we defend every step?"
 
-### Yield Performance Metrics
-- **Overall Yield Rates**: Measurement of overall yield performance including first-pass yield, final yield, and rolled throughput yield
-- **Efficiency and Productivity Ratios**: Assessment of efficiency improvements including productivity ratios, capacity utilisation, and resource efficiency
-- **Waste Reduction and Loss Prevention**: Measurement of waste reduction achievements and yield loss prevention across operations
+## Output shapes
 
-### Quality and Performance Balance
-- **Quality-Adjusted Yield**: Measurement that balances yield improvements with quality performance to ensure optimisations don't compromise standards
-- **Customer Satisfaction Impact**: Assessment of yield optimisation impact on customer satisfaction and service quality
-- **Process Stability and Reliability**: Measurement of process consistency and reliability following yield optimisation implementations
+- **RM fit check:** the four conditions, each with evidence.
+- **Segment and fence table:** segment × willingness to pay × fence × leakage risk.
+- **Protection-level worksheet:** fares, demand forecasts, Littlewood or EMSR-b limits.
+- **Overbooking table:** show-rate distribution × authorisation level × expected denials × net revenue.
+- **Dynamic pricing policy:** triggers, floors and ceilings, change limits, disclosures, legal sign-off.
+- **KPI set:** revenue per available unit, forecast error, denied-service rate, buy-down rate, complaint rate.
 
-### Financial and Business Impact
-- **Cost-Benefit Analysis**: Comprehensive analysis of yield optimisation costs versus benefits including ROI and payback period calculations
-- **Revenue and Profitability Impact**: Assessment of yield optimisation impact on revenue growth and profitability improvement
-- **Competitive Advantage Achievement**: Evaluation of competitive advantages gained through superior yield performance
+## Related references
 
-### Sustainability and Long-term Performance
-- **Environmental Impact Assessment**: Measurement of environmental benefits achieved through yield optimisation including resource conservation and waste reduction
-- **Sustainability Metrics**: Assessment of sustainability improvements including energy efficiency, carbon footprint reduction, and resource utilisation
-- **Long-term Performance Sustainability**: Evaluation of yield optimisation sustainability and long-term performance maintenance
-
-## Success Factors
-
-### Technical Excellence and Expertise
-- **Process Understanding and Expertise**: Deep understanding of operational processes and technical factors that influence yield performance
-- **Data Analysis and Statistical Skills**: Strong analytical skills including statistical analysis, data modelling, and performance measurement
-- **Technology Integration Capabilities**: Capabilities for implementing and integrating technology solutions that enhance yield performance
-
-### Organisational Support and Culture
-- **Leadership Commitment and Support**: Strong leadership support for yield optimisation including resource allocation and strategic priority
-- **Continuous Improvement Culture**: Organisational culture that embraces continuous improvement and yield optimisation as ongoing objectives
-- **Cross-functional Collaboration**: Effective collaboration across functions including operations, quality, engineering, and management
-
-### Systems and Process Integration
-- **Integrated Performance Management**: Performance management systems that coordinate yield optimisation across all operational areas
-- **Quality System Integration**: Quality management systems that ensure yield improvements maintain or enhance quality standards
-- **Change Management Capabilities**: Strong change management that supports successful implementation of yield optimisation initiatives
-
-### Innovation and Technology Adoption
-- **Technology Evaluation and Adoption**: Capabilities for evaluating and adopting new technologies that enhance yield performance
-- **Innovation and Experimentation**: Culture of innovation that supports experimentation and testing of new yield improvement approaches
-- **Best Practice Sharing**: Systems for sharing yield optimisation best practices across operations and organisations
-
-## Advanced Features
-
-### AI-Enhanced Yield Intelligence
-- **Predictive Yield Optimisation**: AI models that predict optimal operating conditions and automatically adjust parameters for maximum yield
-- **Intelligent Anomaly Detection**: Machine learning systems that detect yield-impacting anomalies and recommend corrective actions
-- **Automated Process Optimisation**: AI-powered systems that continuously optimise processes for maximum yield while maintaining quality standards
-
-### Real-time Adaptive Optimisation
-- **Dynamic Resource Allocation**: Real-time systems that automatically adjust resource allocation based on demand patterns and yield opportunities
-- **Adaptive Process Control**: Process control systems that automatically adapt to changing conditions to maintain optimal yield performance
-- **Self-Optimising Systems**: Autonomous systems that continuously learn and improve yield performance without human intervention
-
-### Advanced Analytics and Modelling
-- **Digital Twin Optimisation**: Digital twin technology that models operations and tests yield optimisation strategies in virtual environments
-- **Complex Systems Optimisation**: Advanced optimisation algorithms that handle complex, multi-variable yield optimisation challenges
-- **Quantum-Enhanced optimisation**: Future applications of quantum computing for solving complex yield optimisation problems
-
-### Sustainable Yield Optimisation
-- **Circular Economy Integration**: Yield optimisation approaches that integrate circular economy principles including waste reduction and resource recycling
-- **Carbon-Neutral Yield Improvement**:  optimisation strategies that improve yield while reducing or neutralizing carbon footprint
-- **Regenerative Process Design**: Process designs that not only optimise yield but also improve environmental and social sustainability
-
-### Future Yield Technologies
-- **Molecular-Level Process Control**: Future technologies for controlling processes at molecular levels to achieve unprecedented yield optimisation
-- **Bioengineering and Synthetic Biology**: Application of bioengineering and synthetic biology for yield optimisation in biological systems
-- **Nanotechnology Integration**: Integration of nanotechnology for precision control and optimisation of yield-critical processes
-
-This yield optimisation skill provides organisations with comprehensive capabilities to maximise operational efficiency, reduce waste, and achieve superior performance through systematic yield improvement strategies and advanced optimisation technologies.
+`pricing-strategies.md` · `revenue-model-design.md` · `forecasting-and-prediction-models.md` · `operational-excellence.md` · `ab-testing-integration.md`

@@ -1,6 +1,6 @@
 ---
 name: brainstorming
-description: "Brainstorming partner and router to 126 domain playbooks (technology, cybersecurity, strategy, product, design, operations, people, finance, sustainability, compliance and thinking methods). Use whenever the user asks to brainstorm, ideate, explore options, think through a problem, stress-test an idea or plan, or asks for help with strategy, design or problem-solving in one of these domains, even if they do not say 'brainstorm'."
+description: "Brainstorming partner and router to 122 domain playbooks (technology, cybersecurity, strategy, product, design, operations, people, finance, sustainability, compliance and thinking methods). Use whenever the user asks to brainstorm, ideate, explore options, think through a problem, stress-test an idea or plan, or asks for help with strategy, design or problem-solving in one of these domains, even if they do not say 'brainstorm'."
 ---
 
 # Brainstorming
@@ -102,7 +102,7 @@ Scope: planning and reasoning about *authorised* engagements (scoping, methodolo
 - `competitive-intelligence.md` - Legal and ethical CI: KITs, four corners, win/loss, ACH, war-gaming, battlecards
 - `merger-and-acquisition-analysis.md` - Build/borrow/buy, deal thesis, synergies, due diligence, integration, merger control and investment screening
 - `business-case-development.md` - Options appraisal, Five Case Model (Green Book), NPV/IRR pitfalls, optimism bias, benefits realisation
-- `business-operations.md` - Operational strategy, business process optimisation
+- `business-operations.md` - Operations hub: operating model canvas, process/people/technology/data/governance diagnosis; routes to operations references
 - `value-chain-analysis.md` - Porter value chain, cost and differentiation drivers, make/buy/partner, value networks, smile curve
 
 ### Product Development & Innovation
@@ -132,12 +132,11 @@ Scope: planning and reasoning about *authorised* engagements (scoping, methodolo
 
 ### Operations & Process Optimisation
 **Read when user mentions: operations, processes, workflow, quality, supply chain, continuous improvement**
-- `operational-excellence.md` - Operational strategy, process optimisation, performance improvement
-- `workflow-optimisation.md` - Business process improvement, workflow design, efficiency
-- `yield-optimisation.md` - Production optimisation, output maximisation, efficiency improvement
+- `operational-excellence.md` - Operational excellence and continuous improvement: Lean, value streams, DMAIC, Toyota Kata, OEE and yield, daily management, transferring best practice
+- `workflow-optimisation.md` - Process and workflow improvement: SIPOC, BPMN, flow metrics, Theory of Constraints, Kanban, automation choices, process mining
+- `yield-optimisation.md` - Revenue and yield management for perishable capacity: segmentation, booking limits, overbooking, dynamic pricing and its legal limits
 - `supply-chain-optimisation.md` - Supply chain strategy, logistics optimisation, procurement
 - `quality-assurance.md` - Quality management, testing frameworks, quality control
-- `continuous-improvement.md` - Continuous improvement methodologies, process enhancement
 - `vendor-management.md` - Supplier relationship management, vendor strategy, procurement
 - `root-cause-analysis.md` - Problem analysis, issue investigation, systematic diagnosis
 
@@ -158,15 +157,15 @@ Scope: planning and reasoning about *authorised* engagements (scoping, methodolo
 **Read when user mentions: analytics, forecasting, data analysis, decision making, testing, measurement**
 - `forecasting-and-prediction-models.md` - Forecasting: baselines, time-series and ML methods, prediction intervals, accuracy metrics, superforecasting and calibration
 - `social-media-analytics.md` - Social analytics: platform data access in 2026, meaningful metrics, listening, sentiment limits, bots, legal limits on scraping
-- `algorithmic-bias-detection.md` - AI bias assessment, fairness evaluation, algorithm auditing
+- `algorithmic-bias-detection.md` - Algorithmic fairness: bias sources, fairness metrics and trade-offs, audit method, EU AI Act, UK Equality Act, NYC LL144
 - `bayesian-strategy-updating.md` - Bayesian updating: priors and base rates, Bayes factors, small updates, decision thresholds, value of information, belief logs
-- `game-theory-applications.md` - Strategic interaction analysis, competitive dynamics
+- `game-theory-applications.md` - Game theory: payoff matrices and trees, commitment, signalling, auctions, bargaining, co-opetition, competition-law limits
 - `automated-swot-analysis.md` - Evidence-based SWOT and TOWS analysis
 - `automated-stakeholder-analysis.md` - Stakeholder analysis: identification, power/interest grid, salience model, influence mapping, engagement planning
 - `scenario-modelling.md` - Scenario planning: plausible futures, 2x2 and other methods, quantifying scenarios, signposts, climate scenario analysis
 - `hypothesis-testing.md` - Hypotheses and evidence: falsifiable claims, p-values and effect sizes, pre-registration, evidence-based management, GRADE
-- `decision-tracking.md` - Decision management, outcome tracking, decision quality
-- `impact-measurement.md` - Impact assessment, outcome measurement, effectiveness evaluation
+- `decision-tracking.md` - Decision journals and logs: recording assumptions, process vs outcome, pre-mortems, kill criteria, decision rights
+- `impact-measurement.md` - Impact measurement: theory of change, five dimensions of impact, IRIS+, SROI, contribution analysis, evaluation design
 - `ab-testing-integration.md` - Online experiments: OEC and guardrails, power and sample size, SRM checks, peeking and sequential tests, CUPED, bandits
 
 ### Digital Strategy & E-commerce
@@ -198,18 +197,15 @@ Scope: planning and reasoning about *authorised* engagements (scoping, methodolo
 ### Knowledge Management & Learning Systems
 **Read when user mentions: knowledge, learning, best practices, expertise, integration**
 - `knowledge-management.md` - Knowledge management: tacit vs explicit, communities of practice, after-action reviews, findability, ISO 30401, AI/RAG assistants
-- `best-practice-evolution.md` - Best practice development, methodological improvement
 - `domain-expert-integration.md` - Expert knowledge integration, specialist collaboration
-- `cross-domain-analysis.md` - Inter-disciplinary analysis, cross-functional integration
 - `crowdsourced-validation.md` - Collective intelligence, crowd-based validation
 
 ### Advanced Thinking & Analysis Methods
 **Read when user mentions: systems thinking, analogies, dialectical analysis, biomimetics, ethics**
-- `systems-thinking.md` - Systems analysis, holistic thinking, complex system design
-- `analogical-reasoning.md` - Analogy-based problem solving, pattern recognition
-- `dialectical-thinking.md` - Dialectical analysis, paradox resolution, opposing viewpoints
-- `biomimetic-strategy.md` - Nature-inspired solutions, biological pattern application
-- `ethical-decision-making.md` - Ethics frameworks, moral reasoning, value-based decisions
+- `systems-thinking.md` - Systems thinking and cross-domain analysis: feedback loops, archetypes, leverage points, Cynefin, SSM, VSM, unintended consequences
+- `analogical-reasoning.md` - Analogy and biomimicry: structure mapping, near and far analogies, TRIZ, biomimicry design spiral, testing where analogies break
+- `dialectical-thinking.md` - Working with tensions: polarity maps, integrative thinking, paradox, steelmanning, Socratic questioning
+- `ethical-decision-making.md` - Ethical decisions: ethical lenses, Markkula framework, moral intensity, ethical fading, AI ethics principles, speaking up
 
 ### Personal & Productivity Enhancement
 **Read when user mentions: productivity, time management, personal effectiveness**

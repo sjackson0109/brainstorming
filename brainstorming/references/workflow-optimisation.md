@@ -1,162 +1,110 @@
 # Workflow Optimisation
 
-## Purpose
-Workflow optimisation provides systematic approaches to analysing, improving, and streamlining business processes to maximise efficiency, reduce waste, improve quality, and enhance overall organisational performance. This brainstorming skill enables teams to identify bottlenecks, eliminate redundancies, automate routine tasks, and design workflows that support strategic objectives while improving employee productivity and customer satisfaction.
+> **Load when:** mapping, measuring and redesigning a specific workflow or process: finding where work waits, removing bottlenecks, setting WIP limits, choosing what to automate (and how), or using process mining on system event logs.
+> **Not for:** building a Lean or Six Sigma programme, daily management and sustaining gains (→ `operational-excellence.md`); diagnosing why one failure keeps happening (→ `root-cause-analysis.md`); the whole operating model (→ `business-operations.md`); supply-chain flows between firms (→ `supply-chain-optimisation.md`); integrating systems technically (→ `technology-integration.md`); writing up the final SOP or diagram syntax (→ `mermaid-diagrams.md`).
+> **Boundary:** process mining and task mining process personal data about staff. Monitoring and automated decisions about people raise data protection and employment-law issues (see Challenge and pitfalls).
 
-## Core Capabilities
-- **Process Analysis and Mapping**: Comprehensive analysis and visualisation of current workflows to understand process flows, dependencies, and performance characteristics
-- **Bottleneck Identification and Resolution**: Systematic identification of process bottlenecks and constraint points with targeted solutions to improve throughput and efficiency
-- **Waste Elimination and Lean Optimisation**: Application of lean principles to eliminate various types of waste including time, resources, and effort while maintaining or improving output quality
-- **Automation Integration and Design**: Strategic integration of automation technologies to streamline routine tasks and improve process consistency and speed
-- **Performance Measurement and Analytics**: Implementation of metrics and analytics systems that monitor workflow performance and identify continuous improvement opportunities
-- **Change Management and Adoption**: Effective management of workflow changes including stakeholder engagement, training, and adoption strategies
-- **Cross-Functional Coordination**:  optimisation of workflows that span multiple departments or functions to improve integration and eliminate handoff inefficiencies
-- **Quality Assurance and Error Reduction**: Design of workflows that inherently reduce errors, improve quality control, and ensure consistent output standards
+## Opening questions
 
-## Implementation Framework
+Ask one at a time.
 
-### Current State Analysis and Assessment
-- **Workflow Mapping and Documentation**: Comprehensive mapping of current workflows including tasks, decision points, handoffs, and timing
-- **Performance Measurement and Baseline**: Establishment of performance baselines including cycle time, throughput, quality, and resource utilisation metrics
-- **Stakeholder and User Input Analysis**: Collection and analysis of feedback from workflow participants to understand pain points and improvement opportunities
-- **Root Cause Analysis and Problem Identification**: Deep analysis to identify root causes of workflow inefficiencies and performance problems
+1. **Where does the process start and end?** Name the trigger and the "done" state from the customer's view. Vague boundaries produce useless maps.
+2. **How much flows through it, and how variable is it?** Items per week, mix of types, peaks.
+3. **What is the lead time versus the touch time?** If no one knows, measure 20 items by hand before anything else.
+4. **Where does work wait or come back?** Queues, approvals, missing information, rework loops.
+5. **What is the goal: speed, cost, quality, capacity or compliance?** They trade off; pick one primary measure.
+6. **What systems hold the data?** Event logs in ERP, CRM or ticketing tools make process mining possible; paper and email make it hard.
 
-### Future State Design and Optimisation
-- **Optimised Workflow Design**: Design of improved workflows that eliminate waste, reduce complexity, and improve performance
-- **Automation Opportunity Assessment**: Evaluation of tasks and processes suitable for automation including cost-benefit analysis
-- **Resource Optimisation and Allocation**:  optimisation of resource allocation including human resources, technology, and physical assets
-- **Quality Control and Validation Integration**: Integration of quality control measures and validation steps that ensure consistent output quality
+## Frameworks and tools
 
-### Implementation and Change Management
-- **Implementation Planning and Sequencing**: Development of detailed implementation plans including timeline, resources, and risk management
-- **Stakeholder Engagement and Communication**: Comprehensive communication and engagement strategies that build support for workflow changes
-- **Training and Capability Development**: Training programs that develop the skills and knowledge needed to support optimised workflows
-- **Pilot Testing and Iterative Improvement**: Pilot testing of optimised workflows with iterative improvement based on performance and feedback
+### SIPOC (scope first)
+One table: **Suppliers → Inputs → Process (5–7 high-level steps) → Outputs → Customers**. Use it in the first 15 minutes to agree boundaries and name the customer. If the team cannot agree on the customer, stop and resolve that.
 
-### Monitoring and Continuous Improvement
-- **Performance Monitoring and Dashboards**: Real-time monitoring systems that track workflow performance and identify issues or optimisation opportunities
-- **Continuous Improvement Process**: Systematic continuous improvement processes that regularly assess and enhance workflow performance
-- **Feedback Integration and Adaptation**: Integration of user feedback and performance data to continuously refine and adapt workflows
-- **Best Practice Development and Sharing**: Development and sharing of workflow best practices across the organisation
+### Swimlane maps and BPMN 2.0
+- **Swimlane map**: one lane per role or team, steps in boxes, handoffs crossing lanes. Every lane crossing is a candidate for delay or error. Good for workshops.
+- **BPMN 2.0** (OMG standard, also ISO/IEC 19510:2013): use when the model will be executed by a workflow engine or must be precise for audit. Core elements: events (start, end, intermediate), activities, gateways (exclusive, parallel, inclusive, event-based), sequence and message flows, pools and lanes. Keep workshop maps simple and convert to BPMN later.
+- Map **as-is** from observation and data, not from the procedure manual. Mark each step: value-adding, necessary non-value-adding (regulatory), or waste.
+- In a chat session, draw the map as a Mermaid flowchart with one subgraph per lane.
 
-## Industry Applications
+### Flow metrics
+| Measure | Definition | Use |
+|---|---|---|
+| **Lead time** | Request to delivery, as the customer sees it | Customer promise |
+| **Cycle time** | Start of work to finish | Team performance |
+| **Touch time** | Time actually worked on the item | Process cycle efficiency = touch ÷ lead |
+| **WIP** | Items started but not finished | Main lever on lead time |
+| **Throughput** | Items finished per period | Capacity |
+| **Work item age** | How long an unfinished item has been in progress | Early warning for stuck work |
 
-### Manufacturing and Operations
-- **Production Line Optimisation**: Manufacturing workflow optimisation including assembly line design, inventory management, and quality control
-- **Supply Chain Workflow Improvement**:  optimisation of supply chain processes including procurement, logistics, and distribution workflows
-- **Quality Management and Control**: Workflow optimisation for quality management including inspection processes, defect resolution, and compliance
+**Little's Law** (Little, 1961): average WIP = throughput × average lead time, for a stable system. Rearranged: lead time = WIP ÷ throughput. Example: 120 open cases and 30 closed per week means about 4 weeks' lead time. Halving WIP with the same throughput halves lead time, with no one working faster. Report percentiles (for example 85th) rather than averages when making promises.
 
-### Healthcare and Medical Services
-- **Clinical Workflow Optimisation**: Healthcare workflow improvement including patient care processes, medical record management, and clinical protocols
-- **Hospital Operations and Administration**: Administrative workflow optimisation including patient registration, billing, and discharge processes
-- **Medical Device and Laboratory Workflows**:  optimisation of laboratory and medical device workflows including testing procedures and result reporting
+### Theory of Constraints (Goldratt, *The Goal*, 1984)
+Throughput is set by one constraint. Five focusing steps:
+1. **Identify** the constraint: the step with the longest queue in front of it, or highest utilisation.
+2. **Exploit** it: no idle time, no defective inputs, no non-essential work on it.
+3. **Subordinate** everything else: release work at the constraint's pace (drum-buffer-rope).
+4. **Elevate** it: add capacity only after steps 2–3.
+5. **Repeat**, and do not let inertia become the constraint.
+Utilisation trap: queues grow sharply as utilisation nears 100%, so running every step "fully loaded" maximises waiting.
 
-### Financial Services and Banking
-- **Transaction Processing Optimisation**: Banking workflow optimisation including payment processing, account management, and regulatory compliance
-- **Loan and Credit Processing**:  optimisation of lending workflows including application processing, underwriting, and approval procedures
-- **Customer Service and Support**: Financial services customer support workflow optimisation including issue resolution and account servicing
+### Redesign heuristics
+- **ECRS:** for each step, can we **Eliminate**, **Combine**, **Rearrange** or **Simplify** it?
+- Move checks to the source (fix inputs, not outputs). Replace serial approvals with parallel or threshold-based ones. Cut handoffs by giving one person or team end-to-end ownership.
+- Triage at entry: separate simple from complex work into different lanes.
 
-### Technology and Software Development
-- **Software Development Lifecycle**:  optimisation of software development workflows including coding, testing, deployment, and maintenance processes
-- **DevOps and Deployment Workflows**: DevOps workflow optimisation including continuous integration, deployment, and monitoring processes
-- **IT Service Management**: IT service workflow optimisation including help desk operations, incident management, and change management
+### Kanban for knowledge work
+Kanban for software and service work was developed by David J. Anderson (*Kanban*, 2010); *The Kanban Guide* (Vacanti and Coleman) sets out a minimal version. Practices:
+- Visualise the workflow with explicit columns and policies ("definition of done" per column).
+- **Limit WIP** per column or per person; start with current WIP minus a little, and lower it until queues become visible.
+- Pull, do not push: start new work only when capacity frees.
+- Manage flow with the measures above; review blocked and aged items daily.
 
-### Professional Services and Consulting
-- **Project Delivery and Management**: Consulting workflow optimisation including project planning, execution, and client delivery processes
-- **Business Process Outsourcing**: BPO workflow optimisation including data processing, customer service, and administrative functions
-- **Legal and Compliance Workflows**: Legal service workflow optimisation including case management, document review, and regulatory compliance
+### Automation candidates
+Score each step 1–5 on **volume**, **rule-based** (versus judgement), **input stability** (structured digital data, stable screens), **error cost** and **change frequency** (reverse). Automate only after the process has been simplified.
 
-## Technology Integration
+| Option | Fits | Risks |
+|---|---|---|
+| **API or native integration** | Stable systems with APIs; high volume | Build cost; needs IT ownership |
+| **Workflow / low-code platform** | Approvals, forms, routing between people | Shadow IT, sprawl of unmanaged flows |
+| **RPA** (software bots driving user interfaces) | Legacy systems without APIs; stable screens | Brittle when screens change; maintenance cost; often a bridge to proper integration |
+| **Agentic AI automation** (LLM agents that plan and call tools) | Unstructured inputs, variable cases, drafting and triage | Non-deterministic errors, prompt injection, unclear audit trail, cost per run |
 
-### Process Mapping and Analysis Tools
-- **Business Process Modelling Software**: Comprehensive tools for mapping, analysing, and documenting business processes and workflows
-- **Process Mining and Discovery**: Advanced analytics tools that automatically discover and analyse workflows from system data
-- **Simulation and Modelling Platforms**: Simulation tools that model workflow performance under different scenarios and configurations
+For agentic automation: start with human-in-the-loop on low-risk steps, log every action, restrict tools and permissions, measure error rates against the human baseline, and keep a manual fallback. Where the output is a decision about a person (credit, hiring, benefits), stop and check law: GDPR Art. 22 limits solely automated decisions with legal or similarly significant effects (in the UK, the Data (Use and Access) Act 2025 replaced Art. 22 with Arts 22A–22D, in force from early 2026: more permissive, but with mandatory safeguards such as the right to human review; check current ICO guidance), and the EU AI Act treats many employment and credit uses as high-risk.
 
-### Workflow Automation Platforms
-- **Workflow Automation Software**: Comprehensive automation platforms that can automate complex workflows and business processes
-- **Robotic Process Automation (RPA)**: RPA tools that automate routine, rule-based tasks and processes
-- **Business Process Management Systems**: BPM platforms that provide comprehensive workflow design, execution, and management capabilities
+### Process mining
+Process mining reconstructs the real process from event logs (case ID, activity, timestamp). Wil van der Aalst is the field's founder (*Process Mining: Data Science in Action*, 2nd ed., 2016). Three uses: **discovery** (what actually happens, including the variants), **conformance** (where it deviates from the intended model) and **enhancement** (bottlenecks and rework on the map). Tools include Celonis, SAP Signavio, UiPath Process Mining and Microsoft's process mining in Power Automate, plus open-source options such as PM4Py; check current offerings. Newer object-centric methods handle processes where one order touches many items.
+How to run it: pick one process with clean logs, extract 3–12 months, check timestamps and case IDs, then look at the top variants, rework loops and waiting time between steps before trusting any automated insight.
 
-### Performance Monitoring and Analytics
-- **Workflow Analytics and Dashboards**: Real-time analytics platforms that monitor workflow performance and provide actionable insights
-- **Performance Measurement Tools**: Tools for measuring and tracking workflow performance metrics including throughput, cycle time, and quality
-- **Business Intelligence and Reporting**: BI platforms that provide comprehensive reporting and analysis of workflow performance data
+## Idea-generation moves
 
-### Integration and Orchestration
-- **Enterprise Application Integration**: Integration platforms that connect different systems and applications involved in workflows
-- **API Management and Orchestration**: API management tools that enable seamless integration and orchestration of workflow components
-- **Data Integration and Synchronisation**: Data integration tools that ensure consistent data flow across workflow systems and processes
+- **"Staple yourself to an order."** Follow one item from trigger to done and log every wait.
+- **"Where is the queue?"** The longest queue usually sits in front of the constraint.
+- **"Halve WIP for two weeks."** Predict the lead-time change with Little's Law, then test it.
+- **"Count the lane crossings."** Each handoff is a candidate to remove.
+- **"What if this approval disappeared?"** Replace it with a threshold, a sample audit or an after-the-fact check.
+- **"Separate the 80% simple cases."** Give them a fast lane.
+- **"Fix the input, not the output."** Which upstream form or requirement causes most rework?
 
-## Performance Measurement
+## Challenge and pitfalls
 
-### Efficiency and Productivity Metrics
-- **Cycle Time and Throughput**: Measurement of workflow cycle times and throughput rates before and after optimisation
-- **Resource utilisation**: Assessment of resource utilisation including human resources, equipment, and system capacity
-- **Cost per Transaction**: Analysis of cost efficiency including cost per transaction or cost per output unit
+- **Challenge the premise:** "Should this process exist at all?" Sometimes the answer is to stop the work, change the policy that creates it, or let the customer self-serve.
+- **Automating a broken process** makes the mess faster and harder to change.
+- **Optimising a non-constraint** adds inventory, not throughput.
+- **Mapping the "should", not the "is".** Workshop maps describe intent; logs and observation show reality.
+- **Averages** hide the long tail customers complain about.
+- **Process mining as surveillance.** Event and task-mining data identify staff. Do a DPIA, have a lawful basis and a clear purpose, minimise and pseudonymise, tell staff, and do not use it to rank individuals. In Germany and other countries with works councils, technical monitoring usually needs co-determination (Germany: BetrVG §87(1) no. 6). Covert monitoring is rarely lawful; follow ICO employment-practices guidance in the UK.
+- **RPA bot sprawl** with no owner, no change control and credentials stored in scripts.
+- **Red-team question:** "If volume doubled tomorrow, which step breaks first, and would our new design have caught it?"
 
-### Quality and Accuracy Metrics
-- **Error Rates and Quality Scores**: Measurement of workflow accuracy including error rates, rework requirements, and quality scores
-- **Customer Satisfaction**: Assessment of customer satisfaction with workflow outputs and service delivery
-- **Compliance and Audit Performance**: Measurement of compliance with regulatory requirements and audit performance
+## Output shapes
 
-### Employee and User Experience
-- **Employee Satisfaction and Engagement**: Assessment of employee satisfaction with optimised workflows and process improvements
-- **Training Effectiveness**: Measurement of training effectiveness and skill development for new workflow procedures
-- **User Adoption and Compliance**: Tracking of user adoption rates and compliance with optimised workflow procedures
+- **SIPOC** for scope.
+- **As-is and to-be swimlane map** (Mermaid), with waits and rework loops marked.
+- **Flow dashboard**: WIP, throughput, lead-time percentiles, work item age.
+- **Constraint analysis**: step × capacity × demand × utilisation × queue.
+- **Automation scorecard**: step × five criteria × option (API, workflow, RPA, agent) × risk × owner.
+- **Kanban board design**: columns, policies, WIP limits, review cadence.
 
-### Strategic Impact and Value
-- **Business Value Creation**: Assessment of business value created through workflow optimisation including revenue impact and competitive advantage
-- **Return on Investment**: Financial analysis of workflow optimisation ROI including cost savings and productivity gains
-- **Scalability and Growth Support**: Evaluation of how workflow optimisation supports organisational scaling and growth objectives
+## Related references
 
-## Success Factors
-
-### Leadership Commitment and Support
-- **Executive Sponsorship**: Strong executive support for workflow optimisation initiatives including resource allocation and change leadership
-- **Change Leadership**: Effective change leadership that guides organisations through workflow transformation
-- **Continuous Improvement Culture**: Organisational culture that embraces continuous improvement and workflow optimisation
-
-### Cross-Functional Collaboration and Engagement
-- **Stakeholder Engagement**: Effective engagement of all stakeholders involved in workflows including employees, management, and customers
-- **Cross-Functional Teamwork**: Strong collaboration across departments and functions to optimise end-to-end workflows
-- **User-Centred Design**: Workflow design approaches that prioritise user experience and practical implementation considerations
-
-### Technical Capabilities and Infrastructure
-- **Technology Integration Capabilities**: Strong capabilities for integrating technology solutions into workflow optimisation initiatives
-- **Data Analytics and Measurement**: Robust analytics capabilities that support data-driven workflow optimisation decisions
-- **Automation and Digital Transformation**: Capabilities for implementing automation and digital transformation within workflow optimisation
-
-### Process Excellence and Methodology
-- **Structured Methodology**: Use of proven methodologies such as Lean, Six Sigma, or Agile for workflow optimisation
-- **Documentation and Standards**: Comprehensive documentation and standardisation of optimised workflows
-- **Quality Management**: Strong quality management practices that ensure workflow optimisation maintains or improves output quality
-
-## Advanced Features
-
-### AI-Enhanced Workflow Intelligence
-- **Predictive Workflow Analytics**: AI algorithms that predict workflow performance and identify potential bottlenecks before they occur
-- **Intelligent Process Automation**: AI-powered automation that can handle complex, judgment-based tasks in workflows
-- **Adaptive Workflow Optimisation**: Machine learning systems that continuously optimise workflows based on performance data and changing conditions
-
-### Real-Time Process Optimisation
-- **Dynamic Resource Allocation**: Real-time systems that automatically adjust resource allocation based on workflow demand and performance
-- **Adaptive Process Routing**: Intelligent routing systems that direct work through optimal paths based on current conditions and capacity
-- **Real-Time Performance Optimisation**: Systems that automatically adjust workflow parameters in real-time to maintain optimal performance
-
-### Advanced Analytics and Intelligence
-- **Process Mining and Discovery**: Advanced process mining that automatically discovers workflows from system logs and identifies optimisation opportunities
-- **Cognitive Process Automation**: Cognitive automation that can understand and process unstructured data and make intelligent decisions
-- **Natural Language Workflow Interaction**: Natural language interfaces that allow users to interact with and modify workflows using conversational interfaces
-
-### Integration with Emerging Technologies
-- **IoT and Sensor Integration**: Integration with Internet of Things devices that provide real-time data for workflow optimisation
-- **Blockchain Process Verification**: Blockchain technology for workflow verification, audit trails, and trust in multi-party processes
-- **Quantum Computing Optimisation**: Future applications of quantum computing for complex workflow optimisation problems
-
-### Future Workflow Technologies
-- **Virtual Reality Process Design**: VR applications for designing and visualising complex workflows in immersive environments
-- **Digital Twin Workflow Modelling**: Digital twin technology for creating virtual models of workflows for testing and optimisation
-- **Autonomous Workflow Management**: Future autonomous systems that can independently manage and optimise workflows without human intervention
-
-This workflow optimisation skill provides organisations with comprehensive capabilities to systematically improve business processes, eliminate inefficiencies, and create workflows that support strategic objectives while enhancing productivity, quality, and employee satisfaction.
+`operational-excellence.md` · `business-operations.md` · `root-cause-analysis.md` · `technology-integration.md` · `mermaid-diagrams.md`

@@ -1,6 +1,6 @@
 # Brainstorming Skill
 
-**An intelligent brainstorming orchestration system with 126 specialised domain expertise skills, designed for Claude**
+**An intelligent brainstorming orchestration system with 122 specialised domain expertise skills, designed for Claude**
 
 ---
 
@@ -12,7 +12,7 @@
 
 ## Overview
 
-The Brainstorming Orchestrator is an intelligent system that automatically routes brainstorming requests to the most relevant specialised domain expertise. Rather than providing generic creative thinking, it leverages 126 specialised skills across technical, business, design, innovation, and strategic domains to deliver expert-level guidance tailored to your specific challenge.
+The Brainstorming Orchestrator is an intelligent system that automatically routes brainstorming requests to the most relevant specialised domain expertise. Rather than providing generic creative thinking, it leverages 122 specialised skills across technical, business, design, innovation, and strategic domains to deliver expert-level guidance tailored to your specific challenge.
 
 ## How It Works
 
@@ -29,12 +29,12 @@ brainstorming/
 ├── todo.md                      # Project planning notes
 └── brainstorming/
     ├── SKILL.md                 # Main orchestrator skill
-    └── references/              # 126 specialised domain skills
+    └── references/              # 122 specialised domain skills
         ├── api-design.md
         ├── user-interface-design.md
         ├── strategic-planning.md
         ├── cybersecurity.md
-        └── ... (126 more skills)
+        └── ... (122 more skills)
 ```
 
 ## Usage Examples
@@ -49,7 +49,7 @@ brainstorming/
 
 **Result:** Integrates expertise from `digital-strategy.md`, `cybersecurity.md`, and `change-management-psychology.md`.
 
-## Domain Coverage (126 Skills)
+## Domain Coverage (122 Skills)
 
 ### Technical & Engineering (16 skills)
 - **Software Architecture**: `api-design.md`, `software-architecture.md`, `technical.md`
@@ -88,7 +88,7 @@ brainstorming/
 
 ### Operations & Process Optimisation (8 skills)
 - **Operations**: `operational-excellence.md`, `workflow-optimisation.md`, `yield-optimisation.md`
-- **Quality**: `quality-assurance.md`, `continuous-improvement.md`
+- **Quality**: `quality-assurance.md`, `root-cause-analysis.md`
 - **Supply Chain**: `supply-chain-optimisation.md`, `vendor-management.md`
 - **Analysis**: `root-cause-analysis.md`
 
@@ -118,12 +118,12 @@ brainstorming/
 - **Communication**: `writing-and-communication.md`, `virtual-collaboration.md`
 
 ### Knowledge & Learning Systems (5 skills)
-- **Knowledge Management**: `knowledge-management.md`, `best-practice-evolution.md`
-- **Integration**: `domain-expert-integration.md`, `cross-domain-analysis.md`, `crowdsourced-validation.md`
+- **Knowledge Management**: `knowledge-management.md`
+- **Integration**: `domain-expert-integration.md`, `systems-thinking.md`, `crowdsourced-validation.md`
 
 ### Advanced Thinking & Analysis (6 skills)
 - **Systems Analysis**: `systems-thinking.md`, `analogical-reasoning.md`
-- **Advanced Methods**: `dialectical-thinking.md`, `biomimetic-strategy.md`
+- **Advanced Methods**: `dialectical-thinking.md`, `analogical-reasoning.md`
 - **Assessment**: `ethical-decision-making.md`
 
 ### Productivity & Personal Effectiveness (1 skill)
@@ -137,7 +137,7 @@ brainstorming/
 - **Strategic File Access**: Reads only relevant reference files to maintain efficiency
 - **Multi-Domain Integration**: Combines expertise from multiple domains when beneficial  
 - **UK English Standardisation**: All content follows British English conventions
-- **Comprehensive Coverage**: 126 specialised skills across all major business domains
+- **Comprehensive Coverage**: 122 specialised skills across all major business domains
 - **Intelligent Routing**: Automatic domain detection and appropriate skill selection
 
 ## File Organisation
