@@ -45,7 +45,7 @@ def validate_skill_package(skill_file_path, source_dir=None):
         if "SKILL.md" not in files:
             print("[ERROR] SKILL.md not found in package")
             return False
-        skill = zf.read("SKILL.md").decode("utf-8")
+        skill = zf.read("SKILL.md").decode("utf-8").replace("\r\n", "\n")
 
         fm = re.match(r"^---\n(.*?)\n---\n", skill, re.S)
         if check(fm is not None, "SKILL.md has no YAML frontmatter", errors):
@@ -64,7 +64,7 @@ def validate_skill_package(skill_file_path, source_dir=None):
             errors.append(f"reference is not routed from SKILL.md: {name}")
 
         for name in sorted(refs):
-            text = zf.read(f"references/{name}").decode("utf-8")
+            text = zf.read(f"references/{name}").decode("utf-8").replace("\r\n", "\n")
             check(text.startswith("# "), f"{name}: first line is not an H1 title", errors)
             check("**Load when:**" in text, f"{name}: missing the '**Load when:**' header", errors)
             for target in sorted(set(REF_LINK.findall(text)) - refs):
