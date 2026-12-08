@@ -25,6 +25,9 @@ Ask one at a time; the first answer often routes to a sibling file.
 | US defence supply chain (CMMC, CUI) | `cmmc-cybersecurity.md` |
 | Product evaluation (Common Criteria, EUCC) | `common-criteria.md` |
 | EU financial-sector ICT resilience and TLPT | `dora-resilience.md` |
+| EU NIS2 scope, security measures and incident reporting | `nis2-directive.md` |
+| EU Cyber Resilience Act (making products with digital elements) | `cyber-resilience-act.md` |
+| SOC 2 / SOC 1 attestation reports | `soc2-attestation.md` |
 | Personal data protection duties | `gdpr-compliance-frameworks.md` |
 | AI system obligations under EU law | `eu-ai-act-compliance.md` |
 | Enterprise risk methods, appetite, quantification | `risk-management-frameworks.md` |
@@ -95,4 +98,4 @@ Use the UK **Cyber Governance Code of Practice** (DSIT/NCSC, April 2025) as the 
 
 ## Related references
 
-`cis-controls.md` · `iso-standards-compliance.md` · `risk-management-frameworks.md` · `incident-response-strategy.md` · `security-operations-center.md`
+`cis-controls.md` · `iso-standards-compliance.md` · `risk-management-frameworks.md` · `incident-response-strategy.md` · `security-operations-center.md` · `soc2-attestation.md`

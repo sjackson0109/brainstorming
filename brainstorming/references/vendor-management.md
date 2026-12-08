@@ -1,7 +1,7 @@
 # Vendor Management
 
 > **Load when:** deciding how to source a category, running an RFx, comparing total cost of ownership, shaping contract terms (SLAs, exit, IP, data protection), assessing and monitoring third-party risk, managing supplier performance and relationships, or planning an exit from a supplier.
-> **Not for:** network design, inventory and chain-wide resilience (→ `supply-chain-optimisation.md`), co-equal alliances and joint ventures (→ `strategic-partnerships.md`), supplier part quality, PPAP and SPC (→ `quality-assurance.md`), detailed DORA obligations for financial entities (→ `dora-resilience.md`), GDPR duties beyond the processor contract (→ `gdpr-compliance-frameworks.md`).
+> **Not for:** network design, inventory and chain-wide resilience (→ `supply-chain-optimisation.md`), co-equal alliances and joint ventures (→ `strategic-partnerships.md`), supplier part quality, PPAP and SPC (→ `quality-assurance.md`), detailed DORA obligations for financial entities (→ `dora-resilience.md`), GDPR duties beyond the processor contract (→ `gdpr-compliance-frameworks.md`), obtaining your own SOC 2 report (→ `soc2-attestation.md`).
 > **Boundary:** contract wording, public-procurement procedure and regulatory notifications need procurement and legal sign-off. Help structure the thinking and the questions; do not draft binding clauses as final.
 
 ## Opening questions
@@ -89,4 +89,4 @@ For every strategic and bottleneck vendor, write an exit plan before you need it
 
 ## Related references
 
-`supply-chain-optimisation.md` · `strategic-partnerships.md` · `dora-resilience.md` · `gdpr-compliance-frameworks.md` · `risk-management-frameworks.md`
+`supply-chain-optimisation.md` · `strategic-partnerships.md` · `dora-resilience.md` · `gdpr-compliance-frameworks.md` · `risk-management-frameworks.md` · `nis2-directive.md`

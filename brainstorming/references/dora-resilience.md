@@ -82,4 +82,4 @@ All ICT contracts: service description, data location, data protection and acces
 
 ## Related references
 
-`incident-response-strategy.md` · `vendor-management.md` · `risk-management-frameworks.md` · `crisis-management.md` · `devops-culture.md`
+`incident-response-strategy.md` · `vendor-management.md` · `risk-management-frameworks.md` · `crisis-management.md` · `devops-culture.md` · `nis2-directive.md`

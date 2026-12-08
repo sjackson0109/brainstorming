@@ -81,4 +81,4 @@ Ask one at a time and skip any the user has already answered.
 
 ## Related references
 
-`iso-standards-compliance.md` · `cybersecurity.md` · `vulnerability-management-strategy.md` · `cmmc-cybersecurity.md` · `secure-web-development.md`
+`iso-standards-compliance.md` · `cybersecurity.md` · `vulnerability-management-strategy.md` · `cmmc-cybersecurity.md` · `secure-web-development.md` · `cyber-resilience-act.md`

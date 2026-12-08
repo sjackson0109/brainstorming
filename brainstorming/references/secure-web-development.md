@@ -136,4 +136,4 @@ SAST: Semgrep, CodeQL, Bandit (Python). SCA: Dependabot, Renovate, npm audit, pi
 
 ## Related references
 
-`web-application-penetration-testing.md` · `api-security-testing.md` · `api-design.md` · `vulnerability-management-strategy.md` · `cybersecurity.md`
+`web-application-penetration-testing.md` · `api-security-testing.md` · `api-design.md` · `vulnerability-management-strategy.md` · `cybersecurity.md` · `cyber-resilience-act.md`

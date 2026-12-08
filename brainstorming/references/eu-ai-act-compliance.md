@@ -1,7 +1,7 @@
 # EU AI Act
 
 > **Load when:** working out whether and how Regulation (EU) 2024/1689 (the AI Act) applies to an AI system or general-purpose AI (GPAI) model, which role the user holds, which obligations bite and when, or planning an AI governance programme around it.
-> **Not for:** personal-data questions about training data or outputs (→ `gdpr-compliance-frameworks.md`), fairness testing method (→ `algorithmic-bias-detection.md`), model lifecycle tooling (→ `machine-learning-operations.md`), recommender systems and content moderation duties of online platforms (→ `digital-services-act.md`), ISO/IEC 42001 certification (→ `iso-standards-compliance.md`).
+> **Not for:** personal-data questions about training data or outputs (→ `gdpr-compliance-frameworks.md`), fairness testing method (→ `algorithmic-bias-detection.md`), model lifecycle tooling (→ `machine-learning-operations.md`), recommender systems and content moderation duties of online platforms (→ `digital-services-act.md`), ISO/IEC 42001 certification (→ `iso-standards-compliance.md`), product cybersecurity under the CRA (→ `cyber-resilience-act.md`).
 > **Boundary:** not legal advice. Classification and role decisions carry fines; for binding decisions, recommend qualified EU counsel and, for third-party conformity assessment, a notified body. Application dates changed in 2026: state the date of your information and tell the user to check current status.
 
 ## Opening questions

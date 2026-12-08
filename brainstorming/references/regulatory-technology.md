@@ -1,7 +1,7 @@
 # Regulatory Technology (RegTech)
 
 > **Load when:** choosing, designing or challenging technology for compliance work (AML/KYC, sanctions screening, transaction monitoring, regulatory reporting, regulatory change management, trade surveillance), building a RegTech product, or exploring SupTech from the supervisor's side.
-> **Not for:** the substance of DORA ICT-risk obligations (→ `dora-resilience.md`), AI Act classification and duties (→ `eu-ai-act-compliance.md`), GDPR programme design (→ `gdpr-compliance-frameworks.md`), ML pipelines in general (→ `machine-learning-operations.md`), enterprise risk methods (→ `risk-management-frameworks.md`).
+> **Not for:** the substance of DORA ICT-risk obligations (→ `dora-resilience.md`), AI Act classification and duties (→ `eu-ai-act-compliance.md`), GDPR programme design (→ `gdpr-compliance-frameworks.md`), ML pipelines in general (→ `machine-learning-operations.md`), enterprise risk methods (→ `risk-management-frameworks.md`), AML/CFT programme design itself (→ `anti-money-laundering.md`).
 > **Boundary:** not legal or compliance advice. Regulatory dates below were checked in December 2026 and several have moved before; tell the user to confirm current status with the regulator or counsel before committing to a plan.
 
 ## Opening questions
@@ -80,4 +80,4 @@ Examples: the Bank of England, FCA and industry's Transforming Data Collection p
 
 ## Related references
 
-`dora-resilience.md` · `eu-ai-act-compliance.md` · `gdpr-compliance-frameworks.md` · `machine-learning-operations.md` · `risk-management-frameworks.md`
+`dora-resilience.md` · `eu-ai-act-compliance.md` · `gdpr-compliance-frameworks.md` · `machine-learning-operations.md` · `risk-management-frameworks.md` · `anti-money-laundering.md`

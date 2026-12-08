@@ -1,6 +1,6 @@
 ---
 name: brainstorming
-description: "Brainstorming partner and router to 118 domain playbooks (technology, cybersecurity, strategy, product, design, operations, people, finance, sustainability, compliance and thinking methods). Use whenever the user asks to brainstorm, ideate, explore options, think through a problem, stress-test an idea or plan, or asks for help with strategy, design or problem-solving in one of these domains, even if they do not say 'brainstorm'."
+description: "Brainstorming partner and router to 122 domain playbooks (technology, cybersecurity, strategy, product, design, operations, people, finance, sustainability, compliance and thinking methods). Use whenever the user asks to brainstorm, ideate, explore options, think through a problem, stress-test an idea or plan, or asks for help with strategy, design or problem-solving in one of these domains, even if they do not say 'brainstorm'."
 ---
 
 # Brainstorming
@@ -56,15 +56,19 @@ Regulatory files carry dated facts: say how current your information is and flag
 - `iso-standards-compliance.md` - ISO management systems (9001, 14001, 27001, 27701, 22301, 42001, 45001, 37001), certification and transitions
 - `cobit-governance.md` - COBIT 2019 / COBIT 7 I&T governance design and capability targets
 - `coso-framework.md` - COSO internal control (2013) and ERM (2017), SOX 404, UK Code Provision 29
+- `soc2-attestation.md` - SOC 1/2/3 attestation: Trust Services Criteria, Type I vs II, scoping, subservice organisations, SOC 2 vs ISO 27001
 - `governance-frameworks.md` - Corporate governance codes, board decision rights, Three Lines Model
 - `risk-management-frameworks.md` - Risk frameworks (ISO 31000, COSO ERM, NIST RMF, FAIR), risk appetite, KRIs and dynamic risk monitoring
 - `regulatory-technology.md` - RegTech and SupTech, AML, compliance automation, ML explainability in compliance
+- `anti-money-laundering.md` - AML/CFT programmes: risk-based approach, CDD/EDD, sanctions, transaction monitoring, UK MLRs, EU AMLR/AMLA, US BSA, crypto
 - `gdpr-compliance-frameworks.md` - EU and UK GDPR, Data (Use and Access) Act 2025, DPIAs, breach and DSAR clocks, international transfers
 - `eu-ai-act-compliance.md` - EU AI Act roles, risk tiers, prohibitions, GPAI, application timeline (incl. 2026 Digital Omnibus)
 - `data-governance-act.md` - EU Data Governance Act and Data Act (data sharing, intermediaries, connected-product data)
 - `digital-services-act.md` - EU DSA obligations by tier (hosting, platforms, VLOPs), content moderation, transparency
 - `digital-markets-act.md` - EU DMA gatekeeper designation and obligations; position of business users and rivals
 - `dora-resilience.md` - EU Digital Operational Resilience Act (financial-sector ICT risk, incident reporting, TLPT, third-party oversight)
+- `nis2-directive.md` - EU NIS2 Directive: scope test, essential vs important entities, Art. 21 measures, 24h/72h reporting, management liability, UK NIS and CS&R Bill
+- `cyber-resilience-act.md` - EU Cyber Resilience Act: products with digital elements, roles, Annex I requirements, classes and conformity, SBOM, support period, vulnerability reporting
 
 ### Secure Development
 **Read when user mentions: secure coding, OWASP, web app security, React/Express/Flask security, SSDLC**
