@@ -1,153 +1,124 @@
-# Domain-Expert Integration Brainstorming Skill
+# Domain Expert and Crowd Judgement
 
-## Purpose
+> **Load when:** you need judgement the data cannot give: eliciting estimates or forecasts from experts, interviewing specialists for tacit know-how, running a Delphi or expert panel, aggregating many opinions, using a crowd, panel, beta community or prediction market to validate an idea.
+> **Not for:** statistical forecasting from historical data (→ `forecasting-and-prediction-models.md`); updating a belief as evidence arrives (→ `bayesian-strategy-updating.md`); controlled experiments on real behaviour (→ `ab-testing-integration.md`, `hypothesis-testing.md`); customer discovery interviews and usability research (→ `user-research.md`); capturing and sharing organisational know-how (→ `knowledge-management.md`); running the workshop itself (→ `workshop-facilitation.md`).
+> **Boundary:** real-money prediction markets are regulated gambling or derivatives in most jurisdictions and the law is moving (see below). Surveys and panels of staff or customers process personal data (UK GDPR / GDPR). Paid expert calls for investment decisions carry insider-information risk: never seek material non-public information.
 
-The Domain-Expert Integration Brainstorming Skill specialises in expert knowledge synthesis, specialised expertise coordination, and cross-domain knowledge combination. This skill empowers strategic thinking through systematic identification and integration of domain experts, creation of effective expert collaboration frameworks, and the synthesis of specialised knowledge into comprehensive strategic insights and solutions.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time; skip any already answered.
 
-### Expert Identification and Network Development
-- **Domain Expert Mapping**: Systematically identify and map domain experts across relevant knowledge areas including internal experts and external specialists
-- **Expertise Quality Assessment**: Evaluate expert credentials, experience, and reputation to ensure high-quality knowledge contributor identification
-- **Expert Network Development**: Build diverse networks of domain experts spanning different disciplines and perspectives for comprehensive knowledge coverage
+1. **What decision will the judgement feed, and what form must it take?** A number with a range, a probability, a ranking, a go/no-go, or an explanation of how something works. Form decides the method.
+2. **Can you observe behaviour or data instead of asking opinions?** If a smoke test, pilot or dataset can answer it, opinion is the weaker evidence.
+3. **Whose judgement is genuinely informative here, and why?** Expertise is domain-specific; a great surgeon is not an expert on hospital finance.
+4. **Is there a "right answer" that will later be known?** If yes, you can score and weight judges (calibration). If it is a matter of values or preference, you need representativeness, not accuracy.
+5. **How independent are the people you would ask?** Shared employer, training or information sources reduce the value of extra voices.
+6. **What is the budget in time and goodwill?** A three-round Delphi with 15 experts takes weeks; a structured interview takes an hour.
 
-### Knowledge Integration and Synthesis Framework
-- **Cross-Domain Knowledge Synthesis**: Combine insights from different domain experts to create comprehensive understanding of complex, multi-disciplinary challenges
-- **Expert Collaboration Design**: Design effective collaboration frameworks enabling productive interaction between experts from different domains and backgrounds
-- **Knowledge Translation and Bridge Building**: Translate specialised knowledge between different domains and make expert insights accessible to non-specialist decision-makers
+## Frameworks and tools
 
-### Strategic Decision Support Integration
-- **Expert Advisory Framework**: Create structured frameworks for incorporating expert advice into strategic decision-making processes
-- **Evidence-Based Decision Making**: Integrate expert knowledge with data analysis and business intelligence for evidence-based strategic decisions
-- **Risk and Opportunity Assessment**: Use expert insights to assess risks and opportunities that require specialised knowledge and domain understanding
+### Method chooser
 
-## Implementation Framework
+| Need | Method | Notes |
+|---|---|---|
+| Tacit know-how, cues, how experts actually decide | **Structured expert interview** (Critical Decision Method) | Ask about real incidents, not general opinions |
+| Quantities or probabilities with uncertainty, small panel | **IDEA protocol** or **SHELF** | Four-point or quantile estimates, feedback, revision |
+| High-stakes estimates where seed questions are possible | **Cooke's classical model** | Weights experts by measured performance |
+| Consensus or convergence on a complex issue, remote panel | **Delphi** | Anonymous, iterated, with controlled feedback |
+| Many independent estimators, one quantity | **Crowd aggregation** | Median or trimmed mean of independent guesses |
+| Repeated forecasts of resolvable events | **Forecasting tournament** or **prediction market** | Needs many questions and resolution criteria |
+| Preference, desirability, usability | **Survey, panel, beta community, behavioural test** | Representativeness and revealed preference matter more than expertise |
 
-### Domain-Expert Integration Process
+### Structured expert interviews
+Use the **Critical Decision Method** (Klein, Calderwood and MacGregor, 1989), a cognitive task analysis technique:
+1. **Pick an incident:** "Tell me about a time this was hard or went wrong, where your judgement made the difference."
+2. **Timeline:** walk through it once, then mark the decision points.
+3. **Deepen:** at each point ask "What were you noticing? What did you expect to happen? What options did you consider? What would a novice have done?"
+4. **What-ifs:** "If X had been different, what would you have done?"
+Other probes: "What do novices consistently miss?", "What cue tells you something is off before the data does?", "Which rule of thumb do you break, and when?" Interview several experts; where they disagree, you have found genuine uncertainty.
 
-**Phase 1: Knowledge Gap Analysis and Expert Identification (75 minutes)**
-- Analyse strategic challenges and identify knowledge areas requiring domain expertise input
-- Map relevant domain expertise requirements across different functional areas and strategic initiatives
-- Identify and evaluate potential domain experts including internal specialists and external consultants
-- Assess current organisational capability for expert knowledge integration and identify improvement needs
+### IDEA protocol (Hemming, Burgman, Hanea, McBride and Wintle, *Methods in Ecology and Evolution*, 2018)
+**Investigate, Discuss, Estimate, Aggregate.**
+1. **Investigate:** each expert privately answers each question with a four-point estimate: lowest plausible, highest plausible, best estimate, and confidence (%) that the true value lies in their range.
+2. **Discuss:** show anonymised estimates side by side; experts discuss reasoning and evidence, not authority. A facilitator clarifies question wording.
+3. **Estimate:** each expert privately revises. No forced consensus.
+4. **Aggregate:** combine mathematically (equal weights, or performance weights if seed questions were used). Works remotely and on a modest budget.
 
-**Phase 2: Expert Engagement and Collaboration Framework Design (105 minutes)**
-- Design expert engagement strategies appropriate for different types of expertise and collaboration requirements
-- Create structured collaboration frameworks including advisory panels, working groups, and consultation processes
-- Develop knowledge sharing and integration methodologies enabling effective cross-domain synthesis
-- Design compensation and incentive frameworks for expert participation and knowledge contribution
+### Cooke's classical model (Roger Cooke, *Experts in Uncertainty*, 1991)
+1. Write 10 or more **seed questions** from the experts' field whose answers the analyst knows (or will soon know) but the experts do not.
+2. Experts give 5th, 50th and 95th percentiles for seed and target questions.
+3. Score each expert on **calibration** (do the true values fall in their intervals as often as they should?) and **informativeness** (how narrow are their ranges?).
+4. Weight target answers by performance. Report both performance-weighted and equal-weighted results; a large difference is itself a finding.
+Wrong tool when good seed questions cannot be written; fall back to equal weights with IDEA.
 
-**Phase 3: Integration Implementation and Knowledge Synthesis (75 minutes)**
-- Implement expert collaboration frameworks and begin systematic knowledge integration activities
-- Facilitate cross-domain expert interaction and collaborative problem-solving sessions
-- Synthesise expert insights into actionable strategic recommendations and decision support information
-- Create knowledge management systems capturing and organising expert insights for future use
+### Delphi (developed at RAND in the 1950s and 1960s; Dalkey and Helmer)
+1. Recruit a panel covering the relevant disciplines and viewpoints. Keep members anonymous to each other.
+2. Round 1: open or quantitative questions. Summarise: median, interquartile range and anonymised reasons.
+3. Round 2+: panellists see the summary and revise, justifying outlier positions.
+4. Stop at a pre-set number of rounds or when change between rounds is small. Report the spread and the minority reasons, not just the median.
+Pitfalls: convergence through fatigue or conformity rather than persuasion; attrition between rounds; poorly worded questions. Pre-define what "consensus" means.
 
-### Expert Integration Application Categories
+### Expert biases and calibration
+- **Overconfidence:** experts' 90% intervals typically contain the truth far less often than 90% of the time. Ask for the extremes first (lowest, highest), then the best guess, to reduce anchoring on a point estimate.
+- **Calibration training:** practise with trivia intervals and the "equivalent bet" test (would you rather bet on your interval or on a 90% spin of a wheel?), as described in Douglas Hubbard's *How to Measure Anything*.
+- **Domain limits:** Philip Tetlock's *Expert Political Judgment* (2005) found many experts forecast long-range political outcomes little better than simple baselines; his Good Judgment Project tournaments found trained, teamed, frequently updating forecasters did much better (*Superforecasting*, Tetlock and Gardner, 2015).
+- **Motivational bias:** experts with a stake (budget, reputation, product) shade estimates. Collect declarations of interest.
+- **Availability and recency:** vivid recent events dominate. Ask for base rates first: "Out of 100 similar projects, how many…?"
 
-**Technical and Scientific Expertise**
-- **Engineering and Technology Experts**: Integrate engineering and technology expertise for product development and innovation decisions
-- **Scientific and Research Specialists**: Engage scientific experts for research-based decision making and evidence evaluation
-- **Data Science and Analytics Experts**: Integrate data science expertise for advanced analytics and predictive modelling
+### Wisdom of crowds and its conditions
+Francis Galton's 1907 report (*Nature*, "Vox Populi") found the median of ~800 guesses at an ox's weight was close to the true value. James Surowiecki (*The Wisdom of Crowds*, 2004) gives four conditions:
+| Condition | Check | Breaks when |
+|---|---|---|
+| Diversity of opinion | Varied information and models | All respondents read the same report |
+| Independence | Answers given before seeing others' | Votes or comments are visible (herding) |
+| Decentralisation | People draw on local knowledge | Answers are filtered by a hierarchy |
+| Aggregation | A rule turns judgements into one answer | Results are "read" by a facilitator |
+Lorenz and colleagues (*PNAS*, 2011) showed that even mild social influence narrows the spread of estimates without improving accuracy. Collect independently, then discuss.
 
-**Business and Strategy Expertise**
-- **Industry and Market Specialists**: Engage industry experts for market analysis and competitive intelligence development
-- **Functional Area Experts**: Integrate functional expertise across marketing, operations, finance, and human resources
-- **Strategy and Business Model Experts**: Engage strategy consultants and business model innovation specialists
+### Aggregation methods
+- **Quantities:** median or trimmed mean resists outliers; the arithmetic mean is pulled by them.
+- **Probabilities:** average the log-odds (geometric mean of odds) rather than raw probabilities when forecasters are informed; Good Judgment Project research found mild **extremising** of the average improved accuracy for independent forecasters. Do not extremise when forecasters share the same information.
+- **Weighting:** equal weights are a robust default; performance weights (Cooke) only with good seed questions or a track record.
+- **Always report spread.** The disagreement is information for the decision owner.
 
-**Regulatory and Compliance Expertise**
-- **Legal and Regulatory Specialists**: Integrate legal expertise for regulatory compliance and risk management
-- **Standards and Certification Experts**: Engage standards experts for quality management and certification requirements
-- **Policy and Government Relations**: Integrate government relations and policy expertise for regulatory strategy development
+### Prediction markets and forecasting tournaments
+- **Internal markets:** participants trade on outcomes ("Will the product ship by Q3?"). Need clear resolution criteria, enough active traders and questions that resolve within months. Low liquidity and political questions about the boss's project make prices meaningless.
+- **Tournaments** (forecasters scored with Brier scores) are often simpler than markets inside an organisation and avoid trading mechanics.
+- **Legal caveats (check current law; this changes fast):** in the US, real-money event contracts sit under CFTC oversight, and through 2026 many states have litigated against platforms (notably over sports contracts) with mixed court results; the CFTC has itself sued several states. In the UK, real-money betting on outcomes generally needs a Gambling Commission licence (Gambling Act 2005), and contracts that are financial instruments fall under the FCA. Prefer play-money or points-based internal markets, and take legal advice before any prize with monetary value.
 
-## Industry Applications
+### Crowdsourced validation (surveys, panels, beta communities)
+- **Surveys:** test stated preference; pair with behaviour (pre-orders, sign-ups, fake-door clicks) because people overstate intent. Define the sampling frame and who is missing.
+- **Standing panels:** recruit for representativeness, rotate to avoid "professional respondents", track who drops out.
+- **Beta communities:** great for usability and bug discovery; poor for market sizing, because members self-select as enthusiasts.
+- **Idea challenges and voting:** collect ideas openly, but vote independently and hide running totals.
 
-### Healthcare and Life Sciences
-- **Clinical and Medical Expertise**: Integrate clinical experts for medical product development and healthcare service design
-- **Regulatory Affairs Specialisation**: Engage regulatory experts for drug approval and medical device compliance
-- **Research and Development Collaboration**: Integrate academic and research institution experts for R&D advancement
+## Idea-generation moves
 
-### Financial Services
-- **Quantitative Finance Expertise**: Integrate quantitative experts for risk modelling and algorithmic trading development
-- **Regulatory and Compliance Specialists**: Engage compliance experts for financial regulation and risk management
-- **Economic and Market Analysis**: Integrate economic experts for market analysis and investment strategy development
+- **"Who would know, who would disagree, and who would be surprised?"** Recruit one of each.
+- **Seed before you weight.** Write three questions whose answers you already know and see who gets them right.
+- **Outside-view first.** Ask each expert for the base rate before their case-specific estimate.
+- **Split the question.** Break a big estimate into components (market size × share × price) and elicit each from the people closest to it.
+- **Swap observation for opinion.** For every "would you…?" question, design the smallest test of whether people actually do.
+- **Pay for disagreement.** Reward the panellist whose outlier view turns out right; it keeps independent thinking alive.
 
-### Technology and Engineering
-- **Cybersecurity Expertise Integration**: Engage cybersecurity experts for security strategy and threat management
-- **AI and Machine Learning Specialists**: Integrate AI experts for artificial intelligence strategy and implementation
-- **Systems Architecture and Integration**: Engage systems experts for complex technology architecture and integration projects
+## Challenge and pitfalls
 
-### Manufacturing and Industrial
-- **Process Engineering Expertise**: Integrate process experts for manufacturing optimisation and quality improvement
-- **Supply Chain Specialisation**: Engage supply chain experts for logistics optimisation and vendor management
-- **Quality and Safety Specialists**: Integrate quality experts for continuous improvement and safety management
+- **Challenge the premise:** is this a question of judgement at all? If the answer is knowable from data or a cheap test, eliciting opinions is procrastination.
+- **Single-expert dependence.** One brilliant voice is one sample. Use at least three, preferably more, with different backgrounds.
+- **Experts outside their domain.** Check the question sits within each expert's track record.
+- **Herding and anchoring.** Visible votes, a senior first speaker or a worked example in the question all pull answers together.
+- **Self-selected crowds.** Volunteers, fans and the loudest users are not the market.
+- **Goodhart's law on votes.** Once vote counts drive funding, people campaign instead of judging.
+- **False consensus.** A narrow Delphi range after attrition may mean dissenters left.
+- **Red-team question:** "If the panel is wrong, which shared assumption or information source would they all have got wrong together?"
 
-## Technology Integration
+## Output shapes
 
-### Expert Collaboration and Communication Platforms
-- **Virtual Collaboration Tools**: Implement digital platforms enabling distributed expert collaboration and knowledge sharing
-- **Knowledge Management Systems**: Create comprehensive systems for capturing, organising, and accessing expert knowledge and insights
-- **Expert Matching and Discovery**: Use technology platforms for identifying and matching experts with specific knowledge requirements
+- **Elicitation protocol:** decision, questions with exact wording and units, resolution criteria, panel and selection rationale, method, rounds, aggregation rule, interest declarations.
+- **Aggregated estimate table:** question, each expert's low / best / high, aggregate (method stated), spread, key reasons for outliers.
+- **Validation plan:** hypothesis → who judges (crowd, panel, expert) → method → threshold that changes the decision → decision.
+- **Interview synthesis:** decision points, cues experts use, novice errors, rules of thumb, disagreements.
 
-### AI and Analysis Enhancement
-- **Expert System Development**: Create AI systems capturing and codifying expert knowledge for wider organisational access
-- **Natural Language Processing**: Use NLP for analysing expert communications and extracting insights from expert discussions
-- **Predictive Expert Recommendations**: Use machine learning for recommending relevant experts based on problem characteristics and context
+## Related references
 
-### Quality Assurance and Validation
-- **Expert Credential Verification**: Implement systems for verifying expert qualifications and reputation
-- **Knowledge Quality Assessment**: Create frameworks for assessing quality and reliability of expert knowledge contributions
-- **Bias Detection and Mitigation**: Use systems detecting potential biases in expert recommendations and knowledge integration
-
-## Performance Measurement
-
-### Expert Integration Quality Metrics
-- **Expert Network Coverage**: Assess comprehensiveness of expert network coverage across relevant knowledge domains
-- **Knowledge Integration Effectiveness**: Measure effectiveness of cross-domain knowledge synthesis and expert collaboration
-- **Expert Satisfaction and Engagement**: Track expert satisfaction with collaboration processes and ongoing engagement levels
-
-### Decision Support Impact Assessment
-- **Decision Quality Improvement**: Measure improvement in decision quality through expert knowledge integration
-- **Strategic Outcome Enhancement**: Assess improvement in strategic outcomes through expert-informed decision making
-- **Risk Mitigation Effectiveness**: Track effectiveness of expert insights in identifying and mitigating strategic risks
-
-### Knowledge Management and Learning
-- **Organisational Learning Enhancement**: Monitor improvement in organisational knowledge and capability through expert integration
-- **Knowledge Transfer Success**: Assess success in transferring expert knowledge to internal team members and organisational capabilities
-- **Innovation and Problem-Solving Improvement**: Track enhancement in innovation and problem-solving capabilities through expert collaboration
-
-## Success Factors
-
-### Expert Relationship Management
-- **Trust and Credibility Building**: Build trust and credibility with domain experts through professional relationships and mutual respect
-- **Fair Compensation and Recognition**: Provide appropriate compensation and recognition for expert contributions and knowledge sharing
-- **Long-term Relationship Development**: Focus on building long-term relationships with key experts rather than transactional interactions
-
-### Knowledge Integration Excellence
-- **Translation and Communication Skills**: Develop skills for translating complex expert knowledge into actionable business insights
-- **Cross-Domain Synthesis Capability**: Build organisational capability for synthesising knowledge across different domains and perspectives
-- **Critical Evaluation and Validation**: Maintain critical thinking skills for evaluating and validating expert recommendations and insights
-
-### Organisational Learning and Capability Building
-- **Internal Capability Development**: Use expert integration as opportunity for developing internal expertise and knowledge capabilities
-- **Knowledge Management Discipline**: Implement systematic knowledge management practices capturing and leveraging expert insights
-- **Continuous Learning Culture**: Foster organisational culture valuing external expertise and continuous learning from domain specialists
-
-## Advanced Features
-
-### AI-Enhanced Expert Integration
-- **Intelligent Expert Matching**: Use AI for automatically matching domain experts with specific knowledge requirements and project needs
-- **Expert Knowledge Augmentation**: Use AI systems augmenting expert knowledge with relevant data and analytical insights
-- **Predictive Expertise Needs**: Use predictive analytics for anticipating future expertise requirements based on strategic plans and market trends
-
-### Dynamic Expert Network Management
-- **Adaptive Network Expansion**: Dynamically expand expert networks based on emerging strategic needs and knowledge requirements
-- **Real-time Expert Access**: Create systems enabling rapid access to expert knowledge for urgent strategic decisions
-- **Expert Development and Cultivation**: Implement programmes for developing and cultivating emerging experts in relevant knowledge domains
-
-### Cross-Industry Expert Integration
-- **Cross-Industry Knowledge Transfer**: Apply expert knowledge from other industries to create innovative solutions and insights
-- **Global Expert Network Access**: Build global expert networks providing access to international expertise and cultural perspectives
-- **Academic-Industry Integration**: Create strong integration between academic experts and practical business application
-
-The Domain-Expert Integration Brainstorming Skill represents critical capability for addressing complex challenges requiring specialised knowledge, enabling organisations to access and leverage expert knowledge for enhanced decision-making and strategic advantage. Through systematic integration of domain expertise, this skill enhances organisational knowledge capabilities and problem-solving effectiveness.
+`forecasting-and-prediction-models.md` · `bayesian-strategy-updating.md` · `user-research.md` · `hypothesis-testing.md` · `knowledge-management.md`

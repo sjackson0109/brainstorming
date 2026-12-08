@@ -1,162 +1,116 @@
 # Writing and Communication
 
-## Purpose
-Writing and communication provides systematic approaches to creating clear, persuasive, and impactful written and verbal communications that convey information effectively, influence decisions, and build relationships across diverse audiences and contexts. This brainstorming skill enables professionals to develop communication strategies that enhance clarity, engagement, and understanding while supporting organisational objectives and personal effectiveness.
+> **Load when:** planning or improving a document or message: structuring an argument, writing a decision paper, executive summary, report, briefing, email or narrative memo, making data tell a story, editing for plain English, or making a document accessible.
+> **Not for:** communicating during a live crisis (→ `crisis-management.md`); bringing people through organisational change (→ `change-management-psychology.md`); interface microcopy and on-screen wording (→ `user-interface-design.md`, `user-experience-design.md`); running the meeting where the document is discussed (→ `workshop-facilitation.md`); diagrams as code (→ `mermaid-diagrams.md`).
 
-## Core Capabilities
-- **Strategic Communication Planning**: Development of comprehensive communication strategies that align messages with objectives, audiences, and desired outcomes
-- **Audience Analysis and Message Tailoring**: Deep analysis of target audiences including communication preferences, knowledge levels, and motivational factors to tailor messages effectively
-- **Clear and Concise Writing**: Mastery of writing techniques that convey complex information clearly, concisely, and persuasively across different formats and mediums
-- **Storytelling and Narrative Development**: Creation of compelling narratives and stories that engage audiences, convey messages memorably, and drive action
-- **Persuasive Communication and Influence**: Application of persuasion principles and influence techniques that motivate audiences and drive desired behaviours
-- **Multi-Channel Communication Integration**: Coordination of messages across multiple communication channels including written, verbal, digital, and visual formats
-- **Cross-Cultural Communication**: Adaptation of communication approaches for diverse cultural contexts and global audiences
-- **Professional Writing and Documentation**: Creation of professional documents including reports, proposals, presentations, and business correspondence
+## Opening questions
 
-## Implementation Framework
+Ask one at a time; skip any already answered.
 
-### Communication Strategy and Planning
-- **Objective Setting and Success Criteria**: Clear definition of communication objectives, target outcomes, and success measurement criteria
-- **Audience Research and Segmentation**: Comprehensive analysis of target audiences including demographics, psychographics, communication preferences, and decision-making factors
-- **Message Development and Positioning**: Creation of core messages that align with objectives and resonate with target audiences
-- **Channel Selection and Integration**: Strategic selection and integration of communication channels based on audience preferences and message requirements
+1. **Who is the reader, and what do they already know and believe?** A sceptical finance director and a supportive peer need different documents.
+2. **What should the reader do, decide or believe after reading?** If you cannot say it in one sentence, the thinking is not finished yet.
+3. **How will it be read?** Skimmed on a phone between meetings, read silently at the start of a meeting, forwarded to people you have never met, or searched for later.
+4. **What is the single most important point, and what is the strongest objection to it?**
+5. **Are there format, house-style or legal constraints?** Templates, word limits, accessibility duties (public sector), regulated disclosures.
 
-### Content Creation and Development
-- **Content Structure and Organisation**: Logical organisation of content that guides readers through information and arguments effectively
-- **Tone and Voice Development**: Establishment of appropriate tone and voice that reflects brand identity and connects with target audiences
-- **Visual Integration and Design**: Integration of visual elements including graphics, charts, and design elements that support and enhance written communication
-- **Quality Assurance and Editing**: Comprehensive editing and quality assurance processes that ensure accuracy, clarity, and professional presentation
+## Frameworks and tools
 
-### Delivery and Presentation
-- **Written Communication Optimisation**:  optimisation of written communications for different formats including emails, reports, proposals, and digital content
-- **Verbal Communication and Presentation**: Development of verbal communication skills including presentation delivery, meeting facilitation, and interpersonal communication
-- **Digital Communication Management**: Management of digital communication including social media, online content, and digital marketing communications
-- **Feedback Integration and Improvement**: Collection and integration of feedback to continuously improve communication effectiveness
+### Audience analysis
+Fill this before drafting:
+| Reader | What they know | What they care about | Likely objection | What I need from them |
+|---|---|---|---|---|
+Write for the most important reader, not the average one. If readers differ sharply, write a short top section for the decision maker and appendices for specialists.
 
-### Performance Measurement and Optimisation
-- **Communication Effectiveness Measurement**: Assessment of communication impact including audience engagement, comprehension, and behavioural change
-- **Analytics and Performance Tracking**: Use of analytics tools to track communication performance across different channels and formats
-- **Continuous Improvement Process**: Systematic process for analysing communication performance and implementing improvements
-- **Best Practice Development**: Development and sharing of communication best practices across teams and organisations
+### Minto Pyramid Principle and SCQA
+Barbara Minto developed the Pyramid Principle at McKinsey; her book *The Pyramid Principle* sets it out.
+1. **Governing thought first:** the answer at the top, in one sentence.
+2. **Key line:** three to five points that directly support it. Each answers the question the governing thought raises ("why?" or "how?").
+3. **Groups below each point** are mutually exclusive and collectively exhaustive (MECE) and of the same kind (all reasons, all steps, all options).
+4. **Order each group logically:** by time, structure, or importance.
+5. **Introduce with SCQA:** **Situation** (what the reader already accepts), **Complication** (what changed or went wrong), **Question** (which this raises), **Answer** (your governing thought).
+Mini-example. S: "We serve 40,000 customers from one warehouse." C: "Next-day orders have doubled and the warehouse is full by Thursday." Q: "How do we meet demand without a second warehouse this year?" A: "Move slow-moving stock to a third-party store and extend picking to two shifts."
+Test: read only the governing thought and key line. If they make sense alone, the structure works.
 
-## Industry Applications
+### BLUF and the inverted pyramid
+- **BLUF (bottom line up front):** a US military writing convention. First paragraph states the conclusion and the request: "Recommend we pause the launch two weeks. Decision needed by Friday." Then the reasons.
+- **Inverted pyramid** (journalism): most important information first, then supporting detail, then background. Readers can stop anywhere and still have the essentials.
+- Use both for emails, briefings and status updates. Do not use BLUF when the reader must first accept a surprising premise; then SCQA earns the answer.
 
-### Business and Corporate Communication
-- **Executive Communication**: High-level business communications including board presentations, executive reports, and strategic communications
-- **Internal Communication and Employee Engagement**: Employee communications including newsletters, announcements, policy communications, and cultural messaging
-- **Customer Communication and Marketing**: Customer-facing communications including marketing materials, product communications, and customer support content
+### Plain English
+- **UK:** the GOV.UK style guide and content design guidance (Government Digital Service) ask for short sentences, common words, active voice, front-loaded information and no jargon. GOV.UK guidance commonly cited by councils and departments aims for a reading age of about 9, even for specialists, because clear text is faster for everyone. The Plain English Campaign offers similar guidance.
+- **US:** the Plain Writing Act of 2010 requires federal agencies to write clearly. The Federal Plain Language Guidelines lived on plainlanguage.gov; in September 2025 that site was redirected to digital.gov, and the Center for Plain Language has reposted the original guidelines. Check current locations before citing.
+- **International:** ISO 24495-1:2023 sets out plain language principles: readers can find what they need, understand it and use it.
+- **Rules of thumb:** one idea per sentence; average under about 20 words; "we" and "you"; verbs not nouns ("decide", not "make a decision"); define unavoidable terms once; lists for steps and options.
 
-### Technical and Scientific Writing
-- **Technical Documentation**: Creation of technical manuals, user guides, API documentation, and system specifications
-- **Research and Academic Writing**: Academic and research communications including papers, grant proposals, and research reports
-- **Regulatory and Compliance Communication**: Regulatory communications including compliance documentation, audit reports, and regulatory submissions
+### Amazon six-page narratives and PR/FAQ
+- **Narrative memo:** Amazon's senior meetings replaced slide decks with prose memos (Jeff Bezos's 2004 email, and his 2017 shareholder letter on what makes a great memo). Meetings start with silent reading. Prose forces connected reasoning that bullets hide.
+- **Typical memo shape:** context and problem, tenets or principles, current state with data, proposal, alternatives considered and why rejected, risks, what you need decided. Appendices for detail and FAQs.
+- **PR/FAQ ("working backwards"):** draft the future press release and the customer and internal FAQs before building (described in Colin Bryar and Bill Carr's *Working Backwards*, 2021). Good for testing whether a product idea is worth building.
+- Wrong tool when the audience will not read beforehand or in the room; then a short BLUF note plus a conversation works better.
 
-### Sales and Marketing Communication
-- **Sales Collateral and Proposals**: Development of sales materials including proposals, presentations, case studies, and competitive analysis
-- **Content Marketing and Thought Leadership**: Creation of marketing content including blog posts, whitepapers, webinars, and thought leadership articles
-- **Brand Communication and Messaging**: Brand messaging including brand guidelines, value propositions, and brand story development
+### Executive summaries
+- Stand-alone: a reader who reads nothing else knows the answer, the main reasons, the cost and risk, and the decision required.
+- Write it last, put it first, keep it to a page or less.
+- Include numbers with their comparison ("£1.2 m, 30% over the approved budget"), not adjectives ("significant").
+- End with the ask and the deadline.
 
-### Public Relations and External Communication
-- **Media Relations and Press Communication**: Press releases, media kits, spokesperson training, and media relationship management
-- **Crisis Communication and Reputation Management**: Crisis communication planning and execution including stakeholder communication and reputation protection
-- **Community and Stakeholder Communication**: Communications with external stakeholders including investors, partners, and community members
+### Data storytelling
+Cole Nussbaumer Knaflic's *Storytelling with Data* (2015) gives a workable sequence: understand the context, choose an appropriate display, remove clutter, focus attention on what matters, tell a story.
+- **Action titles:** "Churn doubled after the March price rise", not "Monthly churn".
+- **One chart, one message;** highlight the series that matters and grey out the rest.
+- **Show the comparison** that gives meaning: target, last year, peer group.
+- **Annotate** turning points directly on the chart rather than in a legend.
+- **Say what it means and what to do,** in the sentence under the chart.
 
-### Training and Educational Communication
-- **Training Materials and Curriculum**: Development of training content including courses, workshops, user guides, and learning materials
-- **Instructional Design and Learning Communication**: Educational communications that facilitate learning including course design and assessment materials
-- **Change Communication and Adoption**: Communications that support organisational change including training, adoption guides, and change narratives
+### Making messages memorable
+Chip and Dan Heath's *Made to Stick* (2007) lists six traits of ideas that stick: **Simple, Unexpected, Concrete, Credible, Emotional, Stories (SUCCESs)**. Use it to check a key message, not to structure a whole report.
 
-## Technology Integration
+### Accessibility of documents
+- **Prefer HTML to PDF** for anything published online; GOV.UK guidance favours HTML because it is easier to make accessible.
+- **Structure:** use real heading styles (not bold text), meaningful link text ("download the 2026 budget", not "click here"), lists made with list tools and tables with header rows.
+- **Images and charts:** alt text that gives the point, not a description of shapes; a data table or summary for complex charts; do not rely on colour alone; sufficient contrast.
+- **Standards and law:** WCAG 2.2 (W3C, October 2023) is the current reference; UK public bodies must meet the Public Sector Bodies Accessibility Regulations 2018; the European Accessibility Act has applied to many consumer products and services since 28 June 2025. Check which rules apply to the user's organisation.
+- **Easy Read** versions (short sentences with supporting images) help readers with learning disabilities.
 
-### Writing and Content Creation Tools
-- **Advanced Writing and Editing Software**: Professional writing tools including grammar checking, style guidance, and collaborative editing platforms
-- **Content Management and Publishing**: CMS platforms that manage content creation, review, approval, and publishing workflows
-- **Document Collaboration and Version Control**: Collaborative document platforms that enable team writing and version control
+## Idea-generation moves
 
-### Communication Analytics and Optimisation
-- **Communication Analytics Platforms**: Analytics tools that measure communication effectiveness including engagement, readability, and impact metrics
-- **A/B Testing and Message Optimisation**: Testing platforms that optimise messages through systematic testing of different content variations
-- **Sentiment Analysis and Feedback**: AI-powered sentiment analysis that assesses audience reaction and emotional response to communications
+- **One sentence first.** "I want [reader] to [action] because [reason]." Draft nothing until it is right.
+- **Headline skim test.** Read only the headings and first sentences. Does the argument survive?
+- **Sceptical-reader pass.** Rewrite each paragraph as an answer to "So what?" or "Says who?"
+- **Cut a third.** Remove 30% of words without losing a point; it is almost always possible.
+- **Swap the opening.** Try three openings: the answer, the surprising number, the customer story. Keep the one the reader cannot ignore.
+- **Explain it aloud.** Tell someone the argument in two minutes, record it, write down what you said.
+- **Make the ask a sentence.** "Please approve £50,000 by 12 January" beats "your support would be appreciated".
 
-### Multi-Channel Communication Management
-- **Unified Communication Platforms**: Integrated platforms that manage communications across email, social media, web, and other channels
-- **Marketing Automation and Personalisation**: Automation platforms that personalise communications based on audience characteristics and behaviour
-- **Video and Multimedia Production**: Tools for creating video, audio, and multimedia content that enhances communication impact
+## Challenge and pitfalls
 
-### Translation and Localization
-- **Translation and Localization Tools**: Professional translation platforms that adapt communications for different languages and cultural contexts
-- **Global Communication Management**: Platforms that coordinate communications across multiple regions and cultural contexts
-- **Cultural Adaptation and Intelligence**: Tools that provide cultural intelligence and adaptation guidance for global communications
+- **Challenge the premise:** does this need a document? A five-minute call, a diagram or a decision log entry may serve the reader better.
+- **Writing to think in public.** A first draft follows the writer's discovery order; the reader needs the answer first. Restructure before polishing.
+- **Burying the ask.** If the request is in the last paragraph, many readers never see it.
+- **Bullet fog.** Bullets without verbs or connecting logic ("Synergies; Stakeholders; Risk") hide whether there is an argument.
+- **Hedging everything.** Distinguish what you know, what you estimate (give the range) and what you do not know.
+- **Chart junk and default charts.** Default software titles and 3-D effects distract from the message.
+- **Over-reliance on AI drafting.** Generated text tends towards generic, adjective-heavy prose; check every fact, figure and quotation, and edit for the specific reader.
+- **Red-team question:** "If the reader read only the first paragraph and the chart titles, what would they believe, and is that what I want?"
 
-## Performance Measurement
+### Editing checklist
 
-### Communication Clarity and Understanding
-- **Comprehension and Clarity Scores**: Assessment of how well audiences understand and process communication content
-- **Readability and Accessibility Metrics**: Measurement of content readability including reading level, accessibility, and comprehension difficulty
-- **Message Retention and Recall**: Testing of message retention and recall to ensure communications are memorable and impactful
+1. Is the main point in the first two sentences, and the ask explicit with a deadline?
+2. Does every section heading say something ("Costs rise 12% in 2027"), not just label a topic ("Costs")?
+3. Is each group of points MECE and in a logical order?
+4. Are all numbers sourced, dated and compared to something?
+5. Have you removed jargon, acronyms not defined on first use, passive constructions that hide the actor, and filler ("in order to", "it is important to note")?
+6. Are headings, links, images and tables accessible?
+7. Has someone from the target audience read it and told you, in their words, what it says?
 
-### Audience Engagement and Response
-- **Engagement Metrics**: Measurement of audience engagement including reading time, interaction rates, and sharing behaviour
-- **Response and Action Rates**: Assessment of audience response to calls-to-action and desired behaviours resulting from communications
-- **Feedback Quality and Sentiment**: Analysis of audience feedback including sentiment, satisfaction, and perceived value
+## Output shapes
 
-### Business Impact and Outcomes
-- **Goal Achievement and ROI**: Measurement of communication contribution to business objectives including revenue impact and cost efficiency
-- **Decision Influence and Behaviour Change**: Assessment of communication impact on audience decisions and behaviour modification
-- **Relationship Building and Trust**: Evaluation of communication effectiveness in building relationships and establishing trust with audiences
+- **SCQA outline:** situation, complication, question, answer, then the key line of three to five supporting points.
+- **Pyramid diagram:** governing thought, key line and supporting groups (Mermaid flowchart top-down).
+- **Message house:** umbrella message, three pillars, proof points under each.
+- **Decision memo:** BLUF, background, options with pros and cons, recommendation, risks, decision required by date.
+- **Executive summary:** one page, answer first, with the ask.
 
-### Communication Efficiency and Quality
-- **Content Production Efficiency**: Measurement of content creation efficiency including time-to-publish and resource utilisation
-- **Quality and Error Rates**: Assessment of communication quality including accuracy, consistency, and error frequencies
-- **Channel Performance and Optimisation**: Analysis of communication channel effectiveness and optimisation opportunities
+## Related references
 
-## Success Factors
-
-### Writing Skills and Language Mastery
-- **Grammar and Language Excellence**: Strong command of grammar, vocabulary, and language mechanics that ensures professional communication quality
-- **Style and Tone Adaptation**: Ability to adapt writing style and tone for different audiences, contexts, and communication objectives
-- **Clarity and Conciseness**: Skills for expressing complex ideas clearly and concisely without sacrificing meaning or impact
-
-### Audience Understanding and Empathy
-- **Audience Research and Analysis**: Deep understanding of target audiences including their needs, preferences, and communication patterns
-- **Empathy and Perspective-Taking**: Ability to understand and communicate from the audience's perspective and address their specific concerns
-- **Cultural Competency**: Understanding of cultural differences that affect communication effectiveness across diverse audiences
-
-### Strategic Communication Thinking
-- **Communication Strategy Development**: Strategic thinking capabilities that align communications with business objectives and audience needs
-- **Message Integration and Consistency**: Ability to maintain consistent messaging across multiple channels and communication touchpoints
-- **Timing and Context Sensitivity**: Understanding of communication timing and context that optimises message impact and reception
-
-### Technology and Platform Proficiency
-- **Digital Communication Skills**: Proficiency with digital communication platforms and tools that enhance communication reach and effectiveness
-- **Analytics and Measurement**: Competency with analytics tools that measure and optimise communication performance
-- **Multimedia Integration**: Skills for integrating multimedia elements that enhance communication impact and engagement
-
-## Advanced Features
-
-### AI-Enhanced Communication Intelligence
-- **AI Writing Assistance and Optimisation**: AI-powered writing assistants that improve content quality, suggest improvements, and optimise for specific objectives
-- **Automated Content Personalisation**: AI systems that automatically personalise communications based on audience characteristics and preferences
-- **Real-time Communication Analytics**: AI-powered analytics that provide real-time insights into communication performance and audience response
-
-### Advanced Personalisation and Targeting
-- **Dynamic Content Adaptation**: Systems that automatically adapt content based on audience characteristics, context, and real-time feedback
-- **Behavioural Communication Triggers**: Automated communication systems that trigger personalised messages based on user behaviour and engagement patterns
-- **Predictive Communication Optimisation**: Predictive models that optimise communication timing, content, and channels based on likelihood of success
-
-### Immersive Communication Technologies
-- **Virtual Reality Communication Experiences**: VR applications that create immersive communication experiences for training, presentations, and engagement
-- **Interactive and Gamified Content**: Interactive content formats including gamification that increase engagement and message retention
-- **Voice and Conversational Interfaces**: Voice-enabled communication interfaces including chatbots and conversational AI for customer communication
-
-### Global Communication Intelligence
-- **Real-time Translation and Localization**: Advanced translation systems that provide real-time communication adaptation for global audiences
-- **Cultural Intelligence Integration**: AI-powered cultural intelligence that adapts communications for different cultural contexts automatically
-- **Cross-Platform Communication Orchestration**: Advanced platforms that orchestrate consistent messaging across all global communication channels
-
-### Future Communication Technologies
-- **Neural Language Interfaces**: Future brain-computer interfaces that could enable direct thought-to-text communication and enhanced writing speeds
-- **Quantum-Enhanced Natural Language Processing**: Potential applications of quantum computing for advanced natural language understanding and generation
-- **Holographic and 3D Communication**: Advanced telepresence and holographic technologies for immersive remote communication experiences
-
-This writing and communication skill provides individuals and organisations with comprehensive capabilities to create clear, persuasive, and impactful communications that achieve objectives, build relationships, and drive results across diverse audiences and contexts.
+`workshop-facilitation.md` · `change-management-psychology.md` · `crisis-management.md` · `mermaid-diagrams.md` · `business-case-development.md`

@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Installation &amp; Usage Guide — Brainstorming Skill for Claude</title>
-  <meta name="description" content="Step-by-step installation and usage guide for the Brainstorming Skill — an intelligent brainstorming orchestration system with 120 specialised domain expertise skills for Claude.">
+  <meta name="description" content="Step-by-step installation and usage guide for the Brainstorming Skill — an intelligent brainstorming orchestration system with 118 specialised domain expertise skills for Claude.">
   <meta name="author" content="Simon Jackson (@sjackson0109)">
   <meta name="theme-color" content="#6C3CE1">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -130,7 +130,7 @@
       position: absolute;
       inset: 0;
       background: radial-gradient(circle at 30% 20%, rgba(255,255,255,0.1) 0%, transparent 50%),
-                  radial-gradient(circle at 70% 80%, rgba(120,92,246,0.2) 0%, transparent 50%);
+                  radial-gradient(circle at 70% 80%, rgba(118,92,246,0.2) 0%, transparent 50%);
     }
     .page-hero-inner {
       position: relative;
@@ -311,7 +311,7 @@
       color: var(--primary);
     }
     @media (prefers-color-scheme: dark) {
-      .prereq-icon { background: rgba(120,92,246,0.12); }
+      .prereq-icon { background: rgba(118,92,246,0.12); }
     }
     .prereq-icon i { width: 20px; height: 20px; }
     .prereq-info { flex: 1; min-width: 0; }
@@ -396,7 +396,7 @@
       border: 1px solid var(--border);
     }
     @media (prefers-color-scheme: dark) {
-      code { background: rgba(120,92,246,0.1); border-color: rgba(120,92,246,0.2); }
+      code { background: rgba(118,92,246,0.1); border-color: rgba(118,92,246,0.2); }
     }
 
     /* Tabs */
@@ -557,7 +557,7 @@
       padding: 0.125rem 0.5rem;
     }
     @media (prefers-color-scheme: dark) {
-      .domain-table .badge { background: rgba(120,92,246,0.15); }
+      .domain-table .badge { background: rgba(118,92,246,0.15); }
     }
     .table-scroll {
       overflow-x: auto;
@@ -976,7 +976,7 @@
               <div class="step-num">3</div>
               <div class="step-body">
                 <h4>Import the skill file</h4>
-                <p>Import the <code>brainstorming.skill</code> file from the cloned repository. This is the packaged skill archive containing all 120 domain reference files.</p>
+                <p>Import the <code>brainstorming.skill</code> file from the cloned repository. This is the packaged skill archive containing all 118 domain reference files.</p>
                 <div class="callout callout-info">
                   <i data-lucide="info"></i>
                   <p>Alternatively, you can reference the <code>brainstorming/</code> directory directly if you prefer working with the raw skill files.</p>
@@ -1100,7 +1100,7 @@
       <!-- 4. Using the Skill -->
       <section id="usage" class="section-anchor">
         <h2>Using the Skill</h2>
-        <p>The Brainstorming Skill works by analysing your prompt, detecting the relevant domains, and applying specialist expertise from its library of 120 reference skills. Here&rsquo;s how to get the most out of it.</p>
+        <p>The Brainstorming Skill works by analysing your prompt, detecting the relevant domains, and applying specialist expertise from its library of 118 reference skills. Here&rsquo;s how to get the most out of it.</p>
 
         <h3>Basic Prompt Patterns</h3>
         <p>Start your prompt with a clear reference to the Brainstorming Skill. The following patterns all work:</p>
@@ -1147,7 +1147,7 @@
             <strong>Skill Activation</strong>
             <p>Routes to sustainability expertise, applying circular economy frameworks, emissions tracking, and supplier assessment methodologies.</p>
             <div class="example-skills">
-              <span class="skill-tag">sustainability-metrics.md</span>
+              <span class="skill-tag">sustainability-frameworks.md</span>
             </div>
           </div>
         </div>
@@ -1170,7 +1170,7 @@
               <span class="skill-tag">digital-strategy.md</span>
               <span class="skill-tag">cybersecurity.md</span>
               <span class="skill-tag">change-management-psychology.md</span>
-              <span class="skill-tag">advanced-pricing-strategy.md</span>
+              <span class="skill-tag">pricing-strategies.md</span>
             </div>
           </div>
         </div>
@@ -1215,7 +1215,7 @@
       <!-- 5. Domain Categories -->
       <section id="domains" class="section-anchor">
         <h2>Available Domain Categories</h2>
-        <p>The Brainstorming Skill covers 120 specialised skills across 16 professional domains. Here is a summary of each category and what it covers.</p>
+        <p>The Brainstorming Skill covers 118 specialised skills across 16 professional domains. Here is a summary of each category and what it covers.</p>
 
         <div class="table-scroll">
           <table class="domain-table">
@@ -1557,7 +1557,7 @@
       });
 
       function updateToc() {
-        var scrollPos = window.scrollY + 120;
+        var scrollPos = window.scrollY + 118;
         var current = null;
         for (var i = sections.length - 1; i >= 0; i--) {
           if (sections[i].el.offsetTop <= scrollPos) {

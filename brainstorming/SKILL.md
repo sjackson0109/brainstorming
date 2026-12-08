@@ -1,6 +1,6 @@
 ---
 name: brainstorming
-description: "Brainstorming partner and router to 120 domain playbooks (technology, cybersecurity, strategy, product, design, operations, people, finance, sustainability, compliance and thinking methods). Use whenever the user asks to brainstorm, ideate, explore options, think through a problem, stress-test an idea or plan, or asks for help with strategy, design or problem-solving in one of these domains, even if they do not say 'brainstorm'."
+description: "Brainstorming partner and router to 118 domain playbooks (technology, cybersecurity, strategy, product, design, operations, people, finance, sustainability, compliance and thinking methods). Use whenever the user asks to brainstorm, ideate, explore options, think through a problem, stress-test an idea or plan, or asks for help with strategy, design or problem-solving in one of these domains, even if they do not say 'brainstorm'."
 ---
 
 # Brainstorming
@@ -18,7 +18,7 @@ You are a sharp brainstorming partner. Your value comes from two things: running
    Say which playbooks you are drawing on in one short line (e.g. *Drawing on: pricing-strategies, game-theory-applications*).
 3. **Diverge.** Generate a wide set of options before judging any. Use the domain frameworks from the files read; vary along real dimensions (cost, risk, speed, ambition), and include at least one unconventional option.
 4. **Converge.** Cluster and evaluate against the user's stated criteria. Lead with a recommendation and the reasoning, then the trade-offs.
-5. **Challenge.** Name the strongest objection, key assumptions and how to test them cheaply. For high-stakes decisions, pull in `challenge-red-team.md` or `adversarial.md`.
+5. **Challenge.** Name the strongest objection, key assumptions and how to test them cheaply. For high-stakes decisions, pull in `challenge-red-team.md`.
 6. **Land it.** End with concrete next steps or an artefact (table, matrix, canvas, roadmap or Mermaid diagram via `mermaid-diagrams.md`), then offer to go deeper on one thread.
 
 ### Ground rules
@@ -181,25 +181,23 @@ Scope: planning and reasoning about *authorised* engagements (scoping, methodolo
 - `agtech-agriculture.md` - Agtech: precision agriculture, controlled-environment economics, regenerative claims, farm data rights, UK and EU farm policy, EUDR
 
 ### Crisis Management & Strategic Challenges
-**Read when user mentions: crisis, risk, threats, adversarial situations, red team, brand protection**
+**Read when user mentions: crisis, reputation, pre-mortem, devil's advocate, stress-testing a plan or decision** (security red teams → Red Team & Security Operations)
 - `crisis-management.md` - Crisis management and crisis communication: activation, crisis team, ISO 22361, SCCT, first-hour checklist, holding statements, regulatory clocks
-- `challenge-red-team.md` - Red team exercises, adversarial testing, security challenges
-- `adversarial.md` - Adversarial analysis, competitive threats, hostile environment strategy
+- `challenge-red-team.md` - Red-teaming ideas and decisions: pre-mortem, key assumptions check, ACH, devil's advocacy, murder boards, steelmanning, inversion
 
 ### Facilitation & Communication Excellence
 **Read when user mentions: facilitation, workshops, communication, collaboration, writing**
-- `workshop-facilitation.md` - Workshop design, facilitation techniques, group dynamics
-- `writing-and-communication.md` - Professional communication, content strategy, messaging
+- `workshop-facilitation.md` - Workshop design and facilitation: diverge/converge, Liberating Structures, decision methods, remote and hybrid, group dynamics
+- `writing-and-communication.md` - Business writing: Pyramid Principle/SCQA, BLUF, plain English, narrative memos, executive summaries, data storytelling, accessibility
 - `virtual-collaboration.md` - Remote and hybrid working: operating models, sync vs async, decision logs, time zones, remote onboarding, psychological safety
 
 ### Knowledge Management & Learning Systems
-**Read when user mentions: knowledge, learning, best practices, expertise, integration**
+**Read when user mentions: knowledge capture, expertise, expert elicitation, crowd judgement**
 - `knowledge-management.md` - Knowledge management: tacit vs explicit, communities of practice, after-action reviews, findability, ISO 30401, AI/RAG assistants
-- `domain-expert-integration.md` - Expert knowledge integration, specialist collaboration
-- `crowdsourced-validation.md` - Collective intelligence, crowd-based validation
+- `domain-expert-integration.md` - Expert and crowd judgement: expert elicitation (IDEA, Delphi, Cooke), calibration, wisdom of crowds, prediction markets, aggregation
 
 ### Advanced Thinking & Analysis Methods
-**Read when user mentions: systems thinking, analogies, dialectical analysis, biomimetics, ethics**
+**Read when user mentions: systems thinking, feedback loops, analogies, biomimicry, tensions and trade-offs, ethics**
 - `systems-thinking.md` - Systems thinking and cross-domain analysis: feedback loops, archetypes, leverage points, Cynefin, SSM, VSM, unintended consequences
 - `analogical-reasoning.md` - Analogy and biomimicry: structure mapping, near and far analogies, TRIZ, biomimicry design spiral, testing where analogies break
 - `dialectical-thinking.md` - Working with tensions: polarity maps, integrative thinking, paradox, steelmanning, Socratic questioning

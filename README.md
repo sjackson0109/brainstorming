@@ -1,6 +1,6 @@
 # Brainstorming Skill
 
-**An intelligent brainstorming orchestration system with 120 specialised domain expertise skills, designed for Claude**
+**An intelligent brainstorming orchestration system with 118 specialised domain expertise skills, designed for Claude**
 
 ---
 
@@ -12,7 +12,7 @@
 
 ## Overview
 
-The Brainstorming Orchestrator is an intelligent system that automatically routes brainstorming requests to the most relevant specialised domain expertise. Rather than providing generic creative thinking, it leverages 120 specialised skills across technical, business, design, innovation, and strategic domains to deliver expert-level guidance tailored to your specific challenge.
+The Brainstorming Orchestrator is an intelligent system that automatically routes brainstorming requests to the most relevant specialised domain expertise. Rather than providing generic creative thinking, it leverages 118 specialised skills across technical, business, design, innovation, and strategic domains to deliver expert-level guidance tailored to your specific challenge.
 
 ## How It Works
 
@@ -29,12 +29,12 @@ brainstorming/
 ├── todo.md                      # Project planning notes
 └── brainstorming/
     ├── SKILL.md                 # Main orchestrator skill
-    └── references/              # 120 specialised domain skills
+    └── references/              # 118 specialised domain skills
         ├── api-design.md
         ├── user-interface-design.md
         ├── strategic-planning.md
         ├── cybersecurity.md
-        └── ... (120 more skills)
+        └── ... (118 more skills)
 ```
 
 ## Usage Examples
@@ -49,95 +49,73 @@ brainstorming/
 
 **Result:** Integrates expertise from `digital-strategy.md`, `cybersecurity.md`, and `change-management-psychology.md`.
 
-## Domain Coverage (120 Skills)
+## Domain Coverage (118 Skills)
 
-### Technical & Engineering (16 skills)
-- **Software Architecture**: `api-design.md`, `software-architecture.md`, `technical.md`
-- **Infrastructure**: `cloud-migration.md`, `scalability-planning.md`, `technical-networking.md`
-- **Operations**: `devops-culture.md`, `machine-learning-operations.md`, `data-architecture.md`
-- **Specialised**: `mermaid-diagrams.md` (incl. system context diagrams), `troubleshooting-and-problem-solving.md`
+Grouped as the orchestrator routes them; each reference appears once.
 
-### Cybersecurity & Offensive Security (37 skills)
-- **Strategic Security**: `cybersecurity.md`, `cis-controls.md`, `cmmc-cybersecurity.md`, `common-criteria.md`
-- **Web Application Security**: `secure-web-development.md` (incl. Express, Flask, React/Next.js)
-- **Penetration Testing**: `web-application-penetration-testing.md`, `network-penetration-testing.md`, `api-security-testing.md`, `mobile-application-penetration-testing.md`, `cloud-penetration-testing.md`, `wireless-network-penetration-testing.md`, `social-engineering-assessment.md`, `physical-security-assessment.md`
-- **Red Team Operations**: `red-team-operations-planning.md`, `threat-intelligence-operations.md`, `incident-response-strategy.md`, `cyber-threat-hunting.md`, `vulnerability-management-strategy.md`, `security-operations-center.md`, `digital-forensics-analysis.md`
-- **Risk & Compliance**: `risk-management-frameworks.md`, `gdpr-compliance-frameworks.md`, `iso-standards-compliance.md`, `eu-ai-act-compliance.md`
-- **Governance**: `cobit-governance.md`, `coso-framework.md`, `governance-frameworks.md`, `dora-resilience.md`
+### Technical & Engineering (12)
+`api-design.md` · `software-architecture.md` · `technical-networking.md` · `technical.md` · `cloud-migration.md` · `scalability-planning.md` · `devops-culture.md` · `machine-learning-operations.md` · `data-architecture.md` · `troubleshooting-and-problem-solving.md` · `technology-integration.md` · `technology-roadmapping.md`
 
-### Business Strategy & Commercial (15 skills)
-- **Strategic Planning**: `strategic-planning.md`, `strategic-foresight.md`, `strategic-partnerships.md`
-- **Market Strategy**: `blue-ocean-strategy.md`, `market-entry-strategies.md`, `competitive-intelligence.md`
-- **Business Development**: `business-case-development.md`, `merger-and-acquisition-analysis.md`
-- **Commercial**: `commercial-strategy.md`, `value-chain-analysis.md`, `platform-strategy.md`
+### Cybersecurity, Governance, Risk & Compliance (16)
+`cybersecurity.md` · `cis-controls.md` · `cmmc-cybersecurity.md` · `common-criteria.md` · `iso-standards-compliance.md` · `cobit-governance.md` · `coso-framework.md` · `governance-frameworks.md` · `risk-management-frameworks.md` · `regulatory-technology.md` · `gdpr-compliance-frameworks.md` · `eu-ai-act-compliance.md` · `data-governance-act.md` · `digital-services-act.md` · `digital-markets-act.md` · `dora-resilience.md`
 
-### Product & Innovation (10 skills)
-- **Product Strategy**: `product.md`, `value-proposition-design.md`
-- **Innovation**: `innovation-pipeline.md`, `disruptive-innovation.md`
-- **Methodologies**: `lean-startup-methodology.md`, `design-thinking.md`, `platform-strategy.md`
+### Secure Development (1)
+`secure-web-development.md`
 
-### Design & User Experience (7 skills)
-- **Visual Communication**: `mermaid-diagrams.md` - Professional diagramming, flowcharts, system visualisation
-- **Interface Design**: `user-interface-design.md`, `user-experience-design.md`
-- **Research & Testing**: `user-research.md` (incl. usability testing)
-- **Approaches**: `design-thinking.md`, `customer-experience.md`
+### Offensive Security & Penetration Testing (8)
+`web-application-penetration-testing.md` · `api-security-testing.md` · `network-penetration-testing.md` · `mobile-application-penetration-testing.md` · `cloud-penetration-testing.md` · `wireless-network-penetration-testing.md` · `social-engineering-assessment.md` · `physical-security-assessment.md`
 
-### Financial Strategy & Pricing (5 skills)
-- **Pricing**: `pricing-strategies.md`, `revenue-model-design.md`
-- **Financial Analysis**: `financial-modelling-stress-testing.md`, `portfolio-management.md`
+### Red Team & Security Operations (7)
+`red-team-operations-planning.md` · `threat-intelligence-operations.md` · `cyber-threat-hunting.md` · `incident-response-strategy.md` · `vulnerability-management-strategy.md` · `security-operations-center.md` · `digital-forensics-analysis.md`
 
-### Operations & Process Optimisation (8 skills)
-- **Operations**: `operational-excellence.md`, `workflow-optimisation.md`, `yield-optimisation.md`
-- **Quality**: `quality-assurance.md`, `root-cause-analysis.md`
-- **Supply Chain**: `supply-chain-optimisation.md`, `vendor-management.md`
-- **Analysis**: `root-cause-analysis.md`
+### Business Strategy & Commercial Development (11)
+`strategic-planning.md` · `strategic-foresight.md` · `strategic-partnerships.md` · `blue-ocean-strategy.md` · `commercial-strategy.md` · `market-entry-strategies.md` · `competitive-intelligence.md` · `merger-and-acquisition-analysis.md` · `business-case-development.md` · `business-operations.md` · `value-chain-analysis.md`
 
-### Organisational Development & People (13 skills)
-- **Organisational Design**: `organisational-design.md`, `agentic-organisation-design.md`
-- **Talent Management**: `workforce-planning.md`, `talent-acquisition.md`, `employee-engagement.md`
-- **Change Management**: `change-management-psychology.md`
-- **Culture**: `cultural-transformation.md`, `cultural-intelligence.md`, `diversity-inclusion.md`
+### Product Development & Innovation (7)
+`product.md` · `innovation-pipeline.md` · `disruptive-innovation.md` · `lean-startup-methodology.md` · `design-thinking.md` · `value-proposition-design.md` · `platform-strategy.md`
 
-### Analytics & Data-Driven Decision Making (13 skills)
-- **Forecasting**: `forecasting-and-prediction-models.md`, `scenario-modelling.md`
-- **Analysis**: `algorithmic-bias-detection.md`, `social-media-analytics.md`, `automated-swot-analysis.md`
-- **Decision Making**: `bayesian-strategy-updating.md`, `hypothesis-testing.md`, `decision-tracking.md`
-- **Testing**: `hypothesis-testing.md`, `ab-testing-integration.md`, `impact-measurement.md`
+### Design & User Experience (5)
+`mermaid-diagrams.md` · `user-interface-design.md` · `user-experience-design.md` · `user-research.md` · `customer-experience.md`
 
-### Sustainability & Environment (5 skills)
-- **Sustainability**: `sustainability-frameworks.md`, `zero-waste-design.md`
-- **Technology**: `cleantech.md`, `zero-waste-design.md`
-- **Agriculture**: `agtech-agriculture.md`
+### Financial Strategy & Pricing (4)
+`pricing-strategies.md` · `revenue-model-design.md` · `financial-modelling-stress-testing.md` · `portfolio-management.md`
 
-### Crisis Management & Strategic Challenges (4 skills)
-- **Crisis Response**: `crisis-management.md`
-- **Strategic Testing**: `challenge-red-team.md`, `adversarial.md`
+### Operations & Process Optimisation (7)
+`operational-excellence.md` · `workflow-optimisation.md` · `yield-optimisation.md` · `supply-chain-optimisation.md` · `quality-assurance.md` · `vendor-management.md` · `root-cause-analysis.md`
 
-### Facilitation & Communication (3 skills)
-- **Facilitation**: `workshop-facilitation.md`
-- **Communication**: `writing-and-communication.md`, `virtual-collaboration.md`
+### Organisational Development & People Strategy (10)
+`organisational-design.md` · `agentic-organisation-design.md` · `workforce-planning.md` · `talent-acquisition.md` · `employee-engagement.md` · `change-management-psychology.md` · `cultural-transformation.md` · `cultural-intelligence.md` · `diversity-inclusion.md` · `training-and-development.md`
 
-### Knowledge & Learning Systems (5 skills)
-- **Knowledge Management**: `knowledge-management.md`
-- **Integration**: `domain-expert-integration.md`, `systems-thinking.md`, `crowdsourced-validation.md`
+### Analytics & Data-Driven Decision Making (12)
+`forecasting-and-prediction-models.md` · `social-media-analytics.md` · `algorithmic-bias-detection.md` · `bayesian-strategy-updating.md` · `game-theory-applications.md` · `automated-swot-analysis.md` · `automated-stakeholder-analysis.md` · `scenario-modelling.md` · `hypothesis-testing.md` · `decision-tracking.md` · `impact-measurement.md` · `ab-testing-integration.md`
 
-### Advanced Thinking & Analysis (6 skills)
-- **Systems Analysis**: `systems-thinking.md`, `analogical-reasoning.md`
-- **Advanced Methods**: `dialectical-thinking.md`, `analogical-reasoning.md`
-- **Assessment**: `ethical-decision-making.md`
+### Digital Strategy & E-commerce (2)
+`digital-strategy.md` · `e-commerce-growth.md`
 
-### Productivity & Personal Effectiveness (1 skill)
-- **Productivity**: `time-management-and-productivity.md`
+### Sustainability & Environmental Strategy (4)
+`sustainability-frameworks.md` · `cleantech.md` · `zero-waste-design.md` · `agtech-agriculture.md`
 
-### Digital Strategy & E-commerce (2 skills)
-- **Digital**: `digital-strategy.md`, `e-commerce-growth.md`
+### Crisis Management & Strategic Challenges (2)
+`crisis-management.md` · `challenge-red-team.md`
+
+### Facilitation & Communication Excellence (3)
+`workshop-facilitation.md` · `writing-and-communication.md` · `virtual-collaboration.md`
+
+### Knowledge Management & Learning Systems (2)
+`knowledge-management.md` · `domain-expert-integration.md`
+
+### Advanced Thinking & Analysis Methods (4)
+`systems-thinking.md` · `analogical-reasoning.md` · `dialectical-thinking.md` · `ethical-decision-making.md`
+
+### Personal & Productivity Enhancement (1)
+`time-management-and-productivity.md`
 
 ## Technical Features
 
 - **Strategic File Access**: Reads only relevant reference files to maintain efficiency
 - **Multi-Domain Integration**: Combines expertise from multiple domains when beneficial  
 - **UK English Standardisation**: All content follows British English conventions
-- **Comprehensive Coverage**: 120 specialised skills across all major business domains
+- **Comprehensive Coverage**: 118 specialised skills across all major business domains
 - **Intelligent Routing**: Automatic domain detection and appropriate skill selection
 
 ## File Organisation

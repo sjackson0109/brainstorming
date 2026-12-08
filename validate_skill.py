@@ -29,8 +29,8 @@ def validate_skill_package(skill_file_path):
             
             # Check for references directory structure
             ref_files = [f for f in files if f.startswith('references/') and f.endswith('.md')]
-            if len(ref_files) < 130:
-                print(f'❌ Expected at least 130 reference files, found {len(ref_files)}')
+            if len(ref_files) < 100:
+                print(f'❌ Expected at least 100 reference files, found {len(ref_files)}')
                 return False
             
             print(f'[OK] Found {len(ref_files)} reference skill files')

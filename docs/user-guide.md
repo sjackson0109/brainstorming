@@ -211,7 +211,7 @@ System Response:
 Request: "Brainstorm product development strategy for AI-powered healthcare solutions"
 
 System Response:  
-- Reads: product-development.md + machine-learning-operations.md + regulatory-technology.md
+- Reads: product.md + machine-learning-operations.md + regulatory-technology.md
 - Integrates: Product methodologies + MLOps practices + Healthcare compliance frameworks
 ```
 
