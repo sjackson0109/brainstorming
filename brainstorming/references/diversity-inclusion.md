@@ -1,153 +1,83 @@
-﻿# Diversity and Inclusion (D&I) Strategy Brainstorming Skill
+# Diversity and Inclusion
 
-## Purpose
+> **Load when:** designing or fixing an organisation's diversity, equity and inclusion work: diagnosing gaps, choosing interventions, fair hiring and promotion processes, pay-gap analysis and reporting, inclusion measurement, or reworking a programme for a changed legal climate.
+> **Not for:** broad culture change (→ `cultural-transformation.md`), cross-border working styles (→ `cultural-intelligence.md`), recruitment funnel design generally (→ `talent-acquisition.md`), auditing an algorithm for bias (→ `algorithmic-bias-detection.md`), engagement surveys (→ `employee-engagement.md`).
+> **Boundary:** this area is legally live and differs sharply by jurisdiction. Help the user think and prepare questions; do not give legal advice. Anything involving targets, preferential treatment, data on protected characteristics or public reporting should go past an employment lawyer in each country concerned.
 
-The Diversity and Inclusion (D&I) Strategy Brainstorming Skill specialises in comprehensive diversity framework development, inclusive culture creation, and equitable opportunity design. This skill empowers strategic thinking through systematic inclusion methodology, bias mitigation strategies, and the development of organisational environments where diverse talents can thrive and contribute their full potential.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time; skip any already answered.
 
-### Comprehensive Diversity Assessment and Strategy
-- **Diversity Landscape Analysis**: Systematically assess current diversity representation across all organisational levels, functions, and decision-making positions
-- **Inclusion Climate Evaluation**: Evaluate psychological safety, belonging, and inclusion experiences across different identity groups and organisational contexts
-- **Bias Identification and Mitigation**: Identify systemic biases in organisational processes, policies, and culture, developing comprehensive mitigation strategies
+1. **Which jurisdictions do your people work in?** UK, EU member states, US (federal contractor or not, which states), elsewhere. This decides what is required, allowed and risky.
+2. **What problem are you seeing?** Representation at a level, pay gaps, attrition of a group, complaints, low inclusion scores, or an external reporting duty. Name the symptom before the intervention.
+3. **What data do you hold, on what legal basis, and how complete is it?** Declaration rates below about half make group analysis unreliable.
+4. **Where in the employee lifecycle does the gap open?** Attraction, shortlisting, offer, pay on entry, performance rating, promotion, exit.
+5. **What has already been tried, and what happened?** Especially training-only initiatives.
+6. **Who owns the outcome?** A line executive with authority over hiring and promotion decisions, or only HR?
 
-### Inclusive Culture Design Framework
-- **Inclusive Leadership Development**: Design leadership development programmes that build inclusive leadership capabilities across all organisational levels
-- **Cultural Norm Evolution**: Create strategies for evolving organisational culture to embrace diversity and foster inclusive behaviours and practices
-- **Employee Resource Group Strategy**: Develop employee resource group frameworks supporting community building and professional development
+## Frameworks and tools
 
-### Equitable Systems and Process Design
-- **Hiring and Recruitment Equity**: Design recruitment and hiring processes that eliminate bias and create equitable opportunities for diverse candidates
-- **Career Development and Advancement**: Create equitable career development and promotion systems ensuring fair advancement opportunities for all employees
-- **Compensation and Benefits Equity**: Implement fair compensation and benefits frameworks addressing pay equity and inclusive benefit designs
+### Jurisdiction triage (check currency; as of December 2026)
 
-## Implementation Framework
+| Jurisdiction | What shapes the advice | Brainstorm implications |
+|---|---|---|
+| **UK** | **Equality Act 2010**: nine protected characteristics. **Positive action** (s.158 general; s.159 "tie-break" in recruitment and promotion where candidates are as qualified) is lawful if proportionate and evidence-based. **Positive discrimination** (preferring someone *because* of a characteristic outside s.159) is unlawful. **Public sector equality duty** (s.149) for public bodies. **Gender pay gap reporting** for employers with 250+ employees. Preventive duty on sexual harassment (Worker Protection Act 2023, in force October 2024). *For Women Scotland v Scottish Ministers* (UK Supreme Court, April 2025): "sex" in the Act means biological sex; check updated EHRC guidance for policies on single-sex spaces and data. | Targets are lawful as aspirations; decisions must remain merit-based. Outreach, development schemes and mentoring are the safe ground for positive action. |
+| **UK: Employment Rights Act 2025** | Royal Assent 18 December 2025; measures phased in by government roadmap. **Equality action plans** (gender pay gap and menopause) for 250+ employers: voluntary from April 2026, expected mandatory from 2027. Strengthened "all reasonable steps" harassment duty, including third parties. Ethnicity and disability pay gap reporting is planned in separate legislation. | Flag that dates are indicative; check the current roadmap. Build action plans that would satisfy the mandatory regime. |
+| **EU** | **Pay Transparency Directive (EU) 2023/970**: transposition deadline 7 June 2026, missed by most member states (only a handful fully transposed by mid-2026). Pay range before interview, ban on salary-history questions, gender pay gap reporting from 100+ employees (phased by size), and a joint pay assessment if an unexplained gap of 5% or more persists. **CSRD** social disclosures (ESRS S1 own workforce, including pay gap and diversity metrics), scope narrowed by the Omnibus I Directive (EU) 2026/470 to the largest companies. | Check national transposition law per country. Job architecture and objective pay criteria are the real work. |
+| **US** | *SFFA v Harvard* (2023) ended race-conscious university admissions; Title VII already prohibits race- or sex-based employment decisions. **EO 14173** (January 2025) revoked EO 11246 (federal contractor affirmative action for race and sex) and requires contractors to certify they run no "illegal DEI"; litigation over the orders continues. EEOC/DOJ technical assistance (March 2025) on "DEI-related discrimination". *Ames v Ohio* (2025): majority-group plaintiffs face the same standard. State laws vary (pay transparency in CA, CO, NY, WA, IL and others; some states restrict DEI in public bodies). | Hedge heavily: this is moving. Avoid quotas, set-asides, restricted-eligibility programmes, and segregated trainings or ERGs closed to anyone. Process fairness open to all is the defensible core. Get US counsel. |
 
-### D&I Strategy Development Process
+### Evidence ladder for interventions
+Rank options by evidence before choosing. Dobbin and Kalev ("Why Diversity Programs Fail", *HBR* 2016, and *Getting to Diversity*, 2022) found mandatory diversity training and control-based tactics (mandatory hiring tests, grievance systems) often fail or backfire, while engagement, contact and accountability tactics work better.
 
-**Phase 1: Diversity Audit and Baseline Assessment (90 minutes)**
-- Conduct comprehensive diversity data analysis including representation, retention, and advancement metrics across different identity groups
-- Assess current inclusion climate through surveys, focus groups, and feedback mechanisms
-- Identify systemic barriers and bias points in current organisational systems and processes
-- Evaluate current D&I initiatives and resource allocation effectiveness
+| Stronger evidence | Mixed or weak evidence |
+|---|---|
+| Structured interviews with scored, job-related criteria | One-off unconscious bias training (may raise awareness; little evidence it changes behaviour) |
+| Mentoring and sponsorship programmes open to all, targeted by outreach | Mandatory diversity training framed as compliance |
+| Transparent promotion criteria and calibrated ratings | Diversity statements without process change |
+| Task forces with line managers owning their data | ERGs with no budget, sponsor or influence |
+| Recruitment outreach to new pipelines (college, returner, referral widening) | Name-blind CVs alone (helps shortlisting only, can backfire where context is lost) |
 
-**Phase 2: Inclusive Strategy Design and Planning (120 minutes)**
-- Design comprehensive D&I vision and strategic objectives aligned with organisational values and business objectives
-- Create specific diversity goals and inclusion targets with measurable outcomes and accountability mechanisms
-- Develop inclusive policy and process improvements addressing identified systemic barriers
-- Design cultural change initiatives and inclusive leadership development programmes
+### Lifecycle funnel audit
+1. Map each stage: applicants, shortlist, interview, offer, acceptance, pay on entry, rating, promotion, exit.
+2. For each group with enough data, compute stage-to-stage pass rates.
+3. Flag stages where a group's rate is materially lower (the US "four-fifths" rule of thumb is a screen, not a legal test).
+4. For each flagged stage ask: what decision is made, by whom, against what criteria, with what discretion?
+5. Fix the process at that stage before adding programmes.
 
-**Phase 3: Implementation and Continuous Evolution (90 minutes)**
-- Implement D&I initiatives with clear timeline, resource allocation, and accountability frameworks
-- Establish ongoing measurement and monitoring systems tracking progress toward D&I objectives
-- Create feedback and learning systems enabling continuous improvement of D&I strategies
-- Design celebration and recognition programmes highlighting D&I success and progress
+### Inclusion measurement
+- Measure experience, not only headcount: survey items on belonging, voice, fairness of decisions and psychological safety (Edmondson, 1999).
+- Break results down by group only above a minimum cell size, and report ranges where small.
+- **Data protection:** ethnicity, health, sexual orientation and religion are special category data under GDPR/UK GDPR Art. 9. Use voluntary declaration with "prefer not to say", explain purpose, identify the Art. 9 condition (UK: DPA 2018 Sch. 1 equality of opportunity condition), restrict access, run a DPIA, and never use the data to make individual decisions.
+- **ISO 30415:2021** (human resource management: diversity and inclusion) is a usable structure for a management-system view.
 
-### D&I Application Areas
+## Idea-generation moves
 
-**Talent Acquisition and Development**
-- **Inclusive Hiring Practices**: Implement bias-free recruitment processes that attract and fairly evaluate diverse candidates
-- **Mentorship and Sponsorship Programs**: Create mentorship and sponsorship programmes connecting diverse employees with senior leadership
-- **Learning and Development Equity**: Ensure equal access to learning and development opportunities across all employee groups
+- **"Where does discretion live?"** List every decision with unstructured judgement (who gets stretch work, who is nominated). Each is a lever.
+- **Process before people.** For each problem, generate one fix to the process before any fix to individuals' attitudes.
+- **Open-to-all, targeted outreach.** Redesign any group-restricted scheme so eligibility is open and promotion of it is targeted.
+- **Accountability by visibility.** Show each leader their own team's funnel data quarterly; Dobbin and Kalev found accountability shifts outcomes.
+- **Pay-gap decomposition.** Split the gap into representation by level (structural) versus like-for-like pay (equal pay risk). They need different fixes.
+- **Borrow from operations.** Treat a promotion process like a quality process: defined inputs, criteria, calibration, audit trail.
 
-**Workplace Culture and Environment**
-- **Psychological Safety Creation**: Foster workplace environments where all employees feel safe to express authentic selves and contribute ideas
-- **Inclusive Communication**: Develop communication practices and policies that are respectful and welcoming to all identity groups
-- **Flexible Work Arrangements**: Design work arrangements that accommodate diverse life circumstances and accessibility needs
+## Challenge and pitfalls
 
-**Leadership and Decision-Making**
-- **Diverse Leadership Representation**: Increase diverse representation in leadership and decision-making positions across the organisation
-- **Inclusive Decision-Making Processes**: Design decision-making processes that incorporate diverse perspectives and avoid groupthink
-- **Cultural Competency Development**: Build cultural competency and inclusive leadership skills across all management levels
+- **Challenge the premise:** is the gap a D&I problem, or a job-design, pay-structure or manager-quality problem that hits some groups harder? Would an intervention for everyone fix it?
+- **Targets that become quotas.** In the UK and US especially, a target used in an individual decision is unlawful. Keep targets at organisation level and act through process.
+- **Training as the whole strategy.** Ask what decision will be made differently after the training, and how you will know.
+- **Unlawful data.** Collecting or analysing protected-characteristic data without lawful basis, a DPIA or proper anonymity.
+- **Automated "bias detection" or attrition prediction on protected groups.** Profiling employees by protected characteristics creates GDPR, discrimination and (in the EU) AI Act high-risk employment obligations (Annex III; application date delayed to December 2027 by the Digital Omnibus, check). NYC Local Law 144 requires bias audits of automated employment decision tools.
+- **Backlash and silence.** Programmes perceived as zero-sum provoke resistance; frame fair process as benefiting everyone.
+- **Copying US frames into Europe or vice versa.** Terms like "affirmative action" mean different things legally.
+- **Red-team question:** "If a rejected candidate from the majority group sued tomorrow, which of our practices would we struggle to defend, and which would we be proud to show?"
 
-## Industry Applications
+## Output shapes
 
-### Corporate and Professional Services
-- **Executive Diversity Strategy**: Implement strategies for increasing diversity in executive leadership and board representation
-- **Client Service Inclusion**: Design client service approaches that effectively serve diverse client populations and markets
-- **Professional Development Equity**: Create equitable professional development and partnership track opportunities
+- **Jurisdiction matrix:** practice × country → required / permitted / risky / prohibited, with "check with counsel" flags.
+- **Funnel table:** stage × group pass rates, flagged stages, decision owner, process fix.
+- **Pay-gap analysis:** mean and median gap, quartile representation, like-for-like gap, explained vs unexplained, action per driver.
+- **Intervention portfolio:** option, evidence strength, legal risk by jurisdiction, owner, measure, review date.
+- **Equality action plan** (UK ERA 2025 style): issue, evidence, action, owner, timescale, measure.
 
-### Technology Sector
-- **Technical Talent Diversification**: Implement strategies for attracting and retaining diverse technical talent in engineering and product development
-- **Inclusive Product Design**: Create product development processes that consider diverse user needs and accessibility requirements
-- **Innovation Team Diversity**: Build diverse innovation teams leveraging different perspectives for enhanced creativity and problem-solving
+## Related references
 
-### Healthcare and Social Services
-- **Healthcare Workforce Diversity**: Increase diversity in healthcare professionals to better serve diverse patient populations
-- **Culturally Competent Care**: Develop healthcare service delivery that is culturally responsive and accessible to diverse communities
-- **Health Equity Initiative**: Create programmes addressing health disparities and improving health outcomes in underserved communities
-
-### Education Sector
-- **Educational Equity Programming**: Develop educational programmes ensuring equitable access and outcomes for students from diverse backgrounds
-- **Faculty and Staff Diversity**: Increase diversity in educational leadership, faculty, and staff representation
-- **Inclusive Curriculum Development**: Create educational content and approaches that are inclusive and representative of diverse perspectives
-
-## Technology Integration
-
-### D&I Analytics and Measurement Platforms
-- **Diversity Dashboard and Reporting**: Implement comprehensive analytics platforms tracking diversity representation and inclusion metrics
-- **Bias Detection Technology**: Use AI and analytics for detecting bias in hiring, promotion, and performance evaluation processes
-- **Employee Experience Analytics**: Create platforms measuring inclusion experience and psychological safety across different employee groups
-
-### Inclusive Technology Design
-- **Accessibility Technology Integration**: Ensure all technology platforms and tools are accessible to employees with different abilities and needs
-- **Cultural Competency in AI**: Design AI and automation systems that are culturally competent and free from algorithmic bias
-- **Inclusive Communication Platforms**: Implement communication tools that support inclusive interaction and diverse communication styles
-
-### Learning and Development Technology
-- **Inclusive Leadership Training Platforms**: Create digital learning platforms for inclusive leadership and unconscious bias training
-- **Mentorship and Network Technology**: Implement platforms facilitating mentorship connections and employee resource group engagement
-- **Cultural Competency Development**: Use technology platforms for cultural competency development and cross-cultural understanding
-
-## Performance Measurement
-
-### Diversity Representation Metrics
-- **Leadership Diversity Tracking**: Monitor diversity representation across all leadership levels and decision-making positions
-- **Hiring and Advancement Equity**: Track equity in hiring, promotion, and advancement rates across different identity groups
-- **Retention and Engagement**: Measure retention rates and engagement levels across diverse employee populations
-
-### Inclusion Climate Assessment
-- **Psychological Safety Measurement**: Assess psychological safety and belonging across different employee groups and organisational levels
-- **Bias Incident Tracking**: Monitor and address bias incidents and discrimination complaints with comprehensive response systems
-- **Employee Resource Group Participation**: Track participation and engagement in employee resource groups and D&I initiatives
-
-### Business Impact and Outcomes
-- **Innovation and Performance Enhancement**: Measure improvement in innovation and business performance through diversity and inclusion
-- **Market Access and Customer Satisfaction**: Assess improvement in market access and customer satisfaction through diverse perspectives
-- **Employer Brand and Talent Attraction**: Track enhancement in employer brand and ability to attract top diverse talent
-
-## Success Factors
-
-### Leadership Commitment and Accountability
-- **Executive Sponsorship**: Ensure visible, sustained commitment from senior leadership to diversity and inclusion objectives
-- **Accountability Integration**: Integrate D&I goals into performance evaluation and compensation systems for leadership accountability
-- **Resource Allocation**: Provide adequate resources including budget, time, and personnel for effective D&I strategy implementation
-
-### Cultural Change and Education
-- **Organisation-wide Education**: Implement comprehensive education programmes building understanding and appreciation for diversity and inclusion
-- **Bias Training and Awareness**: Provide ongoing unconscious bias training and bias mitigation skill development
-- **Cultural Norm Evolution**: Patient, sustained effort to evolve organisational culture and behavioral norms toward inclusion
-
-### Systematic and Evidence-Based Approach
-- **Data-Driven Decision Making**: Use comprehensive data and analytics for D&I strategy development and refinement
-- **Best Practice Integration**: Learn from and adapt proven D&I best practices from other organisations and research
-- **Continuous Improvement**: Maintain commitment to continuous learning and improvement in D&I strategy and implementation
-
-## Advanced Features
-
-### Intersectional Inclusion Strategy
-- **Intersectional Analysis**: Develop understanding and approaches addressing multiple, intersecting identity dimensions and experiences
-- **Customised Support Systems**: Create support systems addressing the unique needs of employees with multiple minority identities
-- **Inclusive Policy Design**: Design policies and practices that consider complex, intersectional identity experiences
-
-### Predictive D&I Analytics
-- **Retention Risk Prediction**: Use predictive analytics for identifying and addressing retention risks among diverse employee groups
-- **Bias Pattern Recognition**: Implement systems for detecting subtle bias patterns and systemic discrimination before they impact individuals
-- **Inclusion Climate Forecasting**: Use analytics for predicting inclusion climate trends and proactively addressing potential issues
-
-### Global and Cultural D&I Integration
-- **Cross-Cultural Inclusion**: Develop D&I strategies that are effective across different cultural contexts and geographic locations
-- **Global Diversity Integration**: Create frameworks for managing diversity and inclusion in multinational and global organisations
-- **Cultural Competency Scaling**: Scale cultural competency development across different geographic regions and cultural contexts
-
-The Diversity and Inclusion Strategy Brainstorming Skill represents essential capability for creating organisational environments where all people can thrive and contribute their full potential. Through systematic application of inclusion frameworks and equity-focused approaches, this skill enhances organisational performance while creating meaningful belonging and opportunity for all employees.
+`talent-acquisition.md` · `cultural-transformation.md` · `employee-engagement.md` · `algorithmic-bias-detection.md` · `gdpr-compliance-frameworks.md`

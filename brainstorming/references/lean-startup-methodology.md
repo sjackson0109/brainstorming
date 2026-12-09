@@ -1,153 +1,114 @@
-﻿# Lean Startup Methodology Brainstorming Skill
+# Lean Startup
 
-## Purpose
+> **Load when:** validating a new venture, product or internal innovation under high uncertainty: identifying leap-of-faith assumptions, choosing an MVP type, running customer discovery interviews, setting up innovation accounting, or deciding whether to pivot or persevere.
+> **Not for:** filling in the Value Proposition Canvas or positioning (→ `value-proposition-design.md`), prioritisation and roadmaps for an established product (→ `product.md`), statistical design of split tests (→ `ab-testing-integration.md`, `hypothesis-testing.md`), interview and research-ethics planning in depth (→ `user-research.md`), stage-gate and innovation portfolio governance (→ `innovation-pipeline.md`), the financial case for investment (→ `business-case-development.md`).
 
-The Lean Startup Methodology Brainstorming Skill specialises in rapid experimentation, customer-driven innovation, and systematic validation of business hypotheses through iterative build-measure-learn cycles. This skill empowers strategic thinking through minimum viable product development, validated learning processes, and the creation of adaptive business models that minimise waste while maximising learning and customer value creation.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time; skip any already answered.
 
-### Hypothesis-Driven Business Development
-- **Business Model Hypotheses Formation**: Create systematic business model hypotheses including customer segments, value propositions, revenue models, and key assumptions
-- **Assumption Testing and Validation**: Design and implement controlled experiments testing critical business assumptions using minimum viable products and customer feedback
-- **Pivot and Perseverance Decision Framework**: Create decision-making frameworks determining when to pivot business models versus persevere with current approaches based on validated learning
+1. **What must be true for this to work?** List the beliefs; the one that would kill the idea if wrong is the first thing to test.
+2. **Who is the earliest customer with the most acute version of the problem?** Early adopters, not the eventual mass market.
+3. **What have you learned from customers so far, and how?** Past behaviour and money spent, or opinions about your idea.
+4. **What would make you stop or change direction?** Agree a pivot-or-persevere criterion and date before running anything.
+5. **What is your runway in time and money, and how many learning cycles does that allow?** Ries measures runway in pivots remaining, not months.
+6. **Are you a startup, or a team inside a larger organisation?** Corporate settings change what can be tested (brand, legal, data) and who can decide to pivot.
 
-### Minimum Viable Product (MVP) Development
-- **MVP Design and Rapid Prototyping**: Design minimum viable products focusing on core value propositions and enabling rapid customer feedback collection
-- **Feature Prioritisation and Scope Management**: Prioritise features based on learning objectives and customer value while maintaining minimal development investment
-- **Rapid Development and Deployment**: Implement rapid development methodologies enabling quick MVP deployment and iteration based on customer feedback
+## Frameworks and tools
 
-### Build-Measure-Learn Framework Implementation
-- **Systematic Experimentation Design**: Design controlled experiments including A/B testing, customer interviews, and usage analytics enabling validated learning
-- **Metrics and Innovation Accounting**: Implement innovation accounting systems tracking actionable metrics, learning milestones, and progress toward product-market fit
-- **Customer Development and Feedback Integration**: Create systematic customer development processes ensuring continuous customer input and validation throughout development cycles
+### Build-Measure-Learn (Ries, *The Lean Startup*, 2011)
+Plan the loop in reverse: decide what you need to **learn**, then what you must **measure** to learn it, then the least you must **build** to get that measurement. The unit of progress is validated learning, not code shipped. Shorten the cycle time before improving anything else.
 
-## Implementation Framework
+### Leap-of-faith assumptions
+- **Value hypothesis:** customers get value from this when they use it (tested by behaviour, not survey intent).
+- **Growth hypothesis:** new customers will find the product, through one of Ries's engines of growth: **sticky** (retention beats churn), **viral** (each user brings more than one user), or **paid** (lifetime value exceeds acquisition cost).
+- Write each as a falsifiable statement with a number: "At least 30% of trial clinics will rebook through the SMS link within two weeks." Map and rank them with the assumptions map in `value-proposition-design.md`.
 
-### Lean Startup Development Process
+### Customer development (Steve Blank, *The Four Steps to the Epiphany*, 2005; Blank and Dorf, *The Startup Owner's Manual*, 2012)
+Lean Startup builds on this. Four steps: **customer discovery** (is the problem real and who has it?), **customer validation** (will they buy, repeatably?), **customer creation** (create demand), **company building**. The first two form a search loop; if validation fails, return to discovery. "Get out of the building": the answers are with customers, not in the office.
 
-**Phase 1: Business Model Hypothesis and Customer Discovery (90 minutes)**
-- Define business model canvas identifying customer segments, value propositions, channels, and revenue streams with underlying assumptions
-- Conduct customer discovery including customer interviews, surveys, and market research validating problem existence and customer pain points
-- Create customer persona and market sizing analysis ensuring addressable market opportunity and customer accessibility
-- Develop initial value proposition hypotheses aligned with identified customer needs and competitive positioning
+### The Mom Test (Rob Fitzpatrick, 2013)
+Interview so that even your mother could not lie to you.
+- Talk about their life, not your idea.
+- Ask about specific past events ("When did this last happen? What did you do? What did it cost?"), not hypotheticals ("Would you use…?").
+- Talk less, listen more.
+- Ignore compliments, fluff ("I usually…", "I would…") and feature requests; dig for the underlying problem.
+- End with a commitment or advancement request (time, reputation or money: a pilot, an introduction, a deposit). No commitment means the meeting gave you no signal.
+- Get informed consent before recording; follow GDPR (or local law) for notes and personal data; offer fair, non-coercive incentives.
 
-**Phase 2: MVP Design and Build Process (120 minutes)**
-- Design minimum viable product focusing on core value delivery and learning objectives rather than feature completeness
-- Implement rapid development approach using existing tools, platforms, and technologies minimising development time and cost
-- Create customer feedback collection mechanisms including analytics, surveys, and interview protocols
-- Establish success metrics and learning objectives for MVP including customer acquisition, engagement, and retention goals
+### MVP types: choose by the riskiest assumption
 
-**Phase 3: Testing, Learning, and Iteration (90 minutes)**
-- Deploy MVP to target customer segments and collect quantitative and qualitative feedback on user behaviour and preferences
-- Analyse customer feedback and usage data identifying patterns, preferences, and areas for improvement or pivot consideration
-- Make validated learning-based decisions including feature enhancement, business model adjustments, or fundamental pivots
-- Plan subsequent iteration cycles incorporating learning insights and advancing toward product-market fit achievement
+| MVP type | What it is | Tests | Example and caveat |
+|---|---|---|---|
+| **Customer interviews (no product)** | Problem interviews using The Mom Test | Problem existence, current alternatives | Cheapest; tests the problem, not demand for your solution |
+| **Smoke test / landing page** | A page or video describing the product, with a sign-up or pre-order | Demand and message | Dropbox's explainer video (cited by Ries). Sign-ups are weak evidence; pre-payments are strong |
+| **Fake door** | A button or menu item for a feature that does not exist yet; clicks are counted | Interest in a specific feature inside an existing product | Ethics: tell the user straight away that it is not available yet and why; never take payment or data you cannot honour; limit exposure; check consumer-protection and dark-pattern rules; avoid it in sensitive contexts (health, finance, children) |
+| **Concierge** | The service is delivered manually and openly by the team to a few customers | Value and workflow, before automation | Food on the Table (Ries). Does not test scale or unit economics |
+| **Wizard of Oz** | The customer sees what looks like a working product; humans do the work behind it | Value and usability of an automated experience | Aardvark (Ries). Be transparent about data handling; do not pretend an AI or automated system is making decisions in regulated contexts |
+| **Single-feature MVP** | Build only the one capability tied to the core job | Retention and repeat use | Easy to over-build; set a scope limit |
+| **Pre-sale / letter of intent** | Customers commit money or a signed intent before build | Willingness to pay | Strongest pre-build evidence for B2B |
 
-### Lean Startup Components and Applications
+Rule: if you can learn it without building, do not build.
 
-**Customer Development and Market Validation**
-- **Customer Problem Validation**: Systematic validation of customer problems ensuring genuine market need and willingness to pay for solutions
-- **Solution-Customer Fit Assessment**: Testing solution effectiveness and customer acceptance through MVP deployment and feedback analysis
-- **Market Size and Opportunity Validation**: Validating addressable market size and growth potential through customer analysis and market research
+### Innovation accounting (Ries)
+1. **Establish the baseline:** use an MVP to measure where the business really is on the key metrics (activation, retention, referral, revenue per customer).
+2. **Tune the engine:** run experiments to move those metrics towards the ideal in the business plan.
+3. **Pivot or persevere:** at a pre-agreed date, if the metrics are not moving towards the plan, pivot.
+- Use **actionable metrics** (cohort-based, split-tested, tied to cause and effect), not **vanity metrics** (cumulative sign-ups, page views, downloads).
+- Ries's three A's for a good metric: actionable, accessible, auditable.
+- A common pre-scale check is Sean Ellis's test: if at least 40% of surveyed active users would be "very disappointed" without the product, you may have product–market fit. Treat it as a heuristic, not a law.
 
-**Product Development and Innovation**
-- **Iterative Product Development**: Rapid iterative development cycles incorporating customer feedback and market learning
-- **Feature Testing and Optimisation**: Systematic feature testing including A/B testing and customer preference analysis
-- **Technology and Platform Selection**: Choosing technology platforms enabling rapid development and iteration while maintaining scalability potential
+### Pivot types (Ries)
 
-**Business Model Innovation and Scaling**
-- **Revenue Model Testing**: Experimenting with different revenue models including pricing strategies and monetisation approaches
-- **Distribution Channel Validation**: Testing various customer acquisition and distribution channels for effectiveness and scalability
-- **Partnership and Ecosystem Development**: Validating strategic partnerships and ecosystem relationships supporting business model execution
+| Pivot | Change |
+|---|---|
+| Zoom-in | One feature becomes the whole product |
+| Zoom-out | The whole product becomes one feature of a bigger product |
+| Customer segment | Same problem, different customer |
+| Customer need | Same customer, different problem |
+| Platform | Application becomes a platform, or the reverse |
+| Business architecture | Switch between high-margin, low-volume and low-margin, high-volume |
+| Value capture | Change how you make money |
+| Engine of growth | Switch between sticky, viral and paid growth |
+| Channel | Change how you reach customers |
+| Technology | Same solution, different technology |
 
-## Industry Applications
+### Lean Canvas (Ash Maurya, *Running Lean*)
+A one-page adaptation of the Business Model Canvas for startups: problem, customer segments, unique value proposition, solution, channels, revenue streams, cost structure, key metrics, unfair advantage. Fill problem and segments first; mark every box as assumed or validated.
 
-### Technology Startups and Software Development
-- **Software Product Development**: Apply lean startup methodology to software development including SaaS platforms, mobile applications, and enterprise software
-- **Platform and Marketplace Development**: Use lean approaches for developing two-sided markets and platform businesses including network effect validation
-- **AI and Machine Learning Product Development**: Apply lean methodology to AI product development including algorithm validation and use case testing
+### Experiment design hand-off
+For sample size, statistical power, significance and split-test set-up, hand off to `ab-testing-integration.md` and `hypothesis-testing.md`. Here, settle the hypothesis, metric, success criterion and decision rule before any test runs.
 
-### Corporate Innovation and Intrapreneurship
-- **Corporate Venture Development**: Use lean startup methodology within established corporations for new venture development and innovation projects
-- **Digital Transformation Initiatives**: Apply lean approaches to digital transformation including new digital services and business model innovation
-- **Product Line Extension and Innovation**: Use lean methodology for existing companies developing new products and market expansion
+## Idea-generation moves
 
-### Service Innovation and Business Model Development
-- **Service Design and Delivery Innovation**: Apply lean methodology to service innovation including customer experience design and service delivery optimisation
-- **Consulting and Professional Services**: Use lean approaches for professional service firms developing new service offerings and delivery models
-- **Retail and E-commerce Innovation**: Apply lean methodology to retail innovation including omnichannel strategies and customer experience enhancement
+- **"What is the cheapest way to learn this by Friday?"** Then make it cheaper.
+- **Remove the product.** "Could we deliver this by hand to five customers next week?" (concierge).
+- **Reverse the build.** "What would we need to see in the data to persevere? What is the least we must build to see it?"
+- **Pivot sweep.** Run through the ten pivot types and ask "what would this look like for us?" for each.
+- **Money test.** "What could we ask a customer to pay, sign or commit today?"
+- **Riskiest-assumption ladder.** Order assumptions so each test unlocks the next; do not test growth before value.
+- **Challenge the premise.** "Would a concierge test or ten Mom Test interviews answer this before we build anything? Is this uncertainty really about customers, or about technology, regulation or a partner?"
 
-### Social Innovation and Impact Ventures
-- **Social Enterprise Development**: Use lean startup methodology for social enterprises including impact measurement and sustainable business model development
-- **Nonprofit Innovation and Programme Development**: Apply lean approaches to nonprofit programme development and social impact optimisation
-- **Healthcare and Educational Innovation**: Use lean methodology in healthcare and education including patient experience improvement and learning outcome optimisation
+## Challenge and pitfalls
 
-## Technology Integration
+- **MVP as a small product:** teams build a polished version 1 and call it an MVP. An MVP is an experiment.
+- **No success criterion set in advance:** any result can be read as success afterwards.
+- **Vanity metrics:** cumulative totals and press attention mask flat cohorts.
+- **Pitching in interviews:** compliments and "I would buy that" are not evidence.
+- **Perpetual pivoting or never pivoting:** both come from not setting a pivot-or-persevere date.
+- **Lean as an excuse for poor quality or ethics:** fake doors, Wizard of Oz and dark patterns can harm trust, breach consumer law or misuse personal data. Be transparent.
+- **Ignoring context:** regulated, safety-critical or hardware products cannot iterate in public as software can; use prototypes, simulations and pilots instead.
+- **Red-team question:** "If this experiment succeeds, what decision will we make that we would not make otherwise? If the answer is 'none', why run it?"
 
-### Experimentation and Analytics Platforms
-- **A/B Testing and Optimisation Tools**: Use A/B testing platforms including Optimizely, Google optimise, and VWO for controlled experimentation and optimisation
-- **Customer Analytics and Behaviour Tracking**: Implement comprehensive analytics including Google Analytics, Mixpanel, and customer behaviour tracking tools
-- **Survey and Customer Feedback Platforms**: Use survey tools including Typeform, SurveyMonkey, and customer feedback platforms for structured customer input
+## Output shapes
 
-### Rapid Development and Prototyping Tools
-- **Low-Code and No-Code Development**: Use low-code and no-code platforms enabling rapid MVP development without extensive technical resources
-- **Cloud Infrastructure and Platform Services**: Leverage cloud platforms including AWS, Google Cloud, and Azure for scalable and cost-effective MVP deployment
-- **Collaboration and Project Management**: Use collaboration tools including Slack, Trello, and project management platforms supporting lean development teams
+- **Assumption list** ranked by risk, each with value or growth tag and evidence level.
+- **Experiment board:** hypothesis, MVP type, metric, success criterion, sample, date, result, decision (persevere, pivot or stop).
+- **Lean Canvas** with assumed and validated items marked.
+- **Interview guide** with Mom Test questions and the commitment to ask for at the end.
+- **Innovation accounting dashboard:** cohort table of activation, retention and revenue per cohort, against the baseline and the target.
+- **Pivot-or-persevere memo:** what we believed, what we observed, what we learned, what we will do next.
 
-### Customer Development and Communication
-- **Customer Relationship Management (CRM)**: Implement CRM systems tracking customer interactions, feedback, and development throughout validation processes
-- **Communication and Interview Platforms**: Use video conferencing and communication tools for remote customer interviews and feedback collection
-- **Social Media and Community Building**: Leverage social media platforms for customer engagement, community building, and market validation activities
+## Related references
 
-## Performance Measurement
-
-### Validated Learning and Hypothesis Testing
-- **Hypothesis Validation Rate**: Track rate of business hypothesis validation including confirmed and disproven assumptions
-- **Learning Velocity and Cycle Time**: Measure speed of build-measure-learn cycles including time from idea to validated learning
-- **Customer Discovery and Insight Quality**: Assess quality and depth of customer insights generated through lean startup methodology application
-
-### Product Development and Market Progress
-- **MVP Performance and Customer Engagement**: Track MVP performance including user adoption, engagement, and retention metrics
-- **Product-Market Fit Progression**: Monitor progress toward product-market fit including customer satisfaction and willingness to pay indicators
-- **Feature Validation and Adoption**: Track feature validation success and customer adoption of new product features and capabilities
-
-### Business Model Viability and Growth
-- **Revenue and Business Model Validation**: Monitor revenue generation and business model viability through customer acquisition and retention
-- **Customer Acquisition Cost and Lifetime Value**: Track customer acquisition economics including cost efficiency and lifetime value development
-- **Market Traction and Scaling Indicators**: Assess market traction including customer growth, market share, and scaling readiness metrics
-
-## Success Factors
-
-### Customer-Centric Development Approach
-- **Deep Customer Understanding and Empathy**: Maintain genuine customer focus and empathy ensuring solutions address real customer needs and pain points
-- **Continuous Customer Engagement**: Establish ongoing customer relationships enabling continuous feedback and validation throughout development
-- **Market-Driven Decision Making**: Use market feedback and customer insights for strategic decision making rather than internal assumptions
-
-### Experimental Mindset and Learning Orientation
-- **Hypothesis-Driven Thinking**: Develop systematic hypothesis formation and testing capabilities supporting evidence-based decision making
-- **Comfort with Uncertainty and Failure**: Build organisational comfort with experimentation including failed experiments as learning opportunities
-- **Rapid Iteration and Adaptation**: Create capabilities for rapid iteration and adaptation based on market feedback and learning insights
-
-### Lean Resource Management
-- **Resource Efficiency and Waste Minimisation**: Optimise resource utilisation focusing investment on learning and customer value creation
-- **Strategic Outsourcing and Partnership**: Use strategic outsourcing and partnerships reducing internal resource requirements while maintaining learning and control
-- **Scalability Preparation**: Balance lean resource management with preparation for scaling once product-market fit is achieved
-
-## Advanced Features
-
-### AI-Enhanced Lean Startup Analytics
-- **Machine Learning Customer Insight Generation**: Use machine learning for analysing customer feedback and behaviour patterns identifying opportunities and concerns
-- **Predictive Product-Market Fit Modeling**: Implement predictive analytics forecasting product-market fit probability based on early customer adoption patterns
-- **Automated Experimentation and Optimisation**: Create automated systems for A/B testing and optimisation reducing manual experiment management overhead
-
-### Advanced Customer Development and Validation
-- **Behavioral Economics and Customer Psychology**: Apply behavioural economics principles understanding customer decision-making and optimising value proposition design
-- **Network Effect and Platform Strategy**: Use lean methodology for validating network effects and platform strategies including multi-sided market development
-- **Global Market Validation**: Implement lean approaches for global market expansion including cross-cultural validation and localisation testing
-
-### Systematic Innovation and Corporate Application
-- **Innovation Portfolio Management**: Apply lean startup methodology across innovation portfolios managing multiple concurrent experiments and learning initiatives
-- **Intrapreneurship and Corporate Venture**: Create corporate intrapreneurship programmes using lean methodology for internal innovation and venture development
-- **Open Innovation and Ecosystem Collaboration**: Use lean approaches for open innovation including customer co-creation and ecosystem partnership development
-
-The Lean Startup Methodology Brainstorming Skill represents essential capability for reducing innovation risk and maximising learning efficiency in uncertain market conditions. Through systematic application of experimentation and validated learning principles, this skill enhances innovation success rates while minimising resource waste and accelerating time to market for viable business solutions.
+`value-proposition-design.md` · `product.md` · `ab-testing-integration.md` · `hypothesis-testing.md` · `user-research.md` · `innovation-pipeline.md`

@@ -1,153 +1,102 @@
-﻿# Customer Experience Design Brainstorming Skill
+# Customer Experience
 
-## Purpose
+> **Load when:** improving end-to-end customer journeys across channels and teams: journey mapping, service blueprints, moments that matter, voice-of-the-customer (VoC) programmes, CX metrics (NPS, CSAT, CES), closing the loop, the business case for CX, omnichannel service, or Consumer Duty outcomes in UK financial services.
+> **Not for:** screen-level flows, IA and heuristics (→ `user-experience-design.md`), interface consistency (→ `user-interface-design.md`), planning interviews and usability tests (→ `user-research.md`), online conversion and retention tactics (→ `e-commerce-growth.md`), the value proposition itself (→ `value-proposition-design.md`).
+> **Boundary:** Consumer Duty and complaints rules are regulatory; treat notes here as orientation and point regulated firms to compliance.
 
-The Customer Experience Design Brainstorming Skill specialises in comprehensive customer journey orchestration, experience optimisation, and human-centered design methodology. This skill empowers strategic thinking through systematic customer insight integration, experience touchpoint design, and delivery of exceptional customer value across all interaction points and channels.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time; skip any already answered.
 
-### Customer Journey Design and Optimisation
-- **End-to-End Journey Mapping**: Create comprehensive customer journey maps spanning all touchpoints from initial awareness through post-purchase advocacy
-- **Experience Moment Analysis**: Identify and optimise critical experience moments that significantly impact customer satisfaction and loyalty
-- **Multi-Channel Experience Orchestration**: Design seamless experiences across digital and physical channels ensuring consistency and continuity
+1. **Which journey, for which segment?** "The customer experience" is too big; pick one, e.g. "a small-business customer disputing a bill".
+2. **Where do customers drop out, complain or call most?** Top contact reasons, complaint categories, churn reasons, repeat contacts.
+3. **What data exists?** Survey scores and verbatims, contact-centre logs, call recordings, reviews, operational data (wait times, first-contact resolution).
+4. **Who owns the journey end to end?** Usually nobody; journeys cross marketing, product, operations and service.
+5. **What is the economic question?** Retention, cost-to-serve, acquisition through referral, or regulatory risk.
+6. **What constraints sit behind the front stage?** Legacy systems, policies, outsourced partners, regulation.
 
-### Human-Centered Design Integration
-- **Customer Insight and Empathy Development**: Develop deep understanding of customer needs, motivations, emotions, and behavioral patterns
-- **User Experience Research Methodology**: Conduct comprehensive user research including interviews, observations, testing, and behavioral analysis
-- **Design Thinking Application**: Apply design thinking methodology for innovative customer experience solution development
+## Frameworks and tools
 
-### Experience Measurement and Optimisation Framework
-- **Customer Experience Metrics Integration**: Implement comprehensive measurement systems tracking experience quality across all customer journey stages
-- **Feedback Loop and Learning Systems**: Create systematic feedback collection and analysis for continuous experience improvement
-- **Predictive Experience Analytics**: Use data analytics and machine learning for predicting customer experience outcomes and optimising delivery
+### Journey map vs service blueprint: choose the right one
 
-## Implementation Framework
+| | Customer journey map | Service blueprint |
+|---|---|---|
+| Question | What does the customer go through and feel? | What does the organisation do to deliver it? |
+| Rows | Stages · customer actions · touchpoints and channels · thoughts and feelings · pain points · opportunities | Physical evidence · customer actions · *line of interaction* · frontstage staff actions · *line of visibility* · backstage actions · *line of internal interaction* · support processes and systems |
+| Origin | Service design practice | G. Lynn Shostack (HBR, 1984); extended by Bitner, Ostrom and Morgan (2008) |
+| Use when | Building empathy, finding pain points, aligning on the problem | Diagnosing why a pain point happens, designing the fix, costing it |
 
-### Customer Experience Design Process
+How to run: pick one journey and persona; map the **current** state from evidence (research, data, call listening), not workshop memory; mark pain points with frequency and severity; then blueprint the two or three worst moments to find the backstage cause (a policy, handoff, system or missing data). Map the future state only after that.
 
-**Phase 1: Customer Understanding and Research (90 minutes)**
-- Conduct comprehensive customer research including interviews, surveys, and behavioral observation
-- Develop detailed customer personas and segment-specific experience requirements
-- Map current customer journey including all touchpoints, pain points, and opportunity areas
-- Analyse customer feedback, satisfaction data, and experience performance metrics
+### Moments that matter
+- **Moments of truth** (Jan Carlzon, SAS): brief contacts that shape the whole relationship. Find them by asking where emotion and stakes peak (first bill, claim, failed delivery, bereavement).
+- **Peak–end rule** (Kahneman and colleagues): people judge experiences largely by the most intense moment and the end. Fix the worst peak and design a good ending before polishing averages.
+- **Service recovery:** a well-handled failure can restore loyalty, but do not rely on the "service recovery paradox"; the evidence is mixed and it does not survive repeated failures.
 
-**Phase 2: Experience Vision and Design (120 minutes)**
-- Define customer experience vision and design principles aligned with business strategy
-- Design optimal customer journey including improved touchpoints and new experience innovations
-- Create experience prototypes and test concepts with target customers
-- Design service delivery systems and operational processes supporting experience vision
+### CX metrics, with critiques
 
-**Phase 3: Implementation and Continuous Improvement (90 minutes)**
-- Implement customer experience improvements across all touchpoints and channels
-- Train staff and develop capabilities required for exceptional experience delivery
-- Establish ongoing customer feedback collection and analysis systems
-- Create continuous improvement processes for experience optimisation
+| Metric | Question and calculation | Use for | Critiques |
+|---|---|---|---|
+| **NPS** (Fred Reichheld, Bain, HBR 2003) | "How likely are you to recommend…?" 0–10; % promoters (9–10) − % detractors (0–6) | Relationship tracking, benchmark against own history | Weak predictive evidence versus other measures (Keiningham et al., 2007); discards information by bucketing; volatile with small samples; easily gamed when tied to pay; cultural differences in scale use. Never make it the only metric |
+| **CSAT** | "How satisfied were you with…?" usually 1–5; % 4–5 | Transaction or touchpoint feedback | Measures the moment, not loyalty; response bias toward extremes |
+| **CES** (Dixon, Freeman and Toman, "Stop Trying to Delight Your Customers", HBR 2010; CEB) | "The company made it easy for me to handle my issue" agree scale | Service interactions; effort predicts disloyalty better than delight | Narrow scope; wording versions vary, so compare like with like |
+| **Operational** | First-contact resolution, repeat contact rate, time to resolution, complaint volumes | The causes behind the scores | Gameable if targeted (e.g. closing tickets early) |
 
-### Experience Design Application Areas
+Rule: pair one perception metric with the operational metrics that drive it, and analyse verbatims, not just scores.
 
-**Digital Experience Design**
-- **Website and Application User Experience**: Design intuitive, engaging digital interfaces that guide customers smoothly through desired actions
-- **E-commerce Experience Optimisation**: Create seamless online shopping experiences that reduce friction and increase conversion rates
-- **Digital Customer Service**: Design efficient, helpful digital customer service channels including chatbots, self-service, and online support
+### VoC programme and closing the loop
+1. **Listen** across sources: relationship and transactional surveys, complaints, contact reasons, reviews, social, frontline staff.
+2. **Analyse:** tag verbatims by driver; quantify driver impact on the outcome (key driver analysis) rather than ranking by volume alone.
+3. **Inner loop:** follow up individual detractors or complainants within a set time (e.g. 48 hours), by someone empowered to fix the case.
+4. **Outer loop:** fix root causes; give each systemic issue an owner, a business case and a due date; review monthly.
+5. **Tell customers and staff what changed.**
+A VoC programme that only reports scores is a survey, not a programme.
 
-**Physical Experience Design**
-- **Retail Environment Design**: Create physical retail environments that enhance customer engagement and support purchase decisions
-- **Service Delivery Experience**: Design face-to-face service interactions that create positive emotional connections with customers
-- **Product Unboxing and Usage**: Design Product packaging and initial usage experiences that create positive first impressions and ongoing satisfaction
+### CX economics
+- Link to money through: retention and churn (revenue at risk per segment), share of wallet, cost-to-serve (calls caused by failure, often called failure demand, John Seddon), and referral.
+- Use your own data: compare behaviour of customers who had a bad versus good experience on the same journey (cohort analysis). Treat vendor-published "CX ROI" multiples as marketing, not evidence.
+- Remove failure demand first; it raises satisfaction and cuts cost at once.
 
-**Omnichannel Experience Integration**
-- **Cross-Channel Consistency**: Ensure consistent brand experience and service quality across all customer interaction channels
-- **Channel Transition Optimisation**: Design smooth transitions as customers move between different channels and touchpoints
-- **Integrated Customer Data**: Use unified customer data to provide personalised experiences regardless of interaction channel
+### Omnichannel
+- Map which channels each journey uses and where customers switch (web → chat → phone). Each switch is a cost and a pain point; ask why it happened.
+- Requirements: shared customer context across channels (no re-telling), consistent policies, channel choice for the customer, an assisted route for people who cannot or will not use digital.
+- Measure the journey, not the channel: a cheap chatbot that pushes calls to a costlier channel is a cost shift, not a saving.
 
-## Industry Applications
+### UK Consumer Duty (FCA, financial services)
+- In force from 31 July 2023 (open products) and 31 July 2024 (closed products); FCA Principle 12 and PRIN 2A. Firms must act to deliver good outcomes for retail customers.
+- Four outcomes: **products and services**, **price and value**, **consumer understanding**, **consumer support**. Cross-cutting rules: act in good faith, avoid foreseeable harm, enable customers to pursue their financial objectives.
+- CX implications: no sludge (it must be as easy to leave, switch or complain as to buy), test communications for understanding, monitor outcomes by customer group including customers with characteristics of vulnerability, and evidence it to the board.
+- The FCA has published reviews of firms' outcomes monitoring (July 2026) and consumer understanding (March 2026) and is consulting on scope changes; flag that guidance is evolving.
+- Outside UK financial services, similar pressure comes from the DMCC Act 2024 (CMA direct enforcement since April 2025) and EU consumer law.
 
-### Retail and E-commerce
-- **Shopping Experience Innovation**: Design innovative retail experiences that differentiate brands and increase customer engagement
-- **Customer Acquisition and Retention**: Create experiences that attract new customers and encourage repeat purchases and loyalty
-- **Product Discovery and Selection**: Design intuitive product discovery and comparison experiences that support customer decision-making
+## Idea-generation moves
 
-### Financial Services
-- **Banking Experience Modernisation**: Design modern, user-friendly banking experiences that simplify financial management and transactions
-- **Investment and Wealth Management**: Create sophisticated yet accessible experiences for investment and financial planning services
-- **Insurance Customer Experience**: Design clear, supportive insurance experiences that reduce complexity and increase customer confidence
+- **"Fix the worst moment first."** Rank pain points by severity × frequency and blueprint the top one.
+- **"Why did they contact us?"** Every contact reason is a design brief; ask which contacts should not exist.
+- **"Design the ending."** What is the last thing the customer sees in each journey, and could it be better?
+- **"Make leaving easy."** Redesigning cancellation for ease often surfaces retention ideas that are not obstruction.
+- **"Walk it yourself."** Mystery-shop your own journey, including the phone line, on a bad day.
+- **"Frontline first."** Ask staff which rules they break to help customers; those are your policy fixes.
+- **Kano sort** of proposed improvements: basic expectations, performance factors and delighters (Noriaki Kano). Fix basics before adding delight.
 
-### Healthcare Sector
-- **Patient Experience Design**: Create healthcare experiences that reduce patient anxiety and improve treatment adherence and outcomes
-- **Digital Health Platform**: Design user-friendly digital health platforms that improve access to care and health management
-- **Healthcare Service Access**: Simplify healthcare service access and navigation for improved patient satisfaction and outcomes
+## Challenge and pitfalls
 
-### Technology and Software
-- **Software User Experience**: Design intuitive software interfaces that increase user adoption and reduce training requirements
-- **Customer Onboarding Experience**: Create smooth onboarding experiences that help customers quickly achieve value from technology products
-- **Technical Support Experience**: Design efficient technical support experiences that quickly resolve issues and maintain customer satisfaction
+- **Challenge the premise:** is this a CX problem or a product, pricing or policy problem? A friendlier script will not fix a bill nobody can understand.
+- **Mapping the ideal journey.** Maps built from process documents show how it should work, not how it does.
+- **NPS as the strategy.** Chasing the score invites gaming; chase the drivers.
+- **Frontstage fixes that break the back office.** Blueprint the change before launching it.
+- **Survey fatigue and bias.** Survey only after meaningful interactions; watch for who does not respond.
+- **Delight over effort.** Most loyalty gains come from removing effort and failure, not adding surprises.
+- **Red-team question:** "Which customers are getting a worse outcome than average, and would we know?"
 
-## Technology Integration
+## Output shapes
 
-### Experience Analytics and Measurement
-- **Customer Journey Analytics**: Use advanced analytics to track customer behaviour and experience quality across all touchpoints
-- **Real-time Experience Monitoring**: Implement systems for monitoring customer experience quality in real-time and identifying improvement opportunities
-- **Predictive Experience Modeling**: Use machine learning for predicting customer experience outcomes and optimising experience design
+- **Journey map table:** stages as columns; rows for actions, touchpoints, thoughts and feelings, pain points (severity × frequency), opportunities.
+- **Service blueprint:** rows and lines as above, or a Mermaid `flowchart` with swimlane subgraphs (customer, frontstage, backstage, support).
+- **Metrics scorecard:** perception metric, operational drivers, target, owner, review cadence.
+- **Closed-loop issue log:** issue, driver, volume, revenue or cost at stake, owner, fix, status, customer communication.
+- **Consumer Duty outcome map:** outcome × journey × evidence × customer group × gap.
 
-### Personalisation and Customisation Technologies
-- **AI-Powered Personalisation**: Use artificial intelligence for delivering personalised experiences based on customer preferences and behaviour
-- **Dynamic Content and Interface**: Create digital experiences that adapt content and interface based on customer needs and context
-- **Recommendation Systems**: Implement intelligent recommendation systems that help customers discover relevant products and services
+## Related references
 
-### Omnichannel Experience Platforms
-- **Customer Data Integration**: Create unified customer data platforms enabling consistent personalised experiences across all channels
-- **Communication Management**: Implement systems for managing customer communications across multiple channels while maintaining context and continuity
-- **Experience Orchestration Tools**: Use technology platforms for orchestrating complex customer experiences across multiple touchpoints and systems
-
-## Performance Measurement
-
-### Customer Satisfaction and Loyalty Metrics
-- **Net Promoter Score (NPS)**: Track customer willingness to recommend and overall satisfaction with experience quality
-- **Customer Satisfaction (CSAT)**: measure satisfaction with specific experience touchpoints and overall customer journey
-- **Customer Effort Score (CES)**: Assess ease of customer interactions and reduction in customer effort required
-
-### Experience Quality and Effectiveness
-- **Experience Consistency Measurement**: Track consistency of experience quality across different channels and touchpoints
-- **Journey Completion Rates**: Measure success of customers in completing desired journeys and achieving their objectives
-- **Experience Moment Analysis**: Track customer sentiment and satisfaction at critical experience moments and touchpoints
-
-### Business Impact and Value Creation
-- **Customer Lifetime Value**: Measure impact of experience improvements on customer lifetime value and revenue
-- **Customer Acquisition Cost**: Track improvement in customer acquisition efficiency through enhanced experience design
-- **Revenue Attribution**: Assess revenue impact directly attributable to customer experience improvements and innovations
-
-## Success Factors
-
-### Customer-Centric Culture and Mindset
-- **Customer Empathy Development**: Foster organisation-wide empathy and understanding for customer needs and perspectives
-- **Customer-First Decision Making**: Ensure all strategic and operational decisions consider customer experience impact
-- **Customer Feedback Integration**: Create strong mechanisms for collecting, sharing, and acting on customer feedback throughout the organisation
-
-### Design Thinking and Innovation Culture
-- **Human-Centered Design Adoption**: embed human-centered design principles in all experience development and improvement efforts
-- **Rapid Prototyping and Testing**: Foster culture of rapid experimentation and testing for experience innovation
-- **Cross-functional Collaboration**: Encourage collaboration across different functions for comprehensive experience design
-
-### Experience Delivery Excellence
-- **Staff Training and Development**: Ensure all customer-facing staff are trained and empowered to deliver exceptional experiences
-- **Process Design and Optimisation**: Design operational processes that consistently support exceptional experience delivery
-- **Technology Infrastructure**: Maintain technology infrastructure that reliably supports exceptional digital and omnichannel experiences
-
-## Advanced Features
-
-### Predictive Experience Design
-- **Customer Need Anticipation**: Use predictive analytics for anticipating customer needs and proactively addressing them
-- **Experience Outcome Prediction**: Predict likely customer experience outcomes and optimise designs for positive results
-- **Behavioral Pattern Recognition**: Use AI for recognising customer behavioral patterns and adapting experiences accordingly
-
-### Emotional Experience Design
-- **Emotional Journey Mapping**: Map emotional highs and lows throughout customer journey and design for positive emotional outcomes
-- **Sentiment Analysis Integration**: Use real-time sentiment analysis for understanding customer emotional state and adapting experiences
-- **Experience Memory Creation**: Design experiences that create positive, memorable moments that enhance customer loyalty
-
-### Adaptive and Learning Experience Systems
-- **Real-time Experience Adaptation**: Create experience systems that adapt in real-time based on customer behaviour and feedback
-- **Continuous Learning Integration**: Implement systems that continuously learn from customer interactions and improve experience delivery
-- **Personalised Experience Evolution**: Create experiences that evolve and improve based on individual customer preferences and history
-
-The Customer Experience Design Brainstorming Skill represents essential capability for competitive advantage in customer-focused markets, enabling organisations to create distinctive, valuable experiences that drive customer satisfaction, loyalty, and business growth. Through systematic application of human-centered design and experience optimisation, this skill transforms customer relationships and creates sustainable competitive differentiation.
+`user-experience-design.md` · `user-research.md` · `value-proposition-design.md` · `e-commerce-growth.md` · `mermaid-diagrams.md`

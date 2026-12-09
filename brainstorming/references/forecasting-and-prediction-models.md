@@ -1,153 +1,109 @@
-﻿# Forecasting and Prediction Models Brainstorming Skill
+# Forecasting and Prediction Models
 
-## Purpose
+> **Load when:** producing or improving a forecast: demand, revenue, volumes, staffing, prices or one-off events. Covers choosing a method, baselines, statistical, ML and judgemental forecasting, prediction intervals, accuracy metrics, calibration and forecast value added.
+> **Not for:** exploratory futures where probabilities are not meaningful (→ `scenario-modelling.md`, `strategic-foresight.md`), stressing a financial model against adverse cases (→ `financial-modelling-stress-testing.md`), updating beliefs about a strategy as evidence arrives (→ `bayesian-strategy-updating.md`), designing experiments to test a hypothesis (→ `hypothesis-testing.md`), running ML models in production (→ `machine-learning-operations.md`).
+> **Boundary:** forecasts that drive decisions about individuals (credit, hiring, insurance pricing, policing) raise discrimination and data-protection duties (UK GDPR/GDPR Art. 22, EU AI Act high-risk categories); flag them and route to legal review.
 
-The Forecasting and Prediction Models Brainstorming Skill specialises in future trend analysis, predictive analytics, and systematic forecasting methodologies for strategic planning and decision making. This skill empowers strategic thinking through systematic trend identification, quantitative prediction modelling, and the creation of robust forecasting frameworks that enable informed future planning and risk-adjusted decision making across various business domains and time horizons.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time; skip any already answered.
 
-### Predictive Analytics and Statistical Modelling
-- **Time Series Analysis and Forecasting**: Implement sophisticated time series analysis including trend decomposition, seasonality analysis, and advanced forecasting algorithms
-- **Econometric and Statistical Modelling**: Create econometric models incorporating multiple variables, causal relationships, and statistical significance testing
-- **Machine Learning Prediction Models**: Develop machine learning models including regression, classification, and ensemble methods for complex prediction challenges
+1. **What decision will this forecast change, and by when?** No decision, no forecast. The decision sets the horizon, granularity and acceptable error.
+2. **What does being wrong cost, in each direction?** Over-forecasting stock costs write-offs; under-forecasting costs lost sales or service failures. Asymmetric costs mean you want a quantile, not the mean.
+3. **How much history, at what frequency, and what changed?** Structural breaks (COVID-19, a price change, a new channel, a definition change) can make old data misleading.
+4. **Is this a repeating series or a one-off event?** Repeating series suit statistical models; one-offs ("will the regulator approve by Q3?") need judgemental forecasting and base rates.
+5. **What is the current method, and how accurate has it been?** If nobody has measured it, measure it before changing it.
+6. **Who adjusts the forecast after the model, and why?** Overrides are where value is added or lost.
 
-### Scenario Planning and Future Analysis
-- **Multi-Scenario Forecasting**: Create multiple forecasting scenarios incorporating different assumptions and uncertain variables affecting future outcomes
-- **Probabilistic Forecasting and Uncertainty Quantification**: Implement probabilistic approaches providing prediction intervals and uncertainty estimates rather than point predictions
-- **Cross-Impact Analysis and System Dynamics**: Model complex interactions between multiple variables and feedback loops affecting forecasting accuracy
+## Frameworks and tools
 
-### Business Intelligence and Strategic Forecasting
-- **Market and Demand Forecasting**: Develop comprehensive market forecasting including demand prediction, market size estimation, and competitive dynamics analysis
-- **Financial and Performance Forecasting**: Create integrated financial forecasts including revenue, costs, profitability, and key performance indicator projections
-- **Risk and Opportunity Forecasting**: Implement risk-adjusted forecasting identifying potential upsides and downsides affecting strategic planning and investment decisions
+### The forecasting process
+Define the decision and target → gather data and context → **set a naive baseline** → fit candidate methods → evaluate on held-out data with time-series cross-validation (rolling origin) → produce **probabilistic** output → apply documented judgement → record the forecast → score it against actuals → learn. Hyndman & Athanasopoulos, *Forecasting: Principles and Practice* (free at OTexts: 3rd edition in R, fpp3; Python edition built on Nixtla's libraries, online 2025, in print 2026) is the standard practical text for this loop.
 
-## Implementation Framework
+### Baselines first
+Every model must beat these on your data, or it is not earning its complexity:
+- **Naive:** next value = last value.
+- **Seasonal naive:** next value = same period last season.
+- **Mean or drift:** the historical average, or a straight line from first to last.
+The Makridakis competitions (M3, M4 2018, M5 2020) repeatedly found simple methods and combinations hard to beat. In M5, tree-based ML (LightGBM) won on accuracy for large hierarchical retail data.
 
-### Forecasting and Prediction Development Process
+### Method chooser
+| Situation | Start with | Watch for |
+|---|---|---|
+| Short history, few series | Naive, seasonal naive, ETS | Over-fitting anything complex |
+| Clear trend and seasonality | **ETS** (exponential smoothing, state-space) or **ARIMA** (auto-selected) | Structural breaks; check residuals |
+| Many related series (SKUs, stores) | Global ML models (gradient boosting) with lag and calendar features; hierarchical reconciliation (e.g. MinT) so totals add up | Leakage from future information in features |
+| Intermittent demand (many zeros) | Croston-type methods, or forecast probabilities of demand | MAPE is meaningless here |
+| Known drivers (price, promotions, weather) | Regression or dynamic regression with ARIMA errors | You must forecast the drivers too |
+| Daily data with holidays, business users | **Prophet** is easy to explain, but the project is largely in maintenance mode and often fails to beat tuned ETS/ARIMA; benchmark it | Treating its defaults as validated |
+| Little or no data | Time-series foundation models (e.g. TimesFM, Chronos, Moirai) zero-shot, or judgement plus base rates | Unproven on your series; always compare with baselines |
+| One-off event | Judgemental forecasting (below) | Inside-view optimism |
 
-**Phase 1: Data Foundation and Model Selection (120 minutes)**
-- Conduct comprehensive data analysis including data quality assessment, historical trend identification, and statistical characteristics evaluation
-- Select appropriate forecasting methodologies based on data characteristics, prediction horizon, and accuracy requirements
-- Identify external variables and leading indicators potentially affecting forecasting accuracy and model performance
-- Establish baseline forecasting performance using simple models as comparison benchmarks for more sophisticated approaches
+### Probabilistic forecasts and prediction intervals
+- Give a range with a stated coverage ("80% interval: 9,400–11,800") or quantiles (P10, P50, P90), not a single number.
+- Choose the quantile from cost asymmetry: if a stock-out costs three times an excess unit, plan to roughly the P75 (newsvendor critical ratio = 3/(3+1)).
+- Check **interval coverage**: an 80% interval should contain the actual about 80% of the time. Most intervals are too narrow, because they ignore parameter and model uncertainty.
+- Fan charts communicate widening uncertainty with horizon.
 
-**Phase 2: Model Development and Validation (150 minutes)**
-- Develop forecasting models using selected methodologies including parameter estimation, model calibration, and performance optimisation
-- Implement cross-validation and backtesting procedures assessing model accuracy across different time periods and market conditions
-- Create ensemble forecasting approaches combining multiple models and methodologies for improved prediction accuracy and robustness
-- Establish confidence intervals and uncertainty estimates providing realistic assessment of prediction reliability
+### Accuracy metrics
+| Metric | Use | Pitfall |
+|---|---|---|
+| **MAE** | Scale-dependent, robust, targets the median | Cannot compare across series of different scales |
+| **RMSE** | Penalises large errors, targets the mean | Dominated by outliers |
+| **MAPE** | Familiar to executives | Undefined at zero, explodes near zero, penalises over-forecasts more than under-forecasts, so it rewards under-forecasting |
+| **MASE** (Hyndman & Koehler, 2006) | Scale-free; < 1 means better than the in-sample naive method | Less intuitive; explain the benchmark |
+| **Bias** (mean error) | Detects systematic over or under-forecasting | Can be zero while errors are huge |
+| **Pinball loss / CRPS** | Scores quantile and full-distribution forecasts | Requires probabilistic output |
 
-**Phase 3: Implementation and Continuous Improvement (90 minutes)**
-- Deploy forecasting models in operational decision-making systems with appropriate automation and human oversight
-- Create monitoring and feedback systems tracking forecasting accuracy and identifying model degradation or performance issues
-- Implement continuous improvement processes incorporating new data, market changes, and methodological advances
-- Design communication and visualisation systems presenting forecasting results effectively to different stakeholder groups
+Report bias and one scale-free accuracy measure, both against the naive baseline.
 
-### Forecasting Categories and Techniques
+### Judgemental forecasting and superforecasting
+Based on Tetlock's Good Judgment Project (IARPA forecasting tournaments) and Tetlock & Gardner, *Superforecasting* (2015):
+1. **Outside view first (reference class forecasting).** Find the base rate in a set of comparable cases ("How often do similar IT projects finish on budget?"). Grounded in Kahneman and Tversky's planning-fallacy work and applied to projects by Flyvbjerg; the UK Green Book's optimism-bias adjustments follow the same logic.
+2. **Then the inside view.** Adjust the base rate for specifics of this case, modestly.
+3. **Decompose (Fermi-ise).** Break the question into estimable parts.
+4. **Use precise probabilities** (65%, not "likely"), and record them.
+5. **Update incrementally** as news arrives; avoid both under and over-reaction.
+6. **Aggregate** independent forecasts from several people; averaging usually beats most individuals.
+Write questions that resolve unambiguously: "Will X happen by date Y, as reported by source Z?"
 
-**Statistical and Econometric Forecasting**
-- **ARIMA and Exponential Smoothing**: Use classical time series models including ARIMA, exponential smoothing, and state space models
-- **Vector Autoregression and Cointegration**: Implement multivariate time series models capturing relationships between multiple forecasted variables
-- **Causal and Econometric Models**: Create structural econometric models incorporating economic theory and causal relationships
+### Calibration and Brier scores
+- **Brier score** (Brier, 1950) = mean of (forecast probability − outcome)², outcome 1 or 0. 0 is perfect; always saying 50% on binary questions scores 0.25.
+- **Calibration:** of all events you called 70%, about 70% should happen. Plot a reliability diagram once you have 30+ resolved forecasts.
+- Keep a **forecast log** (question, date, probability, rationale, resolution) so people and methods can be scored.
 
-**Machine Learning and Advanced Analytics**
-- **Neural Networks and Deep Learning**: Use neural networks including recurrent neural networks and transformer models for complex pattern recognition
-- **Random Forest and Gradient Boosting**: Implement ensemble machine learning methods for robust prediction across different data characteristics
-- **Support Vector Machines and Kernel Methods**: Use kernel methods and non-parametric approaches for non-linear pattern recognition
+### Forecast value added (FVA)
+Michael Gilliland's FVA analysis: measure the accuracy at each step of the process (naive → statistical model → analyst override → consensus meeting) and compare. Any step that does not improve accuracy over the previous one is waste or bias, often from targets leaking into forecasts. Keep **forecast** (what we think will happen), **target** (what we want) and **plan** (what we will do) separate.
 
-**Judgmental and Hybrid Forecasting**
-- **Delphi and Expert Opinion Integration**: Incorporate expert judgement and qualitative insights through structured methods including Delphi panels
-- **Cross-Impact and Morphological Analysis**: Use structured approaches for exploring interdependencies and alternative future scenarios
-- **Combined Forecasting and Model Averaging**: Create hybrid approaches combining statistical models with expert judgement and qualitative insights
+## Idea-generation moves
 
-## Industry Applications
+- **"Beat the naive."** Before discussing models, compute seasonal-naive error. It reframes every later claim.
+- **"What is the reference class?"** List three possible reference classes and see how different their base rates are.
+- **Pre-mortem the forecast.** "It is a year later and the forecast was badly wrong. Why?" Each answer is a driver to monitor or an interval to widen.
+- **Flip the loss.** "Would you rather be 10% over or 10% under?" The answer picks the quantile.
+- **Leading indicators.** "What do we see 4–12 weeks before demand moves?" (pipeline, web traffic, permits, search volume).
+- **Forecast the forecastability.** Some series are noise; invest in responsiveness (shorter lead times, buffers) instead of accuracy.
 
-### Financial Services and Investment
-- **Market Forecasting and Investment Strategy**: Develop sophisticated forecasting for equity markets, interest rates, and economic indicators supporting investment decisions
-- **Credit Risk and Default Prediction**: Create predictive models for customer default probability, credit portfolio performance, and regulatory capital requirements
-- **Regulatory and Compliance Forecasting**: Forecast regulatory changes, compliance costs, and regulatory capital requirements affecting financial planning
+## Challenge and pitfalls
 
-### Technology and Software
-- **Technology Adoption and Market Growth**: Forecast technology adoption rates, market growth, and competitive dynamics in technology markets
-- **Customer Growth and Churn Prediction**: Predict customer acquisition, retention, and lifetime value supporting marketing and business development strategies
-- **Infrastructure and Capacity Planning**: Forecast technology infrastructure requirements including storage, computing, and network capacity needs
+- **Challenge the premise:** "Do you need a better forecast, or a decision that is robust to a bad one?" Shorter lead times or flexible capacity may beat any model.
+- **No baseline.** Claims of "92% accuracy" mean nothing without the naive comparison and the metric's definition.
+- **In-sample evaluation.** Fit statistics on training data overstate accuracy; use rolling-origin out-of-sample tests.
+- **Leakage.** Features that would not be known at forecast time (final sales, revised data).
+- **Point forecasts treated as certain.** Plans built on P50 fail about half the time.
+- **Targets disguised as forecasts.** Sales optimism or sandbagging; FVA exposes it.
+- **Overfitting to the last shock.** Models retuned after every surprise chase noise.
+- **Red-team question:** "If our forecast and the naive forecast disagreed sharply next quarter, which would you bet your bonus on, and why?"
 
-### Manufacturing and Supply Chain
-- **Demand Forecasting and Production Planning**: Create sophisticated demand forecasts supporting production planning, inventory management, and supply chain optimisation
-- **Supply Chain Risk and Disruption Prediction**: Predict supply chain disruptions, supplier performance, and logistics challenges affecting operations
-- **Quality and Maintenance Forecasting**: Forecast equipment maintenance requirements, quality issues, and operational performance across manufacturing operations
+## Output shapes
 
-### Healthcare and Pharmaceuticals
-- **Epidemiological and Public Health Forecasting**: Develop forecasting models for disease prevalence, public health trends, and healthcare resource requirements
-- **Drug Development and Regulatory Timeline Prediction**: Forecast drug development timelines, regulatory approval probability, and market launch success
-- **Healthcare Cost and Utilisation Forecasting**: Predict healthcare costs, resource utilisation, and demographic health trends affecting healthcare planning
+- **Forecast table:** period, P10, P50, P90, method, baseline, key assumptions.
+- **Fan chart** of history and forecast intervals.
+- **Accuracy scorecard:** method × MASE, bias, interval coverage, vs naive.
+- **FVA waterfall:** accuracy at each process step.
+- **Forecast log** for judgemental questions: question, resolution criteria, date, probability, rationale, outcome, Brier score.
+- **Driver tree** (Mermaid) from target to forecastable components and leading indicators.
 
-## Technology Integration
+## Related references
 
-### Advanced Analytics and Modelling Platforms
-- **Statistical Software and Programming**: Use advanced statistical software including R, Python, SAS, and STATA for sophisticated forecasting model development
-- **Machine Learning and AI Platforms**: Implement machine learning platforms including TensorFlow, scikit-learn, and cloud-based machine learning services
-- **Time Series and Forecasting Specialised Software**: Use specialised forecasting software including Forecast Pro, SAS Forecast Studio, and niche forecasting platforms
-
-### Data Management and Integration
-- **Big Data and Real-Time Analytics**: Integrate big data and real-time data sources enhancing forecasting accuracy and enabling real-time prediction updates
-- **Data Visualisation and Dashboard Systems**: Create comprehensive dashboards and visualisation systems presenting forecasting results and uncertainty estimates effectively
-- **Cloud Computing and Scalable Infrastructure**: Use cloud computing for scalable forecasting infrastructure supporting large-scale prediction and model ensembles
-
-### Automated Forecasting and Monitoring
-- **Automated Model Selection and Tuning**: Implement automated systems selecting optimal forecasting methods and tuning model parameters based on data characteristics
-- **Real-Time Forecast Updating**: Create systems automatically updating forecasts based on new data and changing market conditions
-- **Forecast Accuracy Monitoring and Alerting**: Implement monitoring systems tracking forecast accuracy and alerting when model performance degradation occurs
-
-## Performance Measurement
-
-### Forecasting Accuracy and Reliability
-- **Mean Absolute Error and Root Mean Square Error**: Track traditional forecasting accuracy metrics comparing predicted values with actual outcomes
-- **Directional Accuracy and Sign Prediction**: Assess ability to predict direction of change and turning points in addition to magnitude prediction
-- **Prediction Interval Coverage and Reliability**: Monitor reliability of uncertainty estimates and prediction intervals compared with actual outcome distributions
-
-### Business Value and Decision Impact
-- **Decision Support and Business Impact**: Measure improvement in decision quality and business outcomes resulting from forecasting insights
-- **Cost-Benefit Analysis of Forecasting Investment**: Assess return on investment in forecasting capabilities compared with forecasting accuracy improvements
-- **Strategic Planning Enhancement**: Evaluate improvement in strategic planning quality and risk management resulting from forecasting capabilities
-
-### Model Performance and Technical Metrics
-- **Model Stability and Robustness**: Monitor model performance consistency across different time periods and market conditions
-- **Computational Efficiency and Scalability**: Track computational requirements and system performance supporting forecasting model deployment
-- **Data Quality and Model Degradation Detection**: Monitor data quality impacts and model degradation requiring re-training or methodology updates
-
-## Success Factors
-
-### Data Quality and Analytical Rigor
-- **Comprehensive and High-Quality Data**: Ensure access to comprehensive, accurate, and timely data supporting reliable forecasting and prediction
-- **Statistical and Methodological Expertise**: Maintain strong statistical and methodological expertise enabling appropriate model selection and validation
-- **Domain Knowledge Integration**: Combine quantitative forecasting expertise with deep domain knowledge and subject matter expertise
-
-### Technology and Infrastructure Excellence
-- **Advanced Analytics Infrastructure**: Maintain robust analytics infrastructure supporting complex forecasting models and large-scale data processing
-- **Model Development and Deployment Capabilities**: Develop strong capabilities in model development, validation, and operational deployment
-- **Continuous Learning and Methodology Updates**: Stay current with forecasting methodology advances and technology developments
-
-### Communication and Organisational Integration
-- **Stakeholder Communication and Understanding**: Communicate forecasting results and uncertainty effectively to different stakeholder groups and decision makers
-- **Decision Integration and Use**: Integrate forecasting results effectively into planning processes and strategic decision making
-- **Change Management and Adoption**: Manage organisational change supporting adoption of data-driven forecasting and planning approaches
-
-## Advanced Features
-
-### AI-Enhanced Predictive Analytics
-- **Automated Feature Engineering and Selection**: Use machine learning for automated feature engineering, variable selection, and model architecture optimisation
-- **Meta-Learning and Automated Model Selection**: Implement meta-learning systems automatically selecting optimal forecasting approaches based on dataset characteristics
-- **Explainable AI and Model Interpretation**: Create interpretable machine learning models providing insights into prediction drivers and model behaviour
-
-### Real-Time Adaptive Forecasting
-- **Streaming Analytics and Real-Time Updates**: Implement streaming analytics enabling real-time forecast updates based on continuously arriving data
-- **Adaptive Model Learning**: Create adaptive forecasting systems automatically adjusting model parameters and structure based on changing data patterns
-- **Multi-Horizon Dynamic Forecasting**: Implement dynamic forecasting systems providing seamlessly updated forecasts across multiple time horizons
-
-### Advanced Scenario and Risk Analysis
-- **Monte Carlo Simulation and Stress Testing**: Integrate Monte Carlo simulation and stress testing providing comprehensive risk analysis and scenario planning
-- **Network Effects and Contagion Modelling**: Model network effects, contagion, and systemic impacts affecting forecasting accuracy in complex systems
-- **Climate and Environmental Impact Integration**: Integrate climate change and environmental impact modelling into long-term forecasting and planning
-
-The Forecasting and Prediction Models Brainstorming Skill represents essential capability for strategic planning and risk-informed decision making. Through systematic application of predictive analytics and forecasting methodologies, this skill enhances planning quality while providing realistic assessment of future uncertainty and potential outcomes.
+`scenario-modelling.md` · `financial-modelling-stress-testing.md` · `bayesian-strategy-updating.md` · `decision-tracking.md` · `workforce-planning.md`

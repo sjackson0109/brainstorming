@@ -1,333 +1,227 @@
-# Mermaid Diagrams - Visual Brainstorming Skill
+# Mermaid Diagrams
 
-## Purpose
-Expert-level guidance for creating precise, effective Mermaid diagrams that communicate complex information clearly through visual representation.
+> **Load when:** turning a brainstorm into a diagram (idea tree, 2×2 prioritisation, roadmap, journey, process, system context, state or data model), or fixing Mermaid that will not render.
+> **Not for:** deciding the architecture itself (→ `software-architecture.md`), journey research and service design (→ `customer-experience.md`, `user-experience-design.md`), causal-loop and stock-flow modelling (→ `systems-thinking.md`), data model design (→ `data-architecture.md`).
+> **Boundary:** syntax below is checked against the official Mermaid docs (mermaid.js.org, v12 line). Renderers (GitHub, IDEs, wikis) often run older versions; if a diagram type fails, fall back to `flowchart`.
 
-## Core Principles
+## Opening questions
 
-**Visual Communication Excellence:**
-- Transform abstract concepts into concrete visual representations
-- Use appropriate diagram types for specific communication goals
-- Maintain consistency in style and notation throughout projects
-- Balance detail with clarity to avoid overwhelming the viewer
+Ask one at a time; skip any already answered.
 
-**Syntax Precision & Best Practices:**
-- Strict adherence to Mermaid syntax requirements prevents rendering failures
-- Proper node labelling with quoted strings for special characters
-- Strategic use of subgraphs, styling, and layout controls
-- Error prevention through understanding of common syntax pitfalls
+1. **What question should the diagram answer?** "What are our options?", "What first?", "Who talks to whom?" Each points to a different diagram type (table below).
+2. **Who reads it, and where?** Executives in a slide need under ~12 nodes; engineers in a repo can take more. Where it renders (GitHub, Notion, Confluence, a docs site) limits which types are safe.
+3. **What is the boundary?** What is inside the system, team or scope, and what is outside? Most messy diagrams have no agreed boundary.
+4. **What do the arrows mean?** Data, control, money, dependency or time. Pick one meaning per diagram.
+5. **Is this as-is or to-be?** Never mix both in one diagram; draw two.
 
-## Critical Syntax Requirements
+## Frameworks and tools
 
-### Universal Quoting Rules
-**ALWAYS wrap node labels in double quotes when they contain:**
-- Special characters: `:` `/` `@` `#` `%` `&` `*` `+` `=` `?` `^` `|`
-- HTML tags or line breaks: `<br/>` `<i>` `<b>`
-- Network notation: IP addresses, port numbers, CIDR blocks
-- Technical specifications: ratios, measurements, timestamps
-- Multiple words with spaces
+### Which diagram for which question
 
-**Correct Examples:**
+| Brainstorm question | Diagram | Mermaid keyword |
+|---|---|---|
+| What are all the options / themes? | Mind map | `mindmap` |
+| What should we do first? (impact/effort, value/risk) | 2×2 matrix | `quadrantChart` |
+| What happens when, in what order? (Now/Next/Later, milestones) | Timeline | `timeline` |
+| Which tasks depend on which, with dates? | Gantt | `gantt` |
+| Where does the user experience hurt? | User journey | `journey` |
+| What is in scope, who interacts with it, what crosses the boundary? | System context / DFD level 0 | `flowchart LR` (or `C4Context`) |
+| What are the steps and decisions? | Process / decision tree | `flowchart TD` |
+| Who calls whom, in what order? | Sequence | `sequenceDiagram` |
+| What states can a thing be in? | State machine | `stateDiagram-v2` |
+| What are the entities and how do they relate? | ER / class | `erDiagram`, `classDiagram` |
+| How is a total split? | Pie | `pie` (use sparingly; a table is often clearer) |
+
+### Mind map: diverge on options
+Use when generating or clustering ideas. Indentation sets the hierarchy; there is one root. Keep each label to a few words.
+
 ```mermaid
-flowchart TD
-    A["Database Server<br/>192.168.1.10:3306"]
-    B["Load Balancer (80/443)"]
-    C["API Gateway: v2.1.0"]
+mindmap
+  root((Reduce churn))
+    Onboarding
+      Guided setup
+      Template library
+    Pricing
+      Annual discount
+      Pause instead of cancel
+    Support
+      In-app chat
 ```
 
-**Incorrect (Will Fail):**
-```
-A[Database Server<br/>192.168.1.10:3306]
-B[Load Balancer (80/443)]
-C[API Gateway: v2.1.0]
-```
+### Quadrant chart: converge and prioritise
+Use for impact/effort, value/risk or importance/urgency. Score each option 0–1 on both axes *with the user*, then plot. `quadrant-1` is top right, `quadrant-2` top left, `quadrant-3` bottom left, `quadrant-4` bottom right.
 
-### Reserved Word Handling
-**Critical Reserved Words:**
-- `end` - Must be capitalised or quoted: `"end"` or `End` or `END`
-- `o` at start of connection - Add space: `A--- ops` not `A---ops`
-- `x` at start of connection - Add space: `A--- xray` not `A---xray`
-
-### Direction and Layout Control
-**Flowchart Orientations:**
-- `TD` or `TB` - Top to bottom (default)
-- `BT` - Bottom to top
-- `LR` - Left to right
-- `RL` - Right to left
-
-**Subgraph Organisation:**
 ```mermaid
-flowchart TD
-    subgraph "Production Environment"
-        subgraph "Web Tier"
-            LB["Load Balancer"]
-            WEB1["Web Server 1"]
-            WEB2["Web Server 2"] 
-        end
-        subgraph "Database Tier"
-            DB["Primary DB"]
-            DR["Replica DB"]
-        end
-    end
+quadrantChart
+    title Impact vs effort
+    x-axis Low effort --> High effort
+    y-axis Low impact --> High impact
+    quadrant-1 Major projects
+    quadrant-2 Quick wins
+    quadrant-3 Fill-ins
+    quadrant-4 Avoid
+    Guided setup: [0.30, 0.80]
+    Annual discount: [0.20, 0.40]
+    Rebuild billing: [0.85, 0.70]
+    In-app chat: [0.60, 0.30]
 ```
 
-## Diagram Type Selection Matrix
+### Timeline: sequence without fake dates
+Use for Now/Next/Later roadmaps, history or milestones. Format is `period : event : event`; sections group periods. Prefer `gantt` only when real dates and dependencies exist.
 
-### Flowcharts / Graph Diagrams
-**Use For:**
-- Process workflows and decision trees
-- System architecture and network topology
-- Organisational structures and hierarchies
-- Algorithm flowcharts and logic flows
-
-**Key Features:**
-- Multiple node shapes for different purposes
-- Flexible connection types: `-->` `-.->` `==>`
-- Subgraph support for logical grouping
-- Comprehensive styling and theming options
-
-### Sequence Diagrams
-**Use For:**
-- API call sequences and protocol exchanges
-- User interaction flows and system handoffs
-- Temporal relationships and message passing
-- Authentication and authorisation flows
-
-**Syntax Structure:**
 ```mermaid
-sequenceDiagram
-    actor User as "End User"
-    participant API as "API Gateway"
-    participant Auth as "Auth Service"
-    participant DB as "Database"
-    
-    User->>API: Login Request
-    API->>Auth: Validate Credentials
-    Auth-->>API: Token Response
-    API-->>User: Authentication Token
-    
-    note over User,DB: Secure session established
+timeline
+    title Rollout plan
+    section Now
+        Q1 2027 : Pilot with three customers
+    section Next
+        Q2 2027 : Self-serve onboarding : Pricing test
+    section Later
+        H2 2027 : Partner integrations
 ```
 
-### Class Diagrams
-**Use For:**
-- Object-oriented design documentation
-- Database schema representation
-- Component relationships and dependencies
-- Interface and inheritance structures
+### User journey: find the pain
+Use to locate the worst steps before ideating fixes. Format is `Task: score: actors`, score 1 (bad) to 5 (good). Scores should come from research, not guesses; label guesses as assumptions.
 
-**Relationship Types:**
-- `-->` - Association
-- `*--` - Composition
-- `o--` - Aggregation  
-- `--|>` - Inheritance
-- `..>` - Implementation
-
-### Entity Relationship Diagrams
-**Use For:**
-- Database design and documentation
-- Data model visualisation
-- Relationship cardinality representation
-- Schema migration planning
-
-**Relationship Syntax:**
 ```mermaid
-erDiagram
-    CUSTOMER {
-        string customer_id PK
-        string first_name
-        string last_name
-        string email UK
-    }
-    ORDER {
-        string order_id PK
-        string customer_id FK
-        date order_date
-        decimal total_amount
-    }
-    CUSTOMER ||--o{ ORDER : places
+journey
+    title New customer onboarding
+    section Sign up
+      Create account: 4: Customer
+      Verify email: 2: Customer
+    section First use
+      Import data: 1: Customer, Support
+      See first report: 5: Customer
 ```
 
-### State Diagrams
-**Use For:**
-- System state machines and transitions
-- Workflow status tracking
-- Application lifecycle management
-- Process state visualisation
+### System context diagram (C4 level 1 / DFD level 0)
+Use at the start of any system or service brainstorm to agree scope. Steps:
+1. Draw the system as **one** node. No internals at this level.
+2. List **actors** (people and roles) and **external systems** (anything you do not build or control).
+3. Label every arrow with **what crosses the boundary** (data, money, requests), as a noun phrase.
+4. Check: does every external have at least one flow? Is any flow missing a source? Is anything inside that should be outside?
 
-**State Syntax:**
-- `[*] -->` - Initial state
-- `--> [*]` - Final state
-- `state --> state2 : Event/Action`
+Yourdon/DeMarco DFD level 0 is the same picture: one process, external entities, labelled data flows, no data stores. The C4 model (Simon Brown) calls it the System Context diagram.
 
-### Timeline Diagrams
-**Use For:**
-- Project planning and milestones
-- Historical event documentation
-- Process timeline visualisation
-- Release planning and roadmaps
-
-### Gantt Charts
-**Use For:**
-- Project scheduling and dependencies
-- Resource allocation planning
-- Task timeline management
-- Critical path visualisation
-
-### Pie and Chart Diagrams
-**Use For:**
-- Statistical data representation
-- Budget allocation visualisation
-- Performance metrics display
-- Comparative analysis
-
-## Advanced Techniques
-
-### Styling and Theming
-**Custom Node Styling:**
-```mermaid
-flowchart TD
-    A["Critical System"]
-    B["Warning State"]
-    C["Normal Operation"]
-    
-    classDef critical fill:#ff6b6b,stroke:#c92a2a,stroke-width:3px
-    classDef warning fill:#ffd93d,stroke:#fab005,stroke-width:2px
-    classDef normal fill:#51cf66,stroke:#2e7b32,stroke-width:1px
-    
-    class A critical
-    class B warning  
-    class C normal
-```
-
-**Custom Link Styling:**
 ```mermaid
 flowchart LR
-    A --> B
-    B -.-> C
-    C === D
-    
-    linkStyle 0 stroke:#ff3,stroke-width:4px
-    linkStyle 1 stroke:#blue,stroke-width:2px,stroke-dasharray: 5 5
-    linkStyle 2 stroke:#red,stroke-width:3px
+    guest["Guest"] -->|search and booking request| sys(("Booking platform"))
+    sys -->|confirmation email| guest
+    sys -->|payment request| pay["Payment provider"]
+    pay -->|payment result| sys
+    sys -->|reservation| pms["Hotel PMS"]
+    sys ~~~ staff
+    staff["Hotel staff"] -->|rates and availability| sys
 ```
 
-### Complex Data Representation
-**Multi-dimensional Information:**
-- Use subgraphs for logical domains
-- Employ consistent colour coding across related diagrams
-- Include metadata in node descriptions
-- Link related diagrams through consistent naming
+Edge order drives the layout. If labels collide, reorder edges or add an invisible link (`a ~~~ b`) to move a node to the other side.
 
-**Large System Architecture:**
-- Break into multiple focused diagrams
-- Use consistent component naming across diagrams
-- Include legend/key for symbols and colours
-- Maintain hierarchical abstraction levels
-
-### Error Prevention Strategies
-
-**Pre-Creation Validation:**
-1. **Check Special Characters** - Scan all labels for special characters requiring quotes
-2. **Verify Reserved Words** - Ensure `end`, `o`, `x` are properly handled
-3. **Validate Node IDs** - Confirm unique, consistent node identifiers
-4. **Test Syntax** - Use Mermaid validator before finalising diagrams
-
-**Common Pitfall Avoidance:**
-- Don't mix diagram types in single code block
-- Avoid deeply nested subgraphs (max 3-4 levels)
-- Limit node labels to readable lengths
-- Ensure connection syntax matches diagram type
-
-### Integration with Documentation
-
-**Markdown Integration:**
-```markdown
-## System Architecture
-
-The following diagram illustrates our microservices architecture:
+Mermaid also has a native `C4Context` type (PlantUML-compatible syntax; older docs labelled it experimental, and layout is set by statement order, not automatic). Use it when the reader expects C4 notation and the renderer supports it:
 
 ```mermaid
-flowchart TD
-    subgraph "Client Layer"
-        WEB["Web App"]
-        MOBILE["Mobile App"]
-    end
-    subgraph "API Gateway"
-        GATEWAY["Kong Gateway<br/>Load Balancer"]
-    end
-    subgraph "Services"
-        AUTH["Auth Service<br/>JWT Validation"]
-        USER["User Service<br/>User Management"]
-        ORDER["Order Service<br/>Order Processing"]
-    end
-```
+C4Context
+    title Booking platform: system context
+    Person(guest, "Guest", "Books rooms")
+    System(booking, "Booking platform")
+    System_Ext(pay, "Payment provider")
+    Rel(guest, booking, "Searches and books")
+    Rel(booking, pay, "Requests payment", "HTTPS")
+    UpdateRelStyle(guest, booking, $offsetX="-50", $offsetY="-35")
+    UpdateRelStyle(booking, pay, $offsetX="-40", $offsetY="-40")
 ```
 
-**Multi-Diagram Documentation:**
-- Use consistent naming conventions across diagrams
-- Reference diagrams by clear section headings
-- Include diagram purpose and scope in surrounding text
-- Maintain diagram version control with documentation
+C4 relationship labels often sit on top of boxes; nudge them with `UpdateRelStyle(from, to, $offsetX, $offsetY)`.
 
-## Brainstorming Applications
+### Process, sequence and state
+- **Flowchart:** `TD` for decision trees, `LR` for pipelines and context. Use `{Decision?}` diamonds only for real branches; label both exits.
+- **Sequence:** one lifeline per actor; solid `->>` for calls, dashed `-->>` for replies.
 
-### Process Mapping Sessions
-- Visual workflow identification
-- Bottleneck and improvement opportunity discovery
-- Stakeholder alignment on current and future states
-- Decision point clarification and documentation
+```mermaid
+sequenceDiagram
+    actor U as User
+    participant API as API gateway
+    participant Auth as Auth service
+    U->>API: Log in
+    API->>Auth: Validate credentials
+    Auth-->>API: Token
+    API-->>U: Session token
+```
 
-### System Design Brainstorming
-- Architecture pattern exploration
-- Component interaction mapping  
-- Failure mode analysis through state diagrams
-- Cross-functional requirement visualisation
+- **State:** use for lifecycles (order, application, ticket) where the brainstorm is about rules and edge cases.
 
-### Strategic Planning Visualization
-- Timeline-based roadmap creation
-- Resource allocation and dependency mapping
-- Risk assessment through decision trees
-- Stakeholder relationship mapping
+```mermaid
+stateDiagram-v2
+    [*] --> Draft
+    Draft --> Review : submit
+    Review --> Draft : changes requested
+    Review --> Published : approve
+    Published --> [*]
+```
 
-## Quality Assurance Checklist
+### Class and ER relationships
+Class diagram arrows: `<|--` inheritance, `*--` composition, `o--` aggregation, `-->` association, `..>` **dependency**, `..|>` **realisation** (implements an interface), `--` and `..` plain links. ER cardinality: `||--o{` is one-to-zero-or-many; keys are `PK`, `FK`, `UK`.
 
-**Before Publishing:**
-- [ ] All special characters properly quoted
-- [ ] Reserved words correctly handled
-- [ ] Node IDs unique and consistent
-- [ ] Appropriate diagram type selected
-- [ ] Clear, descriptive node labels
-- [ ] Logical subgraph organisation
-- [ ] Consistent styling applied
-- [ ] Diagram validates without errors
-- [ ] Purpose clearly communicated
-- [ ] Integration with surrounding documentation
+```mermaid
+erDiagram
+    CUSTOMER ||--o{ ORDER : places
+    ORDER ||--|{ LINE_ITEM : contains
+```
 
-**Accessibility Considerations:**
-- Use descriptive labels rather than symbols alone
-- Ensure sufficient colour contrast in custom styling
-- Include text-based legend when using colour coding
-- Provide alternative text description for complex diagrams
+### Styling (only when colour carries meaning)
 
-## Collaborative Diagramming
+```mermaid
+flowchart LR
+    A["Idea"] --> B["Test"]
+    B -.-> C["Decision"]
+    classDef risk fill:#ffe3e3,stroke:#c92a2a,stroke-width:2px
+    class C risk
+    linkStyle 1 stroke:#1c7ed6,stroke-width:2px
+```
 
-**Version Control Integration:**
-- Track diagram changes alongside code changes
-- Use meaningful commit messages for diagram updates
-- Review diagram changes in pull requests
-- Maintain diagram documentation standards
+Colours must be hex (`#c92a2a`) or CSS names (`red`), never `#red`. `linkStyle` counts links from 0 in the order they are defined. Always add a text legend; never rely on colour alone.
 
-**Team Standards:**
-- Establish consistent node naming conventions
-- Define standard colour schemes for diagram types
-- Create reusable subgraph templates
-- Document custom styling guidelines
+## Idea-generation moves
 
-**Cross-functional Collaboration:**
-- Use diagrams as communication bridge between technical and business teams
-- Include stakeholder feedback in diagram iteration cycles
-- Validate diagrams with subject matter experts
-- Maintain living documentation through regular updates
+- "Put the problem at the root of a mind map and give me six branches before any sub-branches."
+- "Plot every option on impact/effort. What is in Quick wins, and what are we pretending is a quick win?"
+- "Draw the context diagram. Who is missing from the outside of the box?"
+- "Redraw the journey with the lowest-scoring step removed. What would have to be true?"
+- "Turn the as-is flowchart into to-be: which boxes disappear?"
+- "Swap the axes of the 2×2 (value/risk instead of impact/effort). Do the rankings change?"
 
-This skill enables creation of professional-quality Mermaid diagrams that effectively communicate complex information while adhering to strict syntax requirements and maintaining visual excellence.
+## Challenge and pitfalls
+
+### Thinking pitfalls
+- **Diagram before question.** A diagram nobody asked a question of is decoration. Ask "what decision will this support?"
+- **Internals at context level.** Databases and microservices inside a context diagram mean it has become a container diagram.
+- **Unlabelled or mixed arrows.** Data flow, control flow and dependency in one picture confuse everyone.
+- **False precision.** Quadrant coordinates and journey scores look like data. Say where they came from.
+- **Too big.** Over ~20 nodes, split into several diagrams with a consistent naming scheme.
+- **Red-team question:** "If someone saw only this diagram, what wrong conclusion could they draw?"
+
+### Syntax pitfalls (check before sending)
+| Problem | Fix |
+|---|---|
+| Lowercase `end` as a flowchart node id or label breaks the parser | Capitalise it (`End`, `END`) or use another word (`Done`) |
+| Node ids starting with `o` or `x` after `---` / `-->` create circle or cross edges (`A---oB`) | Add a space or capitalise: `A--- ops` |
+| Parentheses, colons, slashes, `#`, `<`, `>` or quotes in labels | Wrap the label in double quotes: `A["Load balancer (80/443)"]`; escape `"` as `#quot;` |
+| Subgraph title with spaces used as an edge target | Give the subgraph an id: `subgraph web [Web tier]`, then link to `web` |
+| Long labels | Insert `<br>` inside a quoted label, or shorten |
+| Parentheses inside mindmap labels | They are read as node shapes; rephrase without brackets |
+| Colons inside `timeline` or `journey` text | Colons are field separators; reword |
+| Quotes in sequence aliases (`actor U as "User"`) may render literally | Write the alias without quotes |
+| A ```` ```mermaid ```` block inside a ```` ```markdown ```` block closes the outer block early | Use a four-backtick or `~~~` outer fence |
+| Comments | `%%` on its own line |
+
+## Output shapes
+
+- **One fenced ` ```mermaid ` block per diagram**, with a one-line caption stating the question it answers and what arrows mean.
+- **Small first:** a 6–12 node draft, then ask what to add or cut.
+- **Pair with a table** when the diagram encodes scores (quadrant, journey) so values can be challenged.
+- **Accessibility:** add `accTitle:` and `accDescr:` lines, and a two-sentence prose summary under the diagram.
+- **Portability note:** if the target renderer is unknown, say which types (`mindmap`, `quadrantChart`, `C4Context`) may need a recent Mermaid version.
+- **Self-check:** before sending, re-read each block against the syntax pitfalls table.
+
+## Related references
+
+`systems-thinking.md` · `software-architecture.md` · `customer-experience.md` · `workshop-facilitation.md` · `writing-and-communication.md`

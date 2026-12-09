@@ -71,13 +71,18 @@ def validate_skill_count():
         print("[ERROR] No skills found in references directory")
         return False
     
-    # Dynamic validation: ensure we have a reasonable number of skills
-    # Use 100 as minimum threshold (flexible for future changes)
-    min_skills = 100
-    if skill_count < min_skills:
-        print(f"[ERROR] Insufficient skills: found {skill_count}, expected ≥{min_skills}")
+    # No fixed minimum: check the references against the router instead.
+    refs_dir = "brainstorming/references"
+    refs = {f for f in os.listdir(refs_dir) if f.endswith(".md")}
+    with open("brainstorming/SKILL.md", encoding="utf-8") as f:
+        routed = set(re.findall(r"`([a-z0-9-]+\.md)`", f.read()))
+    problems = [f"SKILL.md routes to missing reference: {n}" for n in sorted(routed - refs)]
+    problems += [f"reference not routed from SKILL.md: {n}" for n in sorted(refs - routed)]
+    if problems:
+        for p in problems:
+            print(f"[ERROR] {p}")
         return False
-    
+
     print(f"[OK] Skill count validated: {skill_count} skills")
     return True
 

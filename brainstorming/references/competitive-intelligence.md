@@ -1,154 +1,103 @@
-﻿# Competitive Intelligence Brainstorming Skill
+# Competitive Intelligence
 
-## Purpose
+> **Load when:** working out what you need to know about competitors and why, collecting it legally and ethically, analysing competitor strategy and likely responses, running win/loss analysis, or building battlecards and early-warning indicators.
+> **Not for:** go-to-market and positioning design (→ `commercial-strategy.md`), industry trend scanning (→ `strategic-foresight.md`), formal game-theoretic modelling (→ `game-theory-applications.md`), SWOT workshops (→ `automated-swot-analysis.md`), cyber threat intelligence (→ `threat-intelligence-operations.md`).
+> **Boundary:** legal and ethical collection only. Do not help with pretexting or misrepresentation, inducing anyone to breach confidentiality, accessing systems or data without authorisation, or exchanging competitively sensitive information with rivals. If the user asks for any of these, decline that part and offer a lawful route to the same decision.
 
-The Competitive Intelligence Brainstorming Skill specialises in comprehensive market analysis, competitor assessment, and strategic intelligence gathering. This skill empowers strategic thinking through systematic competitive landscape analysis, market opportunity identification, and intelligence-driven decision-making that provides sustainable competitive advantages.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time and skip any the user has already answered.
 
-### Systematic Competitive Analysis Framework
-- **Competitor Profiling and Assessment**: Develop comprehensive profiles of direct and indirect competitors including strategic positioning, capabilities, and market performance
-- **Market Dynamics Mapping**: Analyse industry value chains, customer segments, and competitive forces using sophisticated intelligence methodologies
-- **Strategic Intent Analysis**: Decode competitor strategic intentions through pattern recognition, resource allocation analysis, and strategic signal interpretation
+1. **Which decision will this intelligence inform, and by when?** Pricing change, launch, market entry, a big deal, an investment case. No decision means no requirement.
+2. **Which three competitors matter, and why those?** Include the non-obvious ones: substitutes, in-house builds, "do nothing", and well-funded adjacent players.
+3. **What do you already believe about them, and what would change your mind?** This exposes assumptions to test.
+4. **Who will use the output?** Executives (strategy), product (roadmap), sales (deal tactics). Each needs a different format and cadence.
+5. **What sources do you already have?** CRM win/loss fields, sales call notes, customer interviews, partner feedback, public filings.
 
-### Intelligence Collection and Analysis Methodology
-- **Multi-source Intelligence Integration**: Synthesise competitive intelligence from public sources, customer feedback, industry analysis, and market research
-- **Early Warning System Development**: Create systematic approaches for detecting emerging competitive threats and market disruptions
-- **Competitive Advantage Assessment**: Evaluate relative competitive positions across multiple dimensions including technology, market position, and operational excellence
+## Frameworks and tools
 
-### Strategic Intelligence Application
-- **Market Opportunity Identification**: Use competitive intelligence to identify underserved market segments and strategic opportunities
-- **Defensive Strategy Development**: Create defensive strategies based on competitive threat assessment and vulnerability analysis
-- **Innovation Intelligence**: Monitor competitive innovation patterns and emerging technology adoption for strategic planning
+### Intelligence requirements: Key Intelligence Topics (Herring, 1999)
+**How:** interview decision-makers and turn their concerns into a short list of KITs in three types: strategic decisions, early-warning topics and key players. Break each KIT into specific questions, with an owner and refresh cadence. Kill any collection that does not map to a KIT.
 
-## Implementation Framework
+### The intelligence cycle
+Plan (KITs) → collect → process and evaluate sources → analyse → disseminate → get feedback. Grade every item on source reliability and information credibility, for example A–F × 1–6 (the Admiralty or NATO system), so weak inputs do not harden into "facts".
 
-### Competitive Intelligence Development Process
+### Sources and their legal and ethical limits
 
-**Phase 1: Intelligence Planning and Collection (90 minutes)**
-- Define intelligence requirements and priority information needs based on strategic objectives
-- Identify and map key competitors across direct, indirect, and potential competitor categories
-- Establish systematic intelligence collection processes across multiple information sources
-- Create competitive intelligence databases and information management systems
+| Source type | Examples | Limits to check |
+|---|---|---|
+| Public and published | Annual reports, regulatory filings, patents, job adverts, pricing pages, conference talks, procurement notices, court records, product documentation | Generally fine; respect website terms and copyright |
+| Customers and prospects | Win/loss interviews, sales notes, advisory boards | Do not ask customers to hand over a competitor's confidential proposals or pricing under NDA |
+| Partners, suppliers, analysts | Channel feedback, expert calls | Expert networks must screen out current employees' confidential information |
+| Digital monitoring | Website change tracking, reviews, app stores, ad libraries, social media | Scraping can breach site terms, database rights and data-protection law (UK/EU GDPR) where personal data is involved; avoid bypassing technical barriers (Computer Misuse Act 1990 in the UK, CFAA in the US) |
+| Former competitor employees | New hires | Never solicit or use their former employer's trade secrets; document onboarding instructions |
+| Direct competitor contact | Trade associations, benchmarking clubs, partnerships | Competition-law risk (below) |
 
-**Phase 2: Analysis and Pattern Recognition (120 minutes)**
-- Conduct comprehensive competitive analysis using structured analytical techniques
-- Identify competitive patterns, trends, and strategic signals across the competitive landscape
-- Develop competitive scenarios and assess potential competitor strategic options
-- Create competitive positioning maps and strategic group analysis
+**Ethics baseline:** the SCIP Code of Ethics asks practitioners to comply with applicable law, disclose their identity and organisation accurately before interviews, and respect confidentiality requests. Treat "would we be comfortable if this method appeared in the press or in court?" as the test.
 
-**Phase 3: Strategic Insights and Action Planning (90 minutes)**
-- Synthesise competitive intelligence into actionable strategic insights and recommendations
-- Develop competitive response strategies and strategic option evaluation
-- Create competitive monitoring and early warning systems for ongoing intelligence
-- Design competitive communication and counter-intelligence strategies
+**Trade secrets:** misappropriation includes acquiring information through breach of confidence or improper means. Laws include the EU Trade Secrets Directive (2016/943), the UK Trade Secrets (Enforcement, etc.) Regulations 2018 alongside the common law of confidence, and the US Defend Trade Secrets Act 2016 and Economic Espionage Act 1996 (criminal).
 
-### Competitive Analysis Methodology Framework
+**Competition law on information exchange:** sharing current or future prices, capacity, costs, bids or strategy with competitors can be an infringement in itself, even through a trade association, consultant or shared pricing tool (hub-and-spoke). See the European Commission's Horizontal Guidelines (2023, chapter on information exchange) and the CMA's guidance on horizontal agreements (2023). Aggregated, anonymised and historical data via an independent third party is lower risk. US agencies withdrew older safe-harbour guidance in 2023–2024, so do not rely on it; tell the user to get counsel before any benchmarking with rivals.
 
-**Strategic Competitor Categories**
-- **Direct Competitors**: Organisations offering similar products/services to same customer segments
-- **Indirect Competitors**: Alternative solutions addressing same customer needs through different approaches
-- **Potential Competitors**: Organisations with capability to enter market or expand into new segments
+### Competitor response profile: Porter's four corners (*Competitive Strategy*, 1980)
+**When:** predicting what a rival will do. **How:** for each key competitor fill:
 
-**Competitive Assessment Dimensions**
-- **Strategic Positioning**: Market positioning, brand strategy, and customer value proposition analysis
-- **Financial Performance**: Revenue growth, profitability, investment patterns, and financial strength assessment
-- **Operational Capabilities**: Operations excellence, supply chain efficiency, and cost structure analysis
-- **Innovation and Technology**: R&D investment, technology adoption, and innovation pipeline assessment
+| Corner | Question | Evidence |
+|---|---|---|
+| Drivers (future goals) | What are they trying to achieve, and what do incentives and owners push for? | Investor statements, comp plans, parent's priorities |
+| Assumptions | What do they believe about themselves and the market? | Leadership talks, past bets |
+| Current strategy | What are they actually doing? | Pricing, hiring, launches, channel moves |
+| Capabilities | What can they do, and how fast? | Funding, talent, tech, distribution |
 
-**Intelligence Source Integration**
-- **Public Information Sources**: Financial reports, industry publications, patent filings, and regulatory submissions
-- **Market Research and Analysis**: Third-party industry research, customer surveys, and market analysis reports
-- **Primary Intelligence Collection**: Customer interviews, supplier insights, and industry expert consultation
+Then ask: is the competitor satisfied with its position? What moves is it likely to make? Where is it vulnerable? What will provoke the strongest retaliation?
 
-## Industry Applications
+### Strategic group mapping
+Plot competitors on two axes that matter to buyers and are not correlated (for example breadth of offer × service model). Empty spaces suggest options; check that buyers actually want what is in them.
 
-### Technology Sector
-- **Software and Tech Platform Intelligence**: Monitor competitive software development, platform strategies, and technology adoption patterns
-- **Innovation Pipeline Analysis**: Track competitor R&D investments, patent portfolios, and emerging technology implementation
-- **Digital Transformation Intelligence**: Analyse competitor digital strategies, cloud adoption, and technology infrastructure decisions
+### Win/loss analysis
+**How:** interview buyers (won, lost, and "no decision") within weeks of the decision, ideally through someone other than the account executive. Ask about the trigger, the alternatives considered, decision criteria and their weighting, the moment the choice was made, and what nearly changed it. Code reasons and track them by segment and competitor. CRM loss reasons entered by reps are often "price" by default; validate them with buyers.
 
-### Financial Services
-- **Banking and Financial Technology**: Monitor competitive product innovation, digital banking strategies, and fintech disruption patterns
-- **Investment and Wealth Management**: Analyse competitive service offerings, fee structures, and client acquisition strategies
-- **Insurance Sector Intelligence**: Track competitive underwriting approaches, technology adoption, and customer experience innovation
+### Analysis of Competing Hypotheses (Heuer)
+Use when signals are ambiguous ("is the competitor exiting the SME market or repositioning?"). List hypotheses, score each piece of evidence against all of them, and favour the hypothesis with the least disconfirming evidence.
 
-### Healthcare and Pharmaceutical
-- **Pharmaceutical Pipeline Intelligence**: Monitor competitive drug development, clinical trial progress, and regulatory approval strategies
-- **Healthcare Technology Innovation**: Analyse competitive medical device development, digital health solutions, and care delivery innovation
-- **Healthcare Service Delivery**: Track competitive healthcare delivery models, patient experience strategies, and operational efficiency approaches
+### Business war-gaming
+Teams play the company, two or three competitors and the customer, through two or three rounds of moves. Use it before big launches or price moves. The value is in the surprises, not the prediction.
 
-### Retail and Consumer Goods
-- **Retail Strategy Intelligence**: Monitor competitive omnichannel strategies, supply chain innovation, and customer experience development
-- **Consumer Product Innovation**: Analyse competitive product development, brand positioning, and market entry strategies
-- **E-commerce and Digital Retail**: Track competitive online strategies, logistics capabilities, and digital customer engagement
+### Battlecards
+One page per competitor for sales: when we win, when we lose, their likely pitch and how to reframe it, landmines to set (questions that expose their weaknesses honestly), proof points, and pricing behaviour. Every claim must be accurate and current; comparative advertising rules and trade-libel risk apply to claims about rivals.
 
-## Technology Integration
+### Tools
+Prefer method over tools. CI platforms (for example Klue, Crayon) track website, pricing and messaging changes; patent databases, company registries and ad libraries are free. Sales engagement tools (for example Klenty, Outreach) are not CI tools.
 
-### Artificial Intelligence and Analytics
-- **AI-Powered Intelligence Analysis**: Use machine learning for competitive pattern recognition, sentiment analysis, and predictive competitive modeling
-- **Natural Language Processing**: Implement automated analysis of competitive communications, research reports, and market intelligence
-- **Predictive Analytics**: Use statistical modeling for competitive scenario planning and strategic option assessment
+## Idea-generation moves
 
-### Digital Intelligence Collection Platforms
-- **Web Scraping and Social Media Monitoring**: Implement automated collection of competitive information from digital sources
-- **Patent and Research Monitoring**: Use automated tools for tracking competitive intellectual property and research publications
-- **Financial and Market Data Integration**: Leverage financial data platforms for competitive performance analysis and benchmarking
+- **"Be them for an hour."** Write the competitor's board memo on how to beat you.
+- **"Follow the hiring."** Job adverts show where a rival is investing 6–12 months ahead.
+- **"Ask the lost."** Five lost-deal interviews often beat fifty pages of desk research.
+- **"Early-warning tripwires."** For each KIT, name the observable signal that would show the threat is real (a pricing page change, a senior hire, a partnership).
+- **"Non-consumption is a competitor."** Who is not buying anything, and why?
+- **"Response ladder."** For your planned move, list the rival's possible responses from mild to aggressive and your counter to each.
 
-### Intelligence Management Systems
-- **Competitive Intelligence Databases**: Implement sophisticated systems for storing, organising, and retrieving competitive intelligence
-- **Collaborative Analysis Platforms**: Use digital platforms supporting distributed competitive intelligence analysis and sharing
-- **Alert and Monitoring Systems**: Create automated systems for detecting and alerting on competitive developments and market changes
+## Challenge and pitfalls
 
-## Performance Measurement
+- **Challenge the premise.** Will knowing more about competitors change the decision? Often the gap is customer understanding, not competitor knowledge.
+- **Mirror-imaging.** Assuming rivals think like you. Use the four corners to test their actual incentives.
+- **Loud-competitor bias.** The rival with the most marketing is not necessarily the one taking your deals; check win/loss data.
+- **Collection without analysis.** A newsletter of competitor news is not intelligence; each item needs a "so what" for a KIT.
+- **Confirmation bias.** Seek disconfirming evidence and grade source reliability.
+- **Stale battlecards.** Out-of-date or inaccurate claims damage credibility and can be unlawful comparative advertising.
+- **Grey-area collection.** Posing as a customer to get a demo or quote, "friendly" calls to rival staff, or using information a new hire brought with them. Flag and stop.
+- **Red-team question:** "What would the competitor most like us to believe about them, and are we believing it?"
 
-### Intelligence Quality and Coverage Metrics
-- **Source Diversity Index**: Measure diversity and reliability of competitive intelligence sources
-- **Intelligence Accuracy Assessment**: Track accuracy of competitive predictions and intelligence analysis
-- **Coverage Completeness**: Assess comprehensive coverage of competitive landscape and key competitor activities
+## Output shapes
 
-### Strategic Impact and Application
-- **Decision Impact Measurement**: Track influence of competitive intelligence on strategic decisions and business outcomes
-- **Early Warning Effectiveness**: Measure success in identifying competitive threats and opportunities before they impact business
-- **Competitive Advantage Realisation**: Assess achievement of competitive advantages through intelligence-driven strategies
+- **KIT register:** KIT, decision served, questions, sources, owner, cadence.
+- **Four-corners profile** per key competitor, with predicted moves and vulnerabilities.
+- **Win/loss dashboard:** reasons coded by segment and competitor, with buyer quotes.
+- **Battlecard:** one page per competitor, dated, with owner and review date.
+- **Early-warning indicator list:** signal, threshold, source, response.
+- **Competitor response matrix:** our move × each rival's likely response × our counter.
 
-### Intelligence Process Efficiency
-- **Intelligence Cycle Time**: Measure time from intelligence requirement identification to actionable strategic insights
-- **Resource Efficiency**: Track return on investment in competitive intelligence collection and analysis activities
-- **User Satisfaction and Adoption**: Assess utilisation and satisfaction with competitive intelligence products and services
+## Related references
 
-## Success Factors
-
-### Analytical Excellence and Expertise
-- **Analytical Skill Development**: Build sophisticated analytical capabilities including structured analytical techniques and cognitive bias awareness
-- **Industry Expertise**: Develop deep understanding of industry dynamics, competitive patterns, and market evolution
-- **Intelligence Integration**: Foster ability to synthesise information from diverse sources into coherent competitive assessments
-
-### Ethical Intelligence Practices
-- **Legal Compliance Framework**: Ensure all competitive intelligence activities comply with legal and ethical standards
-- **Source Protection**: Implement appropriate measures for protecting intelligence sources and maintaining confidentiality
-- **Information Security**: Establish robust security measures for competitive intelligence storage and distribution
-
-### Organisational Integration and Culture
-- **Intelligence-Driven Decision Making**: Foster organisational culture that values and utilises competitive intelligence effectively
-- **Cross-functional Collaboration**: Integrate competitive intelligence across marketing, strategy, product development, and operations functions
-- **Continuous Learning**: Establish processes for learning from competitive intelligence successes and failures
-
-## Advanced Features
-
-### Predictive Competitive Intelligence
-- **Competitive Scenario Modeling**: Use advanced modeling techniques for predicting competitor strategic options and market evolution
-- **Game Theory Application**: Apply game theory for understanding competitive interactions and strategic option analysis
-- **Market Simulation**: Create sophisticated simulations for testing competitive strategies and market responses
-
-### Network Intelligence Analysis
-- **Ecosystem Intelligence**: Analyse competitive intelligence across broader business ecosystems including partners, suppliers, and customers
-- **Influence Network Mapping**: Understand competitive influence networks and stakeholder relationship patterns
-- **Coalition and Partnership Analysis**: Monitor competitive alliances, partnerships, and ecosystem development strategies
-
-### Real-time Intelligence Integration
-- **Dynamic Intelligence Updates**: Implement real-time competitive intelligence integration with strategic planning and decision-making processes
-- **Contextual Intelligence Delivery**: Provide competitive intelligence contextualised for specific strategic decisions and timing
-- **Adaptive Intelligence Focus**: Dynamically adjust competitive intelligence priorities based on strategic focus and market developments
-
-The Competitive Intelligence Brainstorming Skill represents essential capability for strategic success in competitive markets, enabling organisations to understand, anticipate, and respond effectively to competitive dynamics. Through systematic application of intelligence methodologies and analytical frameworks, this skill provides sustainable competitive advantages and enhanced strategic decision-making capabilities.
+`commercial-strategy.md` · `game-theory-applications.md` · `strategic-foresight.md` · `automated-swot-analysis.md` · `market-entry-strategies.md`

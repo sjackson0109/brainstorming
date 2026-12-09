@@ -1,162 +1,103 @@
-﻿# Talent Acquisition
+# Talent Acquisition
 
-## Purpose
-Talent acquisition provides systematic approaches to attracting, identifying, assessing, and securing top talent to meet organizational needs and strategic objectives. This brainstorming skill enables teams to develop comprehensive talent strategies that not only fill immediate hiring needs but also build competitive advantages through superior human capital, foster innovation, and support long-term organizational growth and success.
+> **Load when:** designing or fixing how an organisation hires: role definition, sourcing, selection methods, interview design, candidate experience, offer and onboarding handover, hiring metrics, and the use of AI or automated tools in recruitment.
+> **Not for:** deciding how many people and which skills are needed over time (→ `workforce-planning.md`), inclusion strategy beyond hiring (→ `diversity-inclusion.md`), technical bias testing of models (→ `algorithmic-bias-detection.md`), AI Act classification in depth (→ `eu-ai-act-compliance.md`), retention and engagement (→ `employee-engagement.md`).
+> **Boundary:** employment and equality law varies by jurisdiction and changes often. Give method-level advice and flag where legal review is needed. Do not recommend automated rejection, emotion or facial analysis of candidates, or unvalidated personality typologies (e.g. MBTI) for selection.
 
-## Core Capabilities
-- **Strategic Workforce Planning**: Comprehensive analysis and planning of future talent needs based on business strategy, market conditions, and organizational growth objectives
-- **Employer Branding and Value Proposition**: Developing compelling employer brand and value propositions that attract top talent and differentiate the organisation in competitive talent markets
-- **Candidate Experience Design**: Creating exceptional candidate experiences throughout the recruitment process that reflect organizational values and build positive brand associations
-- **Talent Sourcing and Attraction**: Implementing multi-channel sourcing strategies that proactively identify and attract high-quality candidates through various channels and networks
-- **Assessment and Selection Excellence**: Developing robust assessment methodologies that accurately predict candidate success while ensuring fair, unbiased, and legally compliant evaluation processes
-- **Diversity and Inclusion Integration**: Building inclusive hiring practices that promote diversity across all dimensions while ensuring equitable access to opportunities for all candidates
-- **Technology-Enabled Recruitment**: Leveraging advanced recruitment technologies including AI, automation, and analytics to improve efficiency, quality, and candidate experience
-- **Talent Community Building**: Creating long-term relationships with potential candidates through talent communities, alumni networks, and ongoing engagement strategies
+## Opening questions
 
-## Implementation Framework
+Ask one at a time; skip any already answered.
 
-### Strategic Talent Planning and Analysis
-- **Workforce Analytics and Forecasting**: Comprehensive analysis of current workforce composition, turnover patterns, and future talent requirements based on business projections
-- **Skills Gap Analysis**: Identification of critical skill gaps and future capability requirements that align with organizational strategy and market evolution
-- **Talent Market Intelligence**: Market research and competitive intelligence on talent availability, compensation trends, and recruitment strategies in relevant industries
-- **Resource Planning and Budgeting**: Development of comprehensive recruitment budgets, resource allocation plans, and ROI measurement frameworks
+1. **Which role, and what must the person achieve in the first 12 months?** Outcomes, not a list of traits.
+2. **Where is the process failing?** Too few applicants, wrong applicants, slow process, candidates dropping out, offers declined, or poor quality of hire. Each needs a different fix.
+3. **What volume and timeline?** One executive search, a team of ten, or 2,000 seasonal hires change everything about method and tooling.
+4. **Which jurisdictions?** Candidate and employer location set rules on pay transparency, right to work, data protection, AI tools and permissible questions.
+5. **What tools are already in the process,** especially any that screen, rank or score candidates automatically?
+6. **Who makes the final decision, and how are disagreements settled?**
 
-### Employer Brand Development and Marketing
-- **Brand Strategy Development**: Creation of authentic employer brand strategies that reflect organizational culture, values, and employee value propositions
-- **Content Marketing and Storytelling**: Development of compelling content that showcases company culture, career opportunities, and employee success stories across multiple channels
-- **Digital Presence optimisation**: optimisation of company websites, social media profiles, and professional networks to attract and engage potential candidates
-- **Reputation Management**: Proactive management of employer reputation through review platforms, social media, and industry networks
+## Frameworks and tools
 
-### Sourcing Strategy and Execution
-- **Multi-Channel Sourcing Approach**: Implementation of diverse sourcing strategies including job boards, social media, professional networks, employee referrals, and direct sourcing
-- **Passive Candidate Engagement**: Strategies for identifying and engaging high-quality passive candidates who are not actively job searching
-- **University and Educational Partnerships**: Development of relationships with educational institutions for early talent pipeline development and campus recruitment
-- **Industry Network Building**: Creation and maintenance of professional networks, industry contacts, and talent communities for ongoing sourcing opportunities
+### Job analysis and the role scorecard
+Start every hire with job analysis: interview top performers and managers, list critical tasks and the knowledge, skills and behaviours they need (critical incident technique works well). Turn it into a scorecard:
 
-### Assessment and Selection Process Design
-- **Competency-Based Assessment**: Development of assessment frameworks that evaluate candidates against specific competencies, skills, and cultural fit requirements
-- **Structured Interview Processes**: Design of consistent, structured interview processes that improve prediction accuracy and reduce unconscious bias
-- **Technology-Enhanced Assessment**: Implementation of assessment technologies including video interviews, skills testing, and psychometric evaluations
-- **Reference and Background Verification**: Comprehensive reference checking and background verification processes that ensure candidate quality and integrity
+| Outcome in 12 months | Competency or skill needed | How we will assess it | Who assesses | Must-have or trainable |
+|---|---|---|---|---|
 
-## Industry Applications
+Remove requirements that do not trace to an outcome (degree, years of experience, "culture fit"). Each one shrinks the pool and can create indirect discrimination.
 
-### Technology and Software
-- **Software Development Talent**: Recruiting technical talent including software engineers, data scientists, and product managers in competitive technology markets
-- **Startup and Scale-up Recruiting**: Talent acquisition for high-growth technology companies with unique culture, equity compensation, and rapid scaling requirements
-- **AI and Machine Learning Specialists**: Recruiting specialised talent in emerging technologies with limited candidate pools and high competition
+### Choose selection methods on evidence
+Sackett, Zhang, Berry & Lievens (2022, *Journal of Applied Psychology*) re-estimated the validities in Schmidt & Hunter (1998) after correcting overcorrection for range restriction. Most estimates fell by about .10 to .20; the rank order changed.
 
-### Healthcare and Life Sciences
-- **Clinical and Medical Professionals**: Recruiting physicians, nurses, and specialised healthcare professionals with specific credentials and experience requirements
-- **Pharmaceutical Research Talent**: Attracting research scientists, clinical trial specialists, and regulatory affairs professionals in highly specialised fields
-- **Healthcare Administration**: Recruiting administrative and management professionals who understand healthcare regulations and operational complexities
+| Method | Schmidt & Hunter 1998 | Sackett et al. 2022 | Notes |
+|---|---|---|---|
+| Structured interview | .51 | .42 | Highest in the revised table; needs real structure (below) |
+| Job knowledge test | .48 | .40 | Only for roles with a defined knowledge base |
+| Work sample test | .54 | .33 | High face validity and candidate acceptance |
+| General cognitive ability | .51 | .31 | Larger group differences; adverse-impact risk |
+| Unstructured interview | .38 | .19 | Weak; also the most bias-prone |
 
-### Financial Services and Banking
-- **Investment and Corporate Finance**: Recruiting analysts, bankers, and finance professionals with specific industry experience and technical skills
-- **Regulatory and Compliance Specialists**: Attracting professionals with deep knowledge of financial regulations and compliance requirements
-- **FinTech and Digital Banking**: Recruiting talent that combines financial services expertise with technology and innovation capabilities
+Use these as relative guidance, not precise forecasts, and combine methods that measure different things. Sackett and colleagues also caution against treating any one number as a "horse race" winner.
 
-### Manufacturing and Engineering
-- **Engineering and Technical Specialists**: Recruiting engineers, technical specialists, and manufacturing professionals with industry-specific knowledge
-- **Operations and Supply Chain Leaders**: Attracting management professionals with operational excellence and supply chain optimisation experience
-- **Quality and Safety Professional**: Recruiting specialists in quality management, safety compliance, and regulatory requirements
+### Structured interview design
+1. Derive 4 to 6 competencies from the scorecard.
+2. Write questions per competency: past behaviour ("Tell me about a time…") and situational ("What would you do if…").
+3. Write **behaviourally anchored rating scales** (what a 1, 3 and 5 answer sounds like) before interviewing.
+4. Ask every candidate the same core questions; allow structured follow-ups only.
+5. Interviewers score independently **before** the debrief; the debrief discusses evidence against anchors, and the most senior person speaks last.
+6. Train interviewers and calibrate on sample answers.
 
-### Professional Services and Consulting
-- **Consulting and Advisory Professionals**: Recruiting consultants, analysts, and advisory professionals with industry expertise and client management skills
-- **Legal and Professional Services**: Attracting attorneys, accountants, and professional services professionals with specialised knowledge and credentials
-- **Sales and Business Development**: Recruiting sales professionals with proven track records and industry relationships
+### Work samples
+Design a short task that mirrors real work (a case, a code review, a drafting exercise), time-box it, pay for long take-home work where possible, score against a rubric, and offer reasonable adjustments for disabled candidates (UK Equality Act 2010 duty; similar duties elsewhere).
 
-## Technology Integration
+### Funnel and sourcing analysis
+- Build a stage table: applicants → screened → interviewed → offered → accepted → still employed and performing at 12 months. Find the stage with the worst conversion or the longest wait.
+- Score sourcing channels (referrals, job boards, direct sourcing, agencies, internal mobility, community and education partnerships) on **quality of hire and retention**, not volume. Referrals often perform well but reproduce the existing workforce's demographics.
+- Track time to hire, offer acceptance rate, candidate drop-off by stage, and hiring-manager satisfaction alongside quality.
 
-### Applicant Tracking and Management Systems
-- **Comprehensive ATS Platforms**: Advanced applicant tracking systems that manage the entire recruitment lifecycle from job posting to onboarding
-- **Candidate Relationship Management**: CRM-style systems for managing ongoing relationships with candidates, talent communities, and passive prospects
-- **Integration Capabilities**: Integration with HRIS, onboarding systems, background checking, and other HR technology platforms
+### Candidate experience
+Tell candidates the stages and timeline up front, respond to everyone, keep assessments proportionate to seniority, give useful feedback where feasible, and survey both hired and rejected candidates. Drop-off before interview is usually process friction (long forms, slow replies), not candidate quality.
 
-### AI and Machine Learning Applications
-- **Resume Screening and Matching**: AI-powered resume screening that matches candidates to job requirements while reducing unconscious bias
-- **Predictive Analytics**: Machine learning algorithms that predict candidate success, retention likelihood, and cultural fit
-- **Chatbots and Virtual Assistants**: AI-powered chatbots that engage candidates, answer questions, and guide them through application processes
+### Adverse impact monitoring
+Compare selection rates by group at each stage. The US four-fifths rule (Uniform Guidelines on Employee Selection Procedures, 1978) is a common first screen; small samples need statistical tests too. Investigate the stage and method causing the gap, and look for equally valid, less discriminatory alternatives.
 
-### Assessment and Interview Technologies
-- **Video Interview Platforms**: Video interviewing technology that enables remote interviews, recorded interviews, and global talent access
-- **Skills Assessment Tools**: Online assessment platforms that evaluate technical skills, cognitive abilities, and behavioral competencies
-- **Virtual Reality Assessment**: VR-based assessment tools that simulate work environments and evaluate candidate performance in realistic scenarios
+### AI and automated tools in hiring (date-sensitive)
+- **EU AI Act:** AI for recruitment and selection (targeted job ads, filtering applications, evaluating candidates) is high-risk (Annex III point 4). Deployer duties include human oversight by competent people, monitoring, log keeping and informing affected persons. Application originally due 2 August 2026; Regulation (EU) 2026/1744 (the AI Omnibus) moved it to 2 December 2027. Emotion recognition in the workplace has been prohibited since 2 February 2025 (Art. 5); vendors' "video interview sentiment" features fall foul of this in the EU.
+- **GDPR/UK GDPR:** solely automated decisions with significant effects are restricted (Art. 22; the UK's Data (Use and Access) Act 2025 amends this, check commencement). The ICO published audit findings on AI recruitment tools in November 2024.
+- **NYC Local Law 144 (in force since July 2023):** automated employment decision tools need an independent annual bias audit, a published summary and candidate notice. A December 2025 New York State Comptroller audit found enforcement weak, so expect tightening. Other US laws include Illinois' Human Rights Act amendment on AI in employment (from 1 January 2026) and Colorado's revised AI law (reportedly effective 1 January 2027). Verify current status.
+- **Vendor questions:** what does the tool predict, validated against which outcome, on which population; adverse impact results by group; whether you can explain a rejection; and who holds the bias-audit and data-protection obligations.
 
-### Sourcing and Candidate Discovery
-- **Social Media and Professional Networks**: LinkedIn Recruiter, social media sourcing tools, and professional network platforms for candidate identification
-- **Talent Intelligence Platforms**: Comprehensive talent intelligence tools that provide market insights, competitive intelligence, and candidate analytics
-- **Boolean Search and Data Mining**: Advanced search techniques and data mining tools for identifying candidates across multiple online sources
+### Legal checkpoints
+- **EU Pay Transparency Directive (EU) 2023/970:** candidates must get pay information or ranges before interview, employers may not ask about pay history, and job titles and processes must be gender-neutral (Art. 5). Transposition was due 7 June 2026; only a few Member States had fully transposed by then. Check national law.
+- **UK:** right-to-work checks before employment start (civil penalties up to £60,000 per illegal worker since February 2024; digital checks via certified identity providers or Home Office share codes); Equality Act 2010 (positive action allowed under ss.158–159, positive discrimination is not); Employment Rights Act 2025 changes are phasing in through 2027.
+- **US (changed in 2025):** federal affirmative-action requirements for contractors under EO 11246 were revoked in January 2025, and federal agencies have deprioritised disparate-impact enforcement; Title VII and state laws still apply, including disparate-impact claims. Get counsel before changing diversity practices.
 
-## Performance Measurement
+## Idea-generation moves
 
-### Recruitment Efficiency Metrics
-- **Time-to-Fill**: Average time from job requisition to offer acceptance, broken down by role type, level, and hiring manager
-- **Cost-per-Hire**: Comprehensive cost analysis including recruiter time, advertising, technology, and other recruitment-related expenses
-- **Source Effectiveness**: Performance measurement of different sourcing channels based on quality, quantity, and cost of candidates
+- **"Hire for the 12-month outcome."** Rewrite the job ad from the scorecard and delete every requirement that does not trace to an outcome.
+- **"Make the process a preview."** Replace one interview round with a realistic work sample both sides learn from.
+- **"Find the leak."** Put real numbers in the funnel table; fix the single worst stage first.
+- **"Look inside first."** Internal mobility and returners before external search.
+- **"Culture add, not culture fit."** Ask what the team lacks and assess for it explicitly.
+- **"Who never applies?"** Map talent pools the current channels never reach and test one new channel.
 
-### Quality and Fit Measurements
-- **Hiring Manager Satisfaction**: Satisfaction scores from hiring managers regarding candidate quality, process efficiency, and overall recruitment experience
-- **New Hire Quality**: Assessment of new hire performance during probationary periods and first-year retention rates
-- **Cultural Fit Assessment**: Measurement of how well new hires integrate with team culture and organizational values
+## Challenge and pitfalls
 
-### Candidate Experience Metrics
-- **Candidate Satisfaction Scores**: Feedback scores from candidates regarding application experience, interview process, and communication quality
-- **Offer Acceptance Rates**: Percentage of job offers accepted, indicating attractiveness of opportunities and effectiveness of recruitment process
-- **Candidate Net Promoter Score**: Likelihood of candidates recommending the organisation to others as an employer
+- **Challenge the premise:** is a hire the answer, or would redesigning the work, redeploying someone or a contractor solve it faster? (→ `workforce-planning.md`)
+- **Unstructured interviews and gut feel** dressed up as "chemistry"; low validity and high bias.
+- **Culture-fit scoring** as a proxy for similarity.
+- **AI screening sold as "bias-free"** with no adverse-impact evidence or validation for your roles.
+- **Personality typologies used for selection** without validity evidence for the role; use validated measures only, if at all, as one input.
+- **Measuring time to hire without quality of hire.**
+- **Red-team question:** "If a rejected candidate asked us to explain and justify the decision in writing, what evidence could we show?"
 
-### Strategic Impact Measures
-- **Diversity and Inclusion Metrics**: Progress toward diversity goals including representation across different dimensions and inclusion indicators
-- **Pipeline Development**: Strength and engagement of talent pipelines including candidate community size and engagement rates
-- **Business Impact**: Connection between successful hiring and business outcomes including revenue growth, innovation, and competitive advantage
+## Output shapes
 
-## Success Factors
+- **Role scorecard** (outcomes × competencies × assessment method × assessor).
+- **Interview plan matrix:** competency × interviewer × questions × rating anchors.
+- **Funnel table:** stage × volume × conversion × time in stage × drop-off reasons × selection rate by group.
+- **Sourcing scorecard:** channel × cost × quality of hire × 12-month retention × diversity of pool.
+- **AI tool due-diligence checklist:** purpose, validation, adverse impact, legal classification, notices, human review, vendor obligations.
 
-### Strategic Alignment and Planning
-- **Business Strategy Integration**: Talent acquisition strategy closely aligned with business strategy, growth plans, and organizational objectives
-- **Leadership Engagement**: Strong engagement and partnership between talent acquisition teams and business leaders throughout the organisation
-- **Workforce Planning Excellence**: Sophisticated workforce planning that anticipates future needs and proactively builds talent pipelines
+## Related references
 
-### Process Excellence and Consistency
-- **standardised Processes**: Consistent, well-documented recruitment processes that ensure quality and fairness across all hiring activities
-- **Continuous Improvement**: Regular assessment and improvement of recruitment processes based on data analysis and feedback
-- **Quality Assurance**: Quality control measures that ensure consistency and excellence in candidate evaluation and selection
-
-### Technology and Data Capabilities
-- **Advanced Technology Stack**: Modern recruitment technology platforms that enhance efficiency, candidate experience, and decision-making quality
-- **Data-Driven Decision Making**: Strong analytics capabilities that inform recruitment strategies and enable evidence-based improvements
-- **Integration and Automation**: Seamless integration between recruitment systems and automated workflows that reduce manual effort and errors
-
-### Team Capabilities and Development
-- **Skilled Recruitment Professionals**: Highly skilled recruitment professionals with deep industry knowledge and advanced sourcing capabilities
-- **Training and Development**: Ongoing training and development programs that keep recruitment teams current with best practices and emerging trends
-- **Performance Management**: Clear performance standards and recognition programs that motivate excellence in recruitment activities
-
-## Advanced Features
-
-### AI-Powered Talent Intelligence
-- **Predictive Hiring Analytics**: Machine learning models that predict candidate success, retention likelihood, and performance potential
-- **Bias Detection and Mitigation**: AI systems that identify and mitigate unconscious bias in job descriptions, screening, and selection processes
-- **Dynamic Job Matching**: Intelligent matching systems that connect candidates with opportunities based on skills, experience, and career aspirations
-
-### Personalized Candidate Experiences
-- **Individualized Communications**: Personalized communication strategies that tailor messages and content to individual candidate preferences and backgrounds
-- **Adaptive Assessment Processes**: Assessment processes that adapt to candidate profiles, roles, and organizational requirements for optimal evaluation
-- **Career Journey Mapping**: Detailed career journey mapping that shows candidates potential growth paths and development opportunities
-
-### Global and Remote Talent Strategies
-- **Global Talent Acquisition**: Strategies for recruiting talent across multiple countries and regions while managing cultural, legal, and logistical complexities
-- **Remote Work Integration**: Recruitment approaches specifically designed for remote and hybrid work environments
-- **Cross-Cultural Assessment**: Assessment methodologies that account for cultural differences and global diversity considerations
-
-### Future Workforce Preparation
-- **Skills-Based Hiring": Focus on skills and competencies rather than traditional qualifications to access broader talent pools
-- **Gig Economy Integration**: Strategies for engaging freelance, contract, and gig workers as part of comprehensive talent strategies
-- **Continuous Learning Integration**: Recruitment approaches that emphasize learning agility and adaptability for future skill development
-
-### Ethical and Inclusive Practices
-- **Algorithmic Fairness**: Ensuring AI and automated systems are fair, transparent, and free from discriminatory bias
-- **Accessibility Compliance**: Recruitment processes that are fully accessible to candidates with disabilities and other accessibility needs
-- **Transparency and Privacy**: Clear communication about recruitment processes, data usage, and privacy protection for all candidates
-
-This talent acquisition skill provides organisations with comprehensive capabilities to attract, assess, and secure top talent while building sustainable competitive advantages through superior human capital management and exceptional candidate experiences.
+`workforce-planning.md` · `diversity-inclusion.md` · `algorithmic-bias-detection.md` · `eu-ai-act-compliance.md` · `employee-engagement.md`

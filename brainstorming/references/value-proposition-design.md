@@ -1,153 +1,115 @@
-﻿# Value Proposition Design Brainstorming Skill
+# Value Proposition Design
 
-## Purpose
+> **Load when:** defining or sharpening what a product or service offers a specific customer segment, filling in a Value Proposition Canvas, choosing positioning against competitive alternatives, or mapping and testing the assumptions behind a proposition.
+> **Not for:** MVP types, pivots and startup validation loops (→ `lean-startup-methodology.md`), product strategy, prioritisation and roadmaps (→ `product.md`), setting price levels and price models (→ `pricing-strategies.md`), revenue streams and business model mechanics (→ `revenue-model-design.md`), go-to-market and sales motion (→ `commercial-strategy.md`), uncontested-market strategy (→ `blue-ocean-strategy.md`).
 
-The Value Proposition Design Brainstorming Skill specialises in creating compelling value propositions that clearly articulate how products or services solve customer problems, deliver specific benefits, and differentiate from competitors. This skill empowers strategic thinking through customer-centric design, value articulation, and the creation of powerful positioning frameworks that drive customer acquisition whilst building sustainable competitive advantage.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time; skip any already answered.
 
-### Customer Analysis and Needs Assessment
-- **Customer Segment Identification and Profiling**: Define target customer segments including demographic analysis, psychographic profiling, and behavioural segmentation
-- **Jobs-to-be-Done Analysis and Pain Point Mapping**: Identify customer jobs including functional, emotional, and social jobs analysis, pain point identification, and gain mapping
-- **Customer Journey and Value Perception**: Map customer experiences including touchpoint analysis, value perception assessment, and decision-making process understanding
+1. **Who exactly is the customer?** One segment per canvas. If there are several (user, buyer, approver, or two sides of a platform), each gets its own profile.
+2. **What do they do today instead?** The real competitive alternative is often a spreadsheet, an agency, a workaround or doing nothing, not a named competitor.
+3. **What evidence do you have about their jobs, pains and gains?** Observed behaviour and past spending, interviews, or team assumptions. Mark each.
+4. **Is this a new proposition, a repositioning of an existing product, or a new segment for an existing product?** Repositioning goes to Dunford's process first.
+5. **What would make you abandon or change this proposition?** If nothing would, it is a belief, not a hypothesis.
 
-### Value Creation and Articulation
-- **Unique Value Proposition Development**: Create distinctive value propositions including benefit articulation, differentiation identification, and value statement development
-- **Pain Relief and Gain Creation**: Design solutions including pain relievers, gain creators, and value delivery mechanisms
-- **Value Architecture and Positioning**: Architect value delivery including value stacking, positioning strategy, and competitive differentiation
+## Frameworks and tools
 
-### Value Communication and Validation
-- **Value Proposition Communication and Messaging**: Develop compelling messaging including value communication, story development, and customer acquisition messaging
-- **Market Testing and Value Validation**: Validate propositions including customer testing, market validation, and value proposition refinement
-- **Performance Measurement and Optimisation**: Measure effectiveness including conversion tracking, value perception assessment, and proposition optimisation
+### Value Proposition Canvas (Osterwalder, Pigneur, Bernarda and Smith, *Value Proposition Design*, 2014)
+Two halves: the **customer profile** (circle) and the **value map** (square). Always fill the customer profile first, and from evidence.
 
-## Implementation Framework
+**Step 1: Customer jobs.** What the customer is trying to get done in their work or life.
+- Functional (complete a task), social (look good, gain status), emotional (feel secure), plus supporting jobs (buying, co-creating, transferring value).
+- Ask: "Walk me through the last time you had to…". Write jobs as verbs, with no reference to your solution.
 
-### Value Proposition Design Development Process
+**Step 2: Pains.** Undesired outcomes, obstacles and risks before, during or after the job.
+- Make each one concrete: "waiting more than 10 minutes" beats "slow".
+- Rank by severity (extreme ↔ moderate) and frequency.
 
-**Phase 1: Customer Discovery and Analysis (120 minutes)**
-- Conduct customer research including customer interviews, surveys, ethnographic studies, and market research
-- Create customer personas and profiles including demographic analysis, behaviour patterns, and preference identification
-- Map customer journey including touchpoint analysis, experience mapping, and decision process documentation
-- Identify customer jobs, pains, and gains including functional jobs, emotional needs, and desired outcomes
+**Step 3: Gains.** Outcomes and benefits the customer requires, expects, desires or would be surprised by (required → unexpected).
+- A gain is not the opposite of a pain written backwards. Ask what success looks like and how they would measure it.
+- Rank by relevance (essential ↔ nice to have).
 
-**Phase 2: Value Proposition Creation and Design (150 minutes)**
-- Develop value proposition elements including products/services definition, pain relievers identification, and gain creators development
-- Create value proposition canvas including customer profile, value map, and fit assessment
-- Design unique selling propositions including differentiation analysis, competitive advantage identification, and positioning strategy
-- Craft value messaging including value statements, benefit articulation, and customer communication
+**Step 4: Products and services.** List what you offer, with no claims attached yet.
 
-**Phase 3: Testing and Optimisation (90 minutes)**
-- Implement value proposition testing including customer validation, A/B testing, and market feedback collection
-- Analyse value perception including customer feedback analysis, value assessment, and perception measurement
-- Refine value propositions including iteration cycles, improvement implementation, and positioning optimisation
-- Create implementation strategy including go-to-market planning, communication strategy, and performance tracking
+**Step 5: Pain relievers.** For each top-ranked pain, say exactly how the offer reduces or removes it. Leave low-ranked pains alone.
 
-### Value Proposition Design Categories and Applications
+**Step 6: Gain creators.** For each essential gain, say how the offer produces it.
 
-**Product and Service Value Propositions**
-- **Physical Product Value Propositions**: Product-based value including feature benefits, quality advantages, and functional value delivery
-- **Software and Digital Service Value**: Digital value propositions including functionality benefits, user experience advantages, and technological innovation
-- **Professional Service Value Propositions**: Service-based value including expertise delivery, outcome achievement, and relationship value
+**Step 7: Check fit.** Tick each pain and gain your value map addresses. Fit is achieved when you address the *top-ranked* items, not when you address many items.
 
-**Market and Customer-Specific Value Propositions**
-- **B2B and Enterprise Value Propositions**: Business value including operational efficiency, cost reduction, revenue enhancement, and strategic advantage
-- **B2C and Consumer Value Propositions**: Consumer value including lifestyle enhancement, personal benefits, and emotional satisfaction
-- **Platform and Ecosystem Value Propositions**: Platform value including network effects, ecosystem benefits, and multi-sided value creation
+**Three types of fit** (from the book), tested in order:
+| Fit | Meaning | Evidence that shows it |
+|---|---|---|
+| Problem–solution fit | Customers care about these jobs, pains and gains, and the value map addresses them | Interviews and low-fidelity tests on paper |
+| Product–market fit | Customers actually choose, use and pay for it | Usage, retention, conversion, payment |
+| Business model fit | The proposition can be delivered profitably and at scale | Unit economics, acquisition cost versus lifetime value |
 
-**Industry and Sector-Specific Applications**
-- **Technology and Innovation Value Propositions**: Technology value including innovation advantages, efficiency gains, and capability enhancement
-- **Healthcare and Wellness Value Propositions**: Healthcare value including health outcomes, quality of life improvement, and care optimisation
-- **Sustainability and Environmental Value Propositions**: Environmental value including sustainability benefits, environmental impact, and responsible consumption
+Worked mini-example (segment: independent physiotherapists): job "fill every appointment slot"; top pain "late cancellations leave unpaid gaps"; essential gain "a full diary without phoning clients". Pain reliever: automatic waitlist fill when a slot frees up. Gain creator: SMS rebooking with one tap. A dashboard of clinic statistics addresses no top-ranked item, so it is not part of the core proposition.
 
-## Industry Applications
+### Positioning: Dunford's process (*Obviously Awesome*, 2019)
+Use after the canvas, to decide how the proposition is framed in the market. Run the steps in order:
+1. **Competitive alternatives:** what customers would do if you did not exist.
+2. **Unique attributes:** capabilities you have that the alternatives lack.
+3. **Value (and proof):** what those attributes enable for customers, with evidence.
+4. **Target customers who care most:** the characteristics of customers for whom that value matters a lot.
+5. **Market category:** the frame of reference that makes your value obvious.
+6. **Relevant trends** (optional, and only if they genuinely help).
 
-### Technology and Software
-- **SaaS and Cloud Platform Value Propositions**: Software value including productivity improvement, cost reduction, scalability benefits, and innovation enablement
-- **AI and Machine Learning Solutions**: AI value propositions including automation benefits, intelligence enhancement, and decision-making improvement
-- **Cybersecurity and Data Protection**: Security value including risk mitigation, compliance assurance, and data protection benefits
+Then write a positioning statement. Moore's template (*Crossing the Chasm*): "For [target customer] who [need], [product] is a [category] that [key benefit]. Unlike [alternative], we [primary differentiation]."
 
-### Healthcare and Life Sciences
-- **Medical Device and Equipment Value**: Medical value propositions including patient outcome improvement, clinical efficiency, and care quality enhancement
-- **Pharmaceutical and Treatment Value**: Treatment value including health improvement, quality of life enhancement, and medical outcome optimisation
-- **Digital Health and Telemedicine**: Digital health value including access improvement, convenience enhancement, and care optimisation
+### Complementary lenses
+- **Bain Elements of Value** (Almquist, Senior and Bloch, *HBR* 2016 for 30 consumer elements; 2018 for 40 B2B elements): a checklist to find gains you have missed, sorted into a pyramid from functional to life-changing or inspirational. Use it as a prompt, not as a scoring system.
+- **Kano model:** separate must-be pain relievers from attractive gain creators (method in `product.md`).
+- **Jobs-to-be-done:** for deeper job discovery, use switch interviews (Bob Moesta) to learn why people changed solutions, or outcome statements (Tony Ulwick, Outcome-Driven Innovation) to measure underserved needs. Interview planning sits in `user-research.md`.
 
-### Financial Services and Fintech
-- **Banking and Financial Service Value**: Financial value propositions including financial improvement, wealth building, and financial security enhancement
-- **Investment and Wealth Management**: Investment value including portfolio performance, financial planning, and wealth optimisation
-- **Insurance and Risk Management**: Insurance value including protection assurance, risk mitigation, and financial security
+### Assumption mapping and testing cards (Bland and Osterwalder, *Testing Business Ideas*, 2019)
+1. **Extract assumptions** from the canvas, sorted as desirability (do they want it?), feasibility (can we deliver it?) and viability (should we, profitably?).
+2. **Map them** on a 2×2 of importance (how fatal if wrong) against evidence (how much observed evidence exists). Bland calls this assumptions mapping.
+3. **Test the important, low-evidence quadrant first.**
+4. **Write a Test Card** for each: *We believe that* [hypothesis]. *To verify that, we will* [experiment]. *And measure* [metric]. *We are right if* [success criterion, set before the test].
+5. **After the test, write a Learning Card:** *We believed that* … *We observed* … *From that we learned that* … *Therefore, we will* …
+6. **Prefer stronger evidence:** what people do (pre-orders, letters of intent, time spent) beats what they say (survey intent, compliments).
 
-### E-commerce and Retail
-- **Online Retail and Marketplace Value**: E-commerce value propositions including convenience, selection, value pricing, and customer experience
-- **Subscription and Service Value**: Subscription value including convenience, personalization, and ongoing value delivery
-- **Omnichannel and Customer Experience**: Retail experience value including seamless experience, customer convenience, and service excellence
+For experiment types and MVP choice, hand off to `lean-startup-methodology.md`; for statistical design of a split test, to `ab-testing-integration.md`.
 
-## Technology Integration
+## Idea-generation moves
 
-### Value Proposition Design and Testing Platforms
-- **Value Proposition Design Tools**: Use design platforms including Strategyzer, Miro, and Canvanizer for value proposition canvas creation and collaboration
-- **Customer Research and Validation**: Implement research platforms including SurveyMonkey, Typeform, and UserVoice for customer feedback and validation
-- **A/B Testing and optimisation**: Use testing platforms including Optimizely, VWO, and Google optimise for value proposition testing and optimisation
+- **10× one pain reliever.** "Pick the most severe pain. What would remove it completely rather than reduce it?"
+- **Delete a feature.** "Which product or service in the value map addresses no top-ranked pain or gain? Remove it and see what sharpens."
+- **Swap the segment.** "Who else has this job with a worse version of this pain?" Redo the customer profile for them.
+- **Change the alternative.** "If we positioned against the spreadsheet rather than the market leader, what category and value would we claim?"
+- **Unexpected gain.** "What would make the customer tell a colleague about this without being asked?"
+- **Social and emotional jobs.** "Who sees the customer doing this job, and what do they want to be seen as?"
+- **Challenge the premise.** "Is the problem the proposition, or is it that the wrong segment is being targeted, or that the message hides a good proposition? Would a concierge test answer this before any build?"
 
-### Analytics and Performance Measurement
-- **Customer Analytics and Behaviour**: Use analytics platforms including Google Analytics, Mixpanel, and Amplitude for customer behaviour analysis
-- **Conversion and Performance Tracking**: Implement tracking systems including conversion rate optimisation, sales funnel analysis, and performance measurement
-- **Market Research and Intelligence**: Use research platforms including CB Insights, Mintel, and Euromonitor for market intelligence and competitive analysis
+## Challenge and pitfalls
 
-### Communication and Marketing Integration
-- **Marketing Automation and Messaging**: Use marketing platforms including HubSpot, Marketo, and Mailchimp for value proposition communication
-- **Content Management and Distribution**: Implement content platforms including WordPress, Contentful, and Drupal for value communication and content marketing
-- **Customer Relationship Management**: Use CRM platforms including Salesforce, HubSpot, and Zoho for customer value delivery and relationship management
+- **Features dressed as gains:** "AI-powered dashboard" is a product, not a gain. Ask "so that…?" until you reach the customer outcome.
+- **The "everyone" segment:** a customer profile that fits everyone fits no one. Split by job and context.
+- **Value map first:** starting with your solution produces a profile that mirrors it. Fill the circle first.
+- **Unranked lists:** without ranking, the canvas cannot show fit, only coverage.
+- **Assumptions recorded as facts:** mark every item as observed or assumed; untested canvases look complete and are often wrong.
+- **Compliments as evidence:** "I'd use that" is not validation (see The Mom Test in `lean-startup-methodology.md`).
+- **Positioning by adjective:** "easy, powerful, secure" is what every competitor claims. Tie claims to unique attributes and proof.
+- **Red-team question:** "If our best competitor copied our top three pain relievers next quarter, what would still make the target customer choose us?"
 
-## Performance Measurement
+## Output shapes
 
-### Customer Response and Engagement Metrics
-- **Customer Acquisition and Conversion**: Track acquisition including conversion rates, customer acquisition cost, and sales funnel performance
-- **Customer Engagement and Satisfaction**: Monitor engagement including customer satisfaction scores, engagement metrics, and loyalty indicators
-- **Value Perception and Understanding**: Measure value perception including customer understanding, value awareness, and perception alignment
+- **Value Proposition Canvas as a table:**
 
-### Market Performance and Competitive Position
-- **Market Share and Position**: Track market performance including market share growth, competitive positioning, and market penetration
-- **Brand Recognition and Differentiation**: Monitor brand performance including brand awareness, differentiation recognition, and competitive advantage
-- **Pricing and Value Realisation**: Assess pricing effectiveness including price acceptance, value-price relationship, and revenue optimisation
+| Customer profile | Ranked items (evidence: observed/assumed) | Value map response |
+|---|---|---|
+| Jobs | 1. … 2. … | Products and services: … |
+| Pains | 1. … (severity) | Pain relievers: … |
+| Gains | 1. … (relevance) | Gain creators: … |
+| Fit check | Top items addressed? Yes/No per item | Gaps and next test |
 
-### Business Impact and Growth Metrics
-- **Revenue Growth and Business Impact**: Track business impact including revenue growth, customer lifetime value, and business expansion
-- **Customer Retention and Loyalty**: Monitor retention including retention rates, repeat purchase behaviour, and customer loyalty development
-- **Innovation and Market Expansion**: Measure innovation impact including new market creation, product adoption, and market development
+- **Positioning sheet:** Dunford's five components, then a one-sentence positioning statement.
+- **Assumption map:** importance × evidence 2×2 with each assumption placed and tagged D/F/V.
+- **Test Card and Learning Card** pairs for the top three risky assumptions.
+- **Value proposition statement:** "Our [product] helps [segment] who want to [job] by [pain reliever] and [gain creator], unlike [alternative]."
 
-## Success Factors
+## Related references
 
-### Deep Customer Understanding
-- **Comprehensive Customer Research**: Conduct thorough customer research including multiple research methods, diverse customer input, and ongoing customer engagement
-- **Empathy and Customer-Centric Thinking**: Develop customer empathy including customer perspective adoption, needs prioritisation, and customer advocacy
-- **Continuous Customer Feedback**: Maintain ongoing feedback including regular customer research, feedback integration, and customer relationship maintenance
-
-### Compelling Value Articulation
-- **Clear and Specific Value Communication**: Communicate value clearly including specific benefit articulation, concrete value demonstration, and compelling messaging
-- **Differentiation and Competitive Advantage**: Establish differentiation including unique advantage identification, competitive comparison, and positioning clarity
-- **Evidence and Proof of Value**: Provide value evidence including customer testimonials, case studies, and measurable benefit demonstration
-
-### Market Validation and Continuous Improvement
-- **Rigorous Testing and Validation**: Test propositions thoroughly including market testing, customer validation, and iterative improvement
-- **Agile Development and Iteration**: Implement agile approaches including rapid prototyping, quick iteration cycles, and continuous refinement
-- **Performance Monitoring and optimisation**: Monitor performance including regular assessment, optimisation initiatives, and continuous improvement
-
-## Advanced Features
-
-### AI-Enhanced Value Proposition Intelligence and optimisation
-- **Machine Learning Customer Insight**: Use machine learning for customer analysis including behaviour prediction, preference identification, and segment optimisation
-- **Natural Language Processing for Messaging**: Implement NLP for messaging optimisation including sentiment analysis, message effectiveness, and communication enhancement
-- **Computer Vision Customer Research**: Use computer vision for research including visual preference analysis, behaviour observation, and customer insight generation
-
-### Predictive Value Proposition Modeling and Personalization
-- **Predictive Value Modeling**: Implement predictive modeling including value prediction, customer response forecasting, and success probability assessment
-- **Personalized Value Propositions**: Create personalized value including individual customer value propositions, dynamic messaging, and contextual value delivery
-- **Real-Time Value optimisation**: Develop real-time optimisation including dynamic value adjustment, immediate optimisation, and responsive value delivery
-
-### Integrated Value Ecosystem and Platform Design
-- **Cross-Platform Value Integration**: Create integrated value including multi-platform consistency, ecosystem value propositions, and connected experience design
-- **Global Value Proposition Coordination**: Develop global capabilities including international value adaptation, cultural customization, and worldwide value consistency
-- **Ecosystem Value Network Design**: Implement ecosystem value including network effect optimisation, multi-sided value propositions, and collaborative value creation
-
-The Value Proposition Design Brainstorming Skill represents critical capability for creating compelling customer value that drives business growth and competitive advantage. Through systematic customer analysis and value articulation, this skill enables effective customer acquisition whilst building sustainable market positioning and customer loyalty.
+`lean-startup-methodology.md` · `product.md` · `user-research.md` · `pricing-strategies.md` · `commercial-strategy.md`

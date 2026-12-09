@@ -1,162 +1,82 @@
-﻿# Governance Frameworks
+# Governance Frameworks
 
-## Purpose
-Governance frameworks provide structured approaches to decision-making, accountability, and oversight within organisations. This brainstorming skill enables teams to design, implement, and optimise governance structures that ensure effective leadership, risk management, compliance, and strategic alignment across all organisational levels.
+> **Load when:** designing or reviewing how an organisation is directed and held to account: board and committee structures, decision rights and delegations, assurance models, governance codes, or the governance layer over IT, data or AI.
+> **Not for:** IT governance objectives in detail (→ `cobit-governance.md`), internal control design and SOX-style testing (→ `coso-framework.md`), risk assessment methods and appetite (→ `risk-management-frameworks.md`), data-sharing under the EU Data Governance Act (→ `data-governance-act.md`), org charts and team topology (→ `organisational-design.md`).
+> **Boundary:** not legal or company-secretarial advice. Codes are "comply or explain" or "apply and explain", but listing rules, company law and sector regulators can make parts binding; recommend qualified counsel or a company secretary for binding decisions.
 
-## Core Capabilities
-- **Framework Architecture**: Designing comprehensive governance structures, decision-making hierarchies, and authority matrices that align with organisational objectives and regulatory requirements
-- **Policy Development**: Creating governance policies, procedures, and guidelines that establish clear expectations, responsibilities, and accountability mechanisms across all business functions
-- **Board Governance**: Structuring effective board composition, committee frameworks, and director oversight responsibilities that ensure strategic guidance and fiduciary accountability
-- **Risk Governance**: Establishing risk management frameworks, compliance structures, and internal control systems that identify, assess, and mitigate organisational risks
-- **Performance Governance**: Implementing measurement systems, reporting frameworks, and accountability mechanisms that track organisational performance and ensure continuous improvement
-- **Digital Governance**: Developing technology governance frameworks, data stewardship models, and cybersecurity governance structures that address modern digital challenges
-- **ESG Integration**: Incorporating environmental, social, and governance considerations into decision-making processes and stakeholder reporting frameworks
-- **Crisis Governance**: Establishing emergency decision-making protocols, crisis management structures, and business continuity governance frameworks
+## Opening questions
 
-## Implementation Framework
+Ask one at a time; each changes the recommendation.
 
-### Discovery Phase
-- **Governance Assessment**: Evaluate current governance structures, decision-making processes, and accountability mechanisms through stakeholder interviews and process mapping
-- **Regulatory Analysis**: Review relevant regulatory requirements, industry standards, and best practice frameworks that impact governance design
-- **Stakeholder Mapping**: Identify key stakeholders, their governance needs, and expectations across internal and external constituencies
-- **Gap Analysis**: Compare current governance capabilities against desired state and regulatory requirements to identify improvement opportunities
+1. **What kind of entity, where?** Listed (which market), large private, subsidiary, public body, charity, partnership or start-up. This decides which code applies, if any.
+2. **What is the trigger?** A failure or near miss, a regulator letter, a listing or fundraise, rapid growth, a new board, or a specific domain (AI, cyber, ESG).
+3. **Which decisions are slow, contested or happening in the wrong place?** Ask for two real examples; they reveal the actual decision-rights gap.
+4. **Who can say no, and to what?** Map vetoes, reserved matters and approval limits as they work in practice, not as written.
+5. **What triggers escalation today, and does it work?** Look for thresholds, who sees bad news first and how long it takes to reach the board.
+6. **What assurance does the board get, and from whom?** Management reporting, risk and compliance, internal audit, external audit and other providers.
 
-### Design Phase
-- **Framework Architecture**: Design comprehensive governance structure including board composition, committee structures, and management hierarchy
-- **Authority Matrix**: Develop clear decision-making authority levels, approval workflows, and escalation procedures for different types of decisions
-- **Policy Framework**: Create governance policies, procedures, and guidelines that establish clear expectations and accountability mechanisms
-- **Risk Framework**: Integrate risk management frameworks, compliance requirements, and internal control systems into governance structure
+## Frameworks and tools
 
-### Implementation Phase
-- **Pilot Program**: Implement governance framework in selected areas to test effectiveness and identify refinement opportunities
-- **Training Development**: Create governance training programs, orientation materials, and ongoing education initiatives for directors and executives
-- **System Integration**: Implement governance technology platforms, reporting systems, and monitoring tools that support effective oversight
-- **Communication Strategy**: Develop internal and external communication plans that explain governance changes and expectations
+### Pick the reference code by entity and jurisdiction
+Flag date-sensitivity: codes are revised every few years.
 
-### Optimisation Phase
-- **Performance Monitoring**: Establish governance effectiveness metrics, board evaluation processes, and continuous improvement mechanisms
-- **Stakeholder Feedback**: Collect regular feedback from board members, executives, and other stakeholders on governance effectiveness
-- **Regulatory Updates**: Monitor regulatory changes and evolving best practices to ensure governance framework remains current and compliant
-- **Framework Evolution**: Continuously refine governance structures based on organisational growth, strategic changes, and stakeholder needs
+| Situation | Reference | Notes to use in session |
+|---|---|---|
+| UK company with equity shares in the commercial-companies listing category (formerly premium) | **UK Corporate Governance Code 2024** (FRC) | Applies to periods beginning on or after 1 Jan 2025. **Provision 29** (board declaration on the effectiveness of material controls at the balance-sheet date) applies from periods beginning on or after 1 Jan 2026, so the first declarations appear in 2027 annual reports. Comply or explain. |
+| Large UK private company | **Wates Principles** (2018) | Six principles. Voluntary, but a common way to meet the statutory corporate-governance statement for large private companies. |
+| South Africa, or orgs that want an outcomes-based model | **King V Code** (launched 31 Oct 2025) | Supersedes King IV for financial years beginning on or after 1 Jan 2026. 13 principles (King IV had 17). Apply and explain. |
+| Cross-border or policy benchmark | **G20/OECD Principles of Corporate Governance** (2023 revision) | A benchmark for national codes, not a code a company signs up to. |
+| Any organisation, including the public and non-profit sectors | **ISO 37000:2021** Governance of organisations | Guidance with 11 principles; purpose is the primary principle. Good neutral vocabulary for non-listed bodies. |
+| Governance of IT or digital | **ISO/IEC 38500:2024** (3rd edition) | Aligns with ISO 37000 principles. Use it for board-level questions; go to `cobit-governance.md` for objectives and capability levels. |
+| Assurance architecture | **IIA Three Lines Model** (2020) | Six principles. Roles, not boxes: the governing body, management (first- and second-line roles) and independent internal audit (third line). It replaced "Three Lines of Defence". |
 
-## Industry Applications
+### Decision-rights tools
+- **Matters reserved for the board:** the list of decisions only the board takes, such as strategy, major transactions, dividend policy, risk appetite and senior appointments. Test each item: "Has the board actually taken this decision in the last year?"
+- **Delegation of authority (DoA) matrix:** decision type × value or risk threshold → approver, consulted, notified. Include sub-delegation rules and an expiry or review date.
+- **RACI / RAPID (Bain) / DACI:** use RACI for recurring processes, RAPID for contested strategic decisions (there is one "Decide"), and DACI for product and project decisions. There should be exactly one accountable person per decision.
+- **Committee terms of reference:** purpose, membership and quorum, decisions it can take versus recommend, information it needs, reporting line and an annual effectiveness review. Kill or merge committees that only recommend to a body that rubber-stamps.
 
-### Financial Services
-- **Risk Governance**: Regulatory compliance frameworks, prudential supervision structures, and risk appetite governance for banking and insurance
-- **Asset Management**: Investment governance frameworks, fiduciary responsibility structures, and client protection mechanisms
-- **Fintech**: Technology risk governance, data privacy frameworks, and regulatory technology compliance structures
+### Assurance map
+Grid: **key risk or obligation × assurance provider** (first line, second line, internal audit, external audit, other) → coverage, rating and date. It exposes gaps and duplication, and supports the Provision 29 declaration.
 
-### Healthcare
-- **Clinical Governance**: Patient safety frameworks, quality assurance structures, and medical ethics governance systems
-- **Regulatory Compliance**: Healthcare regulation frameworks, clinical trial governance, and pharmaceutical compliance structures
-- **Digital Health**: Health data governance, telemedicine oversight, and healthcare technology risk management
+### Group and subsidiary governance
+- Write a **group governance framework** that says which decisions the parent reserves, which subsidiary boards own, and which require consultation.
+- Check that local directors' duties still apply. A subsidiary board that only rubber-stamps group instructions is a legal and regulatory exposure, especially for regulated entities.
+- Line up group and local DoA thresholds, and keep a single register of entities, directors and committees.
 
-### Technology
-- **Platform Governance**: Digital platform oversight, algorithm governance, and technology ethics frameworks
-- **Data Governance**: Information stewardship, privacy protection frameworks, and data monetisation governance
-- **Innovation Governance**: R&D oversight structures, intellectual property governance, and technology transfer frameworks
+### Domain governance overlays
+- **IT and digital:** ISO/IEC 38500:2024 and COBIT 2019's governance objectives (EDM01–EDM05).
+- **Internal control:** COSO Internal Control–Integrated Framework (2013). See `coso-framework.md`.
+- **Cyber:** NIST CSF 2.0 (2024) added a **Govern** function. Use it to frame board cyber oversight; the FRC also guides on non-financial controls such as cyber under Provision 29.
+- **AI:** ISO/IEC 42001:2023 (AI management system) and EU AI Act deployer and provider roles (→ `eu-ai-act-compliance.md`).
 
-### Manufacturing
-- **Operational Governance**: Production oversight frameworks, quality management systems, and supply chain governance structures
-- **Environmental Governance**: Sustainability frameworks, environmental compliance structures, and ESG reporting systems
-- **Safety Governance**: Workplace safety frameworks, incident management systems, and regulatory compliance structures
+## Idea-generation moves
 
-### Public Sector
-- **Democratic Governance**: Citizen engagement frameworks, transparency structures, and public accountability mechanisms
-- **Regulatory Governance**: Policy development frameworks, regulatory impact assessment, and stakeholder consultation structures
-- **Service Governance**: Public service delivery frameworks, performance measurement systems, and citizen satisfaction mechanisms
+- **"Follow one decision end to end."** Take a recent contested decision and trace who proposed, who could block, who decided and who found out late. Then redesign the path.
+- **"Reserve less, monitor more."** For each reserved matter, ask whether the board needs to *decide* it or only to *set the limit and see the outcome*.
+- **"Where does bad news stall?"** Find the layer where red becomes amber in reporting, and give that information a bypass route (for example, the chief risk officer or head of internal audit reporting directly to a committee chair).
+- **Sunset everything.** Give every committee, policy and delegation a review date; ask which would be missed if they lapsed.
+- **"Comply or explain, honestly."** For each code provision, list whether you comply, and if not, write the explanation a sceptical investor would accept. Weak explanations reveal real gaps.
+- **Separate the "who" from the "how".** Governance sets direction, appetite and oversight; management designs processes. Move anything operational out of board packs.
 
-## Technology Integration
+## Challenge and pitfalls
 
-### Governance Platforms
-- **Board Management Systems**: Digital platforms for board meeting management, document distribution, and decision tracking
-- **Compliance Management**: Technology solutions for regulatory compliance tracking, audit management, and risk oversight
-- **Policy Management**: Digital policy libraries, version control systems, and policy acknowledgment tracking platforms
+- **Governance theatre.** Committees, charters and dashboards that never change a decision. Ask for one decision each forum changed last year.
+- **Too many committees.** Each one adds delay and diffuses accountability. Two reporting into a third is usually a sign of fear, not control.
+- **Unclear reserved matters and DoA.** Thresholds that do not add up across entities, or approvals that can be split to stay under a limit.
+- **Treating the Three Lines as walls.** The 2020 model stresses coordination and shared reporting, while internal audit stays independent.
+- **Assuming the code applies.** Most private companies, subsidiaries and start-ups are not bound by the UK Code. Use it as a benchmark, not as an obligation, and say so.
+- **Out-of-date versions.** King IV, the 2018 UK Code, ISO/IEC 38500:2015 and "Three Lines of Defence" have all been superseded. Check what the user's documents cite.
+- **Red-team question:** "If the CEO wanted to do something the board would hate, which route through our DoA would let them, and who would notice?"
 
-### Analytics and Monitoring
-- **Governance Dashboards**: Real-time monitoring of governance metrics, compliance status, and performance indicators
-- **Risk Analytics**: Advanced analytics for risk identification, assessment, and monitoring across governance frameworks
-- **Performance Measurement**: Automated tracking of governance effectiveness, board performance, and stakeholder satisfaction
+## Output shapes
 
-### Communication Tools
-- **Stakeholder Portals**: Secure platforms for board members, committees, and executives to access governance information
-- **Reporting Systems**: Automated generation of governance reports, compliance updates, and performance dashboards
-- **Training Platforms**: Digital learning management systems for governance education and certification tracking
+- **Governance map (Mermaid flowchart):** board → committees → executive forums, with the decisions each one owns on the edges.
+- **Delegation of authority matrix:** decision type, threshold, approver, consulted, notified, sub-delegation allowed (Y/N), review date.
+- **Code gap table:** provision, current practice, comply or explain, explanation draft, owner, date.
+- **Committee terms of reference** (one page each) and an **annual board evaluation plan**.
+- **Assurance map:** risk or obligation × line or provider, with coverage ratings and gaps highlighted.
 
-### Emerging Technologies
-- **AI-Enhanced Governance**: Machine learning applications for risk prediction, compliance monitoring, and decision support
-- **Blockchain Governance**: Distributed ledger applications for transparent governance, voting systems, and audit trails
-- **Process Automation**: Robotic process automation for routine governance tasks, compliance checking, and reporting functions
+## Related references
 
-## Performance Measurement
-
-### Governance Effectiveness Metrics
-- **Decision Speed**: Average time for different types of governance decisions, approval workflows, and escalation resolution
-- **Compliance Rates**: Percentage of policies followed, regulatory requirements met, and audit findings addressed
-- **Board Performance**: Board meeting attendance, committee effectiveness, and director satisfaction scores
-
-### Risk Management Indicators
-- **Risk Coverage**: Percentage of identified risks with appropriate governance oversight and mitigation strategies
-- **Incident Response**: Time to resolution for governance-related incidents, crisis management effectiveness, and stakeholder impact
-- **Control Effectiveness**: Internal control testing results, compliance audit outcomes, and risk mitigation success rates
-
-### Stakeholder Satisfaction
-- **Investor Confidence**: Shareholder satisfaction with governance transparency, board performance, and strategic oversight
-- **Regulatory Relationships**: Regulator feedback on governance frameworks, compliance performance, and proactive engagement
-- **Employee Trust**: Staff confidence in leadership, ethical decision-making, and organisational transparency
-
-### Financial Impact
-- **Cost of Governance**: Total cost of governance activities relative to organisational size and complexity
-- **Risk Mitigation Value**: Quantified value of avoided losses through effective governance and risk management
-- **Performance Enhancement**: Correlation between governance improvements and organisational performance metrics
-
-## Success Factors
-
-### Leadership Commitment
-- **Board Engagement**: Active board participation in governance design, implementation, and continuous improvement
-- **Executive Support**: Senior management commitment to governance principles and accountability mechanisms
-- **Cultural Integration**: Embedding governance values into organisational culture and decision-making processes
-
-### Framework Design
-- **Clarity and Simplicity**: Clear governance structures, well-defined roles, and straightforward decision-making processes
-- **Flexibility and Adaptability**: Governance frameworks that can evolve with organisational growth and changing requirements
-- **Integration and Alignment**: Seamless integration between governance, risk, and compliance functions
-
-### Implementation Excellence
-- **Stakeholder Engagement**: Active involvement of all governance participants in framework design and implementation
-- **Training and Development**: Comprehensive education programs for governance participants and affected stakeholders
-- **Technology Enablement**: Effective use of technology to support governance processes and decision-making
-
-### Continuous Improvement
-- **Regular Assessment**: Ongoing evaluation of governance effectiveness and identification of improvement opportunities
-- **Benchmark Comparison**: Regular comparison with industry best practices and regulatory expectations
-- **Stakeholder Feedback**: Active collection and integration of feedback from all governance stakeholders
-
-## Advanced Features
-
-### Integrated Risk Governance
-- **Enterprise Risk Integration**: Seamless connection between governance frameworks and enterprise risk management systems
-- **Real-time Risk Monitoring**: Continuous monitoring of governance-related risks and automated alerting systems
-- **Risk Appetite Alignment**: Clear connection between risk appetite statements and governance decision-making processes
-
-### AI-Enhanced Decision Support
-- **Governance Analytics**: Machine learning applications for pattern recognition in governance decisions and outcomes
-- **Predictive Compliance**: AI-powered prediction of compliance risks and proactive mitigation recommendations
-- **Decision Intelligence**: Advanced analytics to support governance decision-making and outcome optimisation
-
-### Stakeholder Ecosystem Management
-- **Multi-Stakeholder Governance**: Frameworks that effectively balance interests of diverse stakeholder groups
-- **Transparent Reporting**: Comprehensive stakeholder communication and transparent governance reporting systems
-- **Engagement Optimisation**: Data-driven approaches to stakeholder engagement and governance communication
-
-### Digital Transformation Integration
-- **Agile Governance**: Governance frameworks that support rapid innovation and digital transformation initiatives
-- **Platform Governance**: Oversight structures for digital platforms, ecosystems, and technology partnerships
-- **Data Sovereignty**: Governance frameworks that address data ownership, privacy, and cross-border data flows
-
-### Future-Ready Capabilities
-- **Scenario Planning**: Governance frameworks that can adapt to multiple future scenarios and strategic directions
-- **Sustainability Integration**: Comprehensive ESG governance frameworks that address long-term sustainability goals
-- **Innovation Governance**: Structures that balance innovation enablement with appropriate risk management and oversight
-
-This governance frameworks skill provides organisations with the capabilities needed to establish effective oversight, accountability, and decision-making structures that support sustainable growth while managing risks and meeting stakeholder expectations in an increasingly complex business environment.
+`cobit-governance.md` · `coso-framework.md` · `risk-management-frameworks.md` · `organisational-design.md` · `ethical-decision-making.md`

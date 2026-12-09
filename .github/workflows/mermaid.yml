@@ -1,0 +1,53 @@
+name: Mermaid diagrams
+
+on:
+  pull_request:
+    paths:
+      - '**/*.md'
+      - 'tools/mermaid-check/**'
+      - '.github/workflows/mermaid.yml'
+  push:
+    paths:
+      - '**/*.md'
+      - 'tools/mermaid-check/**'
+      - '.github/workflows/mermaid.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    name: Render every Mermaid diagram
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: tools/mermaid-check/package-lock.json
+
+      - name: Install Mermaid and Playwright
+        working-directory: tools/mermaid-check
+        run: npm ci
+
+      - name: Install Chromium
+        working-directory: tools/mermaid-check
+        run: npx playwright install --with-deps chromium
+
+      - name: Render diagrams
+        run: node tools/mermaid-check/check.js --out mermaid-renders
+
+      - name: Upload renders for review
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mermaid-renders
+          path: mermaid-renders/
+          if-no-files-found: ignore
+          retention-days: 14

@@ -1,90 +1,85 @@
-# Physical Security Assessment Brainstorming Skill
+# Physical Security Assessment
 
-## Purpose
+> **Load when:** planning, scoping or reviewing an authorised physical security assessment or intrusion test of offices, data centres, plants or other sites; layered-defence reviews; CPTED reviews; or testing guard, access-control and alarm response.
+> **Not for:** phishing, vishing and help-desk testing (→ `social-engineering-assessment.md`); objective-led red-team campaigns that combine cyber and physical (→ `red-team-operations-planning.md`); Wi-Fi and RF testing on site (→ `wireless-network-penetration-testing.md`); business continuity after a physical incident (→ `crisis-management.md`).
+> **Boundary:** authorised assessments only. Before any test detail, confirm a signed scope letter from someone with legal authority over **every** building and area in scope, rules of engagement, and an authorisation ("get out of jail") letter with 24/7 contacts. Without the property owner's authority, entry can be trespass, burglary or "going equipped" (e.g. UK Theft Act 1968; US state burglary and burglary-tools statutes), and some UK sites carry criminal trespass offences (SOCPA 2005 s.128). Stay at methodology level: no lock-bypass, badge-cloning or alarm-defeat instructions for use against real premises.
 
-The Physical Security Assessment Brainstorming Skill specialises in comprehensive physical security evaluation strategy and facility protection assessment. This skill empowers strategic thinking through systematic physical security testing, access control evaluation, and comprehensive assessment methodologies for protecting physical assets, facilities, and personnel from unauthorised access and physical threats.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time; skip any already answered.
 
-### Comprehensive Physical Security Assessment Framework
-- **Facility Security Architecture Evaluation**: Strategic assessment of physical security design including perimeter protection, access control systems, and surveillance infrastructure
-- **Multi-Layer Physical Security Testing': Systematic evaluation of physical security controls across facility perimeters, building access, and sensitive area protection
-- **Physical Threat Landscape Analysis': Comprehensive assessment of physical security threats including unauthorised access, theft, and facility compromise
+1. **Who signed, and do they actually control the property?** Tenant versus landlord, shared lobbies, managed security contractors, government or county-owned buildings. The 2019 Coalfire arrests at the Dallas County, Iowa courthouse arose because the state judicial branch authorised a test of a county-owned building; the county settled with the testers for US$600,000 in January 2026, but the county attorney said he would still prosecute similar cases. Get every owner's sign-off.
+2. **What are we protecting, and from whom?** Crown-jewel rooms or assets and a design-basis threat (opportunist thief, insider, activist, organised crime, state actor). The adversary sets the depth of the test.
+3. **What kind of test?** Desk review and walk-through, overt survey with escorts, covert intrusion test, or combined with social engineering or cyber. Which hours (day, night, weekend)?
+4. **Who knows?** A small trusted-agent group; whether guards and the alarm receiving centre are informed; whether police will be pre-notified and how.
+5. **What is off limits?** Forced entry or damage, climbing, roofs, restricted areas (labs, plant, children's or patient areas), carrying out real assets, touching IT systems.
+6. **Which jurisdiction and standards?** UK (NPSA guidance, ISO/IEC 27001:2022 Annex A 7.x), US (local law, sector rules such as HIPAA or NERC CIP), or regulated test schemes (CBEST, TIBER, DORA TLPT).
 
-### Access Control and Facility Protection Assessment
-- **Physical Access Control System Testing': Strategic evaluation of badge readers, biometric systems, and electronic access control effectiveness
-- **Perimeter Protection Assessment': Comprehensive testing of facility perimeters including fencing, barriers, and detection systems
-- **Surveillance and Monitoring System Evaluation': Systematic assessment of video surveillance, alarm systems, and physical security monitoring capabilities
+## Frameworks and tools
 
-### Physical Penetration Testing and Security Validation
-- **Authorised Physical Penetration Testing': Strategic testing of physical security controls through simulated unauthorised access attempts
-- **Lock and Physical Barrier Assessment': Comprehensive evaluation of mechanical and electronic locking systems and physical barrier effectiveness
-- **Physical Social Engineering Integration': Assessment of human factor vulnerabilities in physical security including tailgating and authority exploitation
+### Authorisation chain and scope letter
+- **Scope letter:** named sites with addresses and maps, in- and out-of-scope areas, dates and time windows, permitted techniques, prohibited actions, evidence rules (photos, planting a marker rather than removing assets), named testers with ID.
+- **Authorisation letter** carried by every tester: signed by the property owner's authorised officer, with two 24/7 verification contacts who know the test is running and can be reached by guards or police.
+- **Verification test:** before go-live, phone the listed contacts at the times of testing. An unreachable contact is a stop condition.
+- **Police-risk management:** decide with the client whether to pre-notify local police or rely on the letter; brief testers to comply immediately, identify themselves, keep hands visible and never run. Never carry anything that looks like a weapon.
+- **Abort and safe word:** any tester or trusted agent can stop the test; agreed signal for guards to verify a tester without blowing the test for others.
 
-## Implementation Framework
+### Coordination with guards and monitoring
+- Decide deliberately whether the guard force is a **target** (covert test of their response) or a **partner** (informed supervisor only). Contract guards may need their employer's consent.
+- Brief the alarm receiving centre or security operations room supervisor so a real alarm is not dismissed as "the testers" and vice versa.
+- Agree how a challenged tester proves authority without alerting the rest of the shift (call to a trusted agent, code phrase).
+- Hold a hot debrief with the guard team after the test: what they saw, what worked, what support they need.
 
-### Phase 1: Physical Security Assessment Planning (75 minutes)
-- Conduct comprehensive facility security architecture analysis including site survey and threat assessment
-- Develop physical security testing strategy based on facility type, security requirements, and risk profile
-- Establish assessment methodology including safety protocols, legal compliance, and stakeholder coordination
+### Layered defence: Deter, Detect, Delay, Respond
+From Garcia's *The Design and Evaluation of Physical Protection Systems* (2nd ed., 2007): a system works only if **detection happens early enough that delay outlasts response time**.
+| Layer | Assess |
+|---|---|
+| Deter | Lighting, signage, visible guarding, perceived surveillance |
+| Detect | Perimeter detection, intruder alarms, CCTV with someone watching, staff challenge behaviour |
+| Delay | Fences, doors, locks, glazing, cages; LPS 1175 (Issue 8: tool category A–H × minutes of delay) or EN 1627 (RC1–RC6) ratings |
+| Respond | Guard and police response time, alarm receiving centre, escalation procedures |
+Compute or estimate adversary task time along the path versus response time; the weakest path, not the strongest door, sets the result.
 
-### Phase 2: Systematic Physical Security Testing (95 minutes)
-- Execute comprehensive access control testing including badge cloning, lock bypassing, and electronic system assessment
-- Perform perimeter protection testing including barrier bypass, detection system evasion, and surveillance assessment
-- Conduct authorised physical penetration testing with appropriate safety controls and legal authorisation
+### Access control and credential classes (methodology level)
+- **Tailgating and piggybacking:** test whether staff challenge, whether turnstiles or mantraps are enforced and staffed, and how smokers' doors and loading bays are controlled.
+- **Badge technology:** low-frequency 125 kHz proximity cards and legacy high-frequency cards with broken cryptography (e.g. MIFARE Classic, legacy iCLASS) can be copied; modern secure credentials (e.g. DESFire EV2/EV3, SEOS) resist this when correctly configured. Also check reader-to-controller wiring (Wiegand versus OSDP Secure Channel).
+- **Request-to-exit and door hardware:** REX sensors, door position switches, propped-door alarms, under-door gaps, glazing, key control and master-key management.
+- Tools a tester might use (Proxmark3, lock-sport kits, under-door tools) must be listed in the scope letter.
 
-### Phase 3: Physical Security Architecture Evaluation (80 minutes)
-- Analyse physical security system integration including access control, surveillance, and alarm system coordination
-- Evaluate physical security monitoring and response capabilities including guard effectiveness and incident response
-- Assess physical security policy implementation including visitor management and contractor access control
+### CPTED (ISO 22341:2021)
+Walk the site applying natural surveillance, natural access control, territorial reinforcement and maintenance/management. It is cheap and often finds the cause behind intrusion findings (blind spots, unclear boundaries, poor upkeep).
 
-## Key Techniques and Methodologies
+### Standards and guidance
+- **UK:** NPSA (National Protective Security Authority, which replaced CPNI in March 2023) guidance on hostile reconnaissance and protective security; **ISO/IEC 27001:2022 Annex A controls 7.1–7.14** (physical controls).
+- **US:** ASIS International standards and the ASIS Physical Security Professional (PSP) body of knowledge; sector rules (HIPAA physical safeguards, NERC CIP-006 for electricity).
 
-### Physical Security Testing Methodologies
-- **ASIS International Guidelines Compliance': Systematic assessment approach using established physical security industry standards
-- **Crime Prevention Through Environmental Design (CPTED) Evaluation': Strategic assessment of facility design for crime prevention and security enhancement
-- **Layered Physical Security Assessment': Comprehensive evaluation of defence-in-depth physical security implementation
+## Idea-generation moves
 
-### Access Control and Surveillance Analysis
-- **Electronic Security System Testing': Strategic evaluation of electronic access control, surveillance, and alarm systems
-- **Mechanical Security Assessment': Comprehensive testing of locks, safes, and physical barrier effectiveness
-- **Integration System Evaluation': Assessment of physical security system integration and centralized monitoring capabilities
+- **"Walk from the car park to the crown jewels."** List every layer crossed and one bypass class per layer.
+- **"Follow the deliveries, cleaners and contractors."** Loading bays, out-of-hours access and contractor badges are often the soft path.
+- **"Time it."** Estimate detection point and response arrival for each path; where does delay run out first?
+- **"Read the site as hostile reconnaissance would."** What do public photos, job adverts and badge photos on social media reveal?
+- **"Test the challenge culture."** Does anyone ask an unfamiliar person without a visible badge who they are, and is reporting easy?
+- **Pair with CPTED.** For each finding, ask which environmental change would have prevented it.
 
-### Physical Security Risk Assessment
-- **Threat and Vulnerability Analysis': Systematic assessment of physical security threats and facility vulnerability factors
-- **Asset Protection Evaluation': Strategic assessment of critical asset protection including data centres, executive areas, and sensitive facilities
-- **Emergency and Crisis Response Assessment': Evaluation of physical security during emergency situations and crisis scenarios
+## Challenge and pitfalls
 
-## Industry Applications
+- **Incomplete authority.** The single most common cause of tester arrests; check ownership of every door you might pass.
+- **Safety last.** No climbing, roof work or entering hazardous plant without competence and permission; work in pairs; carry first aid and a charged phone.
+- **Real confrontation.** Guards and staff may react physically; brief testers to de-escalate and stop. Debrief challenged staff positively.
+- **Taking real assets or data.** Plant a marker or photograph instead.
+- **Reporting individuals.** Report process and control failures, not the guard who let you through.
+- **Point-in-time bias.** Night, weekend and shift changes behave differently from Tuesday at ten.
+- **Red-team question:** "If our alarm triggered at 2 a.m. on a Sunday, how long until someone physically arrives, and what could an intruder reach first?"
 
-### Corporate and Enterprise Physical Security
-- **Financial Services Physical Security': Specialized assessment for banking facilities including vault protection and cash handling areas
-- **Technology Company Physical Security': Intellectual property protection focused assessment including R&D facilities and data centre protection
-- **Healthcare Facility Security': Patient and medical data protection with HIPAA compliance and medical equipment security
+## Output shapes
 
-### Government and Critical Infrastructure
-- **Government Facility Security Assessment': Public sector facility protection including classified areas and public access management
-- **Critical Infrastructure Physical Security': Assessment of utility facilities, transportation hubs, and essential service protection
-- **Military Installation Security': Defense facility assessment including operational security and force protection consideration
+- **Scope and RoE checklist:** owners and signatories, sites and maps, windows, permitted and prohibited techniques, tester IDs, 24/7 contacts, police plan, abort process, evidence rules.
+- **Layered-defence table:** layer × control × observed state × bypass class found × fix.
+- **Attack-path diagram** (Mermaid): perimeter → building → floor → crown-jewel room, with detection points and estimated delay versus response time.
+- **Findings table:** ID, location, layer, finding, risk rating, evidence (photo), recommendation, owner.
+- **CPTED observations** and a quick-wins list (lighting, signage, maintenance, door alarms).
 
-### Industrial and Manufacturing Security
-- **Manufacturing Facility Security': Industrial facility assessment including production area protection and intellectual property security
-- **Warehouse and Distribution Security': Logistics facility assessment including inventory protection and supply chain security
-- **Research Facility Security': Laboratory and research facility protection including experiment security and researcher safety
+## Related references
 
-## Success Metrics and Validation
-
-### Physical Security Vulnerability Discovery
-- **Unauthorised Access Achievement': Successful demonstration of physical security control bypass through authorised testing
-- **Physical Security Gap Identification': Comprehensive identification of physical security vulnerabilities and control weaknesses
-- **Access Control System Assessment': Effective evaluation of electronic and mechanical access control system effectiveness
-
-### Physical Security Architecture Effectiveness
-- **Layered Security Evaluation': Comprehensive assessment of defence-in-depth physical security implementation effectiveness
-- **Surveillance and Detection Assessment': Evaluation of physical security monitoring and detection capability effectiveness
-- **Physical Security Integration Analysis': Assessment of physical security system integration and coordinated response capabilities
-
-### Facility Protection Enhancement
-- **Physical Security Posture Improvement': Enhanced physical security controls and procedures based on assessment recommendations
-- **Physical Security Awareness': Improved understanding of physical security risks among facility management and security personnel
-- **Emergency Response Integration': Enhanced emergency response capabilities including physical security incident management and business continuity
+`social-engineering-assessment.md` · `red-team-operations-planning.md` · `wireless-network-penetration-testing.md` · `crisis-management.md` · `risk-management-frameworks.md`

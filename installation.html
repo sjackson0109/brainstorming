@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Installation &amp; Usage Guide — Brainstorming Skill for Claude</title>
-  <meta name="description" content="Step-by-step installation and usage guide for the Brainstorming Skill — an intelligent brainstorming orchestration system with 150 specialised domain expertise skills for Claude.">
+  <meta name="description" content="Step-by-step installation and usage guide for the Brainstorming Skill — an intelligent brainstorming orchestration system with 127 specialised domain expertise skills for Claude.">
   <meta name="author" content="Simon Jackson (@sjackson0109)">
   <meta name="theme-color" content="#6C3CE1">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -130,7 +130,7 @@
       position: absolute;
       inset: 0;
       background: radial-gradient(circle at 30% 20%, rgba(255,255,255,0.1) 0%, transparent 50%),
-                  radial-gradient(circle at 70% 80%, rgba(139,92,246,0.2) 0%, transparent 50%);
+                  radial-gradient(circle at 70% 80%, rgba(127,92,246,0.2) 0%, transparent 50%);
     }
     .page-hero-inner {
       position: relative;
@@ -311,7 +311,7 @@
       color: var(--primary);
     }
     @media (prefers-color-scheme: dark) {
-      .prereq-icon { background: rgba(139,92,246,0.12); }
+      .prereq-icon { background: rgba(127,92,246,0.12); }
     }
     .prereq-icon i { width: 20px; height: 20px; }
     .prereq-info { flex: 1; min-width: 0; }
@@ -396,7 +396,7 @@
       border: 1px solid var(--border);
     }
     @media (prefers-color-scheme: dark) {
-      code { background: rgba(139,92,246,0.1); border-color: rgba(139,92,246,0.2); }
+      code { background: rgba(127,92,246,0.1); border-color: rgba(127,92,246,0.2); }
     }
 
     /* Tabs */
@@ -557,7 +557,7 @@
       padding: 0.125rem 0.5rem;
     }
     @media (prefers-color-scheme: dark) {
-      .domain-table .badge { background: rgba(139,92,246,0.15); }
+      .domain-table .badge { background: rgba(127,92,246,0.15); }
     }
     .table-scroll {
       overflow-x: auto;
@@ -792,7 +792,7 @@
         <li><a href="#installation">Install</a></li>
         <li><a href="#usage">Usage</a></li>
         <li><a href="#troubleshooting">Troubleshooting</a></li>
-        <li><a href="https://github.com/sjackson0109/claude-brainstorming" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://github.com/sjackson0109/brainstorming" target="_blank" rel="noopener">GitHub</a></li>
       </ul>
     </div>
   </nav>
@@ -910,8 +910,8 @@
                 <h4>Add the marketplace source</h4>
                 <p>Register the Brainstorming Skill marketplace within your Claude Code environment:</p>
                 <div class="code-block">
-                  <button class="copy-btn" data-copy="/plugin marketplace add sjackson0109/claude-brainstorming" aria-label="Copy command"><i data-lucide="copy"></i> Copy</button>
-                  <pre><span class="cmd">/plugin</span> <span class="arg">marketplace add sjackson0109/claude-brainstorming</span></pre>
+                  <button class="copy-btn" data-copy="/plugin marketplace add sjackson0109/brainstorming" aria-label="Copy command"><i data-lucide="copy"></i> Copy</button>
+                  <pre><span class="cmd">/plugin</span> <span class="arg">marketplace add sjackson0109/brainstorming</span></pre>
                 </div>
               </div>
             </div>
@@ -957,9 +957,9 @@
                 <h4>Clone the repository</h4>
                 <p>Clone the Brainstorming Skill repository to your local machine:</p>
                 <div class="code-block">
-                  <button class="copy-btn" data-copy="git clone https://github.com/sjackson0109/claude-brainstorming.git\ncd claude-brainstorming" aria-label="Copy command"><i data-lucide="copy"></i> Copy</button>
-                  <pre><span class="cmd">git</span> <span class="arg">clone https://github.com/sjackson0109/claude-brainstorming.git</span>
-<span class="cmd">cd</span> <span class="arg">claude-brainstorming</span></pre>
+                  <button class="copy-btn" data-copy="git clone https://github.com/sjackson0109/brainstorming.git\ncd brainstorming" aria-label="Copy command"><i data-lucide="copy"></i> Copy</button>
+                  <pre><span class="cmd">git</span> <span class="arg">clone https://github.com/sjackson0109/brainstorming.git</span>
+<span class="cmd">cd</span> <span class="arg">brainstorming</span></pre>
                 </div>
               </div>
             </div>
@@ -976,7 +976,7 @@
               <div class="step-num">3</div>
               <div class="step-body">
                 <h4>Import the skill file</h4>
-                <p>Import the <code>brainstorming.skill</code> file from the cloned repository. This is the packaged skill archive containing all 150 domain reference files.</p>
+                <p>Import the <code>brainstorming.skill</code> file from the cloned repository. This is the packaged skill archive containing all 127 domain reference files.</p>
                 <div class="callout callout-info">
                   <i data-lucide="info"></i>
                   <p>Alternatively, you can reference the <code>brainstorming/</code> directory directly if you prefer working with the raw skill files.</p>
@@ -1011,14 +1011,14 @@
                 <h4>Add the marketplace and plugin configuration</h4>
                 <p>Add the following configuration to your <code>.claude/settings.json</code>:</p>
                 <div class="code-block">
-                  <button class="copy-btn" data-copy='{"extraKnownMarketplaces":{"brainstorming-skills":{"source":{"source":"github","repo":"sjackson0109/claude-brainstorming"}}},"enabledPlugins":{"brainstorming@brainstorming-skills":true}}' aria-label="Copy JSON"><i data-lucide="copy"></i> Copy</button>
+                  <button class="copy-btn" data-copy='{"extraKnownMarketplaces":{"brainstorming-skills":{"source":{"source":"github","repo":"sjackson0109/brainstorming"}}},"enabledPlugins":{"brainstorming@brainstorming-skills":true}}' aria-label="Copy JSON"><i data-lucide="copy"></i> Copy</button>
                   <div class="code-label">settings.json</div>
                   <pre><span class="punct">{</span>
   <span class="key">"extraKnownMarketplaces"</span><span class="punct">:</span> <span class="punct">{</span>
     <span class="key">"brainstorming-skills"</span><span class="punct">:</span> <span class="punct">{</span>
       <span class="key">"source"</span><span class="punct">:</span> <span class="punct">{</span>
         <span class="key">"source"</span><span class="punct">:</span> <span class="str">"github"</span><span class="punct">,</span>
-        <span class="key">"repo"</span><span class="punct">:</span> <span class="str">"sjackson0109/claude-brainstorming"</span>
+        <span class="key">"repo"</span><span class="punct">:</span> <span class="str">"sjackson0109/brainstorming"</span>
       <span class="punct">}</span>
     <span class="punct">}</span>
   <span class="punct">},</span>
@@ -1100,7 +1100,7 @@
       <!-- 4. Using the Skill -->
       <section id="usage" class="section-anchor">
         <h2>Using the Skill</h2>
-        <p>The Brainstorming Skill works by analysing your prompt, detecting the relevant domains, and applying specialist expertise from its library of 150 reference skills. Here&rsquo;s how to get the most out of it.</p>
+        <p>The Brainstorming Skill works by analysing your prompt, detecting the relevant domains, and applying specialist expertise from its library of 127 reference skills. Here&rsquo;s how to get the most out of it.</p>
 
         <h3>Basic Prompt Patterns</h3>
         <p>Start your prompt with a clear reference to the Brainstorming Skill. The following patterns all work:</p>
@@ -1147,7 +1147,7 @@
             <strong>Skill Activation</strong>
             <p>Routes to sustainability expertise, applying circular economy frameworks, emissions tracking, and supplier assessment methodologies.</p>
             <div class="example-skills">
-              <span class="skill-tag">sustainability-metrics.md</span>
+              <span class="skill-tag">sustainability-frameworks.md</span>
             </div>
           </div>
         </div>
@@ -1170,7 +1170,7 @@
               <span class="skill-tag">digital-strategy.md</span>
               <span class="skill-tag">cybersecurity.md</span>
               <span class="skill-tag">change-management-psychology.md</span>
-              <span class="skill-tag">advanced-pricing-strategy.md</span>
+              <span class="skill-tag">pricing-strategies.md</span>
             </div>
           </div>
         </div>
@@ -1215,7 +1215,7 @@
       <!-- 5. Domain Categories -->
       <section id="domains" class="section-anchor">
         <h2>Available Domain Categories</h2>
-        <p>The Brainstorming Skill covers 150 specialised skills across 16 professional domains. Here is a summary of each category and what it covers.</p>
+        <p>The Brainstorming Skill covers 127 specialised skills across 16 professional domains. Here is a summary of each category and what it covers.</p>
 
         <div class="table-scroll">
           <table class="domain-table">
@@ -1343,7 +1343,7 @@
 
         <div class="callout callout-info">
           <i data-lucide="refresh-cw"></i>
-          <p><strong>Tip:</strong> Check for updates periodically, especially after new releases are announced on the <a href="https://github.com/sjackson0109/claude-brainstorming/releases" target="_blank" rel="noopener" style="color:var(--primary);font-weight:500;">GitHub Releases page</a>.</p>
+          <p><strong>Tip:</strong> Check for updates periodically, especially after new releases are announced on the <a href="https://github.com/sjackson0109/brainstorming/releases" target="_blank" rel="noopener" style="color:var(--primary);font-weight:500;">GitHub Releases page</a>.</p>
         </div>
       </section>
 
@@ -1395,7 +1395,7 @@
           <div class="faq-answer">
             <p>This usually means the marketplace source hasn&rsquo;t been added yet. Run the following command first:</p>
             <div class="code-block">
-              <pre><span class="cmd">/plugin</span> <span class="arg">marketplace add sjackson0109/claude-brainstorming</span></pre>
+              <pre><span class="cmd">/plugin</span> <span class="arg">marketplace add sjackson0109/brainstorming</span></pre>
             </div>
             <p>Then retry the install command. Also verify your internet connection and that you can reach GitHub.</p>
           </div>
@@ -1447,7 +1447,7 @@
             <i data-lucide="chevron-down"></i>
           </button>
           <div class="faq-answer">
-            <p>Open an issue on the <a href="https://github.com/sjackson0109/claude-brainstorming/issues" target="_blank" rel="noopener" style="color:var(--primary);font-weight:500;">GitHub Issues page</a>. Include details about your environment, the steps to reproduce, and any relevant error messages. Feature requests for new domains are also welcome.</p>
+            <p>Open an issue on the <a href="https://github.com/sjackson0109/brainstorming/issues" target="_blank" rel="noopener" style="color:var(--primary);font-weight:500;">GitHub Issues page</a>. Include details about your environment, the steps to reproduce, and any relevant error messages. Feature requests for new domains are also welcome.</p>
           </div>
         </div>
       </section>
@@ -1465,12 +1465,12 @@
         </div>
         <p class="footer-text" style="margin-top:0.5rem;">
           Created by <a href="https://github.com/sjackson0109" target="_blank" rel="noopener">Simon Jackson (@sjackson0109)</a><br>
-          Released under the <a href="https://github.com/sjackson0109/claude-brainstorming/blob/main/LICENSE.md" target="_blank" rel="noopener">MIT Licence</a>.
+          Released under the <a href="https://github.com/sjackson0109/brainstorming/blob/main/LICENSE.md" target="_blank" rel="noopener">MIT Licence</a>.
         </p>
       </div>
       <ul class="footer-links">
         <li>
-          <a href="https://github.com/sjackson0109/claude-brainstorming" target="_blank" rel="noopener">
+          <a href="https://github.com/sjackson0109/brainstorming" target="_blank" rel="noopener">
             <i data-lucide="github"></i>
             Repository
           </a>
@@ -1557,7 +1557,7 @@
       });
 
       function updateToc() {
-        var scrollPos = window.scrollY + 120;
+        var scrollPos = window.scrollY + 127;
         var current = null;
         for (var i = sections.length - 1; i >= 0; i--) {
           if (sections[i].el.offsetTop <= scrollPos) {

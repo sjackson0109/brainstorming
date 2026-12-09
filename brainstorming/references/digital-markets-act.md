@@ -1,153 +1,95 @@
-﻿# Digital Markets Act (DMA) Compliance Brainstorming Skill
+# Digital Markets Act
 
-## Purpose
+> **Load when:** working out whether the EU Digital Markets Act (Regulation (EU) 2022/1925) applies, designing gatekeeper compliance, or, more often, finding opportunities for business users and rivals in DMA rights (alternative app stores, steering, interoperability, data access, choice screens).
+> **Not for:** content moderation, notice-and-action and platform transparency (→ `digital-services-act.md`), personal-data consent mechanics (→ `gdpr-compliance-frameworks.md`), platform business-model design without a regulatory angle (→ `platform-strategy.md`).
+> **Boundary:** a brainstorming aid, not legal advice. Designation, specification proceedings and complaints need qualified competition counsel. The DMA is being actively enforced and reviewed: flag date-sensitivity and tell the user to check the Commission's DMA site for current designations and decisions.
 
-The Digital Markets Act (DMA) Compliance Brainstorming Skill specialises in European digital market regulation compliance, platform fairness implementation, and digital ecosystem strategy development. This skill empowers strategic thinking through systematic DMA requirement analysis, gatekeeper obligation management, and the creation of fair, competitive digital market strategies that comply with European Union digital regulation while maintaining business effectiveness.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time.
 
-### Gatekeeper Assessment and Compliance Framework
-- **Gatekeeper Status Evaluation**: Systematically assess whether digital platforms meet DMA gatekeeper designation criteria and obligations
-- **Core Platform Service Analysis**: Analyse core platform services including search engines, social networks, and digital advertising to ensure DMA compliance
-- **Market Position and Impact Assessment**: Evaluate market position, user reach, and economic impact to understand DMA applicability and requirements
+1. **Which side are you on?** Designated gatekeeper, a firm near the thresholds, or a **business user, app developer, advertiser or competitor** of a gatekeeper? Most users are the last group; branch accordingly.
+2. **Which core platform service (CPS)?** Online intermediation (app stores, marketplaces), search, social networking, video-sharing, number-independent messaging, operating system, web browser, virtual assistant, cloud computing or online advertising.
+3. **Which gatekeeper and which designated CPS?** Obligations apply per designated service, not company-wide.
+4. **What outcome do you want?** Distribution outside an app store, steering customers to your own offers, interoperability with an OS feature or messenger, access to your own data, ranking fairness, or switching.
+5. **Where are your users?** The DMA protects business users and end users in the EU; designs often differ inside and outside the EU.
 
-### Platform Fairness and Interoperability Implementation
-- **Interoperability Requirements**: Implement technical and business interoperability enabling fair access and competition within digital platforms
-- **Self-Preferencing Prevention**: Design systems preventing unfair self-preferencing while maintaining platform effectiveness and user experience
-- **Business User Fairness**: Create fair treatment frameworks for business users including transparent terms and non-discriminatory access
+## Frameworks and tools
 
-### Data Portability and User Control Framework
-- **Data Portability Implementation**: Create comprehensive data portability systems enabling users to transfer data between platforms efficiently
-- **User Choice and Control**: Implement user choice mechanisms including consent management and service selection alternatives
-- **Transparency and Reporting**: Establish comprehensive transparency frameworks including algorithmic transparency and compliance reporting
+### Key facts (verify current status)
+- In force 1 Nov 2022, applicable from 2 May 2023. First gatekeepers designated 6 Sept 2023; their obligations applied from **7 March 2024** (six months after designation).
+- Gatekeepers per the Commission's 2025 report: **Alphabet, Amazon, Apple, Booking, ByteDance, Meta, Microsoft**, covering 23 CPS. Check the Commission's gatekeeper list for changes.
+- **Cloud:** no cloud CPS designated as at the last check. Market investigations into AWS and Azure (and whether the DMA fits cloud) opened Nov 2025; the Commission has reportedly reached a preliminary view to designate. Check for a final decision. Cloud switching is separately regulated by the **Data Act**.
+- **First non-compliance decisions (23 April 2025):** Apple €500m (App Store anti-steering, Art. 5(4)); Meta €200m ("consent or pay", Art. 5(2)). Both appealed.
+- **First review** (Art. 53, due by 3 May 2026; COM(2026) 178): reportedly kept the CPS list unchanged, did not add generative AI or extend Art. 7 to social networks. Verify the text before relying on it.
 
-## Implementation Framework
+### Gatekeeper designation (Art. 3)
+Qualitative test (Art. 3(1)), all three: significant impact on the internal market; CPS is an important gateway for business users to reach end users; entrenched and durable position.
+Rebuttable presumption (Art. 3(2)), all three met:
 
-### DMA Compliance Development Process
+| Criterion | Threshold |
+|---|---|
+| Size | EU annual turnover ≥ **€7.5bn in each of the last three financial years**, or average market capitalisation / fair market value ≥ **€75bn in the last financial year**, and the same CPS offered in **at least three Member States** |
+| Gateway | ≥ **45 million monthly active end users** in the EU and ≥ **10,000 yearly active business users** established in the EU, in the last financial year |
+| Entrenchment | The gateway thresholds met in **each of the last three financial years** |
 
-**Phase 1: DMA Applicability Assessment and Gap Analysis (90 minutes)**
-- Assess potential gatekeeper status based on quantitative thresholds including users, turnover, and market capitalisation
-- Map core platform services and evaluate DMA obligations applicable to specific platform functionalities
-- Conduct comprehensive gap analysis comparing current practices with DMA requirements
-- Assess compliance timeline and resource requirements for DMA obligation implementation
+Notify the Commission within **two months** of meeting the thresholds. Rebuttal arguments (Art. 3(5)) are narrow. The Commission can also designate below the thresholds after a **market investigation** (Art. 17).
 
-**Phase 2: Compliance Strategy Design and Implementation Planning (120 minutes)**
-- Design comprehensive DMA compliance strategy addressing all applicable obligations and requirements
-- Create technical implementation plans for interoperability, data portability, and platform fairness requirements
-- Develop business process changes ensuring ongoing DMA compliance in platform operations
-- Design monitoring and reporting systems for regulatory compliance demonstration
+### Obligations map
 
-**Phase 3: Implementation and Ongoing Compliance Management (90 minutes)**
-- Implement DMA compliance measures including technical changes and business process modifications
-- Establish ongoing monitoring systems ensuring continued DMA compliance as platform evolves
-- Create stakeholder communication strategies including business user engagement and regulatory coordination
-- Implement continuous improvement processes based on regulatory feedback and market evolution
+| Article | Obligation (summary) | Opportunity for business users and rivals |
+|---|---|---|
+| 5(2) | No combining or cross-using personal data across CPS or with third-party services without GDPR-valid consent | Less data advantage for gatekeeper ad and recommendation products |
+| 5(3) | No price or condition parity (MFN) clauses on business users' other channels | Offer better prices on your own site or other marketplaces |
+| 5(4) | Allow business users to promote offers and conclude contracts with end users acquired via the CPS, free of charge | Steer app users to web checkout and your own offers |
+| 5(5) | End users can access content and subscriptions bought outside the CPS via the business user's app | Sell subscriptions off-store; honour them in-app |
+| 5(6) | No preventing complaints to public authorities | Raise non-compliance without retaliation |
+| 5(7) | No requiring use of the gatekeeper's identification service, browser engine or payment service | Use your own payments or ID provider |
+| 5(8) | No tying registration or subscription to other CPS | — |
+| 5(9)–(10) | Daily price and fee information to advertisers and publishers | Audit ad-tech fees |
+| 6(2) | No using business users' non-public data to compete with them | Evidence of misuse can support a complaint |
+| 6(3) | Easy uninstall, change of defaults; **choice screens** for search, browser and virtual assistant | Distribution via choice screens |
+| 6(4) | Allow third-party apps and **alternative app stores** (with proportionate integrity measures) | Sideloading, alternative distribution |
+| 6(5) | No self-preferencing in ranking, indexing and crawling; FRAND ranking conditions | Challenge favoured placement of the gatekeeper's own services |
+| 6(6) | No restricting switching between apps and services | — |
+| 6(7) | Free, effective **interoperability** with OS and virtual-assistant hardware and software features | Request access to features (e.g. NFC, notifications, device pairing); specification decisions set detail |
+| 6(8) | Ad performance measurement tools and data for advertisers and publishers | Independent verification |
+| 6(9)–(10) | End-user data portability; business-user access to data they generate | Switching offers, analytics |
+| 6(11) | FRAND access to search ranking, query, click and view data for rival search engines | Rival search quality |
+| 6(12) | FRAND general access conditions for app stores, search and social networks | Contest access terms |
+| 6(13) | Proportionate termination conditions | — |
+| 7 | **Messaging interoperability** for designated number-independent interpersonal communications services only: 1:1 text and media first, group messaging within 2 years, voice and video calls within 4 years of designation, via a published reference offer | Build a messaging client that interoperates |
 
-### DMA Obligation Implementation Areas
+Plus: compliance reports within six months of designation and annually (Art. 11); notify all acquisitions in the digital sector (Art. 14); independent audit of consumer-profiling techniques (Art. 15); anti-circumvention (Art. 13); compliance function (Art. 28).
 
-**Platform Fairness and Non-Discrimination (Articles 5-6)**
-- **Fair Treatment of Business Users**: Ensure non-discriminatory treatment of business users and fair access to platform capabilities
-- **Self-Preferencing Prevention**: Implement systems preventing unfair preference of gatekeeper's own services over competitors
-- **Transparency in Platform Operations**: Provide clear information about platform operations, algorithms, and decision-making processes
+### Enforcement
+Fines up to **10%** of worldwide turnover, **20%** for repeat infringement (Art. 30); periodic penalties up to 5% of average daily turnover (Art. 31). **Systematic non-compliance** (three non-compliance decisions in eight years) can lead to behavioural or structural remedies and acquisition bans (Art. 18). Specification proceedings (Art. 8) let the Commission dictate how to comply (e.g. Apple interoperability decisions, 2025).
 
-**Interoperability and Data Portability (Article 6)**
-- **Messaging Service Interoperability**: Implement interoperability for messaging services enabling cross-platform communication
-- **Social Network Data Portability**: Create data portability systems for social networking data enabling user migration between platforms
-- **Technical Interface Provision**: Provide technical interfaces enabling fair and reasonable access to platform capabilities
+## Idea-generation moves
 
-**User Choice and Control (Articles 5-6)**
-- **Default Service Selection**: Allow users to choose default services including browsers, search engines, and virtual assistants
-- **Consent and Privacy Controls**: Implement granular consent mechanisms and privacy controls giving users meaningful choice
-- **Service Bundling Restrictions**: Avoid tying or bundling services in ways that restrict user choice and market competition
+- **"Read the compliance report, then test it."** Gatekeepers' Art. 11 reports describe their implementation; look for the gap between report and reality.
+- **"Price the fee stack."** Model revenue under each gatekeeper option (in-app, link-out, alternative store) including core technology or store-services fees before choosing a route.
+- **"Which Art. 6(7) feature would unlock our product?"** List OS features the gatekeeper's own apps use and request interoperability for the one that matters most.
+- **"Choice screen as acquisition channel."** Design onboarding for users who pick you on a choice screen.
+- **"What would a malicious-compliance design look like?"** (For gatekeepers) then avoid it; it invites specification proceedings and fines.
 
-## Industry Applications
+## Challenge and pitfalls
 
-### Social Media and Communication Platforms
-- **Social Network DMA Compliance**: Implement DMA requirements for social networking platforms including data portability and interoperability
-- **Messaging Service Interoperability**: Create interoperable messaging services enabling cross-platform communication and user choice
-- **Content Moderation Transparency**: Provide transparency in content moderation decisions and algorithms affecting business user reach
+- **Confusing DMA with DSA or competition law.** DMA obligations apply ex ante to designated CPS without proving abuse; content moderation is the DSA.
+- **Assuming the whole company is in scope.** Only designated CPS carry obligations; check the designation decision.
+- **Listing obligations that do not exist.** No social-network interoperability duty (review clause only); no cloud obligations without designation; "content moderation transparency" is DSA.
+- **Ignoring fees and conditions.** Formal access with unviable terms is a known compliance battleground; quantify it.
+- **Forgetting GDPR.** Art. 5(2) consent must meet GDPR standards; portability and data-access designs need privacy review.
+- **Red-team question:** "If the gatekeeper changed its terms tomorrow, which part of our DMA-based strategy would collapse, and what is our fallback?"
 
-### E-commerce and Digital Marketplaces
-- **Marketplace Fairness**: Ensure fair treatment of business users in e-commerce marketplaces including search ranking and promotion access
-- **Search and Ranking Transparency**: Provide transparency in product search algorithms and ranking factors affecting business user visibility
-- **Data Sharing with Business Users**: Share relevant data with business users to enable fair competition and informed business decisions
+## Output shapes
 
-### Digital Advertising and Search
-- **Search Engine Fairness**: Implement fair treatment principles in search results including transparency in ranking and advertising placement
-- **Advertising Platform Compliance**: Ensure fair access to digital advertising platforms and transparent advertising auction mechanisms
-- **Data Combination Restrictions**: Implement restrictions on combining personal data across different platform services without user consent
+- **Applicability triage:** role (gatekeeper / near-threshold / business user / rival) → relevant CPS → articles → action.
+- **Threshold tracker** (for near-threshold firms): turnover, market cap, end and business users by year, Member State count.
+- **Obligations-opportunity matrix:** article × CPS × gatekeeper implementation × our opportunity × cost and risk.
+- **Distribution economics model:** channel option × fees × conversion × user friction.
+- **Complaint or engagement plan:** evidence, article, Commission contact, timeline.
 
-### Cloud and Software Platforms
-- **Cloud Service Interoperability**: Implement data portability and interoperability for cloud computing services
-- **Operating System and Browser Choice**: Provide choice screens and default selection options for browsers and other software applications
-- **App Store Fairness**: Ensure fair treatment of app developers including transparent review processes and non-discriminatory access
+## Related references
 
-## Technology Integration
-
-### Compliance Monitoring and Management Platforms
-- **DMA Compliance Dashboards**: Create comprehensive dashboards monitoring DMA compliance across all applicable obligations
-- **Automated Compliance Monitoring**: Implement automated systems for detecting potential DMA compliance issues and violations
-- **Regulatory Reporting Systems**: Create systems for generating required regulatory reports and compliance documentation
-
-### Data Portability and Interoperability Technologies
-- **Data Export and Import Systems**: Implement comprehensive data portability systems enabling efficient user data transfer
-- **API Development for Interoperability**: Create application programming interfaces enabling fair access to platform capabilities
-- **Standards-Based Integration**: Implement industry-standard protocols for interoperability and data exchange
-
-### Transparency and Algorithmic Accountability Tools
-- **Algorithm Transparency Platforms**: Create systems providing transparency into algorithmic decision-making affecting users and business partners
-- **Audit Trail and Documentation**: Implement comprehensive audit trails for platform decisions and business user interactions
-- **User and Business User Communication Tools**: Create communication tools for transparent dialogue with platform users and business partners
-
-## Performance Measurement
-
-### Regulatory Compliance Metrics
-- **DMA Obligation Compliance Rate**: Monitor compliance with all applicable DMA obligations across different platform services
-- **Regulatory Response Time**: Track response time to regulatory requests and compliance issue resolution
-- **Compliance Audit Success**: Assess success in regulatory audits and compliance examinations
-
-### Platform Fairness and Competition Metrics
-- **Business User Satisfaction**: Monitor business user satisfaction with platform fairness and treatment
-- **Market Competition Health**: Track indicators of healthy competition within platform ecosystems
-- **User Choice Exercise**: Monitor user adoption of choice mechanisms and alternative service selection
-
-### Technical Implementation Success
-- **Interoperability Performance**: Measure technical performance of interoperability implementations including data transfer efficiency
-- **Data Portability Usage**: Track usage of data portability features and user success in data migration
-- **Platform Integration Quality**: Assess quality and effectiveness of platform integration and API access for business users
-
-## Success Factors
-
-### Proactive Compliance and Engagement
-- **Early Compliance Planning**: Begin DMA compliance planning early rather than waiting for formal gatekeeper designation
-- **Regulatory Relationship Management**: Maintain constructive relationships with European Commission and national regulatory authorities
-- **Industry Collaboration**: Participate in industry discussions and standard-setting for DMA implementation best practices
-
-### Technical Excellence and User Focus
-- **User-Centric Design**: Design compliance implementations that genuinely enhance user choice and control rather than minimal compliance
-- **Technical Implementation Quality**: Ensure high-quality technical implementation of interoperability and data portability requirements
-- **Continuous Improvement**: Continuously improve compliance implementations based on user feedback and regulatory guidance
-
-### Business Model Adaptation and Innovation
-- **Business Model Evolution**: Adapt business models to work effectively within DMA constraint while maintaining value creation
-- **Innovation Within Compliance**: Find innovative approaches to provide user value while meeting DMA fairness and competition requirements
-- **Competitive Advantage Through Compliance**: Use strong DMA compliance as competitive advantage and user trust builder
-
-## Advanced Features
-
-### AI-Powered Compliance Management
-- **Automated Compliance Monitoring**: Use artificial intelligence for continuous monitoring of DMA compliance across platform operations
-- **Predictive Compliance Risk Assessment**: Use machine learning for predicting potential compliance risks before they become violations
-- **Intelligent Regulatory Response**: Implement AI systems for drafting regulatory responses and compliance documentation
-
-### Dynamic Compliance Adaptation
-- **Adaptive Compliance Systems**: Create systems that automatically adapt to new DMA guidance and regulatory interpretations
-- **Real-time Compliance Adjustment**: Implement real-time compliance adjustment based on platform usage patterns and regulatory feedback
-- **Contextual Compliance Application**: Apply DMA requirements contextually based on specific platform services and user interactions
-
-### Ecosystem-Wide Compliance Integration
-- **Multi-Platform Compliance Coordination**: Coordinate DMA compliance across multiple platform services and business units
-- **Partner and Vendor Compliance Integration**: Ensure DMA compliance across third-party partnerships and vendor relationships
-- **Global Regulatory Alignment**: Align DMA compliance with other international digital regulation requirements for efficient compliance management
-
-The Digital Markets Act Compliance Brainstorming Skill represents essential capability for digital platform operators in the European Union, enabling effective regulatory compliance while maintaining competitive digital business operations. Through systematic application of DMA requirements and fairness principles, this skill ensures regulatory compliance while fostering innovation and healthy digital market competition.
+`digital-services-act.md` · `platform-strategy.md` · `gdpr-compliance-frameworks.md` · `competitive-intelligence.md`

@@ -1,90 +1,74 @@
-# API Security Testing Brainstorming Skill
+# API Security Testing
 
-## Purpose
+> **Load when:** planning, scoping or reviewing a security assessment of REST, GraphQL, gRPC, SOAP or WebSocket APIs, or deciding how to build API testing into a delivery pipeline.
+> **Not for:** browser-side web app testing (→ `web-application-penetration-testing.md`), designing secure APIs from scratch (→ `api-design.md`, `secure-web-development.md`), mobile client analysis (→ `mobile-application-penetration-testing.md`).
+> **Boundary:** authorised testing only. Confirm scope, written permission and rules of engagement before getting into test detail. Stay at methodology level; do not write working exploits against systems the user does not own.
 
-The API Security Testing Brainstorming Skill specialises in comprehensive offensive security assessment strategy for Application Programming Interfaces (APIs). This skill empowers strategic thinking through systematic API vulnerability discovery, authentication bypass analysis, and comprehensive security testing methodologies for REST, GraphQL, SOAP, and emerging API technologies.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time and skip any the user has already answered.
 
-### API Security Assessment Framework
-- **API Discovery and Documentation Analysis**: Strategic enumeration of API endpoints, parameter analysis, and specification reverse engineering
-- **Authentication and Authorisation Testing**: Comprehensive assessment of API authentication mechanisms, token security, and access control implementation
-- **Business Logic Vulnerability Analysis**: Systematic testing of API workflow manipulation, rate limiting bypass, and business rule circumvention
+1. **What is in scope?** Which APIs, versions, environments (prod or staging), and which third-party or partner APIs are explicitly out.
+2. **What do you have?** OpenAPI/GraphQL schema, Postman collections, source code, test accounts for each role and tenant. The answer decides black-, grey- or white-box testing.
+3. **Who calls it?** Public clients, mobile apps, partners or internal services (east-west). Which identity provider, and which token type (JWT, opaque, mTLS, API key)?
+4. **What would hurt most?** Cross-tenant data access, financial transactions, PII exposure or abuse of a business flow (sign-up, voucher, booking). This sets test priorities.
+5. **What is the goal?** A point-in-time pentest, a compliance requirement (PCI DSS v4.0.1 req. 11.4, SOC 2, DORA TLPT) or continuous testing in CI.
 
-### REST API Security Testing
-- **HTTP Method Testing**: Comprehensive analysis of supported HTTP methods including unauthorised method access and HTTP verb tampering
-- **Parameter Manipulation Analysis**: Strategic testing of query parameters, path parameters, and request body manipulation for injection and bypass vulnerabilities
-- **JSON and XML Injection Testing**: Assessment of structured data injection vulnerabilities including JSON injection, XML External Entity (XXE), and data structure manipulation
+## Frameworks and tools
 
-### GraphQL and Modern API Security
-- **GraphQL Schema Analysis**: Systematic discovery and analysis of GraphQL schemas, queries, and mutation capabilities
-- **Query Complexity and Resource Exhaustion**: Strategic testing of GraphQL query depth limits, complexity analysis, and denial-of-service vulnerabilities
-- **Subscription and Real-Time API Testing**: Assessment of WebSocket-based APIs, Server-Sent Events, and real-time communication security
+### OWASP API Security Top 10 (2023): the coverage backbone
+Use it as a coverage checklist and map every planned test to an item.
 
-## Implementation Framework
+| ID | Risk | What to brainstorm tests for |
+|---|---|---|
+| API1 | Broken Object Level Authorisation (BOLA) | Swap object IDs across users and tenants on every endpoint that takes an ID; try UUIDs, sequential IDs and IDs in nested objects |
+| API2 | Broken Authentication | Token lifetime, refresh-token reuse, JWT `alg` confusion and `none`, weak reset flows, credential stuffing protection |
+| API3 | Broken Object Property Level Authorisation | Mass assignment (`isAdmin`, `price`, `tenantId` in PATCH bodies) and excessive data in responses |
+| API4 | Unrestricted Resource Consumption | Pagination limits, GraphQL depth and complexity, batch endpoints, upload sizes, cost of SMS and email sends |
+| API5 | Broken Function Level Authorisation | Call admin and internal routes as a low-privilege role; method swaps (GET→DELETE) |
+| API6 | Unrestricted Access to Sensitive Business Flows | Automating purchase, sign-up or booking flows; scalping; referral abuse |
+| API7 | Server-Side Request Forgery | Any parameter that takes a URL: webhooks, import-from-URL, image fetch, PDF render |
+| API8 | Security Misconfiguration | CORS, verbose errors, missing TLS and HSTS, unnecessary HTTP methods, default credentials on gateways |
+| API9 | Improper Inventory Management | Old `/v1/` still live, shadow and zombie endpoints, debug or staging hosts, undocumented GraphQL fields |
+| API10 | Unsafe Consumption of APIs | Trusting upstream or partner API responses without validation; redirects and TLS on outbound calls |
 
-### Phase 1: API Discovery and Reconnaissance (55 minutes)
-- Conduct comprehensive API endpoint discovery through multiple reconnaissance techniques including documentation analysis and fuzzing
-- Perform API specification analysis to understand authentication requirements, data models, and business functionality
-- Map API attack surface including third-party integrations, microservice communications, and external API dependencies
+### Authorisation matrix (the highest-value artefact)
+Build a grid of **endpoint × method × role/tenant → expected result**, then test every cell. Most critical API findings are authorisation failures that a scanner cannot see. Tools such as Burp Suite's Autorize and AuthMatrix extensions, or a scripted Postman/Newman run per role, make this repeatable.
 
-### Phase 2: Authentication and Access Control Testing (70 minutes)
-- Execute systematic authentication testing including credential enumeration, token analysis, and session management assessment
-- Perform authorisation testing to identify privilege escalation opportunities and horizontal access control bypass
-- Test API rate limiting, throttling mechanisms, and abuse prevention controls for effectiveness and bypass opportunities
+### Methodology references
+- **OWASP WSTG** for the underlying web techniques, and **OWASP ASVS 5.0** (May 2025) for verification requirements: V4 API and Web Service, V8 Authorization, V9 Self-contained Tokens, V10 OAuth and OIDC. (In ASVS 4.0.3 these were V4 Access Control and V13 API; do not mix the numbering.)
+- **PTES** or **NIST SP 800-115** for engagement structure: pre-engagement, recon, testing, reporting.
+- **GraphQL specifics:** introspection (and field suggestion when introspection is off), alias- and batching-based brute force, deeply nested queries.
 
-### Phase 3: Data Manipulation and Business Logic Testing (65 minutes)
-- Conduct comprehensive input validation testing across all API parameters including injection vulnerability assessment
-- Perform business logic testing to identify workflow manipulation opportunities and process circumvention methods
-- Analyse data exposure including sensitive information leakage and excessive data exposure through API responses
+### Tooling to suggest (choose by context, never list them all)
+Burp Suite or OWASP ZAP (proxy, active scanning); Postman/Newman or Bruno (collections per role); Schemathesis or RESTler (schema-driven fuzzing); InQL, graphql-cop or Clairvoyance (GraphQL); jwt_tool (token analysis); Kiterunner or ffuf (endpoint discovery); Nuclei (templated checks in CI).
 
-## Key Techniques and Methodologies
+## Idea-generation moves
 
-### API Testing Methodologies
-- **OWASP API Security Top 10 Compliance**: Systematic testing against established API security vulnerabilities and attack patterns
-- **Automated and Manual Testing Integration**: Strategic combination of automated API testing tools with manual analysis and exploitation
-- **API Specification-Driven Testing**: Comprehensive testing based on OpenAPI, GraphQL schemas, and API documentation analysis
+- **"Every ID is a door."** List every parameter that names a resource, then ask who else's resource it could name.
+- **"Read the client, not the docs."** Mobile apps, SPAs and JS bundles reveal endpoints and fields the documentation leaves out.
+- **"Walk the business flow backwards."** Start from the most valuable outcome (refund issued, admin created) and ask which API calls produce it, then whether they can be called out of order, repeated or raced.
+- **"Diff the versions."** Compare v1 and v2 or mobile and web endpoints; older versions often lack newer controls.
+- **"What does the gateway assume?"** Find which checks live only at the gateway (rate limits, auth) and whether services are reachable directly or through other routes.
+- **Race the state changes.** Look for double-spend and TOCTOU on redeem, transfer and approve endpoints using parallel requests (Burp single-packet attack).
 
-### Authentication and Token Security
-- **JWT Security Analysis**: Comprehensive testing of JSON Web Tokens including signature verification, algorithm confusion, and payload manipulation
-- **OAuth 2.0 and OIDC Testing**: Assessment of OAuth flows, authorization code injection, and identity provider integration security
-- **API Key Security Assessment**: Testing of API key implementation, rotation policies, and access scope enforcement
+## Challenge and pitfalls
 
-### Advanced API Exploitation Techniques
-- **Race Condition and TOCTOU Testing**: Strategic analysis of time-based vulnerabilities in API processing and resource access
-- **Mass Assignment and Object Injection**: Testing of automatic object binding vulnerabilities and unauthorised property modification
-- **API Chaining and Dependency Exploitation**: Strategic combination of API vulnerabilities to achieve complex attack scenarios
+- **Scanner-only testing.** Automated tools miss BOLA, BFLA and business-logic flaws, which are usually the critical findings. Plan manual authorisation testing explicitly.
+- **One test account per role.** BOLA testing needs at least two users per role and two tenants, or cross-tenant issues stay invisible.
+- **Testing staging only.** Gateway, WAF and identity configuration often differ in production. Agree whether production read-only checks are allowed.
+- **Ignoring non-HTTP channels.** WebSockets, gRPC and message-queue consumers often skip the auth middleware the REST layer uses.
+- **Findings without fixes.** Developers need the vulnerable pattern and the control (central authorisation policy, allow-listed DTOs, per-object ownership checks), not only the proof of concept.
+- **Red-team question:** "If an attacker had a valid low-privilege token today, what is the worst single request they could make?"
 
-## Industry Applications
+## Output shapes
 
-### Enterprise API Security
-- **Microservices Architecture Testing**: Comprehensive security assessment of microservice-to-microservice communications and API gateway security
-- **Enterprise Integration API Testing**: Security testing of APIs that connect enterprise systems, databases, and third-party services
-- **Mobile Application Backend Testing**: Assessment of APIs serving mobile applications including authentication, data synchronisation, and offline capability security
+- **Scope and test plan:** endpoints in and out of scope, roles and accounts, environments, dates, rules of engagement, contacts.
+- **Coverage matrix:** OWASP API Top 10 item × endpoint group, showing planned and tested status.
+- **Authorisation matrix:** endpoint × role → expected and actual result.
+- **Findings table:** ID, title, OWASP mapping, CVSS v4.0 or risk rating, affected endpoints, evidence summary, fix, retest status.
+- **Pipeline plan:** which checks run per commit (schema linting with Spectral, contract tests), nightly (Schemathesis or ZAP API scan) and per release (manual review).
 
-### Cloud and SaaS API Security
-- **Cloud Service API Testing**: Security assessment of cloud provider APIs including infrastructure-as-a-service and platform-as-a-service interfaces
-- **Third-Party API Integration Testing**: Assessment of external API dependencies and integration security including data privacy and access control
-- **Multi-Tenant SaaS API Testing**: Comprehensive testing of software-as-a-service APIs with focus on tenant isolation and data segregation
+## Related references
 
-### Financial and Critical Infrastructure APIs
-- **Financial Services API Testing**: Specialized testing of payment APIs, banking interfaces, and financial data APIs with regulatory compliance considerations
-- **Healthcare API Testing**: FHIR and healthcare-specific API security testing with patient data protection and HIPAA compliance requirements
-- **IoT and Industrial API Testing**: Assessment of device management APIs, telemetry interfaces, and industrial control system APIs
-
-## Success Metrics and Validation
-
-### API Vulnerability Discovery
-- **Critical API Vulnerability Identification**: Successful discovery of high-impact API security vulnerabilities affecting data confidentiality and system integrity
-- **Authentication Bypass Achievement**: Demonstration of unauthorized access to protected API resources through authentication and authorization bypass
-- **Data Exposure Assessment**: Identification of sensitive data leakage through API responses and information disclosure vulnerabilities
-
-### Business Logic and Workflow Testing
-- **Business Process Manipulation**: Successful demonstration of business logic bypass leading to unauthorized operations or data access
-- **Rate Limiting and Abuse Prevention Testing**: Assessment of API abuse protection mechanisms and identification of bypass techniques
-- **API Dependency Security**: Evaluation of third-party API integration security and identification of supply chain vulnerabilities
-
-### Remediation and Security Improvement
-- **API Security Architecture Recommendations**: Strategic guidance for improving API security design and implementation practices
-- **Developer Security Awareness**: Enhanced understanding of API security risks among development teams and DevOps practices
-- **API Security Testing Integration**: Establishment of ongoing API security testing practices within development and deployment pipelines
+`api-design.md` · `web-application-penetration-testing.md` · `secure-web-development.md` · `cloud-penetration-testing.md` · `vulnerability-management-strategy.md`

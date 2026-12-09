@@ -1,153 +1,90 @@
-﻿# Dialectical Thinking Brainstorming Skill
+# Dialectical Thinking
 
-## Purpose
+> **Load when:** the user faces a recurring tension between two goods (centralise or decentralise, innovate or optimise), a polarised debate, an either/or choice that may be false, or wants to test their own position by meeting the strongest opposing view.
+> **Not for:** attacking a plan to find its weaknesses (→ `challenge-red-team.md`), strategic interaction between competing players (→ `game-theory-applications.md`), right-and-wrong dilemmas and harm to stakeholders (→ `ethical-decision-making.md`), loops and knock-on effects (→ `systems-thinking.md`).
 
-The Dialectical Thinking Brainstorming Skill specialises in paradox resolution, opposition synthesis, and dynamic tension management. This skill empowers strategic thinking through systematic exploration of contradictions, integration of opposing viewpoints, and the development of breakthrough solutions that transcend traditional either/or limitations by embracing both/and possibilities.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time; skip any already answered.
 
-### Paradox Recognition and Analysis Framework
-- **Contradiction Identification**: Systematically identify genuine contradictions and paradoxes within strategic challenges and organisational tensions
-- **Paradox Categorisation**: Classify different types of paradoxes including performance paradoxes, learning paradoxes, organising paradoxes, and belonging paradoxes
-- **Dynamic Tension Mapping**: Map the dynamic relationships between opposing forces and understand how tensions create both challenges and opportunities
+1. **Is this a problem to solve or a polarity to manage?** Does it have a single answer that ends it, or will both sides keep mattering over time? (Test: if you choose one side, does the neglected side come back as a problem?)
+2. **What does each side protect?** Name the value or fear behind each position, not just the position.
+3. **Who holds each side?** People, teams or functions. Tensions often follow organisational lines.
+4. **What has happened in the past?** Swinging between extremes (centralise, then decentralise five years later) is the signature of an unmanaged polarity.
+5. **Is a decision actually due?** Some choices are genuinely either/or (a single site, a single supplier, a legal yes/no). Say so early rather than forcing a synthesis.
 
-### Opposition Integration and Synthesis
-- **Both/And Thinking Development**: Develop capability to hold multiple opposing truths simultaneously rather than defaulting to either/or binary thinking
-- **Higher-Order Solution Generation**: Create innovative solutions that integrate opposing elements at a higher level of abstraction or through temporal sequencing
-- **Creative Synthesis Methodology**: Apply systematic approaches for synthesising opposing viewpoints into novel, transcendent solutions
+## Frameworks and tools
 
-### Dynamic Balance and Temporal Resolution
-- **Dynamic Balance Management**: Manage ongoing tensions through dynamic balancing rather than seeking static resolution
-- **Temporal Paradox Resolution**: Resolve paradoxes through time-based strategies including alternating focus and sequential emphasis
-- **Contextual Paradox Navigation**: Navigate paradoxes by understanding how context affects the appropriate balance between opposing forces
+### Thesis, antithesis, synthesis
+A three-step framing: state a position, state its strongest opposite, then build a position that keeps what is true in both and drops what is false. The triad is usually attributed to Hegel, but the terms are Fichte's; Hegel rarely used them, and the triad was popularised as "Hegelian" later (often credited to Heinrich Moritz Chalybäus). Use it as a simple discussion structure, not as Hegel's method.
+How to run it: write each side in its strongest form, list what each gets right, list what each misses, then draft a synthesis that would satisfy the best version of both. A synthesis that both sides would reject is a compromise, not a synthesis.
 
-## Implementation Framework
+### Polarity management (Barry Johnson, 1992)
+For ongoing tensions where both poles are needed. Build a **polarity map**:
 
-### Dialectical Thinking Development Process
+| | Pole A (e.g. Centralise) | Pole B (e.g. Decentralise) |
+|---|---|---|
+| Upsides (+) | Consistency, scale economies, control | Speed, local fit, ownership |
+| Downsides of over-focus (−) | Slow, out of touch, bottleneck | Duplication, fragmentation, risk gaps |
+| Action steps to gain the upside | … | … |
+| Early warnings of the downside | … | … |
+Add a **greater purpose** statement (why manage this tension at all) above the map and a **deeper fear** (what happens if it is not managed) below it. The aim is to get the upsides of both while catching the early warnings, not to pick a winner. Each side tends to see the other pole's downsides and its own upsides; filling in all four quadrants with both groups present is the main intervention.
 
-**Phase 1: Paradox Identification and Analysis (75 minutes)**
-- Map strategic challenges and identify underlying contradictions and paradoxical tensions
-- Analyse different stakeholder perspectives on tensions and their preferred resolutions
-- Classify paradoxes by type and assess their impact on strategic objectives and organisational effectiveness
-- Document historical approaches to similar paradoxes and their outcomes
+### Integrative thinking (Roger Martin, *The Opposable Mind*, 2007; Riel and Martin, *Creating Great Choices*, 2017)
+For a choice between two unsatisfying models. Steps from *Creating Great Choices*:
+1. **Articulate the opposing models** in their extreme form.
+2. **Examine the models:** for each, what are its benefits, and what causes them?
+3. **Explore possibilities:** look for a new model by (a) taking one benefit from each and building around it (hidden gem), (b) using one model in one part of the system and the other elsewhere (decomposition), or (c) keeping one model's key benefit and extending it until it also delivers what the other model offers (double down).
+4. **Assess prototypes:** state what would have to be true for the new model to work, and test those conditions.
 
-**Phase 2: Integration Strategy Development (105 minutes)**
-- Generate multiple synthesis approaches including both/and solutions and higher-order resolutions
-- Design dynamic balance strategies that honour both sides of tensions while achieving strategic objectives
-- Create temporal resolution strategies that address opposing needs across different time horizons
-- Develop contextual navigation strategies that adapt paradox management to specific situations
+### Paradox lens (Smith and Lewis, 2011; *Both/And Thinking*, 2022)
+Smith and Lewis group organisational tensions as **performing** (competing goals), **organising** (structure against flexibility), **learning** (today against tomorrow) and **belonging** (identity against identity). Poole and Van de Ven (1989) give four responses to a paradox: **accept** it and use the tension; **separate in space** (different units do different things); **separate in time** (alternate emphasis); **synthesise** a new concept. Both/And Thinking adds the practice of oscillating deliberately between poles ("consistent inconsistency") rather than settling.
 
-**Phase 3: Implementation and Dynamic Management (75 minutes)**
-- Implement paradox management strategies with clear mechanisms for ongoing balance adjustment
-- Create monitoring systems for tracking tension dynamics and balance effectiveness
-- Establish feedback loops enabling continuous adjustment of dialectical strategies based on outcomes
-- Build organisational capability for ongoing paradox recognition and management
+### Steelmanning
+The opposite of a straw man: state the opposing view so well that its holders would say "I wish I'd put it that way". Rapoport's rules (as set out by Daniel Dennett): restate the other position clearly and fairly; list points of agreement; mention anything you learned from it; only then rebut. Use it before any synthesis.
 
-### Dialectical Application Categories
+### Socratic questioning
+Richard Paul's six question types keep a dialectic honest:
 
-**Strategic Paradox Management**
-- **Competition vs. Collaboration**: Manage tensions between competitive strategy and collaborative partnerships
-- **Innovation vs. Efficiency**: Balance innovation investment with operational efficiency and short-term performance
-- **Growth vs. Sustainability**: Integrate growth objectives with sustainability requirements and long-term value creation
+| Type | Example |
+|---|---|
+| Clarification | "What exactly do you mean by 'control'?" |
+| Assumptions | "What are you assuming must be true for that to follow?" |
+| Reasons and evidence | "What would convince you otherwise?" |
+| Viewpoints | "How would the regional managers describe this?" |
+| Implications | "If we did that everywhere, what would follow?" |
+| The question itself | "Why is this the question we are asking?" |
+Ask one at a time, and ask the user to answer the question for the opposing view as well as their own.
 
-**Organisational Paradox Resolution**
-- **Centralisation vs. Decentralisation**: Create dynamic balance between centralised control and decentralised autonomy
-- **Stability vs. Change**: Manage ongoing organisational change while maintaining operational stability and continuity
-- **Standardisation vs. Customisation**: Balance standardisation efficiency with customisation requirements and local adaptation
+## Idea-generation moves
 
-**Leadership Paradox Navigation**
-- **Control vs. Empowerment**: Balance leadership control and accountability with team empowerment and autonomy
-- **Confidence vs. Humility**: Integrate leadership confidence and decisiveness with humility and learning orientation
-- **Individual vs. Collective**: Balance individual recognition and development with collective team performance and culture
+- **"What would have to be true for both to be right?"** List the conditions, then design for them.
+- **"Separate it."** Could each pole win in a different place, time, customer segment or layer of the system?
+- **"Sequence it."** Explore, then exploit; standardise the core, customise the edge.
+- **"Steelman the side you dislike."** Write its best case in three sentences before arguing.
+- **"Find the third variable."** Is there a factor that, if changed, would reduce the conflict (more capacity, better information, a different metric)?
+- **"Raise the level."** Name the purpose both sides serve, then generate options against that purpose.
+- **Common tension pairs to probe:** centralise / decentralise; innovate / optimise; standardise / customise; control / empower; stability / change; short term / long term; global / local; speed / quality; open / proprietary; growth / resilience; individual / team.
 
-## Industry Applications
+## Challenge and pitfalls
 
-### Technology Sector
-- **Innovation vs. Security**: Integrate rapid innovation and feature development with robust security and risk management
-- **Open vs. Proprietary**: Balance open source collaboration with proprietary competitive advantage and intellectual property protection
-- **Disruption vs. Continuity**: Manage disruptive innovation while maintaining customer relationships and existing revenue streams
+- **Challenge the premise:** is the tension real, or created by a bad metric, an org boundary or a misunderstanding? Sometimes clarifying the facts dissolves it.
+- **False dichotomy.** Two options presented as the only ones. Ask for a third and a fourth.
+- **False synthesis.** "Both/and" used to avoid a choice that has to be made; a vague compromise dressed up as integration. Test: does the synthesis change what anyone does on Monday?
+- **Split-the-difference.** A midpoint often gets the downsides of both poles. Polarity work is about gaining upsides, not averaging.
+- **Steelmanning as performance.** Restating the other side generously, then ignoring it. Ask what the steelman changed.
+- **One-sided mapping.** Filling in a polarity map with only one camp present gives a biased map.
+- **Not every argument has two equal sides.** Where the evidence is one-sided, say so; balance is not a virtue when the facts are settled.
+- **Red-team question:** "Which side of this tension will we neglect when we are under pressure, and what will the first warning sign be?"
 
-### Healthcare Sector
-- **Quality vs. Efficiency**: Integrate high-quality patient care with operational efficiency and cost management
-- **Innovation vs. Safety**: Balance medical innovation and advancement with patient safety and proven treatment protocols
-- **Personalisation vs. Standardisation**: Combine personalised patient care with standardised treatment protocols and efficiency measures
+## Output shapes
 
-### Financial Services
-- **Growth vs. Risk Management**: Integrate business growth objectives with comprehensive risk management and regulatory compliance
-- **Innovation vs. Regulation**: Balance financial innovation and new service development with regulatory compliance and risk controls
-- **Customer Service vs. Profitability**: Combine exceptional customer service with profitability and sustainable business performance
+- **Polarity map:** greater purpose, four quadrants, action steps, early warnings and a deeper fear.
+- **Steelman pair:** each position in its strongest form with points of agreement.
+- **Integrative options table:** model A, model B, new model, what would have to be true, test.
+- **Tension register:** tension, type (performing, organising, learning, belonging), current response (accept, separate in space, separate in time, synthesise), owner, warning signal.
+- **Socratic question set:** six questions tailored to the user's dilemma.
 
-### Manufacturing and Operations
-- **Automation vs. Human Workforce**: Integrate automation and efficiency with workforce development and human-centered operations
-- **Quality vs. Speed**: Balance production speed and efficiency with quality standards and customer satisfaction
-- **Flexibility vs. Efficiency**: Combine operational flexibility and customisation capability with efficiency and cost optimisation
+## Related references
 
-## Technology Integration
-
-### Decision Support and Analysis Platforms
-- **Paradox Mapping Tools**: Use digital platforms for mapping and analysing organisational paradoxes and tension relationships
-- **Multi-Criteria Decision Analysis**: Implement tools supporting decision-making when multiple competing objectives must be balanced
-- **Scenario Planning Platforms**: Create platforms for exploring different paradox resolution scenarios and their potential outcomes
-
-### Collaboration and Dialogue Technologies
-- **Structured Dialogue Platforms**: Implement digital platforms supporting constructive dialogue around paradoxes and opposing viewpoints
-- **Virtual Reality Perspective Taking**: Use VR technology for experiencing different stakeholder perspectives on paradoxical tensions
-- **AI-Mediated Synthesis**: Use artificial intelligence for identifying potential synthesis opportunities and integration possibilities
-
-### Performance Monitoring and Adjustment Systems
-- **Dynamic Balance Dashboards**: Create dashboards monitoring the balance between opposing forces and tension management effectiveness
-- **Adaptive Management Systems**: Implement systems enabling real-time adjustment of paradox management strategies based on changing conditions
-- **Stakeholder Feedback Integration**: Use technology platforms for collecting and integrating diverse stakeholder perspectives on tension management
-
-## Performance Measurement
-
-### Paradox Management Effectiveness
-- **Tension Resolution Quality**: Assess quality of paradox resolution including sustainability and stakeholder acceptance
-- **synthesis Innovation Level**: Measure creativity and innovativeness of both/and solutions generated through dialectical thinking
-- **Integration Sustainability**: Track long-term sustainability of paradox management approaches and solution durability
-
-### Strategic Outcome Achievement
-- **Competing Objective Balance**: Monitor achievement of competing strategic objectives through dialectical management approaches
-- **Stakeholder Satisfaction**: Track satisfaction among different stakeholder groups with paradox resolution approaches
-- **Performance Enhancement**: Measure overall performance improvement through effectively managed paradoxes
-
-### Organisational Learning and Capability Development
-- **Dialectical Thinking Skill Development**: Track improvement in individual and team capability for dialectical thinking and paradox management
-- **Paradox Recognition Speed**: Monitor improvement in speed and accuracy of paradox identification and analysis
-- **Cultural Comfort with Paradox**: Assess organisational comfort level and capability for working with ongoing tensions
-
-## Success Factors
-
-### Cognitive Flexibility and Comfort with Uncertainty
-- **Tolerance for Ambiguity**: Develop comfort with ambiguous situations and unresolved tensions rather than premature closure
-- **Cognitive Complexity**: Build capability for holding multiple perspectives and complex, nuanced thinking
-- **Learning Orientation**: Maintain focus on learning and discovery rather than winning or being right in paradox situations
-
-### Inclusive Dialogue and Perspective Integration
-- **Multi-Stakeholder Engagement**: Ensure inclusive engagement of different stakeholder groups in paradox exploration and resolution
-- **Respectful Dialogue Culture**: Foster culture of respectful dialogue where opposing viewpoints are welcomed and explored
-- **Creative Collaboration**: Build capability for collaborative creativity in developing synthesis solutions
-
-### Adaptive Management and Continuous Adjustment
-- **Dynamic Management Capability**: Develop organisational capability for ongoing adjustment and rebalancing rather than static solutions
-- **Feedback Integration**: Create strong capability for incorporating feedback and adjusting paradox management approaches
-- **Experimental Mindset**: Foster willingness to experiment with different paradox resolution approaches and learn from outcomes
-
-## Advanced Features
-
-### AI-Enhanced Dialectical Analysis
-- **Pattern Recognition in Paradoxes**: Use machine learning for identifying paradox patterns across different contexts and industries
-- **Synthesis Recommendation Systems**: Implement AI systems that suggest potential synthesis opportunities and integration approaches
-- **Dynamic Balance Optimisation**: Use AI for continuously optimising the balance between opposing forces based on performance data
-
-### Predictive Paradox Management
-- **Paradox Emergence Prediction**: Use predictive analytics for anticipating when paradoxes are likely to emerge in strategic initiatives
-- **Resolution Outcome Modeling**: Model likely outcomes of different paradox resolution approaches before implementation
-- **Stakeholder Response Prediction**: Predict stakeholder responses to different paradox management strategies
-
-### Meta-Dialectical Capabilities
-- **Paradox-of-Paradoxes**: Apply dialectical thinking to examine how paradox management itself creates new tensions and possibilities
-- **Cross-Domain Pattern Recognition**: Identify dialectical patterns and solutions applicable across different domains and contexts
-- **Evolutionary Dialectical Strategy**: Create dialectical strategies that evolve over time as tensions and contexts change
-
-The Dialectical Thinking Brainstorming Skill represents sophisticated cognitive capability for navigating complexity and contradiction, enabling breakthrough solutions that transcend traditional limitations while fostering organisational resilience and adaptability. Through systematic application of dialectical principles, this skill transforms challenging tensions into sources of innovation and competitive advantage.
+`challenge-red-team.md` · `ethical-decision-making.md` · `systems-thinking.md` · `game-theory-applications.md` · `analogical-reasoning.md`

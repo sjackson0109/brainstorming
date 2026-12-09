@@ -1,162 +1,112 @@
-﻿# Workshop Facilitation
+# Workshop Facilitation
 
-## Purpose
-Workshop facilitation provides systematic approaches to designing, managing, and delivering collaborative learning and problem-solving sessions that engage participants, achieve specific objectives, and produce actionable outcomes. This brainstorming skill enables facilitators to create environments where diverse groups can collaborate effectively, generate insights, make decisions, and develop solutions through structured, interactive, and participatory processes.
+> **Load when:** designing, running or rescuing a workshop or facilitated meeting: setting purpose and outcomes, building the agenda, choosing activities, getting a group from many ideas to a decision, handling dominance or silence, running it remote or hybrid, and capturing outputs.
+> **Not for:** how a distributed team works day to day (→ `virtual-collaboration.md`); the human-centred design process a workshop might sit inside (→ `design-thinking.md`); stress-testing a plan's content (→ `challenge-red-team.md`); eliciting estimates from expert panels (→ `domain-expert-integration.md`); designing training courses (→ `training-and-development.md`); leading people through organisational change (→ `change-management-psychology.md`).
 
-## Core Capabilities
-- **Workshop Design and Planning**: Strategic design of workshop experiences including objective setting, agenda development, activity selection, and outcome planning
-- **Group Dynamics and Participation Management**: Understanding and managing group dynamics to ensure balanced participation, productive interaction, and inclusive engagement
-- **Facilitation Techniques and Methods**: Mastery of diverse facilitation techniques including brainstorming, consensus building, problem-solving, and decision-making methodologies
-- **Engagement and Energy Management**: Skills for maintaining participant engagement, managing energy levels, and creating dynamic learning environments throughout workshop sessions
-- **Conflict Resolution and Consensus Building**: Techniques for managing disagreements, facilitating difficult conversations, and building consensus among diverse participants
-- **Virtual and Hybrid Workshop Facilitation**: Adaptation of facilitation skills for virtual and hybrid environments using digital collaboration tools and remote engagement techniques
-- **Learning Acceleration and Knowledge Transfer**: Methods for accelerating learning and ensuring effective knowledge transfer during workshop sessions
-- **Outcome Documentation and Follow-up**: Systematic capture and documentation of workshop outcomes with effective follow-up strategies to ensure implementation
+## Opening questions
 
-## Implementation Framework
+Ask one at a time; skip any already answered.
 
-### Workshop Strategy and Design
-- **Objective Setting and Success Criteria**: Clear definition of workshop objectives, desired outcomes, and success measures that guide all design decisions
-- **Participant Analysis and Needs Assessment**: Analysis of participant backgrounds, needs, expectations, and group dynamics to inform workshop design
-- **Content Structure and Flow Design": Strategic sequencing of workshop content and activities to build understanding and momentum toward objectives
-- **Material Preparation and Resource Planning": Comprehensive preparation of materials, resources, tools, and environmental setup needed for workshop success
+1. **What must exist at the end that does not exist now?** A decision, a ranked shortlist, a draft plan, shared understanding, commitment. Name the artefact, not the activity.
+2. **Who decides, and how?** The sponsor alone after hearing the group, majority, consent, consensus? Agree this before the session; announcing it afterwards destroys trust.
+3. **What is already decided or off the table?** Pretending to consult on a settled question is the fastest way to lose a group.
+4. **Who is coming, how many, and what are the power dynamics?** Senior people, conflict history, a dominant expert, people working in a second language.
+5. **In the room, fully remote, or hybrid? How long?** This constrains the activities more than anything else.
+6. **Does this need to be a workshop at all?** If the goal is to inform, a document is cheaper. If one person will decide anyway, a written consultation may do.
 
-### Facilitation Process and Execution
-- **Opening and Context Setting**: Effective workshop openings that establish context, build rapport, set expectations, and create psychological safety
-- **Activity Facilitation and Management": Skilled facilitation of workshop activities including group exercises, discussions, and collaborative problem-solving
-- **Time Management and Pacing": Strategic management of workshop timing including activity pacing, break management, and schedule flexibility
-- **Participation Encouragement and Inclusion": Techniques for encouraging broad participation, managing dominant voices, and ensuring inclusive engagement
+## Frameworks and tools
 
-### Group Interaction and Dynamics
-- **Communication Facilitation": Facilitation of clear, respectful, and productive communication among participants with diverse backgrounds and perspectives
-- **Collaboration and Team Building": Activities and techniques that build collaboration, trust, and effective teamwork among workshop participants
-- **Creative Thinking and Innovation": Facilitation of creative thinking processes that generate innovative ideas and breakthrough insights
-- **Decision Making and Consensus": Structured approaches to group decision-making including consensus building and conflict resolution
+### Design from purpose to agenda
+1. **Purpose:** one sentence on why the group is meeting ("to choose which two pilots we fund in Q2").
+2. **Outcomes:** the tangible outputs (the shortlist, the owners) and the experiential ones (people feel heard, the group trusts the choice).
+3. **People:** who must be there for the decision to stick, and who is missing.
+4. **Process:** sequence activities that diverge, then converge, then close (below). Each activity must produce an input to the next.
+5. **Pitfalls:** what could derail it (a hidden agenda, a late senior arrival, a contested fact), and the plan for each.
+6. **Preparation and logistics:** pre-reads, materials, room or board set-up, accessibility needs, roles (facilitator, scribe, timekeeper, decider).
+Test the agenda by writing, for each block, the question it answers and the output it produces. A block that produces nothing should go.
 
-### Outcome Generation and Documentation
-- **Insight Capture and Synthesis": Systematic capture and synthesis of ideas, insights, and decisions generated during workshop sessions
-- **Action Planning and Next Steps": Facilitation of action planning that translates workshop insights into concrete next steps and implementation plans
-- **Documentation and Communication": Comprehensive documentation of workshop outcomes and effective communication to stakeholders and participants
-- **Follow-up and Implementation Support": Post-workshop follow-up strategies that support implementation and maintain momentum from workshop outcomes
+### Divergence and convergence: Kaner's diamond
+Sam Kaner and colleagues, *Facilitator's Guide to Participatory Decision-Making* (1996; 3rd edition 2014), describe a "diamond of participatory decision-making":
+| Zone | What is happening | Facilitator's job |
+|---|---|---|
+| Business as usual | Familiar opinions, quick fixes | Notice if the easy answer is enough; if not, open up |
+| **Divergent zone** | Many perspectives, ideas, options | Defer judgement; encourage the unusual; capture everything |
+| **Groan zone** | Confusion, frustration, misunderstanding between views | Normalise it; help people understand each other's frames before deciding |
+| **Convergent zone** | Synthesis, evaluation, refining proposals | Apply criteria; merge options; test for inclusive solutions |
+| Closure | A decision under an agreed rule | Confirm the rule, record the decision and dissent |
+Gamestorming (Dave Gray, Sunni Brown and James Macanufo, 2010) uses a similar **open → explore → close** arc. Plan every session with an explicit divergent and convergent phase, and expect the groan zone; it is not a sign of failure.
 
-## Industry Applications
+### Liberating Structures (Henri Lipmanowicz and Keith McCandless)
+Simple, repeatable formats that redistribute who speaks. Most useful ones:
+- **1-2-4-All:** a question; one minute alone; pairs; fours; share the best ideas with all. Default opener for any "generate ideas" moment.
+- **TRIZ:** "How could we guarantee the worst possible result?" List, then ask "What are we already doing that resembles this?", then commit to stopping it.
+- **15% Solutions:** "What can you do now, with your own discretion and resources?" Turns big talk into small action.
+- **Troika Consulting:** groups of three; one presents a challenge, the other two consult while the presenter turns away and listens.
+- **25/10 Crowd Sourcing:** everyone writes a bold idea and first step; cards are passed and scored repeatedly; top ten surface without anyone lobbying.
+- **What, So What, Now What?:** structured debrief after an event or experiment.
+- **Min Specs:** list all rules, then strip to the minimum that must be followed.
+Check liberatingstructures.com for the full current set and instructions.
 
-### Business Strategy and Planning
-- **Strategic Planning Workshops": Facilitation of strategic planning sessions including vision development, goal setting, and strategy formulation
-- **Innovation and Ideation Sessions": Workshops focused on innovation including brainstorming, concept development, and creative problem-solving
-- **Business Model Design": Facilitation of business model development and validation workshops using frameworks like Business Model Canvas
+### Gamestorming and other staples
+- **Affinity mapping:** silent writing on notes, then clustering, then naming clusters.
+- **2×2 matrix:** place options on two axes the group agrees matter (impact and effort, value and confidence).
+- **Speedboat** (from Luke Hohmann's *Innovation Games*): what anchors slow us, what wind pushes us.
+- **Empathy map:** what a user says, thinks, does and feels.
+- **Brainwriting 6-3-5** (Bernd Rohrbach, 1968): six people write three ideas each, then pass and build, over several rounds. Gets volume without spoken dominance.
+- **Focused conversation (ORID)** (Institute of Cultural Affairs): Objective (what did we see?), Reflective (what did we feel?), Interpretive (what does it mean?), Decisional (what will we do?).
+- **Design Sprint** (Jake Knapp, *Sprint*, 2016): a multi-day structured process to prototype and test with a named decider. Overkill for a single decision.
 
-### Team Development and Training
-- **Team Building and Collaboration**: Workshops designed to improve team dynamics, communication, and collaborative effectiveness
-- **Leadership Development": Leadership workshops including skill development, 360-degree feedback sessions, and leadership planning
-- **Change Management and Transformation": Workshops that support organisational change including change readiness, stakeholder alignment, and implementation planning
+### Decision methods
+| Method | How | Watch for |
+|---|---|---|
+| **Dot voting** | Each person places a fixed number of dots on options | Visible dots cause herding; people vote for popular or safe ideas; it measures preference, not feasibility. Vote silently and simultaneously, or hide results until all have voted; use it to shortlist, not to decide |
+| **Fist-to-five** | Show 0–5 fingers for support | Quick temperature check; social pressure in the room. Ask low scorers what would raise them |
+| **Gradients of agreement** (Kaner) | A scale from full endorsement through "agree with reservations" to block | Reveals lukewarm support that a yes/no vote hides |
+| **Consent** (from sociocracy) | "Is this good enough for now and safe enough to try?"; proceed unless someone raises a reasoned, paramount objection | Objections must be about harm to the aim, not preference; set a review date |
+| **Decider after input** | A named person decides after hearing everyone | Honest when authority sits with one person; say so upfront |
+| **Consensus** | Everyone can live with it | Slow; gives a veto to the most stubborn; use only when buy-in from all is essential |
 
-### Product and Service Development
-- **User Experience and Design Thinking": UX workshops including user journey mapping, design thinking sessions, and usability improvement
-- **Product Development and Innovation": Product development workshops including feature planning, roadmap development, and customer validation
-- **Service Design and Improvement": Service design workshops that map customer journeys and identify service improvement opportunities
+### Remote and hybrid facilitation
+- **One remote, all remote:** in hybrid sessions, give everyone their own device and board access so remote people are not second-class; or run two parallel rooms with a facilitator each.
+- **Write first, talk second:** silent writing in a shared board or document before discussion levels participation.
+- **Chat waterfall:** everyone types an answer but presses enter at the same moment, so nobody copies.
+- **Shorter blocks, more breaks**, and asynchronous pre-work to save live time for discussion and decisions.
+- **Tools:** any shared whiteboard and video tool works; test access, permissions and breakout rooms beforehand. Make cameras optional; caption meetings; do not rely on colour alone on boards.
 
-### Process Improvement and Problem Solving
-- **Process optimisation and Lean": Workshops focused on process improvement using Lean, Six Sigma, and other optimisation methodologies
-- **Root Cause Analysis and Problem Solving": Structured problem-solving workshops that identify root causes and develop solutions
-- **Quality Improvement and Standards": Quality improvement workshops including quality planning, standards development, and performance improvement
+### Energy, dominance and silence
+- **Energy:** vary format (solo, pairs, plenary), move people physically when possible, put demanding convergent work before the post-lunch dip, and finish early rather than pad.
+- **Dominance:** use silent-first writing, round-robins, timed turns and 1-2-4-All. Ask senior people to speak last. If one voice persists, acknowledge it ("I have your point; let us hear from people we have not heard yet") and talk to them privately at the break.
+- **Silence:** distinguish thinking from disengagement. Give individual writing time, smaller groups and anonymous input. Ask specific people directly only if the group norms allow it.
+- **Conflict:** separate positions from interests; capture the disagreement as a question the group can answer with information.
+- **Neutrality:** a facilitator who also has a stake should say so and hand the decision step to someone else.
 
-### Stakeholder Engagement and Community Building
-- **Stakeholder Alignment and Engagement": Workshops that align stakeholders around common goals and build consensus on important decisions
-- **Community Building and Networking": Workshops designed to build communities, foster networking, and create ongoing collaboration platforms
-- **Public Engagement and Consultation": Civic engagement workshops including community consultation, public input, and participatory decision-making
+## Idea-generation moves
 
-## Technology Integration
+- **Ask a better question.** Rewrite the prompt as "How might we…?" with one clear constraint.
+- **Worst-idea round.** Generate deliberately terrible ideas, then invert each one (like TRIZ).
+- **Silent before social.** Every generative step starts with individual writing.
+- **Constraint shuffle.** "Half the budget", "launch in four weeks", "no new hires": each forces new options.
+- **Steal the format.** Pick a different Liberating Structure for the same question if the first one stalls.
+- **Name the groan.** "We are in the messy middle; that is normal. What do we each need to understand about the other view?"
 
-### Virtual Collaboration and Workshop Platforms
-- **Virtual Workshop Platforms": Comprehensive platforms designed specifically for virtual workshop facilitation including breakout rooms and interactive features
-- **Digital Whiteboarding and Collaboration": Interactive whiteboarding tools that enable collaborative brainstorming and visual collaboration
-- **Polling and Engagement Tools": Real-time polling, surveys, and interaction tools that engage participants and gather input
+## Challenge and pitfalls
 
-### Content Creation and Management
-- **Workshop Design and Planning Tools": Software platforms that support workshop design including agenda creation, activity planning, and resource management
-- **Presentation and Visual Design": Tools for creating engaging presentations, infographics, and visual materials that support workshop content
-- **Document Collaboration and Sharing": Platforms for collaborative document creation and sharing that support pre-workshop preparation and post-workshop follow-up
+- **Challenge the premise:** is the workshop a substitute for a decision someone is avoiding? Ask "What would happen if we did not hold it?"
+- **Agenda without outcomes.** Activities chosen because they are fun, with no link to the artefact needed at the end.
+- **Fake participation.** Consulting on decided questions. Say clearly what is open and what is not.
+- **Convergence too early.** Groups jump to the first plausible answer; protect divergent time.
+- **Decision rule unclear.** "We will reach consensus" with no fallback produces stalemate or a quiet override.
+- **No owners.** Actions without a named person and date do not happen.
+- **Red-team question:** "If the most powerful person in the room disagrees with the outcome, what happens to it next week?"
 
-### Analytics and Feedback Systems
-- **Workshop Analytics and Assessment": Analytics platforms that measure workshop effectiveness including participation rates and engagement levels
-- **Feedback Collection and Analysis": Systems for collecting and analysing participant feedback to improve workshop design and facilitation
-- **Learning Management and Tracking": LMS platforms that track workshop participation, learning outcomes, and skill development
+## Output shapes
 
-### Integration and Automation Tools
-- **Calendar and Scheduling Integration": Integration with calendar and scheduling systems to streamline workshop coordination and participant management
-- **CRM and Participant Management": Customer relationship management tools adapted for managing workshop participants and follow-up activities
-- **Workflow Automation": Automation tools that streamline workshop administration including registration, communication, and material distribution
+- **Run sheet:** block, question it answers, activity, format (solo, pairs, plenary), materials, output, who facilitates.
+- **Decision log:** decision, rule used, date, who was present, dissent recorded, review date.
+- **Action log:** action, owner, due date, dependency.
+- **Parking lot:** issues raised but out of scope, with who will take each forward.
+- **Follow-up note:** purpose, decisions, actions, open questions, board photos or exports, sent within an agreed time.
 
-## Performance Measurement
+## Related references
 
-### Workshop Effectiveness and Outcomes
-- **Objective Achievement": Measurement of workshop success in achieving stated objectives and producing desired outcomes
-- **Learning and Knowledge Transfer**: Assessment of participant learning and knowledge retention following workshop participation
-- **Action Implementation": Tracking of action item implementation and follow-up on workshop decisions and commitments
-
-### Participant Experience and Satisfaction
-- **Participant Satisfaction Scores": Regular collection of participant feedback and satisfaction scores for workshop experiences
-- **Engagement and Participation Levels": Measurement of participant engagement including participation rates and interaction quality
-- **Net Promoter and Recommendation": Assessment of participant likelihood to recommend workshop experiences to others
-
-### Facilitation Quality and Skills
-- **Facilitation Effectiveness": Evaluation of facilitator performance including communication skills, group management, and outcome achievement
-- **Activity Design and Execution": Assessment of workshop activity effectiveness including engagement, learning, and objective support
-- **Adaptability and Response": Evaluation of facilitator ability to adapt to group needs and respond to unexpected situations
-
-### Business Impact and Value
-- **Business Outcome Achievement": Measurement of workshop contribution to business objectives including revenue, efficiency, and strategic goals
-- **Return on Investment": Financial analysis of workshop ROI including cost versus value generated through improved decisions and outcomes
-- **Organisational Development Impact": Assessment of workshop contribution to organisational development including culture, capabilities, and performance
-
-## Success Factors
-
-### Facilitation Skills and Competencies
-- **Group Facilitation Expertise": Deep expertise in group facilitation including understanding of group dynamics and behaviour
-- **Communication and Presentation Skills": Strong communication skills including clarity, persuasion, and ability to engage diverse audiences
-- **Emotional Intelligence and Empathy": High emotional intelligence that enables understanding and management of participant emotions and reactions
-
-### Workshop Design and Preparation
-- **Structured Design Methodology": Use of proven workshop design methodologies that align activities with objectives and participant needs
-- **Thorough Preparation and Planning": Comprehensive preparation including materials, logistics, contingency planning, and environmental setup
-- **Flexibility and Adaptability": Ability to adapt workshop design and facilitation approach based on participant needs and emerging dynamics
-
-### Group Management and Inclusion
-- **Inclusive Facilitation Practices": Facilitation approaches that ensure all participants can contribute effectively regardless of background or communication style
-- **Conflict Management Skills": Skills for identifying, addressing, and resolving conflicts that may arise during workshop sessions
-- **Cultural Competency and Sensitivity": Understanding of cultural differences and ability to facilitate diverse, multicultural groups effectively
-
-### Technology and Environment
-- **Technology Proficiency": Proficiency with workshop facilitation technologies including virtual platforms and digital collaboration tools
-- **Environmental Design": Understanding of how physical and virtual environments affect group dynamics and workshop effectiveness
-- **Technical Support and Backup": Technical support capabilities and backup plans that ensure technology issues don't derail workshop objectives
-
-## Advanced Features
-
-### AI-Enhanced Workshop Intelligence
-- **Intelligent Workshop Design": AI-powered tools that recommend workshop activities and designs based on objectives, participants, and best practices
-- **Real-time Sentiment and Engagement Analysis": AI systems that monitor participant engagement and sentiment to provide real-time facilitation insights
-- **Automated Content Analysis and Synthesis": AI tools that automatically analyse workshop content and synthesize insights and themes
-
-### Immersive Workshop Experiences
-- **Virtual Reality Workshop Environments": VR platforms that create immersive workshop experiences and enable realistic simulation scenarios
-- **Augmented Reality Collaboration": AR tools that enhance physical workshop spaces with digital information and interactive elements
-- **Gamification and Interactive Experiences": Game-based workshop activities that increase engagement and create memorable learning experiences
-
-### Advanced Analytics and Personalization
-- **Learning Style Adaptation": Systems that adapt workshop content and activities based on participant learning styles and preferences
-- **Predictive Workshop Outcomes": Analytics that predict workshop success and recommend optimisations based on participant composition and objectives
-- **Personalized Follow-up and Development": Personalized post-workshop development recommendations based on individual participant needs and performance
-
-### Global and Cultural Intelligence
-- **Cross-Cultural Workshop Adaptation": Workshop design approaches that adapt to different cultural contexts and communication styles
-- **Multi-Language Workshop Support": Real-time translation and interpretation services that enable multilingual workshop facilitation
-- **Global Virtual Workshop Coordination": Advanced scheduling and coordination tools that optimise global virtual workshop experiences
-
-### Future Workshop Technologies
-- **Neural Interface Feedback": Future applications of neural interfaces for direct measurement of participant engagement and comprehension
-- **Quantum-Enhanced Group Decision Making": Potential applications of quantum computing for complex group decision-making and consensus building
-- **Holographic and Telepresence Technologies": Advanced telepresence technologies that create more immersive and natural remote workshop experiences
-
-This workshop facilitation skill provides individuals and organisations with comprehensive capabilities to design and deliver effective collaborative sessions that achieve objectives, engage participants, and produce actionable outcomes through superior facilitation techniques and technologies.
+`virtual-collaboration.md` · `design-thinking.md` · `challenge-red-team.md` · `decision-tracking.md` · `change-management-psychology.md`

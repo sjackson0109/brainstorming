@@ -1,153 +1,116 @@
-﻿# Financial Modelling Stress Testing Brainstorming Skill
+# Financial Modelling and Stress Testing
 
-## Purpose
+> **Load when:** building, reviewing or stress-testing a financial model: three-statement and driver-based models, model structure and review, sensitivity and tornado analysis, scenario, reverse and Monte Carlo stress tests, covenant, liquidity and runway headroom, regulatory stress-testing context and model risk governance.
+> **Not for:** the investment case and option appraisal (→ `business-case-development.md`), deal valuation and synergies (→ `merger-and-acquisition-analysis.md`), building the forecast itself (→ `forecasting-and-prediction-models.md`), qualitative or exploratory scenario design (→ `scenario-modelling.md`, `strategic-foresight.md`), enterprise risk process and appetite (→ `risk-management-frameworks.md`).
+> **Boundary:** regulatory capital, liquidity, accounting (IFRS 9 ECL, going concern) and covenant interpretation need qualified finance, audit and legal sign-off. Supervisory regimes change every cycle: give dates and tell the user to check the regulator's current publications.
 
-The Financial Modelling Stress Testing Brainstorming Skill specialises in financial risk assessment, scenario modelling, and resilience testing for financial models and business strategies. This skill empowers strategic thinking through systematic stress testing methodologies, comprehensive scenario analysis, and the creation of robust financial models that withstand adverse conditions while providing insights for strategic decision making and risk management.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time; skip any already answered.
 
-### Financial Model Risk Assessment and Vulnerability Analysis
-- **Model Risk Identification**: Systematically identify risks within financial models including parameter sensitivity, assumption vulnerability, and structural weaknesses
-- **Stress Testing Scenario Development**: Create comprehensive stress testing scenarios including economic downturns, market volatility, and black swan events
-- **Financial Performance Boundary Analysis**: Analyse financial performance boundaries determining thresholds beyond which business models become unviable
+1. **Which output must survive the stress?** Cash and runway, a covenant (leverage, interest cover, minimum liquidity), a regulatory ratio (CET1, LCR), a dividend, or a credit rating. This sets the model's spine.
+2. **Who are you: a corporate, a bank or insurer, a fund, or a public body?** Corporates care about liquidity and covenants; banks and insurers work inside supervisory regimes (ICAAP/ILAAP, ORSA).
+3. **What is the headroom today, in units?** "Leverage 2.6x against a 3.5x covenant" or "£4m undrawn RCF plus £2m cash against £1.1m monthly burn". If nobody knows, start there.
+4. **Which 3–5 drivers move the answer most?** Volume, price, margin, working-capital days, rates, FX, default rates. And which of them move together in a crisis?
+5. **Does a model exist, and who built it?** Review before rebuilding; ask whether it balances, whether cash ties to the bank, and whether anyone other than the author has checked it.
+6. **What decision does the stress test feed?** Refinancing, cost programme, hedging, capital raise, board risk appetite or a regulatory submission.
 
-### Scenario Modelling and Sensitivity Analysis
-- **Multi-Dimensional Scenario Construction**: Build sophisticated scenarios incorporating multiple variables including market conditions, regulatory changes, and operational disruptions
-- **Sensitivity and tornado Analysis**: Conduct detailed sensitivity analysis identifying which model inputs have greatest impact on outputs and strategic decisions
-- **Monte Carlo Simulation and Probabilistic Modelling**: Implement probabilistic modelling techniques providing range of potential outcomes rather than point estimates
+## Frameworks and tools
 
-### Resilience Testing and Capital Adequacy Analysis
-- **Business Continuity Stress Testing**: Test business model resilience under extreme stress conditions ensuring continuity of operations and financial stability
-- **Capital Adequacy and Liquidity Assessment**: Assess capital adequacy and liquidity requirements under stress conditions ensuring regulatory compliance and operational viability
-- **Recovery and Resolution Planning**: Design recovery scenarios and resolution mechanisms for extreme stress conditions including crisis management and turnaround strategies
+### Three-statement, driver-based models
+- **Link the statements:** P&L → retained earnings on the balance sheet; cash flow derived from P&L plus balance-sheet movements; closing cash = balance-sheet cash. A balance check of zero on every period is non-negotiable.
+- **Model drivers, not outputs.** Revenue = customers × conversion × price; working capital = debtor, creditor and stock days; capex from a fixed-asset schedule. Stress the drivers, never type over the outputs.
+- **Separate operating, financing and tax schedules** (debt waterfall with interest, repayments, fees and covenant tests; tax with losses carried forward).
+- **Monthly or quarterly for liquidity, annual for strategy.** Annual models hide intra-year cash troughs, seasonal working capital and covenant test dates.
+- **13-week cash flow** for distressed or tight-liquidity situations: receipts and payments, built bottom-up, reconciled weekly to the bank.
 
-## Implementation Framework
+### Model structure standards
+| Standard | Use it for | Core rules |
+|---|---|---|
+| **ICAEW Financial Modelling Code** (first issued 2018; check ICAEW for the current edition, a 2024 version exists) | A principles-level review checklist acceptable to UK finance teams and auditors | Clear purpose and scope, separate inputs, calculations and outputs, consistency, transparency, documentation, and checks |
+| **FAST Standard** (Flexible, Appropriate, Structured, Transparent; maintained by the FAST Standard Organisation; check the current version) | Detailed build rules, common in project finance | One formula per row, consistent columns across time, short formulas, no hard-codes in calculations, flows from left to right and top to bottom |
+| **ICAEW Twenty principles for good spreadsheet practice** | Lighter, any spreadsheet | Planning, structure, review and change control |
 
-### Financial Stress Testing Process
+Pick one and apply it consistently; the specific standard matters less than having one.
 
-**Phase 1: Model Foundation and Risk Assessment (120 minutes)**
-- Review and validate underlying financial models including assumptions, methodology, and data quality assessment
-- Identify key risk factors and variables affecting financial performance including market, credit, operational, and liquidity risks
-- Conduct baseline financial performance analysis establishing normal operating conditions and performance benchmarks
-- Map interdependencies between different business units, revenue streams, and cost structures
+### Sensitivity and tornado analysis
+1. List candidate drivers with a base value and a **plausible low and high** (justify each from history, contracts or peers, not ±10% for everything).
+2. Flex one driver at a time; record the change in the target output.
+3. Sort by swing and draw a tornado. The top three bars are where to spend diligence, hedging and management attention.
+4. Add **breakeven values**: "How far can volume fall before the covenant breaches?" A breakeven expressed as a % fall is more useful than a table of outputs.
+5. Use two-way data tables for pairs that interact (price × volume, rate × leverage).
+Limits: one-at-a-time ignores correlation; it is a diagnostic, not a stress test.
 
-**Phase 2: Stress Testing Scenario Development and Implementation (150 minutes)**
-- Design comprehensive stress testing scenarios including historical crisis replications and hypothetical extreme events
-- Implement multi-factor stress testing incorporating simultaneous adverse movements in multiple risk factors
-- Conduct progressive stress testing with increasing severity levels identifying break-points and critical thresholds
-- Perform reverse stress testing identifying scenarios that could lead to business failure or strategic objective non-achievement
+### Scenario stress testing
+1. Write 3–4 **coherent narratives**: base, adverse, severe-but-plausible, and optionally a specific event (loss of the largest customer, cyber outage, rate shock).
+2. Translate each narrative into **consistent driver paths** over time (a recession moves volume, bad debts, debtor days and rates together).
+3. Calibrate severity against history (2008–09, 2020, 2022 rate and energy shocks, your own worst year) or a published supervisory scenario.
+4. Run with **no management action first**, then add credible, timed, owned management actions (capex deferral, cost cuts, RCF draw, dividend stop) and show both.
+5. Report headroom by period for each scenario, and the trough date.
 
-**Phase 3: Results Analysis and Risk Management Strategy (90 minutes)**
-- Analyse stress testing results identifying vulnerabilities, risk concentrations, and potential failure modes
-- Assess capital adequacy and liquidity requirements under stress conditions including regulatory capital requirements
-- Develop risk mitigation strategies and contingency plans addressing identified vulnerabilities and stress scenarios
-- Create monitoring and early warning systems detecting stress conditions and triggering appropriate response measures
+### Reverse stress testing
+Start from failure and work backwards: "What combination of events makes us breach the covenant, run out of cash or become non-viable?" Steps: define failure precisely → solve for the driver values that cause it (goal seek or a grid) → write the narrative that would produce those values → judge its plausibility → decide what to do and what to watch. UK-regulated firms have explicit reverse stress-testing expectations (PRA, FCA); for corporates it is the best single test of resilience.
 
-### Stress Testing Categories and Applications
+### Monte Carlo simulation
+Use when several uncertain drivers combine and the decision depends on the tail (probability of breach, P10/P90 cash). How: assign a distribution per driver from data or calibrated ranges, specify **correlations explicitly**, run enough iterations for stable tail estimates, and report the distribution of the target output plus the probability of crossing the threshold.
+Caveats: outputs are only as good as the input distributions and correlations; normal distributions understate fat tails; correlations rise towards 1 in a crisis; a precise-looking "4.7% chance of breach" invites false confidence. Always pair it with named narrative scenarios.
 
-**Market Risk Stress Testing**
-- **Interest Rate and Yield Curve Stress**: Test impact of interest rate changes including parallel shifts, yield curve inversions, and volatility scenarios
-- **Equity Market and Correlation Stress**: Assess impact of equity market declines and correlation breakdowns affecting investment portfolios and business valuations
-- **Foreign Exchange and Commodity Price Stress**: Analyse effects of currency movements and commodity price volatility on international operations and supply chains
+### Covenant and liquidity headroom
+- Map every covenant: definition (read the facility agreement; EBITDA definitions differ), test frequency, test date, cure rights and equity-cure limits.
+- Compute headroom as both a ratio gap and the **EBITDA or cash fall that causes breach**.
+- Liquidity: cash plus committed undrawn facilities, minus minimum operating cash and restricted cash. Watch maturities, springing covenants and RCF clean-down clauses.
+- Liquidity kills before solvency: a profitable firm can fail on a working-capital swing.
 
-**Credit Risk and Counterparty Stress Testing**
-- **Default Rate and Migration Stress**: Model increased default rates and credit quality deterioration across different asset classes and customer segments
-- **Concentration Risk Assessment**: Test impact of large exposure defaults and geographic or sectoral concentration risks
-- **Counterparty and Systemic Risk Analysis**: Assess counterparty credit risk and systemic risk effects including financial institution interconnectedness
+### Regulatory stress-testing context (dated; check current publications)
+- **UK:** Bank of England/PRA Bank Capital Stress Test, run every other year from 2025 (results published December 2025; next expected 2027). Firms also run ICAAP and ILAAP stress and reverse stress tests; insurers run ORSA under Solvency UK.
+- **EU:** EBA EU-wide stress test, biennial. The 2025 results came out on 1 August 2025. The 2027 exercise starts in January 2027 with a reduced data request and climate risk built in. Insurers run ORSA under Solvency II.
+- **US:** Federal Reserve supervisory stress test (DFAST/CCAR) for large banks, published annually in June (2026 results: 24 June 2026). Reforms such as averaging results over two years and consulting on scenarios and models were in progress in 2026; check their status.
+- **Corporates:** IFRS 9 expected credit loss uses multiple forward-looking scenarios, and going-concern and viability statements (UK Corporate Governance Code) need a stress and reverse stress basis.
 
-**Operational and Business Model Stress**
-- **Revenue and Volume Stress Testing**: Test business resilience under revenue decline scenarios including market share loss and demand reduction
-- **Cost Inflation and Operational Disruption**: Analyse impact of cost inflation, supply chain disruption, and operational capacity constraints
-- **Regulatory and Legal Change Impact**: Assess financial impact of regulatory changes, legal challenges, and compliance cost increases
+### Model risk governance
+- **US:** Fed **SR 26-2** (17 April 2026; OCC Bulletin 2026-13, FDIC FIL-15-2026) superseded SR 11-7 and SR 21-8. It is more principles-based and materiality-driven, aimed mainly at banking organisations over $30bn in assets. Check the effective date and detail in the primary text.
+- **UK:** **PRA SS1/23** Model risk management principles for banks (effective 17 May 2024). Five principles: model identification and risk classification; governance; model development, implementation and use; independent validation; risk mitigants.
+- Core practice for any organisation: a model inventory, materiality tiering, independent review proportional to tier, documented assumptions and limitations, change control, and performance monitoring (back-testing against actuals).
 
-## Industry Applications
+### Model review checklist
+- [ ] Balance sheet balances every period; cash ties to the cash flow and the bank.
+- [ ] No hard-coded numbers inside formulas; all inputs on input sheets, labelled with source and date.
+- [ ] Signs, units and periods are consistent (thousands vs millions, monthly vs annual rates).
+- [ ] Covenant definitions match the facility agreement.
+- [ ] Circularity (interest on average cash) is intentional, switchable and stable.
+- [ ] Scenarios switch from one control cell; base case reproduces after switching back.
+- [ ] Error checks are summarised on one sheet and all clear.
+- [ ] Someone other than the builder has reviewed it; the version and change log are current.
 
-### Banking and Financial Institutions
-- **Bank Capital and Liquidity Stress Testing**: Implement comprehensive bank stress testing including regulatory stress tests and internal capital adequacy assessment
-- **Loan Portfolio and Credit Risk Analysis**: Conduct stress testing of loan portfolios assessing potential losses under adverse economic conditions
-- **Trading and Investment Banking Stress**: Analyse trading portfolio risks and investment banking revenue under market stress conditions
+## Idea-generation moves
 
-### Insurance and Asset Management
-- **Insurance Liability and Reserve Adequacy**: Test insurance liabilities and reserve adequacy under catastrophic loss scenarios and low interest rate environments
-- **Asset Management Performance and Flow Risk**: Assess asset management business resilience under market downturns and client redemption scenarios
-- **Pension Fund and Long-term Liability Management**: Stress test pension obligations and long-term liability funding under demographic and market scenarios
+- **"What breaks first?"** Rank cash, covenants, ratings and the regulatory ratio by how soon each fails under the adverse case.
+- **Correlate the stresses.** "In the scenario where revenue falls 20%, what happens to debtor days, supplier terms and our lender's appetite?"
+- **Reverse to a number.** "Volume can fall 18% before breach. When did it last fall that much, and what were the early signs?"
+- **Management-action audit.** For each action, ask: how fast, who decides, what does it cost, and does it work in every scenario?
+- **Borrow the regulator's scenario.** Use the latest published BoE, EBA or Fed adverse paths as a calibrated, defensible starting point.
+- **Second-order effects.** Customer failures, supplier demands for prepayment, insurer withdrawal, key-staff departure.
 
-### Corporate Finance and Treasury
-- **Corporate Debt and Refinancing Risk**: Analyse corporate debt servicing capability and refinancing risks under adverse market and credit conditions
-- **Cash Flow and Working Capital Stress**: Test cash flow generation and working capital requirements under revenue decline and operational stress scenarios
-- **Investment Project and Capital Allocation**: Stress test investment projects and capital allocation decisions under different economic and market scenarios
+## Challenge and pitfalls
 
-### Real Estate and Infrastructure
-- **Real Estate Investment and Development**: Assess real estate investment performance under property market decline and economic downturn scenarios
-- **Infrastructure Investment and Utility Regulation**: Test infrastructure investment returns under regulatory change and demand variation scenarios
-- **Construction and Development Finance**: Stress test construction and development finance including cost overruns and market demand changes
+- **Challenge the premise:** "Is a bigger model the answer, or do you need a 13-week cash forecast and a clear covenant map?" Complexity often hides the one number that matters.
+- **Stress too mild.** Adverse cases of −5% that never threaten anything are comfort exercises. Compare with your worst historical year.
+- **Independent shocks.** Stressing drivers one at a time misses the combination that kills.
+- **Heroic management actions.** Cost cuts that land instantly and in full; assume delay and partial delivery.
+- **Annual granularity** hiding an intra-quarter cash trough or a test date.
+- **Spreadsheet error.** Studies by the European Spreadsheet Risks Interest Group (EuSpRIG) document frequent, material spreadsheet errors; review is not optional.
+- **Model used beyond its purpose.** A budgeting model repurposed for a refinancing without review.
+- **Red-team question:** "Which plausible event in the next 18 months takes us below minimum liquidity, and would we see it coming at least 13 weeks before?"
 
-## Technology Integration
+## Output shapes
 
-### Advanced Financial Modelling Platforms
-- **Monte Carlo Simulation Software**: Use sophisticated simulation software including @RISK, Crystal Ball, and custom Monte Carlo implementations
-- **Financial Planning and Analysis Systems**: Implement comprehensive FP&A systems supporting complex scenario modelling and stress testing
-- **Risk Management and Regulatory Reporting**: Use integrated risk management platforms supporting regulatory stress testing and capital adequacy reporting
+- **Driver tree** (Mermaid) from the target output to its drivers, with the stressed drivers highlighted.
+- **Tornado chart** with low and high values, sources and breakeven points.
+- **Scenario matrix:** scenarios × driver paths × outputs (cash, headroom, ratio) by period, with and without management actions.
+- **Headroom table:** covenant, definition, threshold, base, adverse, severe, breakeven driver move, test date.
+- **Reverse stress-test note:** failure definition, causal narrative, plausibility, early-warning indicators, pre-agreed actions.
+- **Model review log:** finding, severity, location, fix, owner, status.
 
-### Data Analytics and Visualization
-- **Big Data and Alternative Data Integration**: Use big data analytics and alternative data sources enhancing stress testing accuracy and scenario development
-- **Advanced Data Visualisation**: Create sophisticated dashboards and visualisations communicating stress testing results and risk insights effectively
-- **Machine Learning and Predictive Analytics**: Implement machine learning for pattern recognition, scenario development, and predictive stress testing
+## Related references
 
-### Automated Testing and Monitoring
-- **Automated Stress Testing Systems**: Create automated stress testing systems enabling regular testing and continuous monitoring of financial model resilience
-- **Real-Time Risk Monitoring**: Implement real-time monitoring systems tracking stress indicators and triggering early warning alerts
-- **Backtesting and Model Validation**: Use automated systems for backtesting stress testing accuracy and validating model performance
-
-## Performance Measurement
-
-### Stress Testing Coverage and Comprehensiveness
-- **Risk Coverage Assessment**: Evaluate comprehensiveness of stress testing coverage including all material risks and business lines
-- **Scenario Realism and Severity**: Assess realism and severity of stress testing scenarios including comparison with historical crises and expert validation
-- **Model Accuracy and Backtesting Results**: Monitor stress testing model accuracy through backtesting and comparison with actual stress events
-
-### Capital and Liquidity Impact Assessment
-- **Capital Adequacy Under Stress**: Measure capital adequacy ratios and regulatory compliance under stress scenarios
-- **Liquidity and Funding Risk Assessment**: Assess liquidity coverage and funding stability under stress conditions
-- **Business Viability and Strategic Impact**: Evaluate business model viability and strategic objective achievement under stress conditions
-
-### Risk Management and Decision Enhancement
-- **Risk Mitigation Strategy Effectiveness**: Track effectiveness of risk mitigation strategies developed based on stress testing insights
-- **Management Decision Improvement**: Assess improvement in management decision making and strategic planning resulting from stress testing insights
-- **Regulatory Compliance and Stakeholder Confidence**: Monitor regulatory compliance and stakeholder confidence in risk management capabilities
-
-## Success Factors
-
-### Methodology Rigor and Technical Excellence
-- **Robust Stress Testing Methodology**: Implement academically rigorous and professionally recognised stress testing methodologies and best practices
-- **Model Validation and Documentation**: Maintain comprehensive model validation and documentation supporting stress testing credibility and regulatory compliance
-- **Scenario Development Expertise**: Develop expertise in scenario development including economic, market, and operational scenario construction
-
-### Data Quality and System Integration
-- **High-Quality Data and Analytics**: Ensure access to high-quality historical and market data supporting accurate stress testing and scenario development
-- **Integrated Risk and Financial Systems**: Maintain integrated systems enabling comprehensive stress testing across different risk types and business areas
-- **Technology and Analytical Capabilities**: Develop advanced technology and analytical capabilities supporting sophisticated stress testing and scenario analysis
-
-### Governance and Stakeholder Management
-- **Risk Governance and Oversight**: Implement strong risk governance including board oversight, senior management involvement, and independent validation
-- **Stakeholder Communication and Transparency**: Maintain transparent communication with stakeholders including regulators, investors, and creditors regarding stress testing results
-- **Continuous Improvement and Learning**: Establish continuous improvement processes incorporating lessons learned from stress testing and actual stress events
-
-## Advanced Features
-
-### AI-Enhanced Stress Testing and Scenario Generation
-- **Machine Learning Scenario Development**: Use machine learning for generating novel stress scenarios based on historical patterns and emerging risks
-- **Dynamic Stress Testing**: Implement dynamic stress testing systems automatically adjusting scenarios based on changing market conditions
-- **Predictive Stress Indicators**: Use AI for identifying early warning indicators predicting potential stress conditions before they fully materialise
-
-### Systemic Risk and Interconnectedness Analysis
-- **Network Analysis and Contagion Modelling**: Implement network analysis assessing systemic risk and financial contagion effects
-- **Cross-Business and Cross-Geographic Stress**: Create sophisticated models assessing stress propagation across different businesses and geographic regions
-- **Regulatory and Macroeconomic Integration**: Integrate regulatory requirements and macroeconomic modelling into comprehensive stress testing frameworks
-
-### Real-Time Stress Testing and Adaptive Management
-- **Continuous Stress Monitoring**: Implement continuous stress monitoring systems providing real-time assessment of financial model resilience
-- **Adaptive Risk Management**: Create adaptive risk management systems automatically adjusting risk limits and management strategies based on stress testing insights
-- **Forward-Looking Stress Testing**: Develop forward-looking stress testing incorporating emerging risks and changing business model characteristics
-
-The Financial Modelling Stress Testing Brainstorming Skill represents essential capability for ensuring financial resilience and informed risk management. Through systematic application of stress testing methodologies and scenario analysis, this skill enhances decision-making quality while building confidence in financial model robustness and business strategy sustainability.
+`business-case-development.md` · `forecasting-and-prediction-models.md` · `scenario-modelling.md` · `risk-management-frameworks.md` · `merger-and-acquisition-analysis.md`

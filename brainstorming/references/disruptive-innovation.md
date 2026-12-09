@@ -1,153 +1,94 @@
-﻿# Disruptive Innovation Analysis Brainstorming Skill
+# Disruptive Innovation
 
-## Purpose
+> **Load when:** the user asks whether something is "disruptive", how to disrupt a market, or how an incumbent should respond to a low-end or new-market entrant, using Christensen's theory properly.
+> **Not for:** big or radical technical breakthroughs as such (see "Radical or breakthrough?" below; → `technology-roadmapping.md`, `strategic-foresight.md`), creating uncontested market space (→ `blue-ocean-strategy.md`), managing an innovation pipeline or portfolio (→ `innovation-pipeline.md`), testing a new venture (→ `lean-startup-methodology.md`), platform and network-effect plays (→ `platform-strategy.md`).
 
-The Disruptive Innovation Analysis Brainstorming Skill specialises in systematic disruption pattern recognition, innovation threat assessment, and strategic response development. This skill empowers strategic thinking through comprehensive analysis of disruptive forces, identification of emerging competitive threats, and the creation of adaptive strategies that either drive disruption or effectively respond to disruptive market changes.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time; skip any already answered.
 
-### Disruption Pattern Recognition and Analysis
-- **Disruptive Innovation Identification**: Systematically identify emerging technologies, business models, and market approaches with disruptive potential
-- **Disruption Lifecycle Mapping**: Map the lifecycle of disruptive innovations from initial emergence through mainstream adoption and market transformation
-- **Competitive Vulnerability Assessment**: Assess organisational and industry vulnerability to specific types of disruptive innovation and competitive threats
+1. **Are you the entrant or the incumbent?** The theory gives opposite advice to each.
+2. **Who are the first customers, and what were they doing before?** Using nothing (non-consumption), or buying an incumbent product they found too good and too expensive?
+3. **Is the offer worse than incumbents on the dimension mainstream customers value today?** If it is better on that dimension, it is probably sustaining.
+4. **How fast is the offer improving compared with what mainstream customers can use?**
+5. **Would leading incumbents want this business today?** If they would happily compete for it, it is not disruptive to them.
+6. **Do you mean "disruptive" in Christensen's sense, or "radical", "transformative" or "big"?** Settle this early.
 
-### Strategic Response Framework Development
-- **Defensive Strategy Design**: Create defensive strategies protecting existing market position while adapting to disruptive changes
-- **Offensive Disruption Strategy**: Develop strategies for creating and driving disruptive innovation to gain competitive advantage
-- **Platform and Ecosystem Response**: Design strategies for creating platform-based and ecosystem responses to disruptive threats
+## Frameworks and tools
 
-### Innovation Opportunity Identification
-- **White Space Analysis**: Identify market white spaces and underserved segments that may become targets for disruptive innovation
-- **Technology Convergence Assessment**: Analyse technology convergence trends that may enable new forms of disruptive innovation
-- **Customer Need Evolution**: Track evolving customer needs and preferences that may create opportunities for disruptive solutions
+### The definition (Christensen)
+Sources: *The Innovator's Dilemma* (1997); Christensen & Raynor, *The Innovator's Solution* (2003); Christensen, Raynor & McDonald, "What Is Disruptive Innovation?", HBR December 2015.
 
-## Implementation Framework
+- **Disruption is a process**, by which a smaller entrant with fewer resources successfully challenges established incumbents. It is not a synonym for big change, and not a product feature.
+- **Sustaining innovation** makes good products better for incumbents' best customers (incremental or radical). Incumbents usually win these battles.
+- **Disruptive innovation** starts with a product that is **worse on traditional performance measures** but cheaper, simpler or more convenient, and gains a **foothold** in one of two places:
+  - **Low-end foothold:** over-served customers who will take "good enough" at a lower price (minimills against integrated steel; discount retail).
+  - **New-market foothold:** non-consumers who previously lacked the money, skill or access (personal computers; transistor radios).
+- **Performance trajectories:** both incumbent and entrant improve; customers' ability to use improvement rises more slowly. The entrant's "good enough" eventually meets mainstream needs, and customers switch.
+- **Asymmetric motivation:** incumbents rationally flee up-market to higher margins and ignore the entrant's segment, because their **resources, processes and values (RPV)** make the low-margin segment unattractive. That rational choice is what makes disruption dangerous.
+- **Business model matters:** the entrant's cost structure and profit formula must make money where incumbents cannot.
 
-### Disruptive Innovation Analysis Process
+Christensen et al. (2015) argued Uber is **not** disruptive in this sense: it entered the mainstream with a product many regard as better, not from a low-end or new-market foothold. Use this example to test the user's own claim.
 
-**Phase 1: Disruption Landscape Scanning and Threat Assessment (90 minutes)**
-- Conduct comprehensive scanning of emerging technologies, business models, and competitive threats across relevant industries
-- Map potential disruption sources including start-ups, technology giants, and non-traditional competitors
-- Assess timing and probability of different disruptive scenarios affecting core business areas
-- Evaluate current organisational capabilities for detecting and responding to disruptive threats
+### Litmus tests (*The Innovator's Solution*, ch. 2)
+Run every candidate through these. Answer yes/no with evidence.
 
-**Phase 2: Disruption Impact Analysis and Scenario Development (120 minutes)**
-- Analyse potential impact of identified disruptive innovations on existing business models and market structures
-- Develop multiple scenarios for how disruptive forces might reshape competitive landscape and customer expectations
-- Assess internal capabilities and assets that could become obsolete or enhanced by disruptive changes
-- Identify stakeholder groups and value chain participants that could be affected by disruption
+| Test | New-market disruption | Low-end disruption |
+|---|---|---|
+| Target customers | People who historically lacked money or skill to buy or use it | Over-served customers at the low end of the mainstream market |
+| Offer | Simpler, more convenient; helps them do more easily what they were already trying to do | Good enough on performance, at a lower price |
+| Business model | Can profit in a context incumbents ignore | Can earn attractive returns at discount prices (lower overhead, faster asset turns) |
 
-**Phase 3: Strategic Response Planning and Innovation Strategy (90 minutes)**
-- Design comprehensive strategic responses including defensive measures and offensive disruption strategies
-- Create innovation strategy addressing both incremental improvements and potentially disruptive breakthrough innovations
-- Develop capability building plans for competing effectively in disrupted markets
-- Establish monitoring and early warning systems for ongoing disruption threat detection
+**Final test:** is the innovation disruptive to **all** significant incumbents? If any one of them would see it as sustaining and pursue it, the entrant should expect a fight, not disruption.
 
-### Disruptive Innovation Application Categories
+### Incumbent response options
 
-**Technology-Driven Disruption**
-- **Emerging Technology Assessment**: Analyse artificial intelligence, blockchain, quantum computing, and other emerging technologies for disruptive potential
-- **Digital Transformation Impact**: Assess how digital technologies are disrupting traditional industries and business models
-- **Platform Technology Analysis**: Evaluate platform technologies enabling new business models and competitive dynamics
+| Option | When | Watch for |
+|---|---|---|
+| **Separate autonomous unit** with its own cost structure and metrics (Christensen) | Business model differs from the core; core values would starve it | Isolation, transfer back, cannibalisation politics |
+| **Acquire the entrant** | Model is proven, buying is faster than building | Integrating it into the core and smothering it |
+| **Frame it as both threat and opportunity** (Gilbert & Bower, HBR 2002) | Leaders need urgency to fund, then freedom to build | Threat framing alone produces rigid, defensive responses |
+| **Move up-market deliberately** | Low end is genuinely unprofitable for you | Ceding the foothold that later climbs |
+| **Ignore it** | Litmus tests fail; it is sustaining for you | Re-check every year as trajectories move |
 
-**Business Model Innovation**
-- **Subscription and Service Economy**: Analyse subscription models and service-based business models disrupting product-centric industries
-- **Sharing Economy and Platform Models**: Assess sharing economy platforms and their impact on traditional ownership and service models
-- **Direct-to-Consumer Disruption**: Evaluate direct-to-consumer models bypassing traditional distribution channels and intermediaries
+Use **jobs-to-be-done** (Christensen) to ask what job over-served or non-consuming customers hire products for; it often reveals where "good enough" lies.
 
-**Market and Customer-Driven Disruption**
-- **Demographic and Social Change**: Analyse demographic shifts and changing social values creating opportunities for disruptive innovation
-- **Customer Experience Expectations**: Track evolving customer expectations for convenience, personalisation, and value that enable disruptive solutions
-- **Sustainability and ESG Disruption**: Assess sustainability-driven innovations disrupting traditional business practices and market expectations
+### Radical or breakthrough? Redirect when needed
+If the user means a technology leap that improves performance for mainstream customers (often from incumbents or well-funded entrants), it is not disruption. Use:
+- **Henderson & Clark (1990):** incremental, modular, architectural and radical innovation; architectural innovation (same components, new linkages) traps incumbents for different reasons.
+- **Tushman & Anderson (1986):** competence-enhancing vs competence-destroying technological change.
+- **S-curves** (Foster, *Innovation: The Attacker's Advantage*, 1986): when does the current technology flatten, and is the next one already on its own curve?
+Then point to `technology-roadmapping.md` or `strategic-foresight.md`.
 
-## Industry Applications
+## Idea-generation moves
 
-### Traditional Manufacturing
-- **Industry 4.0 Transformation**: Analyse smart manufacturing and IoT technologies disrupting traditional production methods
-- **Direct-to-Consumer Manufacturing**: Assess 3D printing and distributed manufacturing challenging traditional production and distribution models
-- **Sustainable Manufacturing Disruption**: Evaluate circular economy and sustainable manufacturing practices disrupting traditional linear business models
+- **Find the over-served:** "Which customers pay for performance they do not use? What would 'good enough' at half the price look like?"
+- **Map non-consumption:** "Who wants this job done but cannot, because of cost, skill, access or time? Who uses a workaround or nothing?"
+- **Simplify to decentralise:** "What now needs an expert or a central facility that could be done by a novice, at home or on a phone?"
+- **Disrupt yourself:** "If a startup wanted to put us out of business from the low end, what would it launch first?"
+- **Profit-formula inversion:** "What business model makes money at a price our current model cannot survive?"
+- **RPV audit:** "Which of our processes and values would make us say no to this opportunity?"
 
-### Financial Services
-- **Fintech Disruption Analysis**: Analyse fintech innovations in payments, lending, wealth management, and insurance disrupting traditional financial services
-- **Cryptocurrency and DeFi Impact**: Assess cryptocurrency and decentralised finance protocols challenging traditional banking and financial intermediation
-- **Digital Banking Transformation**: Evaluate digital-first banking models disrupting traditional branch-based banking
+## Challenge and pitfalls
 
-### Retail and Consumer Goods
-- **E-commerce and Digital Commerce**: Analyse e-commerce platforms and digital commerce models disrupting traditional retail
-- **Direct-to-Consumer Brands**: Assess D2C brands bypassing traditional retail channels and creating direct customer relationships
-- **Social Commerce and Influencer Economy**: Evaluate social media and influencer-driven commerce models changing retail dynamics
+- **Challenge the premise:** "Is this disruptive, or just new, big or digital?" Most claims fail the litmus tests. Say so plainly.
+- **Calling every startup disruptive.** Many entrants succeed with sustaining innovations, better funding or regulatory arbitrage.
+- **Hindsight labelling:** declaring something disruptive because it won. The theory makes claims about how it starts.
+- **Over-reading the predictive power.** Christensen's own results are debated:
+  - Jill Lepore, "The Disruption Machine", *The New Yorker*, June 2014, challenged case selection and outcomes (e.g. in disk drives and steel).
+  - King & Baatartogtokh, "How Useful Is the Theory of Disruptive Innovation?", *MIT Sloan Management Review*, Fall 2015: experts on 77 of Christensen's cases found only seven (9%) fitted all four elements they tested. The authors themselves treat 9% as approximate and suggest using the theory alongside classical strategy analysis.
+  - Christensen, Raynor & McDonald (2015) replied that the theory is often misapplied and has been refined.
+  Treat the theory as a **lens for asking questions**, not a forecast.
+- **Ignoring incumbents' ability to respond:** many incumbents do adapt (separate units, acquisitions).
+- **Red-team question:** "Which of our biggest incumbent competitors would happily chase this market tomorrow? If any, why do we think this is disruption?"
 
-### Healthcare and Life Sciences
-- **Digital Health Disruption**: Analyse telemedicine, health apps, and digital therapeutics disrupting traditional healthcare delivery
-- **Personalised Medicine Innovation**: Assess genomics and personalised medicine approaches disrupting traditional treatment methods
-- **Healthcare Platform Models**: Evaluate platform-based healthcare models disrupting traditional provider-patient relationships
+## Output shapes
 
-## Technology Integration
+- **Litmus-test table** (above), each test answered with evidence and a verdict: sustaining, low-end disruptive, new-market disruptive, or not proven.
+- **Performance-trajectory sketch:** Mermaid `xychart-beta` with lines for what mainstream customers can use, incumbent performance, and entrant performance over time; mark where the entrant crosses "good enough".
+- **Incumbent response options table** with a recommendation and the metrics a separate unit would use.
+- **Non-consumption map:** segments, the job, the barrier (cost, skill, access, time), and the simplest offer that removes it.
 
-### Innovation Monitoring and Analysis Platforms
-- **AI-Powered Trend Analysis**: Use artificial intelligence for identifying emerging innovation patterns and disruptive signal detection
-- **Patent and Research Analysis**: Implement automated analysis of patent filings and research publications for early disruption indicators
-- **Startup and Investment Monitoring**: Create systems monitoring startup activity and venture capital investment patterns indicating potential disruption
+## Related references
 
-### Scenario Planning and Assessment Tools
-- **Disruption Simulation Platforms**: Use simulation tools for modeling potential disruption scenarios and their business impact
-- **Network Analysis Tools**: Implement network analysis for understanding disruption propagation through value chains and ecosystems
-- **Real-time Market Intelligence**: Create real-time monitoring systems tracking competitive developments and market changes
-
-### Innovation Strategy and Portfolio Management
-- **Innovation Pipeline Management**: Implement systems managing innovation projects including potentially disruptive breakthrough initiatives
-- **Strategic Option Valuation**: Use real options valuation methods for assessing investment in disruptive innovation opportunities
-- **Cross-Industry Intelligence**: Create systems tracking innovations across multiple industries for cross-pollination opportunities
-
-## Performance Measurement
-
-### Disruption Detection and Response Metrics
-- **Early Warning Accuracy**: Measure accuracy of disruption threat identification compared to actual market developments
-- **Response Speed**: Track speed of strategic response to identified disruptive threats and opportunities
-- **Innovation Portfolio Balance**: Monitor balance between incremental innovation and potentially disruptive breakthrough projects
-
-### Competitive Position and Adaptation
-- **Market Position Resilience**: Assess maintenance or improvement of competitive position despite disruptive market changes
-- **Innovation Success Rate**: Track success rate of innovation initiatives designed to compete with or create disruptive solutions
-- **Capability Development Progress**: Monitor development of new capabilities required for competing in disrupted markets
-
-### Strategic Value Creation
-- **Disruption-Driven Revenue**: Measure revenue and value creation from successful disruption initiatives and defensive strategies
-- **Market Share Defense**: Track success in defending market share against disruptive competitive threats
-- **Future Option Value**: Assess value of strategic options created through disruption analysis and innovation investment
-
-## Success Factors
-
-### Forward-Looking Intelligence and Sensing
-- **Systematic Environmental Scanning**: Maintain comprehensive systems for scanning technological, competitive, and market developments
-- **External Network Development**: Build networks with startups, researchers, investors, and industry experts for early disruption intelligence
-- **Cross-Industry Learning**: Learn from disruption patterns and responses across different industries and contexts
-
-### Innovation Culture and Capability
-- **Experimentation Mindset**: Foster organisational culture encouraging experimentation and learning from both success and failure
-- **Innovation Investment**: Maintain appropriate investment in innovation and capability development despite short-term performance pressure
-- **Creative Destruction Acceptance**: Develop comfort with potentially cannibalising existing business models for long-term competitive advantage
-
-### Strategic Agility and Adaptability
-- **Decision-Making Speed**: Develop capability for rapid strategic decision-making in response to disruptive threats and opportunities
-- **Resource Reallocation Flexibility**: Build flexibility for rapidly reallocating resources toward emerging opportunities and away from declining areas
-- **Partnership and Ecosystem Strategy**: Develop strategies for partnerships, acquisitions, and ecosystem participation to compete effectively with disruptive innovation
-
-## Advanced Features
-
-### Predictive Disruption Modeling
-- **Machine Learning Disruption Prediction**: Use machine learning for predicting likely sources and timing of disruptive innovation
-- **Cross-Industry Disruption Pattern Analysis**: Analyse disruption patterns across multiple industries for predictive insights
-- **Technology Maturity and Adoption Modeling**: Model technology maturity curves and adoption patterns for timing strategic responses
-
-### Adaptive Strategic Response Systems
-- **Dynamic Strategy Adjustment**: Create systems for continuously adjusting strategy based on evolving disruption threats and opportunities
-- **Real-time Competitive Intelligence**: Implement real-time competitive intelligence enabling rapid response to disruptive developments
-- **Automated Portfolio Rebalancing**: Use algorithmic approaches for rebalancing innovation portfolios based on disruption analysis
-
-### Ecosystem-Wide Disruption Analysis
-- **Value Chain Disruption Mapping**: Analyse disruption potential across entire value chains and industry ecosystems
-- **Multiple Stakeholder Impact Assessment**: Assess disruption impact on multiple stakeholder groups including customers, partners, and suppliers
-- **Regulatory and Policy Disruption Integration**: Incorporate regulatory and policy changes as potential drivers of disruptive innovation
-
-The Disruptive Innovation Analysis Brainstorming Skill represents critical capability for navigating rapid technological and market change, enabling organisations to anticipate, respond to, and potentially drive disruptive forces that reshape competitive landscapes. Through systematic analysis of disruption patterns and strategic response development, this skill enhances organisational resilience and competitive advantage in dynamic markets.
+`innovation-pipeline.md` · `blue-ocean-strategy.md` · `strategic-foresight.md` · `technology-roadmapping.md` · `lean-startup-methodology.md`

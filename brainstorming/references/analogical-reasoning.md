@@ -1,196 +1,113 @@
-﻿# Analogical Reasoning System - Brainstorming Skill
+# Analogical Reasoning and Biomimicry
 
-## Purpose
-Develop systematic approaches to leverage analogical thinking for problem-solving, strategy development, and innovation by identifying structural similarities across different domains and contexts.
+> **Load when:** the user is stuck and wants solutions borrowed from another industry, field, era or from nature; or is relying on an analogy ("we're the Uber of…", "this is like Kodak") that needs testing.
+> **Not for:** tracing knock-on effects across functions or feedback loops (→ `systems-thinking.md`), user-centred design process (→ `design-thinking.md`), weighing two opposing positions (→ `dialectical-thinking.md`), environmental design rules for products (→ `zero-waste-design.md`, `sustainability-frameworks.md`).
+> **Boundary:** an analogy suggests a hypothesis; it never proves one. Any idea borrowed from biology, medicine or engineering needs checking by someone who knows the source field before anyone relies on it.
 
-## Core Capabilities
+## Opening questions
 
-### Analogical Thinking Framework
-- **Pattern Recognition**: Identify abstract structural patterns that transfer across domains
-- **Relational Mapping**: Map relationships and connections between source and target domains
-- **Similarity Assessment**: Evaluate the quality and relevance of analogical connections
-- **Transfer Mechanisms**: Apply insights from familiar domains to novel problems
+Ask one at a time; skip any already answered.
 
-### Types of Analogical Reasoning
+1. **What must the solution do, stated as a function?** "Move heat without power", "match supply to unpredictable demand", "spot fraud early". A function finds analogies; a product name does not.
+2. **What is the core conflict?** What gets worse when you improve the thing you want (speed against safety, strength against weight)? A named conflict unlocks TRIZ.
+3. **Do you want near ideas you can adopt now, or far ideas for a breakthrough?**
+4. **What constraints must any borrowed idea respect?** Regulation, cost, scale, timeframe, materials.
+5. **Is there an analogy already driving the thinking?** If so, test it before you generate new ones.
 
-#### Surface vs. Structural Analogies
-- **Surface Analogies**: Superficial similarities in appearance or attributes
-- **Structural Analogies**: Deep similarities in relationships and causal structures
-- **Systematic Analogies**: Complex systems with multiple aligned relations
-- **Pragmatic Analogies**: Purpose-driven similarities for specific problem-solving goals
+## Frameworks and tools
 
-#### Cross-Domain Knowledge Transfer
-- **Inter-Industry Learning**: Apply successful strategies from one industry to another
-- **Cross-Functional Insights**: Transfer approaches between different business functions
-- **Historical Analogies**: Learn from past situations and events
-- **Biological Analogies**: Apply natural systems and processes to human problems
+### Structure-mapping (Dedre Gentner, 1983)
+Good analogies share **relations**, not surface features. Gentner's **systematicity principle**: prefer mappings that carry a connected system of causal relations over isolated matches.
+How to run it:
+1. **Abstract the target.** Write the problem as relations: "X causes Y, which limits Z". Remove industry words.
+2. **Search sources** that share that relational structure (see near/far below).
+3. **Map** each source element to a target element in a two-column table. Mark any element with no counterpart.
+4. **Infer.** What does the source do next that the target has not tried? That is the candidate idea.
+5. **Test** where it breaks (below).
+Holyoak and Thagard (*Mental Leaps*, 1995) add two checks: similarity of elements and fit with the solver's purpose.
 
-### Analogical Discovery Process
+### Near and far analogies
 
-#### Source Domain Identification
-```
-Selection Criteria:
-1. Problem Structure Similarity
-2. Solution Mechanism Relevance
-3. Causal Relationship Alignment
-4. Constraint Pattern Matching
-5. Success Factor Transferability
-```
+| | Near (same or adjacent domain) | Far (distant domain) |
+|---|---|---|
+| Example | A bank copying a rival's onboarding flow | A hospital handover copying Formula 1 pit-stop drills |
+| Strength | Easy to transfer, lower risk | More novel, more likely to break assumptions |
+| Risk | Copies the industry's blind spots | Breaks in more places; needs translation |
+Lab studies show people rarely transfer a distant solution unprompted, even when it fits (Gick and Holyoak's radiation-problem experiments, 1980); they do much better when given two diverse source examples and asked to compare them (Gick and Holyoak, 1983). So generate at least two sources per function and ask what they share.
 
-#### Mapping Mechanisms
-- **One-to-One Mapping**: Direct correspondence between elements
-- **Many-to-One Mapping**: Multiple source elements map to single target
-- **Systematic Mapping**: Coherent system of correspondences
-- **Partial Mapping**: Incomplete but useful correspondences
+### TRIZ (Genrich Altshuller)
+A theory of inventive problem-solving drawn from patent analysis.
+- **Technical contradiction:** improving parameter A worsens B. Look up the pair in the **contradiction matrix** (39 parameters in the classic version) to get suggested **inventive principles** from the 40.
+- **Physical contradiction:** one element must be both X and not-X (hot and cold, rigid and flexible). Use the **separation principles**: in time, in space, on condition, or between the system and its parts.
+- **Ideal final result:** describe the outcome where the function is delivered with no cost, harm or extra parts, then work back.
+Principles that transfer well beyond engineering: segmentation (1), taking out (2), local quality (3), asymmetry (4), merging (5), universality (6), prior action (10), cushion in advance (11), the other way round (13), dynamics (15), partial or excessive action (16), feedback (23), intermediary (24), self-service (25), copying (26), cheap short-lived objects (27). Pick three principles at random and force an idea from each.
 
-### Application Domains
+### Biomimicry (Janine Benyus, 1997; Biomimicry Institute)
+**Design spiral** (Biomimicry Institute), used iteratively:
+1. **Define** the impact wanted and the success criteria.
+2. **Biologise:** restate the function in biological terms ("how does nature keep surfaces clean?", "how does nature distribute resources without a centre?").
+3. **Discover** organisms or ecosystems facing the same function and context. **AskNature** (asknature.org, Biomimicry Institute, free) organises biological strategies by function.
+4. **Abstract** the mechanism into plain-language design principles, without biology words.
+5. **Emulate:** turn patterns across several strategies into design concepts.
+6. **Evaluate** concepts against the criteria, then loop back.
+Function, not form: copy what the mechanism does and why it works, not what the organism looks like.
 
-#### Business Strategy
-- **Biological Systems**: Apply ecosystem dynamics to business competition
-- **Military Strategy**: Transfer warfare tactics to competitive business situations
-- **Sports Analogies**: Apply team dynamics and coaching principles to management
-- **Engineering Systems**: Use engineering principles for organizational design
+Well-documented cases to use as examples:
+- **Shinkansen 500 series nose** shaped after the kingfisher's beak to reduce tunnel boom (Eiji Nakatsu, JR West).
+- **Ant colony optimisation** (Marco Dorigo, 1992): pheromone-style reinforcement for routing and scheduling.
+- **Honeybee nest-site selection** (Thomas Seeley, *Honeybee Democracy*, 2010): independent scouting, a quorum threshold and cross-inhibition, a model for group decisions that avoids early lock-in.
+- **Slime mould network** (Tero et al., 2010): *Physarum* grew a network comparable in efficiency and resilience to the Tokyo rail system.
+- **Velcro** from burdock burrs (George de Mestral).
 
-#### Innovation and Design
-- **Nature-Inspired Innovation**: Biomimicry for technological breakthroughs
-- **Cross-Industry Innovation**: Transfer technologies between unrelated industries
-- **Cultural Analogies**: Apply social and cultural patterns to product design
-- **Historical Innovation**: Learn from past breakthrough innovations
+## Testing an analogy: where does it break?
 
-#### Problem-Solving
-- **Medical Analogies**: Apply diagnostic thinking to business problem identification
-- **Scientific Method**: Transfer experimental approaches to business testing
-- **Legal Reasoning**: Apply case-based reasoning to business decisions
-- **Educational Models**: Transfer learning principles to organizational development
+Run every analogy, borrowed or proposed, through this table before acting on it:
 
-### Technology-Enabled Analogical Reasoning
+| Check | Question |
+|---|---|
+| Causal match | Does the mechanism that makes it work in the source exist in the target? |
+| Missing elements | Which source elements have no counterpart in the target? |
+| Extra elements | What in the target (law, incentives, people who adapt) has no counterpart in the source? |
+| Scale and time | Does it work at the target's size, speed and lifetime? |
+| Disconfirming analogy | Find a second analogy that predicts the opposite. Which fits the evidence better? |
+| Expert check | What would a specialist in the source field say we have got wrong? |
 
-#### AI and Machine Learning
-- **Analogy Detection Algorithms**: Automated identification of analogical relationships
-- **Knowledge Graph Mining**: Discover structural similarities across large knowledge bases
-- **Vector Space Analogies**: Use embedding spaces to find analogical relationships
-- **Neural Analogical Reasoning**: Deep learning models for complex analogical inference
+### Famous misleading analogies (cautionary examples)
+- **Munich 1938** has been used to argue against negotiation in many later crises; Yuen Foong Khong (*Analogies at War*, 1992) shows how the Munich and Korea analogies shaped US Vietnam decisions.
+- **"Data is the new oil":** data is not used up when used, copies cost almost nothing, and its value depends on context. Strategy built on scarcity logic misleads.
+- **"Business is war":** competitors are not enemies to be destroyed, and customers and regulators are not terrain. Most markets are positive-sum.
+- **Eastgate Centre, Harare (Mick Pearce):** often cited as copying termite mound ventilation. Later research (J. Scott Turner and Rupert Soar) found mounds do not regulate temperature the way the story assumes. The building works; the biology it was said to copy was misunderstood. Check the science behind a nature story.
+- **"Wood wide web":** claims that trees share resources and "communicate" through fungal networks are contested (Karst et al., 2023, *Nature Ecology & Evolution*). Do not base an organisational model on the popular version.
+- **Fibonacci or fractal "growth laws"** for business scaling are metaphor, not mechanism. Use only as loose inspiration.
 
-#### Database and Search Systems
-- **Analogical Case Retrieval**: Find relevant source domains from vast case libraries
-- **Cross-Domain Indexing**: organise knowledge by structural patterns rather than content
-- **Similarity Search**: Advanced algorithms for finding analogical matches
-- **Pattern Libraries**: Curated collections of successful analogical solutions
+## Idea-generation moves
 
-### Structured Analogical Brainstorming
+- **"Who else has this problem?"** Name three industries and one natural system where the same function is critical.
+- **"Strip the nouns."** Rewrite the problem with no industry words, then search for it again.
+- **"Two sources, one principle."** Find two unrelated examples and state what they share; that shared principle is the transferable idea.
+- **"Biologise it."** "How does nature…?" plus the function, then look it up on AskNature.
+- **"Random TRIZ principle."** Apply "the other way round" or "prior action" to the problem literally.
+- **"Historical twin."** What earlier technology or market went through the same transition, and what did winners do?
+- **"Break your own analogy."** List three ways the current guiding analogy is wrong and what you would do differently if it were.
 
-#### Systematic Source Generation
-- **Domain Scanning**: Methodically explore different fields for potential analogies
-- **Expert Consultation**: Leverage domain experts to identify relevant source analogies
-- **Historical Analysis**: Mine past situations for applicable patterns
-- **Cross-Cultural Exploration**: Explore different cultural approaches to similar problems
+## Challenge and pitfalls
 
-#### Evaluation Frameworks
-- **Relevance Assessment**: Evaluate how well analogies fit the target problem
-- **Feasibility Analysis**: Assess practicality of implementing analogical solutions
-- **Risk Evaluation**: Identify potential negative consequences of analogical transfer
-- **Innovation Potential**: Measure likelihood of generating novel insights
+- **Challenge the premise:** is the problem one of ideas at all? If the obstacle is budget, politics or data, more analogies will not help.
+- **Surface similarity.** Matching on looks ("both are networks") rather than causal structure. Ask for the mechanism.
+- **Single-analogy lock-in.** One vivid analogy crowds out the rest. Always produce at least two and compare them.
+- **Over-extension.** Carrying an analogy past the point where it holds. Say where it stops.
+- **Analogy as argument.** "It worked for Netflix" is not evidence that it will work here.
+- **Romanticising nature.** Evolution optimises for survival under its own constraints, not for your goals; nature also produces waste, parasitism and collapse.
+- **Red-team question:** "If this analogy were exactly wrong, what would we see, and are we seeing it?"
 
-### Industry-Specific Applications
+## Output shapes
 
-#### Technology Development
-- **Software Architecture**: Apply architectural principles to software design
-- **Network Design**: Transfer biological network patterns to communication systems
-- **User Interface**: Apply cognitive psychology principles to interface design
-- **Security Systems**: Transfer immune system principles to cybersecurity
+- **Mapping table:** source element ↔ target element ↔ confidence ↔ gaps.
+- **Analogy portfolio:** 4–6 sources (near and far), each with the transferable principle, a concrete idea and the break point.
+- **TRIZ worksheet:** contradiction (improving / worsening), matrix principles, one idea per principle.
+- **Biomimicry brief:** function, biologised question, 2–3 biological strategies, abstracted principles, design concepts, evaluation against criteria.
+- **Break-point table** (from the testing section) attached to any recommendation built on an analogy.
 
-#### Organizational Design
-- **Biological organisations**: Apply organism structures to company organisation
-- **Social Networks**: Transfer social dynamics to workplace collaboration
-- **Economic Systems**: Apply market mechanisms to internal resource allocation
-- **Political Systems**: Transfer governance models to corporate governance
+## Related references
 
-#### Marketing and Sales
-- **Relationship Models**: Apply interpersonal dynamics to customer relationships
-- **Ecosystem Thinking**: Transfer ecological principles to market strategy
-- **Psychological Models**: Apply learning theory to customer education
-- **Cultural Patterns**: Transfer cultural communication styles to brand messaging
-
-### Quality Control and Validation
-
-#### Analogical Validity Checks
-- **Structural Coherence**: Verify consistent mapping of relationships
-- **Causal Alignment**: Ensure causal structures match between domains
-- **Scope Appropriateness**: Confirm analogies apply to the right problem scope
-- **Context Sensitivity**: Account for contextual differences between domains
-
-#### Testing Analogical Solutions
-- **Small-Scale Pilots**: Test analogical solutions in controlled environments
-- **Scenario Planning**: Explore how analogical solutions might play out
-- **Expert Review**: Have domain experts evaluate analogical reasoning
-- **Iterative Refinement**: Improve analogies based on testing and feedback
-
-### Cognitive Enhancement Techniques
-
-#### Individual Skill Development
-- **Pattern Recognition Training**: Improve ability to see structural similarities
-- **Domain Knowledge Building**: Develop broad knowledge across multiple fields
-- **Creative Thinking**: Enhance ability to make novel connections
-- **Critical Evaluation**: Strengthen skills in assessing analogical quality
-
-#### Team Analogical Thinking
-- **Diverse Expertise**: Include team members from different domains and backgrounds
-- **Structured Brainstorming**: Use formal processes for analogical idea generation
-- **Cross-Pollination**: Encourage knowledge sharing between different specialties
-- **Analogical Databases**: Build organizational libraries of useful analogies
-
-### Common Pitfalls and Mitigation
-
-#### Superficial Analogies
-- **Surface Feature Focus**: Avoid being misled by superficial similarities
-- **Structural Analysis**: Always examine deeper relational patterns
-- **Multiple Analogies**: Use several analogies to triangulate insights
-- **Critical Questioning**: Systematically challenge analogical assumptions
-
-#### Over-Extension
-- **Scope Limitations**: recognise where analogies break down
-- **Context Differences**: Account for important contextual variations
-- **Partial Application**: Use parts of analogies rather than wholesale transfer
-- **Iterative Adaptation**: Modify analogical solutions to fit target context
-
-### Success Metrics
-- **Solution Quality**: Effectiveness of analogically-derived solutions
-- **Innovation Rate**: Frequency of novel insights from analogical reasoning
-- **Problem-Solving Speed**: Time reduction in finding workable solutions
-- **Cross-Domain Learning**: Improved ability to transfer knowledge between fields
-- **Decision Quality**: Better decisions through analogical perspective-taking
-- **Creative Output**: Increase in creative and innovative ideas
-
-### Implementation Methodology
-```
-1. Problem Definition
-   - Clear articulation of target problem
-   - Identification of key constraints and requirements
-   - Success criteria definition
-
-2. Source Domain Search
-   - Systematic exploration of potential source domains
-   - Expert consultation and literature review
-   - Historical analysis and case study review
-
-3. Analogical Mapping
-   - Structural correspondence identification
-   - Relational mapping between domains
-   - Causal mechanism alignment
-
-4. Solution Development
-   - Analogical insight extraction
-   - Solution adaptation to target context
-   - Implementation planning
-
-5. Testing and Refinement
-   - Pilot testing of analogical solutions
-   - Feedback collection and analysis
-   - Iterative improvement and adaptation
-```
-
-## Advanced Features
-- **AI-Powered Analogy Generation**: Machine learning systems that automatically suggest relevant analogies
-- **Dynamic Analogical Reasoning**: Systems that adapt analogies based on real-time feedback
-- **Collective Analogical Intelligence**: Crowdsourced platforms for analogical insight generation
-- **Cross-Cultural Analogical Libraries**: Global databases of analogical patterns across cultures
+`systems-thinking.md` · `design-thinking.md` · `dialectical-thinking.md` · `disruptive-innovation.md` · `sustainability-frameworks.md`

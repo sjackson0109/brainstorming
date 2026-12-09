@@ -1,153 +1,113 @@
-﻿# Impact Measurement Brainstorming Skill
+# Impact Measurement
 
-## Purpose
+> **Load when:** designing or critiquing how a programme, social enterprise, fund, grant or public policy shows the change it causes: theory of change, logic models, indicators, impact claims, SROI, evaluation design, or impact reporting to funders and investors.
+> **Not for:** corporate ESG disclosure standards, materiality assessments and climate targets (→ `sustainability-frameworks.md`), statistical test design for a single product change (→ `ab-testing-integration.md`, `hypothesis-testing.md`), the investment case for a project (→ `business-case-development.md`), recording and reviewing internal decisions (→ `decision-tracking.md`).
+> **Boundary:** public impact claims can be regulated (e.g. UK FCA anti-greenwashing rule for authorised firms, in force since 31 May 2024; consumer-protection law on green and social claims). Flag legal review before publishing claims.
 
-The Impact Measurement Brainstorming Skill specialises in outcome assessment, social impact evaluation, and systematic measurement of value creation across environmental, social, and economic dimensions. This skill empowers strategic thinking through comprehensive impact frameworks, evidence-based evaluation methodologies, and the creation of robust measurement systems that demonstrate and optimise positive impact while supporting accountability and continuous improvement.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time; skip any already answered.
 
-### Impact Framework Development and Theory of Change
-- **Theory of Change and Logic Model Development**: Create comprehensive theories of change mapping activities to outputs, outcomes, and long-term impact
-- **Impact Metrics and KPI Design**: Design meaningful impact metrics and key performance indicators aligned with organisational mission and stakeholder expectations
-- **Baseline Assessment and Impact Attribution**: Establish robust baselines and attribution methodologies demonstrating causal relationships between interventions and outcomes
+1. **What change, for whom, is this meant to cause?** Name the people or ecosystem and the outcome, not the activity ("young people sustain jobs for 12 months", not "we run training").
+2. **Who will use the evidence, and for what decision?** Continue or stop, scale, raise funding, satisfy a regulator, or learn. A funder report and a scale-up decision need very different rigour.
+3. **What would have happened anyway?** If nobody can answer, attribution is the gap to work on first.
+4. **What data exists today, and what can you afford to collect?** Admin records, surveys, linked public data, partner data. Budget sets the feasible design.
+5. **How long until the outcome could show up?** Short-term proxies may be all you can measure within a funding cycle; say so openly.
+6. **Who could be harmed, displaced or left out?** Negative and unintended effects belong in the frame from the start.
 
-### Social and Environmental Impact Assessment
-- **Social Return on Investment (SROI) Analysis**: Conduct comprehensive SROI assessments quantifying social and environmental value creation in monetary terms
-- **Stakeholder Impact and Beneficiary Analysis**: Assess impact across different stakeholder groups including beneficiaries, communities, and broader society
-- **Environmental Impact and Sustainability Measurement**: Measure environmental impact including carbon footprint, resource consumption, and ecosystem effects
+## Frameworks and tools
 
-### Data Collection and Evidence Generation
-- **Mixed-Methods Research and Evaluation**: Implement comprehensive evaluation methodologies combining quantitative data collection with qualitative insights
-- **Longitudinal Studies and Long-term Tracking**: Design longitudinal studies tracking impact over extended time periods and identifying sustained change
-- **Participatory Evaluation and Community Voice**: Incorporate beneficiary and community perspectives in impact evaluation ensuring authentic representation
+### Theory of change and logic model
+Use a **theory of change** to explain *why* activities should produce change; use a **logic model** to lay out the chain for measurement. Build it backwards:
 
-## Implementation Framework
+| Column | Question | Example (employment programme) |
+|---|---|---|
+| Impact | What long-term change do we contribute to? | Lower youth unemployment in the area |
+| Outcomes (long/medium/short) | What changes for people, in what order? | Sustained job at 12 months ← job offer ← interview skills, confidence |
+| Outputs | What do we deliver, countably? | 200 participants complete 6 sessions |
+| Activities | What do we do? | Coaching, employer placements |
+| Inputs | What do we use? | Staff, funding, employer partners |
+| **Assumptions** | What must be true for each arrow to hold? | Employers are hiring; participants can travel |
+| **Indicator and source** | How will we know, from where, how often? | Payroll-linked records at 6 and 12 months |
 
-### Impact Measurement Design and Implementation Process
+Rule: every arrow gets an assumption, and the riskiest assumptions get indicators too. **Outputs are not outcomes**: "200 trained" is an output; "120 still employed at 12 months, against 80 in a comparison group" is an outcome claim.
 
-**Phase 1: Impact Framework and Theory Development (90 minutes)**
-- Develop comprehensive theory of change mapping intended activities to short-term outputs, medium-term outcomes, and long-term impact
-- Identify and define impact metrics aligned with organisational mission, stakeholder expectations, and sector best practices
-- Establish impact measurement scope including direct and indirect effects, intended and unintended consequences
-- Create impact attribution methodology addressing external factors and establishing causal relationships
+### Five dimensions of impact (IMP norms, now stewarded by Impact Frontiers)
+Developed by the Impact Management Project (2016–2021) through a practitioner consensus; since the IMP wound down in 2021 the norms are maintained by **Impact Frontiers** (revised after a 2024 equity review). For each material outcome, answer:
+- **What:** which outcome, is it positive or negative, and how important is it to the people affected?
+- **Who:** which stakeholders, and how underserved were they before?
+- **How much:** scale (how many), depth (how much change) and duration (how long).
+- **Contribution:** how much is due to you versus what would have happened anyway?
+- **Impact risk:** what is the chance the impact differs from expectation (evidence, external, execution, drop-off risks)?
+Pair with the **ABC classification**: Act to avoid harm, Benefit stakeholders, Contribute to solutions. Use it to stop an "avoid harm" activity being marketed as a solution.
 
-**Phase 2: Data Collection and Measurement System Design (120 minutes)**
-- Design data collection systems incorporating multiple data sources and measurement approaches for comprehensive impact assessment
-- Create baseline assessment procedures establishing pre-intervention conditions for comparison and impact attribution
-- Implement stakeholder engagement strategies ensuring beneficiary and community involvement in measurement design
-- Establish data quality assurance procedures ensuring reliable and credible impact data collection
+### IRIS+ (GIIN)
+The Global Impact Investing Network's catalogue of standard indicators and Core Metrics Sets, organised by impact theme and aligned to the five dimensions and SDGs. Use it to **pick** comparable indicators, not to define your theory of change. It is a metrics catalogue, not a standard you can be certified against.
 
-**Phase 3: Analysis and Reporting Framework (90 minutes)**
-- Develop impact analysis methodologies including trend analysis, comparative assessment, and statistical significance testing
-- Create impact reporting systems communicating results effectively to different stakeholder audiences
-- Design continuous improvement processes using impact data for programme optimisation and strategic adjustment
-- Implement impact communication strategies building stakeholder confidence and supporting resource mobilisation
+### Social Return on Investment (SROI)
+Monetises outcomes to give a ratio of social value to investment. Guidance and principles: Social Value International / Social Value UK (Principles of Social Value). Run it as:
+1. Scope and involve stakeholders. 2. Map outcomes (from the logic model). 3. Evidence outcomes and attach financial proxies (e.g. from the HACT/Social Value Bank or government unit-cost databases; state the source). 4. Adjust: **deadweight** (would have happened anyway), **attribution** (share due to others), **displacement** (moved, not created), **drop-off** (decay over years). 5. Calculate, discount, run sensitivity. 6. Report and verify.
 
-### Impact Measurement Categories and Applications
+**Critiques to raise:** ratios invite cross-organisation comparison they cannot support; financial proxies vary by orders of magnitude; deadweight is often guessed; a single "£4 per £1" headline hides wide uncertainty. Use SROI to structure thinking about value; present ranges and the sensitivity table, never a lone ratio.
 
-**Social Impact and Community Development**
-- **Education and Skills Development Impact**: Measure educational outcomes including learning gains, skill development, and long-term economic benefits
-- **Health and Wellbeing Impact**: Assess health improvements including clinical outcomes, quality of life, and healthcare access
-- **Economic Empowerment and Poverty Reduction**: Track economic impact including income generation, job creation, and poverty reduction
+### Counterfactuals, attribution and contribution
+- **Attribution** asks "how much of the change did we cause?" and needs a counterfactual (comparison group, baseline trend, or modelled estimate).
+- **Contribution analysis** (John Mayne) suits complex settings where attribution is impossible: set out the theory of change, gather evidence on each link, test rival explanations, and build a "reasonable contribution story" that you revise as evidence arrives.
+- Other theory-based options: process tracing, realist evaluation ("what works, for whom, in what circumstances"), Qualitative Comparative Analysis.
 
-**Environmental and Sustainability Impact**
-- **Climate and Carbon Impact Measurement**: Quantify climate impact including carbon emission reductions and climate adaptation benefits
-- **Biodiversity and Ecosystem Impact**: Measure environmental impact including biodiversity protection and ecosystem service enhancement
-- **Resource Efficiency and Circular Economy**: Track resource efficiency improvements including waste reduction and circular economy contribution
+### Evaluation design chooser
 
-**Innovation and Technology Impact**
-- **Technology Adoption and Digital Inclusion**: Measure technology impact including digital literacy improvement and access enhancement
-- **Innovation Ecosystem and Entrepreneurship**: Assess innovation impact including ecosystem development and entrepreneurship support
-- **Research and Development Impact**: Evaluate R&D impact including scientific advancement and knowledge creation
+| Situation | Design | Watch for |
+|---|---|---|
+| You control who gets the intervention; ethical to randomise or ration | **RCT** (individual or cluster); waitlist or phased rollout | Spillovers, attrition, small samples, external validity |
+| Rollout by eligibility score or cut-off | **Regression discontinuity** | Only estimates effect near the cut-off |
+| Comparison areas or cohorts with pre-data | **Difference-in-differences** | Parallel-trends assumption |
+| Rich data on who joined | **Matching / propensity scores** | Unobserved differences (motivation) |
+| One unit (a city, a policy) | **Synthetic control**, interrupted time series | Concurrent shocks |
+| Complex, adaptive, many causes | **Theory-based** (contribution analysis, realist) | Confirmation bias; test rivals explicitly |
 
-## Industry Applications
+### UK Magenta Book (HM Treasury)
+Central-government guidance on evaluation; companion to the Green Book (appraisal). Revised edition published **May 2026** (first major revision since 2020), adding value-for-money, test-and-learn, place-based evaluation and guidance on responsible AI use in evaluation. Use its split of **process, impact and value-for-money evaluation**, and plan evaluation at design stage, not afterwards. Check GOV.UK for the current version before quoting detail.
 
-### Non-profit and Social Sector
-- **Social Programme Impact Assessment**: Measure impact of social programmes including education, health, and community development initiatives
-- **Non-profit Effectiveness and Accountability**: Create accountability frameworks demonstrating non-profit effectiveness and impact to donors and stakeholders
-- **Grant-making and Philanthropic Impact**: Design impact measurement for grant-making and philanthropic investments ensuring effective resource allocation
+### Also useful
+- **OECD DAC evaluation criteria** (revised 2019): relevance, coherence, effectiveness, efficiency, impact, sustainability. Good checklist for evaluation questions.
+- **Outcomes Star**, **Most Significant Change**, **Outcome Harvesting**: participatory or qualitative methods when outcomes are hard to predefine.
 
-### Corporate Social Responsibility and ESG
-- **Corporate Social Impact and Shared Value**: Measure corporate social programmes including community investment and employee volunteering impact
-- **ESG Performance and Sustainability Reporting**: Create comprehensive ESG measurement frameworks supporting sustainability reporting and stakeholder communication
-- **Supply Chain and Vendor Impact**: Assess supply chain social and environmental impact including supplier diversity and sustainable sourcing
+### Link to ISSB and CSRD
+These are **enterprise sustainability disclosure** regimes, not programme impact evaluation; do not conflate them.
+- **ISSB IFRS S1 and S2** (effective for periods from 1 Jan 2024 where adopted by a jurisdiction): sustainability-related financial disclosures, i.e. how sustainability affects the company (financial materiality).
+- **EU CSRD/ESRS**: double materiality (impact and financial). Scope narrowed by the Omnibus I Directive (EU) 2026/470 (in force 18 March 2026) to undertakings with more than 1,000 employees and more than €450m turnover; simplified ESRS are being revised. Check current status and national transposition.
+- An impact measurement system can feed the "impact materiality" side of ESRS; send disclosure questions to `sustainability-frameworks.md`.
 
-### Public Sector and Government
-- **Public Policy and Programme Evaluation**: Design evaluation frameworks for public policies and programmes measuring citizen impact and value for money
-- **International Development and Aid Effectiveness**: Create measurement systems for international development programmes ensuring aid effectiveness and impact
-- **Smart City and Urban Impact**: Measure smart city initiative impact including citizen services improvement and quality of life enhancement
+## Idea-generation moves
 
-### Impact Investment and Finance
-- **Impact Investment Performance**: Create measurement frameworks for impact investments demonstrating financial returns alongside social and environmental impact
-- **Blended Finance and Development Finance**: Measure blended finance impact including additionality and development outcome achievement
-- **Social Enterprise and B-Corp Measurement**: Design impact measurement for social enterprises including B-Corp certification and social enterprise evaluation
+- **"Delete the activity."** If the programme stopped tomorrow, which outcome would fall first and by how much? That is the outcome to measure.
+- **Arrow audit.** For each arrow in the logic model ask "what is the evidence this link holds elsewhere?" and mark weak links as learning priorities.
+- **Find a natural comparison.** Waiting lists, oversubscription, phased rollout, eligibility cut-offs or neighbouring areas often give a counterfactual for free.
+- **Ask the people affected.** "What changed for you, and what else helped?" surfaces outcomes, negative effects and rival causes.
+- **One metric per dimension.** Pick a single indicator for each of What, Who, How much, Contribution and Risk before adding more.
+- **Price the evidence.** Compare the cost of a stronger design with the cost of scaling something that does not work.
+- **Challenge the premise:** "Do you need to *measure impact*, or to *manage* it? Would a cheaper monitoring system plus one good external evaluation serve the decision better than a permanent impact dashboard?"
 
-## Technology Integration
+## Challenge and pitfalls
 
-### Impact Data Collection and Management
-- **Impact Management Software**: Use comprehensive impact management platforms including Salesforce Nonprofit Cloud and specialist impact measurement tools
-- **Mobile Data Collection**: Implement mobile data collection systems enabling real-time impact data gathering in field operations
-- **Blockchain for Impact Transparency**: Use blockchain technology for creating transparent and immutable impact data tracking
+- **Outputs dressed as outcomes.** Counting people reached, sessions run or money deployed is not impact.
+- **No counterfactual.** Before-and-after change is not effect; regression to the mean and background trends fake success.
+- **Survivorship and selection.** Measuring only completers or the most motivated participants inflates results.
+- **Impact washing.** Selective metrics, cherry-picked case studies, claiming whole-sector change as your own, ignoring negative impacts, or labelling "avoid harm" as "contribute to solutions". Test claims against the five dimensions.
+- **Precise-looking SROI ratios** with unexplained proxies and no sensitivity analysis.
+- **Measurement burden** on frontline staff and beneficiaries that crowds out delivery or excludes people who cannot complete surveys.
+- **Goodhart's law.** Once an indicator is a target (payment by results), expect gaming and creaming of easy cases.
+- **Red-team question:** "If a sceptical evaluator had our data, what is the most likely alternative explanation for this result, and what would it take to rule it out?"
 
-### Analytics and Evaluation Platforms
-- **Statistical Analysis and Evaluation Software**: Use statistical software including SPSS, R, and Stata for sophisticated impact evaluation and analysis
-- **Data Visualisation and Dashboard Systems**: Create compelling impact dashboards and visualisations communicating impact effectively to different audiences
-- **Machine Learning for Impact Prediction**: Use machine learning for predicting impact outcomes and identifying high-impact intervention opportunities
+## Output shapes
 
-### Stakeholder Engagement and Reporting
-- **Stakeholder Feedback and Survey Platforms**: Use sophisticated survey and feedback platforms gathering stakeholder perspectives on impact and programme effectiveness
-- **Impact Reporting and Communication Tools**: Create digital impact reports and communication tools sharing impact stories and data effectively
-- **Real-time Impact Monitoring**: Implement real-time monitoring systems providing continuous visibility into programme performance and impact generation
+- **Logic model table** with assumptions and indicator columns (as above), or a Mermaid flowchart from inputs to impact with assumptions as notes.
+- **Indicator matrix:** outcome, indicator, baseline, target, data source, frequency, owner, five-dimension tag, known limitations.
+- **Five-dimensions profile** per material outcome, with an ABC classification.
+- **Evaluation plan:** questions, design and counterfactual, sample, data, timeline, ethics, budget, how findings feed decisions.
+- **SROI summary:** value map, proxies with sources, deadweight/attribution/displacement/drop-off rates, ratio as a range with sensitivity table.
 
-## Performance Measurement
+## Related references
 
-### Measurement Quality and Credibility
-- **Data Quality and Reliability**: Assess data quality including accuracy, completeness, and consistency of impact measurement data
-- **Evaluation Methodology Rigor**: Monitor evaluation methodology quality including research design, sampling, and analytical approaches
-- **Third-Party Verification and Audit**: Track third-party verification and audit results ensuring credible and independent impact assessment
-
-### Impact Achievement and Programme Effectiveness
-- **Target Achievement and Programme Performance**: Monitor achievement against impact targets and programme effectiveness indicators
-- **Beneficiary Satisfaction and Engagement**: Track beneficiary satisfaction and engagement levels with programmes and services
-- **Long-term Sustainability and System Change**: Assess long-term sustainability of impact and contribution to system-level change
-
-### Learning and Organisational Improvement
-- **Impact-Based Decision Making**: Evaluate use of impact data for programme improvement and strategic decision making
-- **Organisational Learning and Capacity**: Monitor organisational learning and capacity development resulting from impact measurement implementation
-- **Stakeholder Confidence and Resource Mobilisation**: Track stakeholder confidence and resource mobilisation resulting from demonstrated impact
-
-## Success Factors
-
-### Evaluation Methodology Excellence
-- **Research and Evaluation Expertise**: Maintain strong research and evaluation capabilities including quantitative and qualitative research methodologies
-- **Standard and Framework Knowledge**: Understand impact measurement standards including Global Impact Investing Network (GIIN) and United Nations SDG frameworks
-- **Statistical Analysis and Data Science**: Develop statistical analysis capabilities supporting sophisticated impact evaluation and causal inference
-
-### Stakeholder Engagement and Participation
-- **Beneficiary-Centred Measurement**: Prioritise beneficiary perspectives and community voice in impact measurement design and implementation
-- **Multi-Stakeholder Engagement**: Engage diverse stakeholders including funders, partners, and beneficiaries in measurement framework development
-- **Cultural Competency and Local Context**: Understand cultural contexts and local conditions affecting impact measurement and evaluation
-
-### Systems Thinking and Learning Orientation
-- **Systems Perspective and Theory of Change**: Apply systems thinking understanding complex change processes and addressing root causes
-- **Learning-Oriented Evaluation**: Prioritise learning and improvement over accountability creating evaluation systems supporting programme enhancement
-- **Adaptive Management and Iteration**: Use adaptive management approaches adjusting programmes based on impact evidence and learning
-
-## Advanced Features
-
-### AI-Enhanced Impact Analytics and Prediction
-- **Machine Learning Impact Prediction**: Use machine learning for predicting impact outcomes and identifying factors contributing to high-impact results
-- **Natural Language Processing for Qualitative Analysis**: Use NLP for analysing qualitative impact data including beneficiary stories and feedback
-- **Automated Impact Reporting**: Create AI-powered impact reporting systems generating insights and narratives from impact data
-
-### Advanced Attribution and Causal Analysis
-- **Randomised Controlled Trials and Quasi-Experimental Design**: Implement sophisticated evaluation designs including RCTs for establishing causal attribution
-- **Machine Learning Causal Inference**: Use machine learning approaches for causal inference in complex environments with multiple confounding factors
-- **Network Analysis and System Impact**: Use network analysis for understanding system-level impact and intervention effects across networks
-
-### Real-Time Impact Intelligence and Optimisation
-- **Real-Time Impact Dashboards**: Create real-time impact monitoring systems providing immediate visibility into programme effectiveness
-- **Predictive Impact Analytics**: Implement predictive analytics identifying programme adjustments likely to maximise impact outcomes
-- **Impact Optimisation Algorithms**: Use optimisation algorithms for resource allocation and programme design maximising impact per invested resource
-
-The Impact Measurement Brainstorming Skill represents essential capability for demonstrating and optimising positive change across social, environmental, and economic dimensions. Through systematic application of impact measurement frameworks and evidence-based evaluation, this skill enhances accountability while supporting continuous improvement and stakeholder confidence in impact-driven initiatives.
+`sustainability-frameworks.md` · `hypothesis-testing.md` · `ab-testing-integration.md` · `business-case-development.md` · `decision-tracking.md`

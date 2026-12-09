@@ -1,162 +1,120 @@
-﻿# Pricing Strategies
+# Pricing Strategy
 
-## Purpose
-Pricing strategies provide systematic approaches to setting, optimising, and managing prices across products, services, and customer segments to maximise value capture while maintaining competitive positioning and customer satisfaction. This brainstorming skill enables teams to develop sophisticated pricing models, implement dynamic pricing systems, and create pricing architectures that support business objectives and market success.
+> **Load when:** setting, restructuring or raising prices; choosing a price metric or packaging tiers; researching willingness to pay; fixing discount leakage; or checking whether a pricing practice is lawful and fair.
+> **Not for:** choosing how the business makes money in the first place (subscription vs marketplace vs licensing, unit economics) (→ `revenue-model-design.md`); capacity and inventory yield in depth (→ `yield-optimisation.md`); multi-sided platform subsidy design (→ `platform-strategy.md`); what the customer values before any price exists (→ `value-proposition-design.md`); running the price experiment itself (→ `ab-testing-integration.md`).
+> **Boundary:** consumer pricing law and competition law are jurisdiction-specific and moving fast (dates below are as of December 2026). Flag them; do not give legal sign-off. Never help design prices that deceive, exploit vulnerable customers or coordinate with competitors.
 
-## Core Capabilities
-- **Price Strategy Development**: Creating comprehensive pricing strategies that align with business objectives, market positioning, and customer value perception across different market segments
-- **Value-Based Pricing**: Implementing pricing approaches that capture value based on customer benefits, outcomes achieved, and willingness to pay rather than cost-plus models
-- **Dynamic Pricing Optimisation**: Developing real-time pricing capabilities that respond to market conditions, demand fluctuations, and competitive dynamics through algorithmic pricing
-- **Pricing Psychology and Behavioural Economics**: Leveraging psychological principles and behavioural insights to optimise pricing presentation, structure, and customer acceptance
-- **Competitive Pricing Intelligence**: Monitoring competitive pricing strategies, analysing market positioning, and developing responsive pricing tactics that maintain competitive advantage
-- **Price Testing and Experimentation**: Implementing systematic price testing methodologies including A/B testing, price elasticity analysis, and market validation approaches
-- **Revenue Model Integration**: Aligning pricing strategies with revenue models including subscription pricing, usage-based pricing, and outcome-based pricing structures
-- **Global and Segmentation Pricing": Developing pricing strategies that account for geographic, demographic, and psychographic segmentation while maintaining brand consistency
+## Opening questions
 
-## Implementation Framework
+Ask one at a time; skip what the user has already answered.
 
-### Pricing Strategy Foundation
-- **Value Proposition Analysis**: Identify core value drivers, customer benefits, and differentiation factors that support premium pricing and value capture
-- **Market Research and Customer Insights**: Conduct comprehensive market research including willingness-to-pay studies, competitive analysis, and customer value assessment
-- **Cost Structure Analysis**: Understand cost structures, margin requirements, and profitability thresholds that inform pricing floor and optimisation opportunities
-- **Business Objective Alignment**: Ensure pricing strategies support broader business objectives including market penetration, profitability targets, and strategic positioning
+1. **What is the pricing decision, and what triggered it?** A launch, margin squeeze, cost inflation, a competitor move, churn, or a sales team discounting everything. The trigger often shows the real problem.
+2. **Who decides to buy, and what do they compare you with?** The next-best alternative sets the reference price, not your cost.
+3. **What evidence of willingness to pay exists?** Win/loss data, discount history, churn reasons, research, or nothing.
+4. **What scales with the value the customer gets?** Seats, usage, transactions, outcomes, assets under management. This is the candidate price metric.
+5. **What is the cost floor and the margin target?** Include cost-to-serve, not just unit cost; AI and usage-heavy products can have rising marginal cost.
+6. **B2C or B2B, and which jurisdictions?** This decides which consumer-law and competition-law constraints apply.
 
-### Pricing Model Design and Development
-- **Pricing Architecture Framework**: Design comprehensive pricing structures including base pricing, tiering models, and add-on pricing that maximise revenue potential
-- **Segment-Specific Pricing": Develop differentiated pricing approaches for different customer segments based on value perception, price sensitivity, and purchasing behaviour
-- **Bundle and Package Pricing": Create product and service bundles that increase average transaction value while providing customer value and simplifying purchasing decisions
-- **Subscription and Recurring Pricing": Implement subscription pricing models including freemium approaches, tiered subscriptions, and usage-based pricing structures
+## Frameworks and tools
 
-### Market Testing and Validation
-- **Price Testing Methodology**: Design and execute systematic price testing including controlled experiments, market trials, and customer feedback collection
-- **Price Elasticity Analysis**: Conduct price elasticity studies to understand demand sensitivity and optimise pricing for revenue and profit maximisation
-- **Customer Acceptance Testing**: Validate pricing strategies through customer interviews, focus groups, and behavioural analysis to ensure market acceptance
-- **Competitive Response Analysis**: Assess potential competitive responses to pricing strategies and develop contingency plans for different market scenarios
+### Choosing the anchor: cost, competition or value
 
-### Implementation and Optimisation
-- **Pricing Technology Implementation**: Deploy pricing systems, dynamic pricing platforms, and analytical tools that support sophisticated pricing management
-- **Sales Team Training and Support**: Develop pricing training programs, sales tools, and negotiation guidelines that enable effective pricing execution
-- **Performance Monitoring and Analysis**: Implement measurement systems that track pricing performance, customer response, and competitive positioning
-- **Continuous Pricing Optimisation**: Establish ongoing pricing optimisation processes that adapt to market changes, customer feedback, and business evolution
+| Approach | Use when | How to run it | Wrong tool when |
+|---|---|---|---|
+| **Cost-plus** | Regulated, cost-reimbursed or commodity contracts | Full cost to serve + target margin | Value far exceeds cost (leaves money on the table) or cost exceeds value (prices you out) |
+| **Competitive** | Undifferentiated offers, transparent markets | Position against the next-best alternative's total price | You are genuinely different; you import the rival's mistakes |
+| **Value-based** (Nagle & Müller, *The Strategy and Tactics of Pricing*) | Differentiated products, B2B | Economic value to customer (EVC): reference price + value of positive differentiation − value of negative differentiation. Price between cost floor and EVC, sharing the surplus | No credible way to quantify differentiation; buyers cannot perceive the value |
 
-## Industry Applications
+**EVC worked mini-example:** a rival's machine costs £50k; yours saves £8k/yr energy for 3 years (≈£20k discounted) but needs £5k more training. EVC ≈ £65k. Pricing at £58k gives the buyer a clear £7k reason to switch.
 
-### Technology and Software
-- **SaaS Pricing Models**: Subscription pricing strategies for software-as-a-service including freemium models, usage-based pricing, and value-tier structures
-- **Platform Pricing**: Multi-sided platform pricing that balances user acquisition with monetisation across different user groups and value exchanges
-- **Enterprise Software": Complex B2B software pricing including enterprise licenses, implementation fees, and ongoing support pricing structures
+### Willingness-to-pay research
 
-### E-commerce and Retail
-- **Dynamic Retail Pricing**: Real-time pricing optimisation based on demand, inventory levels, competitor pricing, and customer behaviour patterns
-- **Marketplace Pricing": Pricing strategies for multi-vendor marketplaces including commission structures, seller fees, and buyer incentives
-- **Omnichannel Pricing": Pricing consistency and optimisation across online and offline channels with consideration for channel costs and customer expectations
+| Method | What it gives | How to run | Caveats |
+|---|---|---|---|
+| **Van Westendorp Price Sensitivity Meter** (1976) | Acceptable price range | Four questions: too cheap, cheap/good value, getting expensive, too expensive. Plot cumulative curves; intersections give the range | Stated, not revealed; no purchase intent; poor for new categories. Add Newton-Miller-Smith purchase-likelihood questions |
+| **Gabor-Granger** (1960s) | Demand curve at set price points | Ask purchase likelihood at a sequence of prices; compute revenue-maximising point | Anchors on first price shown; overstates intent |
+| **Conjoint (choice-based) / MaxDiff** | Trade-offs between features and price; part-worths for packaging | Respondents choose between bundles; estimate utilities; simulate share | Needs sample size and design expertise; garbage-in on attribute choice |
+| **Revealed data** | Real elasticity | Discount-depth vs win rate, cohort tests, natural experiments | Confounded by sales behaviour; test ethics and law |
 
-### Professional Services
-- **Service Pricing Models**: Value-based pricing for professional services including project-based pricing, retainer models, and outcome-based pricing
-- **Consulting Pricing": Pricing strategies for consulting services including time-based pricing, value pricing, and performance-based compensation
-- **Agency and Creative Services": Pricing models for marketing agencies and creative services including project pricing, monthly retainers, and performance incentives
+Rule: use at least two methods, and trust behaviour over stated answers.
 
-### Manufacturing and Industrial
-- **B2B Industrial Pricing**: Complex industrial pricing including volume discounts, contract pricing, and long-term agreement structures
-- **Custom Product Pricing": Pricing strategies for customised manufacturing including configuration-based pricing and engineering service fees
-- **Distribution and Channel Pricing": Pricing strategies that support distribution channels while maintaining brand positioning and margin requirements
+### Packaging and good-better-best
+- **Segment first, then package** (Ramanujam & Tacke, *Monetizing Innovation*, Simon-Kucher). Build tiers around segments with different needs, not around a feature dump.
+- Sort features into **leaders** (drive purchase, put in all tiers), **fillers** (nice to have, use in bundles), **killers** (some buyers reject them; make add-ons) and **differentiators per tier**.
+- **Good-better-best:** "Good" covers a real segment, "Better" is the intended target, and "Best" anchors the top and captures high-WTP buyers. Each step must have one clear reason to upgrade.
+- **Price fences:** usage limits, support levels, deployment, contract length and customer type keep segments from trading down. Fences must be defensible and explainable to customers.
 
-### Healthcare and Pharmaceuticals
-- **Healthcare Service Pricing**: Pricing models for healthcare services including outcome-based pricing, bundled payment models, and value-based care
-- **Pharmaceutical Pricing**: Drug pricing strategies including indication-based pricing, patient assistance programs, and international pricing coordination
-- **Medical Device Pricing": Complex medical device pricing including equipment pricing, service agreements, and consumable pricing models
+### Price metric (what you charge per)
 
-## Technology Integration
+| Metric | Fits when | Watch for |
+|---|---|---|
+| Per seat/user | Value grows with people using it | AI and automation shrink seat counts and erode revenue |
+| Usage/consumption | Value and cost track volume (API calls, compute, GB) | Bill shock, forecasting difficulty; offer commits and caps |
+| Transaction/percentage | Value is a share of money flowing through | Customers route large deals around you |
+| Outcome-based | Outcome is measurable, attributable and within your control | Disputes over baseline and attribution; delayed revenue |
+| Hybrid (platform fee + usage) | Fixed cost to serve plus variable value | Complexity; test whether buyers can predict their bill |
 
-### Pricing Analytics and Intelligence
-- **Advanced Pricing Analytics**: Sophisticated analytics platforms for price optimisation, elasticity analysis, and revenue impact modelling
-- **Machine Learning Pricing": AI-powered pricing algorithms that optimise prices based on market conditions, customer behaviour, and competitive dynamics
-- **Predictive Pricing Models**: Predictive analytics for demand forecasting, price sensitivity prediction, and optimal pricing recommendation
+Test each candidate metric: does it scale with value, is it easy to predict, can it be measured and audited, and does it grow as the customer succeeds?
 
-### Dynamic Pricing Platforms
-- **Real-time Pricing Engines**: Technology platforms that enable real-time price adjustments based on market conditions, inventory levels, and demand patterns
-- **Competitive Intelligence Systems": Automated competitive pricing monitoring and analysis systems that track market pricing and recommend responses
-- **Customer Segmentation Platforms**: Advanced segmentation tools that enable personalised pricing based on customer value, behaviour, and preferences
+### Discount governance and the price waterfall
+- **Price waterfall** (Marn & Rosiello, HBR 1992): list price → invoice discounts → off-invoice leakage (rebates, payment terms, free freight, marketing funds) → **pocket price**. Map it per deal; leakage often exceeds the visible discount.
+- Plot **pocket price vs deal size**. A wide scatter with no volume logic means discretion, not strategy.
+- Set a **discount authority matrix** (who can approve what depth) and require a **give-get** for every concession (term, volume, case study, prepayment).
 
-### Pricing Management Systems
-- **Price Management Platforms**: Comprehensive systems for managing complex pricing structures, approval workflows, and pricing governance across organisations
-- **Revenue Management Systems": Sophisticated revenue optimisation platforms that integrate pricing with inventory management, capacity planning, and demand forecasting
-- **Contract and Deal Management": Systems for managing complex pricing negotiations, contract terms, and custom pricing arrangements
+### Price increases playbook
+1. Segment by value received and price headroom; do not apply one percentage to all.
+2. Pair the increase with a value story or packaging change; give notice per contract and law.
+3. Protect at-risk accounts with grandfathering or phased steps, with an end date.
+4. Train sales on the reason and the give-get; track churn, downgrades and pocket price for 2–3 quarters.
 
-### Testing and Experimentation
-- **A/B Testing Platforms**: Sophisticated testing platforms for price experimentation, statistical analysis, and conversion optimisation
-- **Multivariate Testing": Advanced testing capabilities for optimising multiple pricing variables simultaneously including price points, structures, and presentations
-- **Customer Research Platforms": Digital platforms for conducting pricing research, willingness-to-pay studies, and customer feedback collection
+### Dynamic pricing and revenue management (brief)
+Yield or revenue management (airlines, hotels, events) fits when capacity is fixed and perishable, demand varies, and segments can be fenced. The basics are demand forecasting, fare classes with booking limits, and overbooking. Use time-based or demand-based dynamic pricing; treat **individual personalised pricing** as high legal and reputational risk (see below). For depth, go to `yield-optimisation.md`.
 
-## Performance Measurement
+### Behavioural pricing, used ethically
+- Legitimate: anchoring with a genuine top tier, decoy tiers that are real options, charm or round prices to signal value or premium, annual-plan discounts, framing as cost per day.
+- Off-limits: fake reference prices, false urgency or scarcity, hidden mandatory fees, pre-ticked add-ons, hard-to-cancel flows. These are now enforcement priorities (UK CMA "online choice architecture"; EU Unfair Commercial Practices Directive).
+- Test: "Would we be comfortable showing the customer exactly how this price was set?"
 
-### Revenue and Profitability Metrics
-- **Revenue Optimisation": Total revenue performance, revenue per customer, and revenue growth attributed to pricing strategy implementation
-- **Margin Performance**: Gross margin improvement, contribution margin optimisation, and profitability enhancement through pricing initiatives
-- **Price Realisation": Actual pricing achievement versus target pricing including discount analysis and pricing compliance measurement
+### Legal constraints (verify locally; as of December 2026)
+- **UK drip pricing:** the DMCC Act 2024 bans hiding mandatory fees until late in the purchase journey. CMA direct consumer enforcement started in April 2025, with fines of up to 10% of global turnover. The first fine (AA/BSM driving schools, £4.2m) came in April 2026 and further drip-pricing cases have followed. The CMA's final price transparency guidance (CMA209) was published on 18 November 2025.
+- **EU reference prices:** Price Indication Directive Art. 6a (added by Omnibus Directive 2019/2161): announced reductions must use the lowest price in the prior ≥30 days, and the CJEU's *Aldi Süd* ruling (C-330/23, Sept 2024) says the percentage must be calculated from that price. The Consumer Rights Directive requires a disclosure when a price is personalised by automated decision-making.
+- **EU Digital Fairness Act:** proposed by the Commission in November 2026. It would add limits on personalised pricing and an express ban on drip pricing. It is a proposal only; flag that the text will change.
+- **US fees:** the FTC Rule on Unfair or Deceptive Fees (16 CFR Part 464) took effect on 12 May 2025. It covers **live-event tickets and short-term lodging only** and requires the total price upfront. Broader state "junk fee" laws (for example California) apply too.
+- **Surveillance pricing:** the FTC 6(b) study began in 2024, with initial findings in January 2025. New York's Algorithmic Pricing Disclosure Act requires a disclosure when a price is set using personal data; a federal court upheld it in October 2025. Other states are moving.
+- **Algorithmic collusion:** shared pricing tools fed with competitors' non-public data can be an agreement on price. DOJ settled with RealPage in November 2025, with limits on non-public data use. California AB 325 (in force on 1 January 2026) targets "common pricing algorithms". Competitors must never share future prices or margins, directly or through a vendor.
+- **Other:** resale price maintenance, price discrimination between business customers (US Robinson-Patman Act) and abuse of dominance (excessive or predatory pricing) apply when the user has market power.
 
-### Market and Competitive Positioning
-- **Market Share Impact**: Market share changes resulting from pricing strategies including premium positioning and competitive response effectiveness
-- **Competitive Price Position": Relative price positioning versus competitors and market positioning sustainability over time
-- **Brand Perception": Impact of pricing strategies on brand perception, value perception, and customer loyalty metrics
+## Idea-generation moves
 
-### Customer Response and Behaviour
-- **Price Sensitivity Analysis**: Customer price elasticity measurements, demand response to price changes, and willingness-to-pay evolution
-- **Customer Acquisition and Retention": Impact of pricing on customer acquisition costs, retention rates, and customer lifetime value
-- **Purchase Behaviour Changes": Analysis of purchasing pattern changes, transaction size impacts, and customer engagement modifications
+- **"Is this a pricing problem or a packaging/positioning problem?"** Often the price is fine but the tiers fit no segment, or the value story is missing.
+- **"What would we charge per if we started today?"** List five metrics and score each on the value-scaling test.
+- **"Remove one tier, add one add-on."** See whether the choice gets easier.
+- **"Walk the waterfall on our last ten deals."** Find the biggest leak before touching list price.
+- **"Price the outcome, then step back."** Estimate what an outcome-based price would be, then design a simpler proxy for it.
+- **"Who should pay less?"** Find a segment where a lower price, a stripped tier or a fence would grow volume without cannibalising.
+- **"Competitor reaction tree."** For any cut, map the likely response and second move (see `game-theory-applications.md`).
 
-### Operational Excellence
-- **Pricing Process Efficiency": Efficiency of pricing decision processes, approval timelines, and pricing implementation speed
-- **Sales Team Performance": Sales team effectiveness with new pricing strategies including conversion rates, deal size, and negotiation success
-- **Pricing Compliance": Adherence to pricing policies, accuracy of pricing implementation, and consistency across channels and regions
+## Challenge and pitfalls
 
-## Success Factors
+- **Anchoring on cost** when value-based pricing would support more, or anchoring on a competitor that is mispriced.
+- **Per-seat pricing for AI or automation products**, where success shrinks the seat count.
+- **Discounting without waterfall visibility**: list-price increases disappear into deal discounts.
+- **Treating stated WTP as truth.** Van Westendorp ranges are directional.
+- **Price cuts to fix churn** when the cause is onboarding or product fit.
+- **Penetration pricing with no path up**: early customers anchor on the launch price.
+- **Dynamic or personalised pricing without a fairness and legal review.**
+- **Red-team questions:** "If a journalist published how we set this price, would we be comfortable?" and "If a competitor matched our price tomorrow, what would still make customers choose us?"
 
-### Strategic Foundation
-- **Clear Value Proposition**: Strong understanding of customer value drivers and clear articulation of value delivered that supports premium pricing
-- **Market Intelligence**: Comprehensive understanding of market dynamics, competitive positioning, and customer price sensitivity across different segments
-- **Business Model Alignment**: Pricing strategies that align with and reinforce broader business model objectives and strategic positioning
+## Output shapes
 
-### Analytical Capabilities
-- **Data-Driven Decision Making**: Strong analytical capabilities including price testing, elasticity analysis, and performance measurement across pricing initiatives
-- **Customer Insights": Deep understanding of customer behaviour, preferences, and decision-making processes that inform pricing strategy development
-- **Competitive Intelligence": Systematic competitive monitoring and analysis capabilities that inform pricing positioning and response strategies
+- **Pricing decision table:** options (cost/competitive/value anchor) × price, margin, expected volume, risk.
+- **EVC build:** reference price, differentiation values ±, EVC, proposed price, customer surplus.
+- **Good-better-best grid:** segments × tiers × features (leader/filler/killer) × price × fences.
+- **Price-metric scorecard:** candidate metrics × value-scaling, predictability, measurability, growth.
+- **Price waterfall chart and pocket-price scatter**, with a discount authority matrix.
+- **Price-change plan:** segments, increase, notice, value message, protection, monitoring metrics.
+- **Compliance checklist:** total price upfront, reference-price basis, personalisation disclosure, no competitor data in pricing tools.
 
-### Implementation Excellence
-- **Technology Infrastructure": Robust technology platforms that support sophisticated pricing management, testing, and optimisation capabilities
-- **Organisational Capabilities": Strong organisational capabilities including sales training, pricing governance, and cross-functional coordination
-- **Change Management": Effective change management for pricing transformation including stakeholder engagement and adoption support
+## Related references
 
-### Governance and Control
-- **Pricing Governance": Clear pricing governance frameworks that balance pricing flexibility with strategic consistency and brand protection
-- **Performance Monitoring": Comprehensive measurement systems that track pricing effectiveness and enable continuous optimisation
-- **Risk Management": Appropriate risk management for pricing strategies including competitive response planning and customer retention protection
-
-## Advanced Features
-
-### AI-Enhanced Pricing Intelligence
-- **Machine Learning Optimisation": Advanced ML algorithms that continuously optimise pricing based on market conditions, customer behaviour, and business objectives
-- **Predictive Customer Analytics": AI-powered prediction of customer price sensitivity, purchasing behaviour, and lifetime value for personalised pricing
-- **Automated Competitive Response": Intelligent systems that automatically adjust pricing in response to competitive actions while maintaining strategic objectives
-
-### Personalised and Dynamic Pricing
-- **Individual Customer Pricing": Personalised pricing based on individual customer value, behaviour patterns, and willingness-to-pay profiles
-- **Real-time Price Optimisation": Continuous price optimisation that responds to real-time market conditions, inventory levels, and demand patterns
-- **Context-Aware Pricing": Pricing that adapts to customer context including location, time, device, and purchase history
-
-### Advanced Pricing Models
-- **Outcome-Based Pricing": Sophisticated pricing models tied to customer outcomes, performance metrics, and value realisation
-- **Subscription Economics": Advanced subscription pricing models including usage-based pricing, freemium conversion optimisation, and retention pricing
-- **Platform and Ecosystem Pricing": Complex pricing strategies for multi-sided platforms and ecosystem business models
-
-### Future-Ready Capabilities
-- **Blockchain Pricing": Exploration of blockchain-based pricing models including smart contract pricing and decentralised pricing mechanisms
-- **IoT-Enabled Pricing": Pricing models that leverage Internet of Things data for usage-based pricing and performance-based pricing
-- **Sustainable Pricing": Integration of environmental and social factors into pricing strategies including carbon pricing and sustainability premiums
-
-### Global and Cultural Adaptation
-- **Cross-Cultural Pricing": Pricing strategies that adapt to cultural differences in price perception, negotiation styles, and purchasing behaviours
-- **Economic Condition Adaptation": Pricing models that adapt to different economic conditions, currency fluctuations, and local market dynamics
-- **Regulatory Compliance": Pricing strategies that navigate complex regulatory environments including price transparency requirements and anti-competitive considerations
-
-This pricing strategies skill provides organisations with sophisticated capabilities to develop, implement, and optimise pricing approaches that maximise value capture while maintaining competitive positioning and customer satisfaction across diverse markets and business models.
+`revenue-model-design.md` · `value-proposition-design.md` · `yield-optimisation.md` · `game-theory-applications.md` · `ab-testing-integration.md`

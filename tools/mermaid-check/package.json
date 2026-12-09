@@ -1,0 +1,12 @@
+{
+  "name": "mermaid-check",
+  "private": true,
+  "description": "CI check: render every Mermaid diagram in the repository's Markdown",
+  "scripts": {
+    "check": "node check.js"
+  },
+  "dependencies": {
+    "mermaid": "11.17.2",
+    "playwright": "1.63.0"
+  }
+}

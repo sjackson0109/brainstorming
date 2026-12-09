@@ -9,7 +9,7 @@
 
 **What the System Does:**
 - Identifies: Technical architecture + Financial services + Performance + Compliance
-- Reads: `microservices-architecture.md` + `financial-modelling-stress-testing.md` + `regulatory-technology.md`
+- Reads: `software-architecture.md` + `financial-modelling-stress-testing.md` + `regulatory-technology.md`
 - Applies: Performance-oriented microservices patterns + Financial compliance frameworks + Stress testing methodologies
 
 **Expected Response Style:**

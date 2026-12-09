@@ -1,150 +1,111 @@
-﻿---
-name: brainstorming-technical
-description: "Focused brainstorming for technical architecture and engineering. Activated by 'brainstorm architecture...', 'brainstorm infrastructure...', 'brainstorm system design...'. Handles system architecture, cloud planning, DevOps, and technical implementations."
----
+# Technical and Engineering Problems
 
-# Technical Architecture Brainstorming
+> **Load when:** a technical or engineering brainstorm that is broad, early or spans several areas ("help me think through how to build X", "what should our tech approach be?"), or when you need to frame an engineering problem before choosing a specialist reference. This is the engineering hub: frame the problem here, then route.
+> **Not for:** product features and user value (→ `product.md`), business and commercial direction (→ `commercial-strategy.md`, `strategic-planning.md`), team processes outside engineering (→ `business-operations.md`). Once the question is clearly about one area, load the specialist file from the routing table below.
 
-## Activation
+## Opening questions
 
-This skill responds to technical and engineering-focused brainstorming requests:
+Conversation rules:
+1. **One question at a time.** Each answer should narrow the design space.
+2. **Multiple choice where possible.** Offer 2–4 concrete options ("Is this more like A, B or C?") rather than open prompts.
+3. **Lead with a recommendation.** Once you understand the problem, propose 2–3 approaches, recommend one and give the reason.
+4. **Simplicity first.** Prefer the simplest solution that meets the stated requirements; make the user argue for complexity.
+5. **Validate incrementally.** Present the design in sections and check alignment after each, rather than one long answer.
 
-**Primary triggers:**
-- "Brainstorm architecture for [system/application]"
-- "Help me brainstorm infrastructure for [project]"
-- "Let's brainstorm technical design for [feature]"
-- "Brainstorm cloud strategy for [application]"
-- "Help me brainstorm DevOps pipeline for [deployment]"
+Ask, skipping anything already answered:
+1. **What problem, for whom, and what happens if we do nothing?** Separate the goal from the solution the user arrived with ("we need Kafka" usually means "we need X to happen reliably").
+2. **What exists today?** Greenfield, extending a live system, or replacing one. Current stack, data volumes, known pain.
+3. **What must be true when it works?** The 2–3 quality attributes that dominate (latency, availability, cost, time to market, security, changeability), with a number for each.
+4. **What is fixed?** Budget, deadline, regulation and data residency, mandated platforms, team size and skills, things that cannot change.
+5. **Who will run it at 3 a.m.?** Operating model and skills often rule options out faster than features do.
 
-**Architecture & design:**
-- "Brainstorm system architecture for [requirements]"
-- "Help me brainstorm database design for [application]"
-- "Let's brainstorm API design for [service]"
-- "Brainstorm integration patterns for [systems]"
+## Frameworks and tools
 
-**Infrastructure & operations:**
-- "Brainstorm infrastructure scaling for [growth]"
-- "Help me brainstorm monitoring strategy for [system]"
-- "Let's brainstorm security architecture for [platform]"
-- "Brainstorm deployment strategy for [application]"
+### Engineering problem-framing method
+Work through these six steps in order. Do not jump to step 4 before steps 1–3 have written answers.
 
-## Overview
+| Step | Output | Check |
+|---|---|---|
+| 1. Requirements | Functional scope as 3–7 user or system outcomes; explicit non-goals | Can someone say what is out of scope? |
+| 2. Constraints | Fixed budget, dates, regulation, platforms, skills, existing contracts | Is each constraint real, or an assumption to test? |
+| 3. Quality attributes | Ranked list with measurable targets (scenario form: stimulus → response → measure) | Does each have a number and an owner? |
+| 4. Options | 2–4 genuinely different approaches, including "do less" or "buy" | Is there a boring option and a non-software option? |
+| 5. Trade-offs | Option × quality attribute table: better/worse/same, plus cost to build and to run, and reversibility | Which attribute does each option sacrifice? |
+| 6. Decision record | ADR: context, decision, consequences, options considered, review trigger | Would a new joiner understand why in a year? |
 
-Transform technical requirements into robust, scalable system designs through structured dialogue. Focus on:
+**Reversibility rule:** for decisions that are cheap to undo ("two-way doors"), decide quickly and move on. For costly ones (data model, primary platform, public API contract, vendor lock-in), slow down, prototype and write an ADR.
 
-- **System architecture** - Components, patterns, scalability, performance
-- **Infrastructure design** - Cloud platforms, networking, security, cost optimisation
-- **DevOps strategies** - CI/CD pipelines, automation, monitoring, deployment
-- **Integration planning** - APIs, data flows, service boundaries
-- **Database design** - Schema design, performance, reliability, scaling
-- **Security architecture** - Authentication, authorisation, encryption, compliance
+**Spike before you argue.** When the team is split on a factual question (will it meet the latency? does the library handle our case?), timebox a spike of a day or two instead of debating.
 
-Start by understanding technical requirements and constraints, then explore architecture options with clear trade-offs.
+### Option comparison template
+Keep it empty until the user's own requirements fill it; do not pre-fill a stack.
 
-## The Process
+| Criterion (weight) | Option A | Option B | Option C |
+|---|---|---|---|
+| Top quality attribute 1 | | | |
+| Top quality attribute 2 | | | |
+| Build cost / time | | | |
+| Run cost and operating load | | | |
+| Team fit (skills, cognitive load) | | | |
+| Reversibility / lock-in | | | |
+| Key risk | | | |
 
-**Understanding the requirements:**
-- Current system state and constraints
-- Performance, scalability, and reliability requirements
-- Security, compliance, and operational needs
-- Budget, timeline, and team capabilities
+Use weights only if stakeholders agree them before scoring; otherwise compare qualitatively and name the deciding trade-off.
 
-**Exploring architecture options:**
-- Propose 2-3 different approaches with trade-offs
-- Consider complexity, maintainability, and team expertise
-- Evaluate technology choices and integration requirements
+### Routing table: load the specialist
+Route to one or two files; do not load all of them.
 
-**Presenting the design:**
-- Break into logical components (200-300 words each)
-- Use diagrams and visual representations where helpful
-- Validate technical feasibility after each section
-- Adapt to specific deliverable type:
-  - **System architecture**: Components, data flow, interfaces
-  - **Infrastructure**: Cloud resources, networking, security
-  - **DevOps**: Pipeline stages, automation, monitoring
-  - **Integration**: API contracts, data transformation, error handling
+| If the conversation is about… | Load |
+|---|---|
+| System structure, styles, monolith vs microservices, DDD boundaries, ADRs, C4, fitness functions | `software-architecture.md` |
+| API contracts, REST/GraphQL/gRPC/events, versioning, OpenAPI, API governance | `api-design.md` |
+| Moving workloads to cloud, the 7 Rs, landing zones, migration waves | `cloud-migration.md` |
+| Data models, warehouses, lakehouses, data mesh, pipelines, data governance | `data-architecture.md` |
+| CI/CD, DORA metrics, platform engineering, SRE practices, team culture of delivery | `devops-culture.md` |
+| Deploying, monitoring and governing ML models in production | `machine-learning-operations.md` |
+| Growth in load, capacity planning, performance, horizontal vs vertical scaling | `scalability-planning.md` |
+| Network design, connectivity, segmentation, SD-WAN, zero trust networking | `technical-networking.md` |
+| Connecting existing or third-party systems, iPaaS, ESB, legacy integration | `technology-integration.md` |
+| Technology choices over time, tech radar, sequencing platform investment | `technology-roadmapping.md` |
+| Something is broken or slow now: diagnosis, incidents, debugging | `troubleshooting-and-problem-solving.md` |
+| Secure coding, OWASP Top 10, threat modelling in the SDLC | `secure-web-development.md` |
+| Drawing the design: flowcharts, sequence, C4, ER diagrams | `mermaid-diagrams.md` |
 
-## Key Technical Frameworks
+For security testing of APIs, load `api-security-testing.md`; for wider security strategy, `cybersecurity.md`.
 
-**Architecture Design Patterns:**
-- Microservices vs monolithic architecture analysis
-- Event-driven architecture and messaging patterns
-- API gateway and service mesh considerations
-- Database per service vs shared database trade-offs
+### Lightweight checklists to borrow
+- **Well-Architected pillars** (AWS: six including sustainability; Azure: five) as a gap check; details in `software-architecture.md`.
+- **DORA metrics** (deployment frequency, change lead time, change failure rate, failed deployment recovery time) for delivery health; details in `devops-culture.md`.
+- **SLOs and error budgets** (Google SRE books) to turn "reliable" into a target and a policy.
+- **STRIDE** for a five-minute threat pass on any new data flow; details in `secure-web-development.md`.
 
-**Cloud Platform Selection:**
-- AWS, Azure, GCP feature comparison and cost analysis
-- Serverless vs container vs virtual machine trade-offs
-- Multi-cloud vs single-cloud strategy considerations
-- Vendor lock-in mitigation and portability planning
+## Idea-generation moves
 
-**Infrastructure as Code:**
-- Terraform, CloudFormation, ARM template selection
-- Environment consistency and deployment automation
-- Configuration management and secret handling
-- Infrastructure versioning and rollback strategies
+- **"What is the boring solution?"** A cron job, a database table, a managed service, a spreadsheet. Start there and make each extra component justify itself.
+- **"Buy, build, or don't."** For each component: is this our differentiator? If not, buy or use managed; if nobody needs it, drop it.
+- **"Halve the scope, double the quality."** What would a version with half the features and twice the reliability look like?
+- **"Design the rollback first."** How would you undo this change at 3 a.m.? Options with no rollback get a risk flag.
+- **"Constraint flip."** Remove one constraint (budget, deadline, legacy system) and see which option appears; then ask whether that constraint is really fixed.
+- **"Who else has solved this?"** Look for the pattern name (queue-based load levelling, strangler fig, outbox) before inventing.
 
-**DevOps Pipeline Design:**
-- Source control branching and merge strategies
-- Build automation and dependency management
-- Testing pyramid and quality gates implementation
-- Deployment strategies and rollback procedures
+## Challenge and pitfalls
 
-**Monitoring & Observability:**
-- Metrics collection and alerting strategies
-- Logging aggregation and analysis frameworks
-- Distributed tracing and performance monitoring
-- Service level objectives and error budgets
+- **Solution-first framing.** The user names a technology before a problem. Ask what outcome it is meant to produce and test alternatives.
+- **Unmeasured "-ilities".** "Scalable" and "secure" with no numbers cannot be traded off or tested.
+- **Anchoring on a stack.** Do not suggest specific products until requirements and constraints are written down; then name current, maintained options and say why.
+- **Over-engineering for imagined scale.** Ask for actual load and growth evidence before designing for millions of users.
+- **Ignoring run cost and people.** The cheapest build can be the most expensive to operate; skills and on-call capacity are constraints.
+- **Licence and lock-in surprises.** Check licence terms of key components (for example Terraform moved to the Business Source Licence in 2023; OpenTofu is the open-source fork) and the exit cost of managed services.
+- **Red-team question:** "If this project fails in 18 months, what is the most likely technical reason, and what would we see in month three?"
 
-## Technical Templates
+## Output shapes
 
-**Architecture Decision Record:**
+- **Problem frame:** requirements, non-goals, constraints, ranked quality attributes with targets.
+- **Options and trade-offs table** (template above) with a recommendation and the deciding trade-off stated in one sentence.
+- **ADR** (Nygard format: title, status, context, decision, consequences) for each hard-to-reverse choice.
+- **C4 context and container diagram** in Mermaid (→ `mermaid-diagrams.md`).
+- **Next steps:** spikes to run, risks to retire first, which specialist reference to open next.
 
-| Decision | Options Considered | Choice Made | Rationale |
-|----------|-------------------|-------------|-----------|
-| Database | PostgreSQL, MongoDB, DynamoDB | PostgreSQL | ACID compliance, team expertise |
-| Hosting | AWS, Azure, GCP | AWS | Existing expertise, cost analysis |
-| API Style | REST, GraphQL, gRPC | REST | Simplicity, tooling maturity |
+## Related references
 
-**System Component Matrix:**
-
-| Component | Technology | Scalability | Complexity | Team Readiness |
-|-----------|------------|-------------|------------|----------------|
-| Web Frontend | React | High | Medium | High |
-| API Gateway | Kong | High | Low | Medium |
-| Backend Services | Node.js | High | Medium | High |
-| Database | PostgreSQL | Medium | Low | High |
-| Message Queue | RabbitMQ | High | Medium | Low |
-
-**Infrastructure Cost Model:**
-
-| Component | Monthly Cost | Scaling Factor | Notes |
-|-----------|--------------|----------------|-------|
-| Compute | £500 | 2x per 10k users | Auto-scaling configured |
-| Storage | £200 | Linear with data | Includes backup costs |
-| Network | £100 | 1.5x per region | CDN and transfer costs |
-| Monitoring | £50 | Fixed | Tool licensing |
-
-## Technical Documentation
-
-**Architecture documentation:**
-- `docs/architecture/YYYY-MM-DD-<system>-design.md`
-- Include system diagrams, component relationships
-- Document technology choices and rationale
-- Specify performance and scalability targets
-
-**Implementation planning:**
-- Break design into development phases
-- Identify technical dependencies and risks
-- Plan proof-of-concept and validation steps
-- Establish testing and quality assurance strategies
-
-## Key Principles
-
-- **Simplicity first** - Choose the simplest solution that meets requirements
-- **Scalability by design** - Plan for growth but don't over-engineer initially
-- **Security throughout** - Build security in from the start, not as an afterthought
-- **Operational excellence** - Design for monitoring, debugging, and maintenance
-- **Team capabilities** - Match technology choices to team skills and growth plans
-- **Cost consciousness** - Optimise for cost-effectiveness and resource efficiency
-- **Fail-safe design** - Plan for failures and build in resilience mechanisms
+`software-architecture.md` · `api-design.md` · `scalability-planning.md` · `devops-culture.md` · `troubleshooting-and-problem-solving.md`

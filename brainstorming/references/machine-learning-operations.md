@@ -1,153 +1,103 @@
-﻿# Machine Learning Operations (MLOps) Brainstorming Skill
+# Machine Learning Operations (MLOps and LLMOps)
 
-## Purpose
+> **Load when:** taking ML or generative AI models from prototype to reliable production, or fixing ones already there: lifecycle and pipelines, MLOps maturity, feature stores, experiment tracking, model registry, deployment and monitoring for drift, LLM/GenAI evaluation, guardrails, prompt and RAG management, cost and latency, and model risk management.
+> **Not for:** fairness measurement and mitigation method (→ `algorithmic-bias-detection.md`), whether the EU AI Act applies and which obligations bite (→ `eu-ai-act-compliance.md`), data platform and lakehouse design (→ `data-architecture.md`), general CI/CD and team practices (→ `devops-culture.md`), experiment design for online tests (→ `ab-testing-integration.md`), forecasting technique (→ `forecasting-and-prediction-models.md`).
+> **Boundary:** regulatory classification and model-risk sign-off belong to the organisation's compliance, legal and model risk functions. Systems that decide on employment, credit, insurance, education or access to essential services are likely high-risk under the EU AI Act (Annex III) and regulated elsewhere: route there before designing. Do not help build emotion recognition in the workplace or education (prohibited in the EU since 2 Feb 2025).
 
-The Machine Learning Operations (MLOps) Brainstorming Skill specialises in ML lifecycle management, production ML systems, and systematic operationalisation of machine learning capabilities. This skill empowers strategic thinking through ML pipeline automation, model deployment strategies, and the creation of robust ML infrastructure that ensures reliable, scalable, and maintainable machine learning systems in production environments.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time; skip any already answered.
 
-### ML Pipeline Design and Automation
-- **Data Pipeline and Feature Engineering Automation**: Design automated data pipelines including data ingestion, preprocessing, feature engineering, and data quality monitoring
-- **Model Training and Validation Automation**: Implement automated training pipelines including hyperparameter tuning, cross-validation, and model performance evaluation
-- **CI/CD for Machine Learning**: Create continuous integration and deployment pipelines specifically designed for ML models including automated testing and deployment
+1. **What does the model decide, and what does a wrong prediction cost?** Who is harmed, and can a human catch it before it lands? This sets the rigour of evaluation, monitoring and governance.
+2. **How often does the world change under the model?** Stable (document classification) or fast-moving (fraud, pricing, demand). This sets the retraining cadence and how much automation pays off.
+3. **Classical ML, a fine-tuned model or a hosted foundation model behind prompts and retrieval?** The operational problems differ (see LLMOps below).
+4. **How many models, and who maintains them?** One model by one data scientist does not need a platform; fifty models across teams do.
+5. **Who gets paged when it goes wrong, and what do they do?** No on-call owner and no rollback path means it is not in production yet.
+6. **Which regulation or internal policy applies?** Bank model risk rules, EU AI Act role and risk tier, sector regulators, ISO/IEC 42001 certification ambitions.
 
-### Model Deployment and Serving Infrastructure
-- **Production Model Serving and API Design**: Design scalable model serving infrastructure including REST APIs, batch processing, and real-time inference capabilities
-- **Model Versioning and Registry Management**: Implement model registry systems enabling version control, metadata management, and model lineage tracking
-- **A/B Testing and Canary Deployment for ML**: Create sophisticated deployment strategies including A/B testing and canary releases for machine learning models
+## Frameworks and tools
 
-### ML Monitoring and Maintenance
-- **Model Performance Monitoring**: Implement comprehensive monitoring including model accuracy, data drift detection, and performance degradation alerts
-- **Data Quality and Pipeline Monitoring**: Monitor data quality including schema validation, statistical drift detection, and pipeline failure alerting
-- **Model Retraining and Lifecycle Management**: Design automated retraining systems including trigger mechanisms, performance thresholds, and model retirement processes
+### Lifecycle (use as a checklist of hand-offs)
+Problem framing and success metric → data sourcing and validation → feature engineering → training and experiment tracking → evaluation (offline, against a baseline and slices) → registration and approval → deployment (shadow, canary, A/B) → monitoring → retraining or retirement. For each arrow, ask: who owns it, what artefact passes, and what is checked automatically.
 
-## Implementation Framework
+### MLOps maturity (Google Cloud, "MLOps: continuous delivery and automation pipelines in machine learning")
 
-### MLOps Implementation Process
+| Level | What it looks like | Move up when |
+|---|---|---|
+| **0: manual** | Notebooks, manual hand-off of a model file, rare releases | More than a couple of models, or data changes faster than you retrain by hand |
+| **1: ML pipeline automation** | Automated, repeatable training pipeline; continuous training on new data; feature store and metadata tracking | Many pipelines, frequent changes to pipeline code itself |
+| **2: CI/CD pipeline automation** | Pipelines themselves are built, tested and deployed through CI/CD | You run an ML platform for many teams |
 
-**Phase 1: ML Infrastructure and Platform Design (120 minutes)**
-- Assess ML infrastructure requirements including compute resources, storage systems, and development environments
-- Design ML platform architecture including data storage, feature stores, model registry, and serving infrastructure
-- Establish MLOps toolchain including version control, experiment tracking, model management, and monitoring tools
-- Create development workflow including data scientist environments, collaboration tools, and code management procedures
+Recommend the lowest level that meets the change rate and risk. Pair with **The ML Test Score** (Breck et al., 2017) as a rubric (data tests, model tests, infrastructure tests, monitoring tests) and **"Hidden Technical Debt in Machine Learning Systems"** (Sculley et al., NeurIPS 2015) for smells: glue code, pipeline jungles, undeclared consumers, feedback loops, entanglement.
 
-**Phase 2: Pipeline Development and Automation (150 minutes)**
-- Implement data pipeline automation including data ingestion, validation, preprocessing, and feature engineering
-- Create automated training pipelines including hyperparameter optimisation, model evaluation, and performance benchmarking
-- Design deployment pipelines including model packaging, testing, staging, and production deployment automation
-- Establish monitoring and alerting systems including model performance tracking and operational metrics
+### Components: decide whether you need each
+- **Experiment tracking:** parameters, code version, data version, metrics per run (MLflow, Weights & Biases or the cloud platform's equivalent). Needed as soon as more than one person trains models.
+- **Feature store:** shared, versioned features with point-in-time correct training data and the same logic online and offline (Feast, Vertex AI Feature Store, SageMaker Feature Store, Databricks). Worth it when features are reused across models or training/serving skew has bitten; overkill for one batch model.
+- **Model registry:** versions, lineage to data and code, stage (candidate, approved, production, retired), approver, model card. Platforms: MLflow, Vertex AI Model Registry, Amazon SageMaker AI, Azure Machine Learning.
+- **Documentation:** **model cards** (Mitchell et al., 2019) and **datasheets for datasets** (Gebru et al.). These double as evidence for AI Act technical documentation and model risk validation.
+- Prefer method over tools; pick tooling that matches the existing cloud and skills. Legacy names to correct: "Google AI Platform" is now **Vertex AI**; AutoML on AWS is **SageMaker Autopilot**, whose UI moved into **SageMaker Canvas** (late 2023).
 
-**Phase 3: Production Operations and Governance (90 minutes)**
-- Deploy production ML systems including real-time serving, batch processing, and hybrid inference architectures
-- Implement ML governance including model approval processes, compliance checking, and audit trail management
-- Create incident response procedures including model failure detection, rollback processes, and performance recovery
-- Establish performance optimisation including resource utilisation monitoring and cost management
+### Deployment patterns
+Batch scoring (simplest, often enough), online API, streaming, edge. Release with **shadow mode** (score in parallel, act on nothing), then **canary**, then **A/B** against the incumbent on the business metric. Always keep a rollback to the previous model or a rules-based fallback.
 
-### MLOps Components and Architecture
+### Monitoring matrix
 
-**Data Management and Feature Engineering**
-- **Data Versioning and Lineage Tracking**: Implement data versioning systems tracking data lineage and enabling reproducible ML experiments
-- **Feature Store and Management**: Create centralised feature stores enabling feature reuse, consistency, and sharing across ML projects
-- **Data Quality and Validation**: Implement automated data quality checks including schema validation, anomaly detection, and distribution monitoring
+| Signal | What to watch | Typical response |
+|---|---|---|
+| Data quality | Schema breaks, nulls, out-of-range values | Block scoring or fall back |
+| Data drift | Input distribution shift (PSI, KS test, embedding drift) | Investigate; retrain if performance drops |
+| Concept drift | Relationship between inputs and outcome changes | Retrain, re-feature or re-frame |
+| Model performance | Accuracy, calibration, per-slice metrics once labels arrive | Roll back or retrain |
+| Fairness | Metric gaps across groups (→ `algorithmic-bias-detection.md`) | Escalate to model owner and risk |
+| Business KPI | Conversion, losses, complaints, override rate | Product decision |
+| Operational | Latency, errors, cost per prediction | Scale, optimise or cache |
 
-**Model Development and Experiment Management**
-- **Experiment Tracking and Reproducibility**: Use experiment tracking systems including MLflow, Weights & Biases, or Neptune for reproducible ML experiments
-- **Model Registry and Version Management**: Implement model registry enabling model versioning, metadata management, and collaboration
-- **Hyperparameter Optimisation**: Deploy automated hyperparameter tuning including Bayesian optimisation and distributed hyperparameter search
+Note label delay: when outcomes arrive weeks later, drift metrics are leading indicators and performance metrics are lagging.
 
-**Deployment and Serving Infrastructure**
-- **Containerisation and Orchestration**: Use container technologies including Docker and Kubernetes for scalable model deployment
-- **Serverless and Edge Deployment**: Implement serverless and edge computing deployment for efficient and distributed ML inference
-- **Multi-Model and Ensemble Serving**: Design serving infrastructure supporting multiple models and ensemble predictions
+### LLMOps: generative AI in production
+- **Evaluation first.** Build a versioned evaluation set from real tasks (including hard and adversarial cases) before tuning prompts. Combine automated checks (exact match, schema validity, groundedness, LLM-as-judge with spot human review to calibrate it) with human rating on a sample. Re-run on every prompt, model or retrieval change; treat it as a regression suite.
+- **Prompt and configuration management:** version prompts, system instructions, tool definitions, model versions and parameters together; release them like code with review and rollback.
+- **RAG quality:** evaluate retrieval (recall of the right passages) separately from generation (faithfulness to retrieved text, answer relevance). Most RAG failures are retrieval, chunking or stale-index failures.
+- **Guardrails:** input and output filtering, PII redaction, grounding checks, tool-permission limits and human approval for consequential actions. Threat-model with the **OWASP Top 10 for LLM Applications (2025)** and, for agents, the **OWASP Top 10 for Agentic Applications (2026 edition)**: prompt injection, sensitive data disclosure, excessive agency, tool misuse.
+- **Observability:** trace each request (prompt, retrieved context, tool calls, output, latency, tokens, cost) with privacy controls; sample for human review.
+- **Cost and latency budgets:** set a target cost and p95 latency per task; levers include smaller or routed models, caching, shorter context, batching. Provider model deprecations are routine: plan for re-evaluation when a model version is retired.
 
-## Industry Applications
+### Model risk management
+- **US banking:** Fed **SR 26-2** "Revised Guidance on Model Risk Management" (17 Apr 2026, issued jointly with the OCC and FDIC) superseded **SR 11-7** and SR 21-8. It takes a materiality-based approach and is described as most relevant to banking organisations over $30 billion in assets; core expectations remain sound development, documentation, independent validation, ongoing monitoring, governance and third-party model oversight. Older material citing SR 11-7 is out of date.
+- **UK banking:** PRA **SS1/23** model risk management principles (effective May 2024).
+- **NIST AI RMF 1.0** (Jan 2023): Govern, Map, Measure, Manage, with the **Generative AI Profile (NIST AI 600-1, July 2024)**. NIST has said the RMF is being revised; check for a new version.
+- **ISO/IEC 42001:2023:** certifiable AI management system; useful when customers ask for assurance (→ `iso-standards-compliance.md`).
+- **EU AI Act** (Regulation (EU) 2024/1689): high-risk providers need risk management, data governance, technical documentation, automatic logging, human oversight, accuracy and robustness, and post-market monitoring, much of which an MLOps platform can evidence. Annex III dates moved in 2026; check current timelines in `eu-ai-act-compliance.md`.
 
-### Technology and Software Companies
-- **Recommendation Systems and Personalisation**: Implement MLOps for recommendation engines including a/b testing and performance optimisation
-- **Computer Vision and Image Processing**: Deploy MLOps for computer vision applications including object detection and image classification systems
-- **Natural Language Processing and Text Analytics**: Create MLOps infrastructure for NLP applications including chatbots and content analysis
+## Idea-generation moves
 
-### Financial Services and Fintech
-- **Fraud Detection and Risk Management**: Implement MLOps for fraud detection including real-time scoring and model updating
-- **Algorithmic Trading and Investment**: Deploy MLOps for trading algorithms including backtesting and performance monitoring
-- **Credit Scoring and Underwriting**: Create MLOps systems for credit scoring including regulatory compliance and model interpretability
+- **"Ship the baseline first."** A heuristic or simple model in production with monitoring beats a perfect model in a notebook; it also sets the bar.
+- **"What would make us roll back?"** Write the rollback criteria before the launch criteria.
+- **"Trace one prediction end to end."** From raw data to the decision it influenced; every untraceable step is a debt item.
+- **"Eval set before prompt."** For any GenAI idea, write twenty real test cases first; they often change the design.
+- **"Who is the human in the loop, really?"** Measure override and rubber-stamp rates rather than assuming oversight works.
+- **"Retire a model."** Ask which production models nobody would miss; each one carries monitoring and risk cost.
 
-### Healthcare and Life Sciences
-- **Medical Imaging and Diagnostics**: Implement MLOps for medical imaging including regulatory compliance and clinical validation
-- **Drug Discovery and Development**: Deploy MLOps for drug discovery including molecular modeling and clinical trial optimisation
-- **Personalised Medicine and Treatment**: Create MLOps infrastructure for personalised medicine including genomics analysis and treatment recommendation
+## Challenge and pitfalls
 
-### Manufacturing and Industrial IoT
-- **Predictive Maintenance and Equipment Monitoring**: Implement MLOps for predictive maintenance including sensor data processing and anomaly detection
-- **Quality Control and Defect Detection**: Deploy MLOps for quality control including computer vision and statistical process control
-- **Supply Chain Optimisation**: Create MLOps systems for supply chain including demand forecasting and inventory optimisation
+- **Platform before problem:** buying a full MLOps stack for two models.
+- **Training/serving skew:** features computed differently offline and online.
+- **Aggregate metrics only:** good average accuracy hiding failure on a segment.
+- **Data leakage** in evaluation (future information, duplicates across train and test) inflating offline results.
+- **Feedback loops:** the model's own decisions shaping its future training data (credit, policing, recommendations).
+- **LLM demos mistaken for products:** no eval set, no cost model, no injection testing.
+- **Governance as paperwork:** model cards written after launch and never updated.
+- **Challenge the premise:** "Does this need a model at all? What would a rule, a lookup or a better form achieve?"
+- **Red-team question:** "If the input data silently shifted tomorrow, how many days until someone noticed, and who would that be?"
 
-## Technology Integration
+## Output shapes
 
-### ML Platform and Infrastructure Tools
-- **ML Platform Solutions**: Use comprehensive ML platforms including Google Cloud AI Platform, AWS SageMaker, and Azure Machine Learning
-- **Container Orchestration**: Implement Kubernetes and container orchestration technologies for scalable ML deployment
-- **Serverless and Function-as-a-Service**: Use serverless technologies including AWS Lambda and Google Cloud Functions for efficient model serving
+- **Mermaid pipeline diagram:** data → validation → features → training → evaluation → registry → deployment → monitoring → retraining trigger, with owners on each node.
+- **Monitoring matrix** (table above) filled per model, with thresholds and named responders.
+- **Maturity assessment:** current Google level, ML Test Score gaps, next three investments.
+- **Model card / model inventory entry:** purpose, owner, data, metrics by slice, limitations, risk tier, approval, review date.
+- **LLM evaluation plan:** task, eval set source and size, metrics, judge method, pass thresholds, cost and latency budgets, red-team cases.
 
-### Data Engineering and Pipeline Tools
-- **Data Pipeline Orchestration**: Use tools including Apache Airflow, Luigi, and Prefect for complex data pipeline management
-- **Feature Store Solutions**: Implement feature stores including Feast, Tecton, and vendor-specific feature management solutions
-- **Data Quality and Monitoring**: Use data quality tools including Great Expectations, Monte Carlo, and custom validation frameworks
+## Related references
 
-### ML Development and Experiment Tools
-- **Experiment Tracking Platforms**: Use experiment tracking including MLflow, Weights & Biases, Neptune, and Comet for ML experiment management
-- **Model Registry and Management**: Implement model registry solutions including MLflow Model Registry and cloud-native model management
-- **AutoML and Hyperparameter Optimisation**: Use AutoML tools including Google AutoML, AWS AutoPilot, and open-source hyperparameter optimisation
-
-## Performance Measurement
-
-### ML Model Performance and Quality
-- **Model Accuracy and Performance Metrics**: Track model performance including accuracy, precision, recall, and domain-specific metrics
-- **Data Drift and Model Degradation**: Monitor data drift and model performance degradation using statistical tests and performance monitoring
-- **Model Explainability and Interpretability**: Assess model interpretability and explainability capabilities supporting stakeholder understanding
-
-### Operational Efficiency and Reliability
-- **Deployment Success Rate and Uptime**: Track deployment success rates and model serving uptime including availability and reliability metrics
-- **Pipeline Performance and Efficiency**: Monitor pipeline execution times, resource utilisation, and cost efficiency across ML operations
-- **Incident Response and Recovery Time**: Measure incident response effectiveness including detection time and recovery procedures
-
-### Development Productivity and Collaboration
-- **ML Development Velocity**: Track ML development velocity including time from concept to production deployment
-- **Collaboration and Knowledge Sharing**: Monitor collaboration effectiveness between data scientists, engineers, and business stakeholders
-- **Resource Utilisation and Cost Management**: Track compute resource utilisation and cost efficiency across ML development and production
-
-## Success Factors
-
-### Technical Infrastructure and Architecture
-- **Scalable and Robust Infrastructure**: Maintain scalable infrastructure supporting variable ML workloads and growth requirements
-- **Security and Compliance Integration**: Integrate security and compliance requirements throughout ML pipeline including data protection and model governance
-- **Technology Stack Standardisation**: Standardise ML technology stack enabling consistency, maintainability, and knowledge sharing
-
-### Process and Workflow Optimisation
-- **End-to-End Pipeline Automation**: Automate complete ML pipelines reducing manual effort and improving consistency
-- **Version Control and Reproducibility**: Implement comprehensive version control including data, code, and model versioning
-- **Testing and Quality Assurance**: Create testing frameworks specific to ML including data testing, model testing, and integration testing
-
-### Team Collaboration and Skills
-- **Cross-Functional Team Integration**: Integrate data scientists, ML engineers, and DevOps practitioners into collaborative ML operations teams
-- **Continuous Learning and Skill Development**: Invest in continuous learning including new tools, techniques, and best practices
-- **Documentation and Knowledge Management**: Maintain comprehensive documentation and knowledge management supporting team collaboration and onboarding
-
-## Advanced Features
-
-### AI-Enhanced MLOps and Automation
-- **Automated Model Selection and Architecture Search**: Use neural architecture search and automated model selection for optimising model design
-- **Intelligent Resource Management**: Implement AI-driven resource allocation and autoscaling for optimal performance and cost management
-- **Self-Healing ML Systems**: Create self-healing systems automatically detecting and recovering from common ML system failures
-
-### Advanced Monitoring and Observability
-- **Comprehensive ML Observability**: Implement advanced observability including distributed tracing, metrics collection, and log analysis for ML systems
-- **Predictive Performance Monitoring**: Use predictive analytics for forecasting model performance degradation and proactive maintenance
-- **Anomaly Detection and Alerting**: Deploy sophisticated anomaly detection for identifying unusual patterns in ML system behaviour
-
-### Federated Learning and Edge MLOps
-- **Federated Learning Infrastructure**: Implement federated learning systems enabling distributed model training while preserving data privacy
-- **Edge ML Deployment**: Create edge computing MLOps supporting model deployment on IoT devices and edge infrastructure
-- **Hybrid Cloud and Multi-Cloud MLOps**: Design MLOps systems spanning hybrid cloud and multi-cloud environments for flexibility and resilience
-
-The Machine Learning Operations (MLOps) Brainstorming Skill represents essential capability for successful productionisation and scalability of machine learning systems. Through systematic application of MLOps principles and automated pipeline management, this skill ensures reliable ML system performance while enabling rapid innovation and deployment of machine learning capabilities at scale.
+`algorithmic-bias-detection.md` · `eu-ai-act-compliance.md` · `data-architecture.md` · `devops-culture.md` · `ab-testing-integration.md` · `iso-standards-compliance.md`

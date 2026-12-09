@@ -1,162 +1,108 @@
-﻿# Platform Strategy
+# Platform Strategy and Network Effects
 
-## Purpose
-Platform strategy enables organisations to design, develop, and scale platform-based business models that connect multiple stakeholders and create value through network effects. This brainstorming skill empowers teams to conceptualise digital and physical platforms, orchestrate ecosystems, and build sustainable competitive advantages through multi-sided markets and collaborative value creation.
+> **Load when:** designing or diagnosing a multi-sided platform or marketplace, testing whether a product has real network effects, solving cold-start (chicken-and-egg), choosing which side to subsidise, setting take rates, fighting multi-homing and disintermediation, or designing platform governance.
+> **Not for:** DMA gatekeeper obligations and the rights they give business users (→ `digital-markets-act.md`), content moderation and online-platform duties (→ `digital-services-act.md`), API technical design (→ `api-design.md`), pricing mechanics for a single-sided product (→ `pricing-strategies.md`), revenue model choice in general (→ `revenue-model-design.md`).
+> **Boundary:** at scale, platform conduct (self-preferencing, tying, data use, anti-steering) becomes a regulatory matter. Flag it and point to counsel; do not give a compliance opinion.
 
-## Core Capabilities
-- **Platform Business Model Design**: Creating platform architectures that connect producers and consumers, facilitate value exchange, and generate revenue through multiple stakeholder interactions
-- **Ecosystem Orchestration**: Building and managing ecosystems of partners, developers, users, and complementary service providers that enhance platform value and competitive positioning
-- **Network Effects Optimisation**: Designing platform features and incentive structures that drive positive network effects, user adoption, and sustainable growth through increasing returns
-- **API and Integration Strategy**: Developing technical architectures, APIs, and integration capabilities that enable third-party participation and ecosystem expansion
-- **Multi-Sided Market Management**: Balancing the needs and incentives of different user groups, managing pricing strategies, and optimising value creation across platform participants
-- **Platform Governance**: Establishing rules, policies, and governance structures that maintain platform quality, prevent abuse, and ensure sustainable ecosystem health
-- **Competitive Positioning**: Leveraging platform advantages including data insights, network effects, and ecosystem lock-in to build sustainable competitive advantages
-- **Scaling and Monetisation**: Implementing growth strategies and revenue models that capitalise on platform dynamics and network effects for sustainable profitability
+## Opening questions
 
-## Implementation Framework
+Ask one at a time and skip any the user has already answered.
 
-### Platform Concept and Model Design
-- **Value Proposition Definition**: Identify core value propositions for each stakeholder group and design platform mechanics that facilitate value creation and exchange
-- **Market Analysis**: Assess market opportunity, competitive landscape, and stakeholder needs to validate platform concept and positioning strategy
-- **Business Model Architecture**: Design multi-sided business models including revenue streams, cost structures, and value capture mechanisms across platform participants
-- **Technology Foundation**: Define technical architecture requirements including scalability needs, integration capabilities, and development platform considerations
+1. **What is the core interaction?** Who exchanges what value unit with whom, and how often? If you cannot name it, you have a product with a community, not a platform.
+2. **Who are the sides, and which is harder to get?** The scarce side usually gets subsidised; the side with willingness to pay usually gets charged.
+3. **Does the product get better for user A when user B joins, measurably?** If not, there is no network effect, only scale.
+4. **Is the network local or global?** Ride-hailing value is city-level; messaging is friend-graph level; developer platforms can be global. This decides launch sequencing and moat strength.
+5. **Why would users not transact off-platform after the first match?** Your answer to disintermediation decides take rate and feature design.
+6. **How cheap is multi-homing for each side?** If both sides multi-home freely, winner-take-all is unlikely.
 
-### Ecosystem Development and Partnership Strategy
-- **Stakeholder Mapping**: Identify key ecosystem participants including users, producers, partners, and complementary service providers across the platform value chain
-- **Partnership Framework**: Develop partnership strategies including developer programs, strategic alliances, and third-party integration approaches
-- **Onboarding Strategy**: Create streamlined onboarding processes for different user types with appropriate incentives, support, and engagement mechanisms
-- **Community Building**: Establish community management approaches, user engagement strategies, and feedback mechanisms that foster ecosystem growth
+## Frameworks and tools
 
-### Technical Platform Development
-- **Platform Architecture**: Design scalable technical architecture including APIs, microservices, and integration capabilities that support ecosystem expansion
-- **Developer Experience**: Create comprehensive developer tools, documentation, and support systems that enable third-party development and integration
-- **Data and Analytics**: Implement data collection, analysis, and insight generation capabilities that inform platform optimisation and business strategy
-- **Security and Compliance**: Establish security frameworks, privacy protections, and compliance mechanisms that ensure platform trust and regulatory adherence
+### Platform design (Parker, Van Alstyne and Choudary, *Platform Revolution*, 2016)
+- **Core interaction** = participants + **value unit** + **filter**. Write one sentence: "[Producer] creates [value unit]; the platform filters it to [consumer], who [consumes/pays/rates]."
+- Three platform functions: **pull** (attract both sides), **facilitate** (tools, rules, lower friction), **match** (filters, search, recommendations). Diagnose which one is failing.
+- **Pipeline to platform:** value moves from controlling assets to orchestrating interactions, from internal optimisation to external interaction, from customer value to ecosystem value.
+- Design order: core interaction first, then additional interactions layered on the same participants.
 
-### Growth and Scaling Strategy
-- **Launch Strategy**: Design platform launch approaches including market entry, initial user acquisition, and early ecosystem development tactics
-- **Growth optimisation**: Implement growth strategies that leverage network effects, viral mechanics, and ecosystem expansion for sustainable user acquisition
-- **Monetisation Implementation**: Execute revenue model strategies including pricing optimisation, value capture mechanisms, and profitability achievement
-- **International Expansion**: Develop strategies for global platform expansion including localisation, regulatory compliance, and market adaptation
+### Platform type (Cusumano, Gawer and Yoffie, *The Business of Platforms*, 2019)
+**Transaction platforms** (marketplaces, payments, social) match parties. **Innovation platforms** (operating systems, cloud, developer ecosystems) let third parties build complements. **Hybrids** do both. Governance and monetisation differ: transaction platforms charge per interaction; innovation platforms charge for access or a share of complement revenue.
 
-## Industry Applications
+### Network-effect classifier
 
-### Technology and Software
-- **Developer Platforms**: Creating development platforms that enable third-party software creation, distribution, and monetisation through app stores and marketplace models
-- **Cloud Platforms**: Building infrastructure-as-a-service platforms that provide computing resources, development tools, and deployment capabilities for developers
-- **Integration Platforms**: Developing API platforms that connect disparate systems, enable data exchange, and facilitate business process automation
+| Type | Mechanism | Strength test | Example pattern |
+|---|---|---|---|
+| Direct (same-side) | More users → more value to each user | Engagement rises with local network density | Messaging, collaboration tools |
+| Indirect / cross-side | More of side A → more value to side B | Match rate or time-to-match improves as A grows | Marketplaces, app stores |
+| Data network effect | More usage → more data → better product | Does quality keep improving with more data, or plateau? | Search ranking, fraud models |
+| Social / identity | Value from status or belonging | Would users leave if friends left? | Communities |
+| Negative (congestion) | More users → worse experience | Spam, noise, competition for attention rise | Crowded marketplaces, feeds |
 
-### E-commerce and Retail
-- **Marketplace Platforms**: Creating multi-vendor marketplaces that connect sellers and buyers with transaction facilitation, payment processing, and logistics support
-- **Social Commerce**: Building platforms that integrate social media with e-commerce capabilities, enabling social selling and community-driven commerce
-- **B2B Procurement**: Developing business-to-business platforms that streamline procurement, supplier management, and supply chain coordination
+- **Data network effects are often overstated** (Hagiu and Wright, HBR 2020). Data gives a lasting advantage only if learning keeps adding value, is proprietary, cannot be bought or imitated, and feeds back quickly. Many data advantages plateau early.
+- **Value scales with users is not Metcalfe's n².** Odlyzko and Tilly argued that n² overstates value, and n log n is a better rough model. Real value depends on who connects, not head count.
+- NFX publishes a widely used taxonomy of network-effect types. It is useful as a prompt list, but check the current version before quoting type counts.
 
-### Financial Services
-- **Fintech Platforms**: Creating financial service platforms that enable third-party financial product development, distribution, and service delivery
-- **Payment Platforms**: Building payment processing platforms that connect merchants, financial institutions, and consumers with secure transaction capabilities
-- **Investment Platforms**: Developing wealth management platforms that aggregate financial services, investment products, and advisory capabilities
+### When does winner-take-all happen? (Eisenmann, Parker and Van Alstyne, HBR 2006)
+All three must hold: multi-homing costs are high for at least one side; network effects are strong and positive; users do not have strong demand for differentiated features. Score each 1–5. Any low score means plan for a competitive, multi-platform market.
 
-### Healthcare and Life Sciences
-- **Health Information Platforms**: Creating platforms that connect healthcare providers, patients, and health technology vendors for improved care coordination
-- **Telemedicine Platforms**: Building platforms that enable remote healthcare delivery, provider network coordination, and health data management
-- **Research Platforms**: Developing platforms that facilitate clinical research, data sharing, and collaborative drug development across institutions
+### Cold start (Andrew Chen, *The Cold Start Problem*, 2021)
+Stages: **cold start → tipping point → escape velocity → hitting the ceiling → the moat**. Find the **atomic network**: the smallest network that is stable and self-sustaining (one campus, one city, one team). Launch there, then copy-paste.
+Chicken-and-egg moves:
+- **Subsidise the hard side.** Pay or guarantee producers, as with guaranteed earnings or seeded inventory.
+- **Single-player mode ("come for the tool, stay for the network").** Make it useful before others join.
+- **Seed supply yourself.** Act as the first producer, then step back.
+- **Constrain the market.** One niche or geography until liquidity is reached.
+- **Piggyback** on an existing network, within that network's terms.
+- **Marquee participants** to attract the other side.
 
-### Transportation and Logistics
-- **Mobility Platforms**: Creating transportation platforms that connect drivers, riders, and logistics providers with on-demand service coordination
-- **Supply Chain Platforms**: Building platforms that connect shippers, carriers, and logistics providers with real-time tracking and optimisation capabilities
-- **Smart City Platforms**: Developing platforms that integrate urban services, transportation systems, and city infrastructure for improved citizen services
+### Liquidity metrics
+Measure matches, not sign-ups: search-to-fill or listing-to-sale rate, time to match, repeat rate per side, share of supply that transacts. Liquidity is local: report it per atomic network.
 
-## Technology Integration
+### Monetisation and take rate
+- Charge the side that gains most and is least price-sensitive. Subsidise the side whose presence creates the other side's value (Rochet and Tirole; Parker and Van Alstyne).
+- Options: transaction fee, subscription/access, enhanced access (promoted listings), curation fee, value-added services (payments, insurance, logistics).
+- **Set the take rate below the value the platform adds per transaction.** Above it, leakage and multi-homing grow. Bill Gurley's "A Rake Too Far" (2013) is the classic warning against maximising take rate.
+- Leakage defences: payments escrow, trust and safety, insurance, reviews only for on-platform transactions, workflow tools, and a lower take rate on repeat business.
 
-### Platform Development Technologies
-- **Microservices Architecture**: Cloud-native architectures that enable scalable, modular platform development with independent service deployment and management
-- **API Management**: Comprehensive API gateway solutions that manage authentication, rate limiting, analytics, and developer access to platform capabilities
-- **Serverless Computing**: Function-as-a-service architectures that enable cost-effective scaling and reduce infrastructure management overhead
+### Governance
+- Decide openness at each layer: who can join, who can build, what data is shared, how rules change.
+- Curation spectrum: open with ex-post enforcement versus vetted entry. Quality problems usually call for better filters before tighter gates.
+- Publish rules, give appeal routes, and avoid competing unfairly with your own complementors. Self-preferencing is both a trust problem and a regulatory one.
 
-### Data and Analytics Platforms
-- **Big Data Processing**: Advanced data processing capabilities for handling large-scale user data, transaction data, and ecosystem analytics
-- **Machine Learning Integration**: AI and ML capabilities for personalisation, recommendation systems, fraud detection, and platform optimisation
-- **Real-time Analytics**: Stream processing and real-time analytics for immediate insight generation and platform performance optimisation
+### Regulation (status at December 2026; flag and route)
+- **EU DMA** (Regulation 2022/1925): obligations on designated gatekeepers' core platform services have applied since March 2024. These include no self-preferencing in ranking, allowing steering and alternative app distribution, data portability, and interoperability for messaging (→ `digital-markets-act.md`). It also creates opportunities for business users and challengers.
+- **EU DSA** for online-platform duties (→ `digital-services-act.md`). The **P2B Regulation** (2019/1150) covers terms, ranking transparency and complaint handling towards business users.
+- **UK DMCC Act 2024:** the CMA designated Google (general search) and Apple and Google (mobile platforms) with Strategic Market Status in October 2025. It has imposed or consulted on conduct requirements and accepted commitments since. Check current status.
+- **EU Platform Work Directive** (2024/2831), transposition due December 2026: it presumes employment in some cases and regulates algorithmic management. This matters for labour marketplaces.
 
-### Developer Tools and Ecosystem
-- **SDK Development**: Comprehensive software development kits that enable third-party developers to integrate with platform capabilities
-- **Developer Portals**: Self-service developer portals with documentation, testing tools, and community management capabilities
-- **Sandbox Environments**: Testing and development environments that enable safe experimentation and integration development
+## Idea-generation moves
 
-### Security and Governance
-- **Identity Management**: Comprehensive identity and access management systems for secure user authentication and authorisation across ecosystem participants
-- **Blockchain Integration**: Distributed ledger capabilities for trust management, smart contracts, and decentralised platform governance
-- **Compliance Automation**: Automated compliance monitoring and reporting capabilities for regulatory adherence across multiple jurisdictions
+- **"Draw the interaction, not the org chart."** Map participants, value unit and filter, then ask what second interaction the same participants could have.
+- **"Who would you pay to show up?"** Name the side and the cheapest way to make them stay for a quarter.
+- **"Atomic network."** What is the smallest place where this works without you? Launch only there.
+- **"Kill the tool."** If the network vanished, would anyone still use the product? If not, you need single-player value.
+- **"Invert the take."** What would you charge if leakage were impossible, and what features would make that nearly true?
+- **"Become the complement."** If a dominant platform exists, can you win as a complement and use DMA/DMCC rights (steering, interoperability, data access)?
+- **"Negative-effect audit."** What gets worse as you grow (spam, fraud, crowding)? Design the filter before it is needed.
 
-## Performance Measurement
+## Challenge and pitfalls
 
-### Network Effects and Growth
-- **User Adoption Metrics**: Active users across different stakeholder groups, user growth rates, and ecosystem participation levels
-- **Network Density**: Connections and interactions between platform participants, transaction volumes, and engagement depth
-- **Viral Coefficient**: Rate of organic user acquisition through existing users, referral rates, and network-driven growth
+- **Platform for platform's sake.** Many businesses are better as pipelines or as a product with a marketplace feature.
+- **Counting users, not liquidity.** Sign-ups hide empty marketplaces.
+- **Scale mistaken for network effects.** Economies of scale and brand are not network effects. Test with the "A gets better when B joins" question.
+- **Global ambitions on local effects.** Ten half-liquid cities lose to one rival with three full ones.
+- **Take rate drift.** Raising fees once dominant invites leakage, multi-homing, rivals and regulators.
+- **Ignoring multi-homing.** Drivers and riders on two apps cap your moat. Measure the share of each side that multi-homes.
+- **Governance as an afterthought.** Trust and safety failures can turn a network effect negative quickly.
+- **Red-team question:** "If a rival offered zero take rate for a year in our best city, which side would leave first, and why would they come back?"
 
-### Platform Health and Quality
-- **Ecosystem Balance**: Balance between supply and demand sides, participant satisfaction scores, and ecosystem sustainability metrics
-- **Quality Metrics**: Content quality, service quality, and user experience measures across different platform interactions
-- **Trust and Safety**: Fraud rates, dispute resolution effectiveness, and overall platform safety and security measures
+## Output shapes
 
-### Financial Performance
-- **Revenue Performance**: Revenue growth across different monetisation streams, take rates, and profitability per transaction or user
-- **Unit Economics**: Customer acquisition cost, lifetime value, and contribution margins across different user segments
-- **Market Position**: Market share in target segments, competitive positioning, and platform differentiation effectiveness
+- **Platform canvas table:** sides, value unit, filter, pull/facilitate/match tools, monetised side, subsidised side, leakage risk.
+- **Network-effect scorecard:** type, strength test result, local/global, multi-homing cost, ceiling.
+- **Winner-take-all test:** three conditions scored 1–5 with evidence.
+- **Cold-start plan:** atomic network, hard side, subsidy, success threshold, copy-paste sequence.
+- **Flywheel diagram** (Mermaid graph): more supply → better selection → more demand → more supply, with negative loops marked.
+- **Governance charter:** access rules, curation, data sharing, dispute handling, regulatory exposure.
 
-### Innovation and Development
-- **Developer Ecosystem**: Number of third-party developers, applications developed, and ecosystem innovation rate
-- **Feature Adoption**: Adoption rates of new platform features, API usage patterns, and developer engagement with platform capabilities
-- **Technology Performance**: Platform performance metrics including uptime, response time, and scalability achievement
+## Related references
 
-## Success Factors
-
-### Strategic Foundation
-- **Clear Value Proposition**: Compelling value propositions for all stakeholder groups with clear differentiation from existing solutions
-- **Market Timing**: Appropriate market conditions, stakeholder readiness, and competitive landscape for platform introduction
-- **Sustainable Business Model**: Revenue models that create value for all participants while ensuring platform sustainability and growth
-
-### Technical Excellence
-- **Scalable Architecture**: Technology architecture that can scale with growth, handle increasing transaction volumes, and support ecosystem expansion
-- **Developer Experience**: High-quality developer tools, comprehensive documentation, and strong support systems that encourage third-party participation
-- **Performance and Reliability**: Consistent platform performance, high availability, and reliable service delivery across all platform functions
-
-### Ecosystem Management
-- **Stakeholder Engagement**: Active engagement and support for all ecosystem participants including users, partners, and developers
-- **Governance Balance**: Fair and transparent governance that maintains platform quality while enabling innovation and growth
-- **Community Building**: Strong community development that fosters collaboration, knowledge sharing, and mutual support among participants
-
-### Business Execution
-- **Growth Strategy**: Effective user acquisition strategies that leverage network effects and create sustainable growth momentum
-- **Monetisation Optimisation**: Revenue optimisation that balances platform growth with profitability across different user segments
-- **Competitive Advantage**: Sustainable competitive advantages through network effects, data insights, and ecosystem lock-in
-
-## Advanced Features
-
-### AI-Enhanced Platform Intelligence
-- **Intelligent Matching**: Machine learning algorithms that optimise matching between platform participants, improve recommendation systems, and enhance user experiences
-- **Predictive Analytics**: AI-powered prediction of platform trends, user behaviour, and ecosystem dynamics for proactive platform management
-- **Automated Moderation**: AI-driven content moderation, fraud detection, and quality control systems that maintain platform health
-
-### Blockchain and Decentralisation
-- **Decentralised Platforms**: Blockchain-based platform architectures that enable distributed governance, token economies, and decentralised value exchange
-- **Smart Contracts**: Automated contract execution, dispute resolution, and value distribution through programmable smart contracts
-- **Token Economics**: Cryptocurrency and token-based incentive systems that align stakeholder interests and reward ecosystem participation
-
-### Advanced Ecosystem Orchestration
-- **Dynamic Pricing**: AI-powered dynamic pricing systems that optimise value capture while maintaining market equilibrium across platform sides
-- **Ecosystem Analytics**: Advanced analytics that provide insights into ecosystem health, participant behaviour, and optimisation opportunities
-- **Adaptive Governance**: Machine learning-enhanced governance systems that adapt rules and policies based on ecosystem evolution and performance
-
-### Future Platform Capabilities
-- **Metaverse Integration**: Platform strategies that leverage virtual and augmented reality for immersive user experiences and new value creation opportunities
-- **IoT Platform Integration**: Platforms that integrate Internet of Things devices, edge computing, and real-time data streams for comprehensive ecosystem control
-- **Quantum Computing Ready**: Platform architectures that can leverage quantum computing capabilities for advanced optimisation and security
-
-### Sustainability and Social Impact
-- **Sustainable Platform Design**: Platform strategies that prioritise environmental sustainability, social responsibility, and positive societal impact
-- **Circular Economy Integration**: Platforms that support circular economy principles, resource sharing, and waste reduction through innovative business models
-- **Digital Equity**: Platform design approaches that ensure inclusive access, prevent digital divides, and promote equitable value distribution
-
-This platform strategy skill provides organisations with comprehensive capabilities to design, develop, and scale platform business models that create sustainable competitive advantages through network effects, ecosystem orchestration, and innovative value creation mechanisms.
+`digital-markets-act.md` · `digital-services-act.md` · `revenue-model-design.md` · `strategic-partnerships.md` · `game-theory-applications.md`

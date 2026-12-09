@@ -1,162 +1,87 @@
-﻿# Portfolio Management
+# Portfolio Management
 
-## Purpose
-Portfolio management provides systematic approaches to managing collections of projects, products, investments, or business initiatives to maximise strategic value and optimise resource allocation. This brainstorming skill enables teams to develop portfolio strategies, balance risk and return, prioritise initiatives, and align portfolio composition with organisational objectives and market opportunities.
+> **Load when:** deciding which projects, programmes, products or initiatives to fund, continue, pause or stop: strategic alignment and scoring, selection under capacity limits, stage gates and funding rounds, portfolio balance across risk and time horizons, lean portfolio management, and kill decisions.
+> **Not for:** the innovation funnel and venture boards specifically (→ `innovation-pipeline.md`), setting the strategy the portfolio serves (→ `strategic-planning.md`), the case for one investment (→ `business-case-development.md`), technology sequencing over time (→ `technology-roadmapping.md`), people capacity in depth (→ `workforce-planning.md`), buying companies (→ `merger-and-acquisition-analysis.md`).
+> **Boundary:** this file covers organisational portfolios of change and product work. It does not cover financial investment portfolios (securities, asset allocation, trading); do not give investment advice.
 
-## Core Capabilities
-- **Portfolio Strategy and Architecture**: Designing comprehensive portfolio frameworks that align with strategic objectives, market opportunities, and organisational capabilities
-- **Asset Selection and Allocation**: Systematically selecting portfolio components and optimising resource allocation across diverse initiatives, products, or investments
-- **Risk Assessment and Management**: Identifying, measuring, and managing portfolio risks including market risk, execution risk, and correlation risks across portfolio components
-- **Performance Measurement and Optimisation**: Implementing measurement systems that track portfolio performance, identify optimisation opportunities, and enable data-driven decision making
-- **Strategic Alignment and Balance**: Ensuring portfolio composition supports strategic objectives while maintaining appropriate balance across risk levels, time horizons, and market segments
-- **Dynamic Portfolio Management**: Continuously adjusting portfolio composition based on market changes, performance results, and evolving strategic priorities
-- **Value Creation and Capture**: Identifying synergies between portfolio components and optimising overall portfolio value through strategic coordination and resource sharing
-- **Governance and Decision Making**: Establishing governance frameworks that enable effective portfolio oversight, decision making, and stakeholder communication
+## Opening questions
 
-## Implementation Framework
+Ask one at a time; skip any already answered.
 
-### Portfolio Strategy and Planning
-- **Strategic Framework Development**: Define portfolio strategy including investment thesis, strategic objectives, and success criteria aligned with organisational goals
-- **Market Analysis and Opportunity Assessment**: Analyse market opportunities, competitive dynamics, and industry trends that inform portfolio direction and composition
-- **Capability Assessment**: Evaluate organisational capabilities, resources, and constraints that influence portfolio scope and implementation approach
-- **Risk Appetite Definition**: Establish risk tolerance levels, return expectations, and performance benchmarks that guide portfolio construction decisions
+1. **What is the unit in the portfolio?** Projects, programmes, products, epics or business units. Mixing units makes comparison meaningless.
+2. **What is the binding constraint: money, key people, delivery capacity or leadership attention?** Select against the real constraint, not the budget alone.
+3. **What does the strategy say, in terms you could score against?** If objectives are vague, fix that first (→ `strategic-planning.md`).
+4. **How many initiatives are running now, and how many people work on more than two?** Excess work in progress is the commonest portfolio failure.
+5. **Who decides, how often, and what has been stopped in the last year?** No recent kills means no real portfolio governance.
+6. **Is funding annual and project-based, or ongoing and team- or value-stream-based?** This decides whether stage gates or lean portfolio management fits.
 
-### Portfolio Construction and Selection
-- **Investment Criteria Framework**: Develop evaluation criteria including financial metrics, strategic fit, market potential, and execution feasibility for portfolio component selection
-- **Due Diligence Process**: Implement comprehensive evaluation processes including market research, financial analysis, and risk assessment for potential portfolio additions
-- **Optimal Allocation Models**: Apply portfolio theory and optimisation techniques to determine optimal resource allocation across portfolio components
-- **Diversification Strategy**: Design diversification approaches that balance risk reduction with return optimisation across different dimensions and correlation patterns
+## Frameworks and tools
 
-### Portfolio Monitoring and Management
-- **Performance Tracking Systems**: Implement comprehensive measurement systems that monitor individual component performance and overall portfolio metrics
-- **Regular Review Processes**: Establish systematic review cycles for portfolio assessment, component evaluation, and strategic alignment verification
-- **Rebalancing Mechanisms**: Create decision frameworks for portfolio rebalancing including trigger conditions, reallocation procedures, and performance optimisation
-- **Risk Monitoring and Mitigation**: Continuously monitor portfolio risks and implement mitigation strategies including hedging, diversification, and exposure management
+### Standards and guidance
+- **PMI, *The Standard for Portfolio Management*, 4th edition (2017)** is the current published edition; a 5th edition has completed public comment (2026) but was not published at the last check. Core ideas: portfolio strategy, governance, capacity and capability management, stakeholder engagement, value management, risk management.
+- **MoP (Management of Portfolios)**, originally from the UK Office of Government Commerce and later AXELOS, now owned by PeopleCert and rebranded as **PRINCE2 Portfolio Management**. It splits work into a **definition cycle** (understand, categorise, prioritise, balance, plan) and a **delivery cycle** (management control, benefits management, financial management, risk management, stakeholder engagement, organisational governance, resource management). Check PeopleCert for the current edition.
+- Use either as a checklist of practices; neither tells you which projects to choose.
 
-### Value Optimisation and Realisation
-- **Synergy Identification**: Identify opportunities for value creation through cross-portfolio synergies, resource sharing, and strategic coordination
-- **Performance Enhancement**: Implement initiatives to improve individual component performance and overall portfolio returns through operational excellence and strategic support
-- **Exit and Divestment Strategy**: Develop systematic approaches for portfolio component exits including timing decisions, value maximisation, and strategic considerations
-- **Portfolio Evolution**: Continuously evolve portfolio composition based on market changes, strategic priorities, and performance results
+### Strategic alignment and scoring
+1. Agree four to seven criteria tied to strategy (for example strategic fit, financial value, customer value, risk reduction or compliance, capability building, delivery risk, with "mandatory" handled outside the scoring).
+2. Define each scale point in words or numbers before scoring.
+3. Weight the criteria (sum to 100) with the decision-makers, not the analysts.
+4. Score independently, then discuss outliers.
+5. Rank, then **sanity-check the top and bottom five** with judgement. Scores support decisions; they do not make them.
+Pitfall: weighted sums of ordinal scores create false precision. Run a sensitivity check: does the top ten change if weights move by ±10 points?
 
-## Industry Applications
+### Capacity-constrained selection
+- **Value per unit of constraint:** divide each initiative's value by its use of the scarce resource (for example value per specialist-month), rank, and fill capacity top-down. This is a greedy approach to the knapsack problem; check combinations near the cut line by hand.
+- **Weighted shortest job first (WSJF):** cost of delay ÷ duration, from Don Reinertsen's work on flow (SAFe uses a relative-estimate variant). Good for sequencing when delay costs differ.
+- **Limit work in progress:** fewer initiatives finished faster usually deliver more value than many started. Set an explicit WIP limit per team or value stream.
+- **Dependencies and mandatory work** first: regulatory deadlines and enabling platform work take capacity before discretionary choices.
 
-### Financial Services and Investment Management
-- **Investment Portfolios**: Managing diversified investment portfolios including asset allocation, security selection, and risk management for institutional and retail investors
-- **Private Equity**: Portfolio company management including value creation initiatives, operational improvement, and strategic development across investment holdings
-- **Venture Capital**: Startup portfolio management including investment selection, portfolio support, and exit strategy optimisation across technology investments
+### Stage gates
+**When:** discrete projects with high uncertainty and rising spend. **How:** stages separated by gates where decision-makers choose **go, kill, hold or recycle**. Robert Cooper's **Stage-Gate** is the best-known model. Make each gate real: pre-agreed must-meet criteria (kill if not met), should-meet criteria (scored), the evidence required, and the size of the next funding tranche. Hybrid agile versions fund short iterations between gates.
 
-### Product and Innovation Management
-- **Product Portfolios**: Managing product line portfolios including product development prioritisation, lifecycle management, and market positioning optimisation
-- **R&D Portfolio Management**: Research and development portfolio optimisation including project selection, resource allocation, and innovation pipeline management
-- **Technology Investment**: Technology portfolio management including platform development, digital transformation initiatives, and innovation technology investments
+### Lean portfolio management (SAFe)
+**When:** ongoing product or platform work in an agile organisation. **How:** SAFe's LPM has three areas: **strategy and investment funding** (fund value streams, not projects; adjust budgets at regular intervals, for example through participatory budgeting), **agile portfolio operations** (coordinate value streams), and **lean governance** (forecasting, spend guardrails, compliance). Large initiatives go through a **portfolio Kanban** as epics with a lean business case and a minimum viable product (MVP) that tests the hypothesis before full funding. **Wrong tool when** the organisation has not organised around value streams; SAFe adoption is a major change in itself.
 
-### Real Estate and Infrastructure
-- **Real Estate Portfolios**: Property portfolio management including acquisition strategy, asset optimisation, and portfolio diversification across geographic and property types
-- **Infrastructure Investment**: Infrastructure portfolio management including project selection, performance optimisation, and risk management across utility and transport assets
-- **Development Projects**: Construction and development portfolio management including project prioritisation, resource allocation, and timeline coordination
+### Balance: risk and horizons
+- **Three horizons** (Baghai, Coley and White, *The Alchemy of Growth*, McKinsey, 1999): H1 defend and extend the core, H2 build emerging businesses, H3 create options for the future. Use it to ask whether anything is in H2 and H3. **Caveat:** it was framed as a time sequence; Steve Blank (HBR, 2019) argues that today all three can arrive at the same speed, so treat horizons as levels of uncertainty, not years.
+- **Innovation ambition matrix** (Nagji and Tuff, HBR, 2012): core, adjacent and transformational, with a commonly cited 70/20/10 split. That ratio came from their sample of firms; set your own.
+- **Risk-reward bubble chart:** probability of success against value, bubble size for cost, colour for horizon or theme. Look for an empty quadrant or a cluster of low-value, low-risk work.
+- Use modern portfolio theory analogies cautiously: projects are not tradable assets with measurable return distributions.
 
-### Corporate Strategy and Business Development
-- **Business Unit Portfolios**: Corporate portfolio management including business unit performance, strategic alignment, and resource allocation across diverse business segments
-- **Strategic Initiatives**: Portfolio management of strategic projects including digital transformation, market expansion, and operational improvement initiatives
-- **Partnership and Alliance**: Strategic partnership portfolio management including partner selection, relationship optimisation, and value creation across collaborative initiatives
+### Kill decisions and sunk-cost bias
+- **Sunk-cost effect** (Arkes and Blumer, 1985) and **escalation of commitment** (Staw, 1976): people keep investing because of what has been spent, especially when they made the original decision.
+- **Countermeasures:** set kill criteria and review dates at approval; have someone other than the sponsor run the review; ask "knowing what we know now, would we start this today at this cost?"; budget in tranches; celebrate well-taken kills; use reference-class forecasting (Flyvbjerg) to challenge optimistic remaining-cost estimates.
+- **Zombie review:** at least once a year, list initiatives with no milestone met in two quarters, no active sponsor, or benefits that no longer match strategy. Each must be stopped, re-scoped or explicitly re-justified.
 
-### Energy and Natural Resources
-- **Energy Project Portfolios**: Energy portfolio management including renewable energy development, exploration projects, and infrastructure investment optimisation
-- **Resource Exploration**: Natural resource portfolio management including exploration project prioritisation, risk assessment, and development timeline optimisation
-- **Sustainability Portfolios**: Environmental and sustainability initiative portfolios including carbon reduction projects, clean technology investments, and ESG initiatives
+## Idea-generation moves
 
-## Technology Integration
+- **Start from zero.** "If we built the portfolio from scratch today with this budget and these people, what would be in it?"
+- **Stop to start.** "Which three things do we stop to fund the one we most want?"
+- **Constraint-first ranking.** "Rank by value per scarce-specialist month, not by total value."
+- **Empty-box check.** "Which horizon or strategic theme has nothing in it, and is that a choice?"
+- **Pre-agreed kill.** "What would we need to see at the next gate to stop this?"
+- **Outside view.** "How did comparable initiatives perform against their business cases?"
 
-### Portfolio Analytics and Optimisation
-- **Advanced Analytics Platforms**: Sophisticated analytics tools for portfolio performance analysis, risk assessment, and optimisation across multiple dimensions
-- **Machine Learning Models**: AI-powered models for portfolio optimisation, risk prediction, and performance forecasting using advanced algorithmic approaches
-- **Simulation and Modelling**: Monte Carlo simulation and scenario modelling capabilities for portfolio stress testing and outcome prediction
+## Challenge and pitfalls
 
-### Performance Monitoring and Reporting
-- **Real-time Dashboards**: Comprehensive dashboards providing real-time portfolio performance metrics, risk indicators, and strategic alignment measures
-- **Automated Reporting": Automated report generation for stakeholder communication including performance summaries, risk assessments, and strategic updates
-- **Business Intelligence": Advanced BI platforms for portfolio analysis, trend identification, and decision support across complex portfolio compositions
+- **Everything is priority one.** If the ranking has ties at the top, there is no ranking.
+- **Approving more than capacity.** Starting everything slows everything; check total demand against real capacity.
+- **Scoring theatre.** Scores reverse-engineered to justify favoured projects. Look for criteria added after scoring.
+- **Benefits nobody tracks.** Portfolio decisions without realised-benefit data repeat past optimism.
+- **Gates that never kill.** Ask for the gate's kill rate; near zero means it is a reporting step.
+- **Investment-portfolio language.** Sharpe ratios and efficient frontiers on internal projects give false rigour.
+- **Challenge the premise:** "Is the problem portfolio selection, or that the strategy does not make real choices?"
+- **Red-team question:** "If we had to cut 30% of the portfolio tomorrow, what would go, and why is it still running today?"
 
-### Risk Management Technology
-- **Risk Analytics Platforms**: Comprehensive risk management systems for portfolio risk measurement, stress testing, and scenario analysis
-- **Correlation Analysis**: Advanced tools for correlation analysis, diversification measurement, and concentration risk assessment across portfolio components
-- **Hedging and Derivatives": Technology platforms for implementing hedging strategies, derivatives management, and risk mitigation across portfolios
+## Output shapes
 
-### Collaboration and Governance
-- **Portfolio Management Platforms**: Integrated platforms for portfolio oversight, decision making, and collaborative management across distributed teams
-- **Workflow Automation**: Automated workflows for portfolio review processes, approval mechanisms, and stakeholder communication
-- **Document Management**: Centralised document management systems for portfolio documentation, due diligence materials, and governance records
+- **Portfolio register:** initiative, unit type, strategic theme, horizon, owner, stage, cost to date, cost to complete, capacity used, score, status, next gate date.
+- **Scoring matrix:** criteria, weights, scale definitions, scores, rank, sensitivity result.
+- **Capacity versus demand chart** by scarce role, per quarter.
+- **Bubble chart spec:** axes, bubble size, colour key, data table.
+- **Gate criteria card:** must-meet, should-meet, evidence required, decision options, next tranche.
+- **Kill review sheet:** initiative, original case, current forecast, "would we start it today?", decision, rationale.
 
-## Performance Measurement
+## Related references
 
-### Financial Performance Metrics
-- **Return on Investment**: Portfolio returns including absolute returns, risk-adjusted returns, and benchmark-relative performance across different time horizons
-- **Risk-Adjusted Performance**: Sharpe ratios, alpha generation, and other risk-adjusted metrics that evaluate portfolio performance relative to risk taken
-- **Value Creation Measurement**: Net present value, internal rate of return, and value creation metrics that assess portfolio contribution to organisational objectives
-
-### Strategic Alignment Indicators
-- **Strategic Objective Achievement**: Progress toward strategic goals including market position improvement, capability development, and competitive advantage creation
-- **Portfolio Balance Assessment**: Analysis of portfolio balance across risk levels, time horizons, geographic exposure, and strategic priorities
-- **Resource Utilisation Efficiency**: Measurement of resource allocation effectiveness including capital efficiency, talent utilisation, and operational cost optimisation
-
-### Risk Management Effectiveness
-- **Risk-Return Optimisation**: Assessment of portfolio position on efficient frontier and optimality of risk-return trade-offs across portfolio components
-- **Diversification Benefits**: Measurement of diversification effectiveness including correlation reduction and risk mitigation achievement
-- **Downside Protection**: Analysis of portfolio performance during adverse conditions including maximum drawdown, tail risk, and stress test results
-
-### Operational Excellence
-- **Decision-Making Speed**: Efficiency of portfolio decision processes including review cycles, approval timelines, and implementation speed
-- **Stakeholder Satisfaction**: Satisfaction levels of investors, business unit leaders, and other stakeholders with portfolio management performance
-- **Governance Effectiveness": Quality of portfolio governance including oversight effectiveness, transparency, and stakeholder engagement
-
-## Success Factors
-
-### Strategic Foundation
-- **Clear Strategic Vision**: Well-defined portfolio strategy with clear objectives, success criteria, and alignment with organisational strategy
-- **Robust Investment Framework**: Systematic investment criteria, evaluation processes, and decision-making frameworks that support consistent portfolio construction
-- **Risk Management Excellence": Comprehensive risk management capabilities including identification, measurement, and mitigation across portfolio components
-
-### Analytical Capabilities
-- **Advanced Analytics": Sophisticated analytical capabilities including portfolio optimisation, risk modelling, and performance attribution analysis
-- **Data Quality and Governance**: High-quality data management systems that support accurate analysis and decision making across portfolio management activities
-- **Scenario Planning**: Strong scenario planning and stress testing capabilities that enable proactive risk management and strategic positioning
-
-### Execution Excellence
-- **Disciplined Process": Consistent execution of portfolio management processes including regular reviews, systematic rebalancing, and performance evaluation
-- **Organisational Alignment**: Strong alignment between portfolio management activities and organisational capabilities, resources, and strategic priorities
-- **Change Management": Effective change management capabilities that enable portfolio evolution and adaptation to changing market conditions
-
-### Governance and Communication
-- **Effective Governance": Strong governance frameworks that provide appropriate oversight while enabling efficient decision making and execution
-- **Stakeholder Engagement**: Active communication with stakeholders including transparent reporting, regular updates, and collaborative decision making
-- **Continuous Learning**: Learning orientation that captures insights from portfolio performance and integrates lessons into future decision making
-
-## Advanced Features
-
-### AI-Enhanced Portfolio Optimisation
-- **Machine Learning Optimisation**: Advanced ML algorithms that continuously optimise portfolio allocation based on market conditions, performance patterns, and risk factors
-- **Predictive Analytics": AI-powered prediction of portfolio component performance, market trends, and risk factor evolution for proactive management
-- **Natural Language Processing**: NLP capabilities for automated analysis of market intelligence, news sentiment, and research reports affecting portfolio decisions
-
-### Dynamic Portfolio Management
-- **Real-time Rebalancing**: Automated rebalancing systems that continuously adjust portfolio allocation based on market movements and strategic parameters
-- **Adaptive Risk Management**: Intelligent risk management systems that adapt risk controls and hedging strategies based on changing market conditions
-- **Smart Beta Strategies": Implementation of factor-based investment strategies and smart beta approaches for enhanced risk-adjusted returns
-
-### Ecosystem Integration
-- **External Data Integration": Comprehensive integration with external data sources including market data, economic indicators, and alternative data sources
-- **Partnership Network": Integration with external partners including research providers, service vendors, and strategic alliance partners
-- **Stakeholder Platforms": Digital platforms that enable stakeholder access to portfolio information, performance data, and strategic updates
-
-### Future-Ready Capabilities
-- **ESG Integration**: Comprehensive environmental, social, and governance assessment integrated into portfolio selection and management processes
-- **Digital Asset Management": Capabilities for managing digital and cryptocurrency portfolios including decentralised finance and blockchain-based assets
-- **Quantum-Enhanced Optimisation": Preparation for quantum computing applications in portfolio optimisation and risk management
-
-### Innovation and Experimentation
-- **Portfolio Innovation Labs": Dedicated capabilities for testing new portfolio strategies, investment approaches, and risk management techniques
-- **Alternative Investment Integration": Capabilities for incorporating alternative investments including private equity, hedge funds, and structured products
-- **Sustainable Finance": Integration of sustainable finance principles and impact measurement across portfolio management activities
-
-This portfolio management skill provides organisations with sophisticated capabilities to construct, manage, and optimise portfolios that achieve strategic objectives while maximising risk-adjusted returns and maintaining appropriate diversification across multiple dimensions of risk and opportunity.
+`innovation-pipeline.md` · `strategic-planning.md` · `business-case-development.md` · `technology-roadmapping.md` · `workforce-planning.md`

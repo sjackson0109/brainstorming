@@ -1,162 +1,96 @@
-﻿# Troubleshooting and Problem Solving
+# Troubleshooting and Problem Solving
 
-## Purpose
-Troubleshooting and problem solving provides systematic approaches to identifying, analysing, and resolving complex problems quickly and effectively across various domains and situations. This brainstorming skill enables teams to develop structured problem-solving methodologies that reduce downtime, improve quality, prevent recurring issues, and build organizational resilience through superior diagnostic and resolution capabilities.
+> **Load when:** diagnosing a live or reproducible technical problem: a bug, a performance regression, an intermittent failure, a network or infrastructure fault, or a service degrading during an incident; planning how to narrow down a cause; or writing a good bug report.
+> **Not for:** post-incident causal analysis and preventing recurrence (→ `root-cause-analysis.md`), running the incident itself (roles, communication, escalation) (→ `incident-response-strategy.md`), network design (→ `technical-networking.md`), fuzzy organisational or strategic problems (→ `systems-thinking.md`, `hypothesis-testing.md`).
 
-## Core Capabilities
-- **Root Cause Analysis and Investigation**: Comprehensive methodologies for identifying underlying causes of problems rather than treating symptoms, using structured investigation techniques and analytical frameworks
-- **Systematic Diagnostic Procedures**: Implementing step-by-step diagnostic processes that efficiently isolate problems, test hypotheses, and guide resolution activities
-- **Pattern Recognition and Trend Analysis**: Developing capabilities to recognise patterns in problems and trends that indicate systemic issues or emerging risks requiring proactive intervention
-- **Solution Design and Implementation**: Creating innovative and effective solutions that address immediate problems while preventing recurrence and improving overall system performance
-- **Knowledge Management and Learning**: Capturing problem-solving knowledge, building institutional memory, and continuously improving resolution capabilities based on experience and outcomes
-- **Cross-functional Collaboration**: Enabling effective collaboration among diverse teams and expertise areas to solve complex problems that span multiple domains
-- **Technology-Assisted Problem Solving**: Leveraging diagnostic tools, analytics platforms, and artificial intelligence to enhance problem-solving speed and accuracy
-- **Preventive Analysis and Risk Mitigation**: Implementing proactive approaches that identify potential problems before they occur and build resilience into systems and processes
+## Opening questions
 
-## Implementation Framework
+Ask one at a time; skip any already answered. In a live incident, ask only the first three and get moving.
 
-### Problem Definition and Scoping
-- **Problem Statement Development**: Clear articulation of problems including symptoms, impact, scope, and urgency to ensure focused resolution efforts
-- **Stakeholder Impact Analysis**: Comprehensive assessment of how problems affect different stakeholders, processes, and business outcomes
-- **Urgency and Priority Assessment**: Systematic evaluation of problem urgency and priority to guide resource allocation and response timing
-- **Success Criteria Definition**: Establishment of clear success criteria and resolution metrics that define when problems are fully resolved
+1. **What exactly is the symptom?** Exact error text, metric, screenshot, request ID; expected versus actual behaviour. "It's slow" is not a symptom.
+2. **What is the impact and is it getting worse?** Who and how many are affected. If customers are hurting, mitigation (rollback, failover, feature flag off) comes before diagnosis.
+3. **What changed?** Deployments, config, feature flags, dependencies, certificates, data volume, traffic pattern, infrastructure, time (DST, month end, expiry).
+4. **When did it start, and is it constant, intermittent or getting worse?** Line up the first occurrence with the change log.
+5. **Where is it, and where is it not?** Which users, regions, versions, hosts, browsers are affected, and which similar ones are not.
+6. **Can you reproduce it?** On demand, sometimes, or only in production. This decides between experiments and observation.
 
-### Investigation and Analysis
-- **Data Collection and Evidence Gathering**: Systematic collection of relevant data, logs, testimonies, and evidence to support problem analysis
-- **Hypothesis Formation and Testing**: Development and testing of hypotheses about potential causes using structured experimentation and validation
-- **Timeline and Sequence Analysis**: Analysis of problem occurrence patterns, sequences, and timing to identify contributing factors and triggers
-- **Environmental and Context Assessment**: Evaluation of environmental factors, system states, and contextual conditions that may contribute to problems
+## Frameworks and tools
 
-### Root Cause Analysis and Diagnosis
-- **Multi-level Cause Analysis**: Investigation of immediate, contributing, and root causes using techniques such as fishbone diagrams, fault tree analysis, and why analysis
-- **System Interaction Mapping**: Analysis of how different system components, processes, and stakeholders interact to understand complex problem dynamics
-- **Failure Mode Analysis": Systematic evaluation of potential failure modes and their relationships to observed problems
-- **Cross-domain Impact Assessment": Understanding how problems in one area may affect other systems, processes, or organizational functions
+### Mitigate first, then diagnose
+During an incident, separate the two loops: **stabilise** (rollback, scale, shed load, disable the feature) and **understand**. Preserve evidence before mitigation destroys it (logs, heap dump, a failing host taken out of rotation, not rebuilt). Hand coordination to `incident-response-strategy.md`.
 
-### Solution Development and Implementation
-- **Solution Brainstorming and Evaluation**: Generation of multiple solution alternatives with systematic evaluation of feasibility, effectiveness, and resource requirements
-- **Implementation Planning and Execution**: Detailed planning and execution of solutions including timeline, resources, testing, and rollout strategies
-- **Testing and Validation": Comprehensive testing of solutions to ensure they address root causes and don't create additional problems
-- **Documentation and Communication": Clear documentation of problems, solutions, and lessons learned with effective communication to stakeholders
+### Scientific debugging
+Run every step as a loop and write it down (Andreas Zeller's *Why Programs Fail* treats debugging this way; David Agans's *Debugging: The 9 Indispensable Rules* gives the practical rules, such as "make it fail", "quit thinking and look", "change one thing at a time").
 
-## Industry Applications
+| # | Observation | Hypothesis | Prediction (if true, we will see…) | Test | Result | Next |
+|---|---|---|---|---|---|---|
 
-### Information Technology and Systems
-- **System Outage Resolution": Rapid diagnosis and resolution of system downtime, performance issues, and technical failures
-- **Software Bug Investigation**: Systematic debugging processes for identifying and fixing software defects and performance issues
-- **Network Troubleshooting**: Network connectivity problems, performance optimisation, and security incident response
+- Prefer hypotheses that are cheap to test and that split the remaining space in half.
+- Change one variable at a time; revert changes that did not help.
+- A hypothesis is only confirmed when the fix makes the symptom go away and putting the cause back brings it back.
 
-### Manufacturing and Operations
-- **Equipment Failure Analysis**: Diagnostic procedures for manufacturing equipment failures, quality issues, and production optimisation
-- **Process Problem Solving": Resolution of manufacturing process problems including yield issues, quality defects, and efficiency bottlenecks
-- **Supply Chain Disruption": Problem-solving approaches for supply chain disruptions, logistics issues, and inventory problems
+### Divide and conquer
+- **Half-split:** test at the midpoint of the path (network hop, pipeline stage, call chain) and discard the healthy half.
+- **Bisect history:** `git bisect` across commits; the same idea works for config versions, dependency versions and data sets.
+- **Minimise the input:** shrink the failing case until removing anything makes it pass (delta debugging, also from Zeller).
+- **Networks:** work the OSI layers bottom-up for physical/link faults, top-down when the application reports a specific error; "follow the packet" with captures at each side.
 
-### Healthcare and Medical Diagnostics
-- **Clinical Problem Solving**: Diagnostic processes for patient care including differential diagnosis, treatment optimisation, and care coordination
-- **Medical Equipment Troubleshooting": Resolution of medical device malfunctions, calibration issues, and system integration problems
-- **Healthcare Process Improvement**: Solving operational problems in healthcare delivery including workflow optimisation and patient safety issues
+### Kepner-Tregoe problem analysis (Kepner and Tregoe, *The Rational Manager*, 1965)
+Fill an IS / IS NOT grid, then list distinctions and changes that explain the boundary:
 
-### Financial Services and Risk Management
-- **Transaction Processing Issues": Resolution of payment processing problems, system errors, and customer account issues
-- **Compliance and Regulatory Problems": Problem-solving approaches for compliance violations, audit findings, and regulatory issues
-- **Risk Management and Fraud": Investigation and resolution of risk management issues, fraud detection, and security breaches
+| Dimension | IS | IS NOT (but could be) | What is distinctive? | What changed? |
+|---|---|---|---|---|
+| What (object, defect) | | | | |
+| Where (location, component) | | | | |
+| When (first seen, pattern) | | | | |
+| Extent (how many, trend) | | | | |
 
-### Customer Service and Support
-- **Customer Issue Resolution": Systematic approaches to resolving customer complaints, service issues, and satisfaction problems
-- **Product Problem Investigation": Investigation of product defects, performance issues, and customer experience problems
-- **Service Delivery Problem": Resolution of service delivery issues including performance, quality, and availability problems
+Test each candidate cause against every row: the true cause explains both the IS and the IS NOT.
 
-## Technology Integration
+### USE and RED methods for systems
+- **USE** (Brendan Gregg): for every **resource** (CPU, memory, disk, network, connection pools, thread pools, locks), check **Utilisation, Saturation, Errors**. Finds bottlenecks in infrastructure fast.
+- **RED** (Tom Wilkie): for every **service**, check request **Rate, Errors, Duration**. Matches what users feel.
+- Use RED to find the unhappy service, then USE on the resources behind it. Google SRE's four golden signals (latency, traffic, errors, saturation) cover similar ground.
 
-### Diagnostic and Monitoring Tools
-- **System Monitoring and Alerting**: Comprehensive monitoring systems that detect problems early and provide alerts for proactive response
-- **Log Analysis and Correlation": Advanced log analysis tools that correlate events across multiple systems to identify problem patterns
-- **Performance Analytics": Performance monitoring tools that identify bottlenecks, trends, and optimisation opportunities
+### Observability: logs, metrics, traces
+- **Metrics** tell you that something is wrong and when; **traces** show where in the call path; **logs** say why at one point. Correlate them with a shared trace or request ID (OpenTelemetry is the vendor-neutral standard).
+- Compare against a baseline: the same time last week, a healthy region, the previous version.
+- If you cannot answer a question about the system without shipping new code, note it as an observability gap for afterwards.
 
-### Problem Management Platforms
-- **Incident Management Systems": Comprehensive incident management platforms that track problems from identification through resolution
-- **Problem Database and Knowledge Base": centralised repositories of problem history, solutions, and troubleshooting procedures
-- **Workflow and Collaboration Tools": Platforms that support collaborative problem-solving including task management and communication tools
+### Rubber-ducking and fresh eyes
+Explain the problem line by line to someone (or something) that knows nothing (*The Pragmatic Programmer*, Hunt and Thomas). Stating assumptions aloud often exposes the wrong one. Swap in a fresh person after a time box rather than letting one person tunnel.
 
-### Analytics and Intelligence
-- **Predictive Problem Analytics": Machine learning algorithms that predict potential problems before they occur based on historical patterns
-- **Root Cause Analysis Automation": AI-powered tools that automatically perform root cause analysis and suggest potential solutions
-- **Pattern Recognition Systems": Advanced analytics that identify patterns in problem occurrence and enable proactive prevention
+### Writing a good bug report
+Title with symptom and scope; environment and version; exact steps to reproduce; expected versus actual; frequency; evidence (logs, trace IDs, screenshots); what you already ruled out; impact. One bug per report.
 
-### Documentation and Knowledge Management
-- **Solution Documentation Systems**: Comprehensive documentation platforms that capture problem-solving knowledge and best practices
-- **Expert System and Decision Support": Expert systems that guide troubleshooting processes and recommend solutions based on accumulated knowledge
-- **Training and Simulation": Virtual environments and simulations that provide training on problem-solving techniques and scenarios
+## Idea-generation moves
 
-## Performance Measurement
+- **"What changed?"** Pull the change log for the window before first occurrence before forming any theory.
+- **"Where is it not?"** The healthy comparison usually narrows faster than the broken case.
+- **"What would have to be true?"** For each hypothesis, list what else you should see; look for it.
+- **"Make it fail on purpose."** Find the smallest, fastest reproduction, then automate it.
+- **"Check the boring things."** DNS, certificates, clocks, disk full, quotas, limits, permissions, caches.
+- **"Assume your tools lie."** Verify the dashboard, the test, and the version actually deployed.
 
-### Resolution Efficiency and Speed
-- **Mean Time to Resolution (MTTR)": Average time required to resolve problems from initial detection to full resolution
-- **First Call Resolution Rate": Percentage of problems resolved on the first attempt without escalation or additional investigation
-- **Problem Escalation Rates": Frequency of problem escalation and the effectiveness of escalation procedures
+## Challenge and pitfalls
 
-### Solution Quality and Effectiveness
-- **Problem Recurrence Rate**: Percentage of problems that recur after initial resolution, indicating solution effectiveness
-- **Customer Satisfaction**: Satisfaction scores from stakeholders affected by problems and the quality of resolution efforts
-- **Solution Implementation Success": Success rate of implemented solutions in fully addressing root causes
+- **Fixing the first plausible cause** without confirming it; the symptom returns.
+- **Changing several things at once,** so nobody knows which helped (or harmed).
+- **Diagnosing in production without a rollback** or without preserving evidence.
+- **Correlation taken as cause:** the error rate rose with the deploy, but so did traffic.
+- **Tunnel vision under pressure:** set a time box per hypothesis and an owner who keeps the hypothesis log.
+- **Stopping at the fix:** for anything significant, hand over to `root-cause-analysis.md` for a blameless review.
+- **Challenge the premise:** "Is this the problem, or a symptom of a requirement or capacity decision that will keep producing problems like it?"
+- **Red-team question:** "What evidence would prove our leading hypothesis wrong, and have we looked for it?"
 
-### Organizational Learning and Improvement
-- **Knowledge Base Growth": Expansion of troubleshooting knowledge base and the quality of documented solutions and procedures
-- **Team Capability Development": Improvement in problem-solving skills and capabilities across teams and individuals
-- **Preventive Success": Reduction in problem occurrence due to preventive measures and proactive improvements
+## Output shapes
 
-### Business Impact and Cost
-- **Problem Impact Reduction": Reduction in business impact from problems including downtime, revenue loss, and customer impact
-- **Cost of Problem Resolution": Total cost of problem resolution including labour, resources, and opportunity costs
-- **Return on Problem-Solving Investment": Benefits gained from improved problem-solving capabilities versus investment in tools and training
+- **Hypothesis log** (table above), kept live during the investigation.
+- **IS / IS NOT grid** with candidate causes tested against it.
+- **Timeline:** time, event, source, who noticed; changes and symptoms on one line.
+- **USE/RED checklist** per service and resource with current readings.
+- **Bug report or handover note** in the format above, ready for the RCA owner.
 
-## Success Factors
+## Related references
 
-### Systematic Methodology and Process
-- **Structured Problem-Solving Approach**: Consistent application of structured problem-solving methodologies across all problem types and situations
-- **Documentation and Standards": Clear documentation of problem-solving procedures, standards, and best practices
-- **Continuous Improvement": Regular evaluation and improvement of problem-solving processes based on experience and outcomes
-
-### Skills and Expertise Development
-- **Problem-Solving Training": Comprehensive training programs that develop problem-solving skills including analytical thinking and investigation techniques
-- **Cross-functional Expertise": Development of expertise across multiple domains to enable effective problem-solving for complex, multi-dimensional issues
-- **Expert Network and Collaboration": Access to expert networks and effective collaboration mechanisms for complex problem resolution
-
-### Culture and Organizational Support
-- **Problem-Solving Culture**: Organizational culture that encourages systematic problem-solving, learning from failures, and continuous improvement
-- **Resource Allocation": Adequate resource allocation for problem-solving activities including time, tools, and expertise
-- **Leadership Support": Strong leadership support for thorough problem investigation and resolution rather than quick fixes
-
-### Technology and Tools
-- **Advanced Diagnostic Capabilities": Access to advanced diagnostic tools, monitoring systems, and analytical platforms
-- **Knowledge Management Systems": Effective knowledge management systems that capture and share problem-solving knowledge
-- **Collaboration Technology": Technology platforms that enable effective collaboration among problem-solving teams and stakeholders
-
-## Advanced Features
-
-### AI-Enhanced Problem Solving
-- **Intelligent Problem Diagnosis": AI systems that automatically diagnose problems by analysing symptoms, logs, and historical patterns
-- **Automated Root Cause Analysis": Machine learning algorithms that perform sophisticated root cause analysis and identify likely causes
-- **Solution Recommendation Engines": AI-powered systems that recommend solutions based on problem characteristics and historical success rates
-
-### Predictive Problem Prevention
-- **Anomaly Detection and Early Warning**: Advanced analytics that detect anomalies and provide early warning of potential problems
-- **Failure Prediction Models": Predictive models that forecast potential failures and recommend preventive actions
-- **Proactive Maintenance and optimisation": Systems that automatically optimise performance and prevent problems before they occur
-
-### Collaborative Problem-Solving Platforms
-- **Virtual Collaboration Environments": Virtual reality and collaboration platforms that enable remote teams to work together on complex problem-solving
-- **Crowd sourcing and Community Problem-Solving": Platforms that leverage collective intelligence and community expertise for problem resolution
-- **Expert System Integration": Integration with expert systems and specialised knowledge bases for domain-specific problem-solving
-
-### Real-time Problem Resolution
-- **Real-time Monitoring and Response": Systems that monitor conditions in real-time and automatically respond to problems as they occur
-- **Automated Problem Resolution": Automated systems that can resolve common problems without human intervention
-- **Dynamic Resource Allocation": Systems that automatically allocate resources and expertise based on problem severity and type
-
-### Advanced Analytics and Intelligence
-- **Complex Systems Analysis": Advanced analytical capabilities for understanding and troubleshooting complex, interdependent systems
-- **Simulation and Modeling": Simulation environments that enable testing of hypotheses and solutions without impacting production systems
-- **Quantum-Enhanced optimisation": Future applications of quantum computing for solving complex optimisation problems in troubleshooting
-
-This troubleshooting and problem-solving skill provides organisations with comprehensive capabilities to rapidly identify, analyse, and resolve problems while building resilience and preventing recurrence through superior diagnostic and analytical capabilities.
+`root-cause-analysis.md` · `incident-response-strategy.md` · `hypothesis-testing.md` · `systems-thinking.md` · `technical-networking.md`

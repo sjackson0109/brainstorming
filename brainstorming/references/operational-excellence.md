@@ -1,153 +1,146 @@
-﻿# Operational Excellence Brainstorming Skill
+# Operational Excellence
 
-## Purpose
+> **Load when:** improving how work is done and keeping it improved. That covers Lean, Six Sigma, kaizen, PDCA, Toyota Kata, daily management and tiered huddles, standard work, production yield and OEE, excellence models (Shingo, EFQM), and adapting a "best practice" from elsewhere without cargo-culting it.
+> **Not for:** mapping and redesigning a single workflow, flow metrics and automation choices (→ `workflow-optimisation.md`); finding the cause of one specific failure (→ `root-cause-analysis.md`); quality systems, inspection and ISO 9001 (→ `quality-assurance.md`); framing the whole operating model (→ `business-operations.md`); revenue yield from perishable capacity (→ `yield-optimisation.md`); capturing and sharing know-how in general (→ `knowledge-management.md`).
 
-The Operational Excellence Brainstorming Skill specialises in systematic operational improvement, process optimisation, and the creation of high-performance operational systems that deliver consistent results while continuously improving efficiency, quality, and customer value. This skill empowers strategic thinking through lean methodologies, performance management, and the development of operational excellence frameworks that drive sustainable competitive advantage.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time.
 
-### Process Excellence and Continuous Improvement
-- **Process Mapping and Value Stream Analysis**: Systematically map and analyse processes identifying waste, bottlenecks, and value-added activities throughout operational workflows
-- **Lean Manufacturing and Six Sigma Implementation**: Apply lean principles and Six Sigma methodologies for systematic process improvement and defect reduction
-- **Standard Operating Procedures and Work Standardisation**: Create comprehensive standard operating procedures ensuring consistency and enabling continuous improvement
+1. **What is the gap, in numbers?** Current versus required performance on one measure (lead time, defects, cost per unit, OEE). No number means the first step is measurement, not improvement.
+2. **Is the problem waste, variation or capability?** Waste and slow flow point to Lean; unexplained variation and defects with data point to Six Sigma; "we fix things but they come back" points to daily management and standard work.
+3. **What is the demand rhythm?** Volume, mix and variability. Takt time (available time ÷ customer demand) tells you whether the process can keep up at all.
+4. **Who will do the improving?** Front-line teams, a central CI team or consultants. Gains made by outsiders usually decay.
+5. **What does leadership do each day?** If leaders never go to where the work happens, expect tools without results.
+6. **What has been tried before?** Previous Lean or Six Sigma waves and why they faded tell you which pitfall to plan for.
 
-### Performance Management and Measurement Systems
-- **Key Performance Indicator (KPI) Design**: Design comprehensive performance measurement systems including operational metrics, quality indicators, and efficiency measures
-- **Operational Dashboard and Visual Management**: Implement visual management systems including dashboards, scorecards, and real-time performance monitoring
-- **Benchmarking and Comparative Analysis**: Conduct systematic benchmarking against industry best practices and competitive performance standards
+## Frameworks and tools
 
-### Quality Management and Customer Excellence
-- **Quality Control and Assurance Systems**: Implement robust quality management systems ensuring consistent output quality and customer satisfaction
-- **Customer Experience and Service Excellence**: Design customer-centric operational processes optimising customer experience and service delivery
-- **Defect Prevention and Root Cause Analysis**: Create systematic root cause analysis and defect prevention mechanisms ensuring long-term quality improvement
+### Method chooser
 
-## Implementation Framework
+| Situation | Use | Why |
+|---|---|---|
+| Small, frequent problems; quick tests | **PDCA** (Shewhart, popularised by Deming, who preferred PDSA: Plan–Do–Study–Act) | Cheap, fast learning loop |
+| Chronic defects or variation, data available | **Six Sigma DMAIC** | Statistical rigour on causes |
+| Slow flow, queues, rework across steps | **Lean** with value stream mapping | Sees the whole flow, not one step |
+| Bounded process change in days | **Kaizen event** (focused team, typically 3–5 days) | Momentum and visible change |
+| Building improvement as a daily habit | **Toyota Kata** | Develops people, not just fixes |
+| One-page problem solving and alignment | **A3** (Toyota practice; Sobek and Smalley, *Understanding A3 Thinking*, 2008) | Forces clear thinking on one sheet |
+| Gains slipping back | **Daily management + standard work** | Sustains the new level |
 
-### Operational Excellence Development Process
+### Lean (Womack and Jones, *Lean Thinking*, 1996)
+Five principles: **value** (as the customer defines it) → **value stream** → **flow** → **pull** → **perfection**.
+Wastes: Ohno's seven (transport, inventory, motion, waiting, over-processing, over-production, defects: "TIMWOOD"), plus the later Western addition of **unused skills** ("TIMWOODS").
+**Value stream mapping** (Rother and Shook, *Learning to See*, 1999), how to run it:
+1. Pick one product family and one customer. Walk the flow; do not map from the office.
+2. Record per step: cycle time, changeover, uptime, batch size, people, and the inventory or queue in front of it.
+3. Draw the timeline: value-added time versus total lead time. Process cycle efficiency = value-added time ÷ lead time; in office processes it is often a few per cent.
+4. Tag waste on the map, then draw a future state that targets flow, pull and levelling.
+5. Turn the gap into a short list of kaizen bursts with owners.
 
-**Phase 1: Current State Assessment and Baseline Establishment (120 minutes)**
-- Conduct comprehensive operational assessment including process mapping, performance measurement, and capability evaluation
-- Analyse current performance including efficiency metrics, quality indicators, and customer satisfaction levels
-- Identify improvement opportunities including waste elimination, bottleneck resolution, and process enhancement possibilities
-- Establish baseline performance metrics and benchmarking against industry standards and best practices
+Worked mini-example: a claims team reports average handling time of 40 minutes but lead time of 12 days. The VSM shows 11 days of waiting across three queues, and 30% of incoming calls are "where is my claim?" failure demand. The first countermeasures are a WIP limit at triage and a status update at each stage, not faster handling.
 
-**Phase 2: Improvement Strategy and System Design (150 minutes)**
-- Design operational excellence strategy including improvement priorities, resource allocation, and implementation roadmap
-- Create process improvement framework including lean methodologies, quality management, and performance optimisation
-- Implement measurement and monitoring systems including KPIs, dashboards, and feedback mechanisms
-- Develop training and capability building programmes supporting operational excellence culture and skills
+### Six Sigma DMAIC
+Origin: Motorola (1980s), scaled by GE in the 1990s.
+- **Define:** problem statement, customer CTQs (critical-to-quality), SIPOC, charter.
+- **Measure:** operational definitions, measurement system analysis, baseline capability (Cp/Cpk, DPMO).
+- **Analyse:** stratify, test hypotheses, confirm root causes with data (→ `root-cause-analysis.md`).
+- **Improve:** generate and pilot solutions; use designed experiments where factors interact.
+- **Control:** control plan, SPC charts, owner, and handover to the process owner.
 
-**Phase 3: Implementation and Continuous Optimisation (90 minutes)**
-- Execute operational improvement initiatives including process redesign, automation implementation, and quality enhancement
-- Monitor performance improvements including efficiency gains, quality improvements, and customer satisfaction enhancement
-- Implement continuous improvement culture including employee engagement, suggestion systems, and innovation programmes
-- Create sustainability mechanisms ensuring long-term operational excellence maintenance and advancement
+Critiques to raise: the "3.4 defects per million" target assumes a contested 1.5-sigma long-term shift; belt hierarchies can turn into a certification bureaucracy; heavy process discipline can suppress exploratory innovation (a criticism widely reported at 3M in the 2000s); many problems need no statistics. Lean Six Sigma blends both. Pick the tool for the problem, not the badge.
 
-### Operational Excellence Components and Applications
+### Toyota Kata (Mike Rother, *Toyota Kata*, 2009)
+Improvement kata: (1) understand the direction or challenge; (2) grasp the current condition; (3) set the next target condition; (4) run PDCA experiments towards it.
+Coaching kata, five questions asked daily by a coach:
+1. What is the target condition?
+2. What is the actual condition now?
+3. What obstacles are preventing you from reaching it, and which one are you addressing now?
+4. What is your next step, and what do you expect?
+5. When can we go and see what we have learned from that step?
+Use it when the aim is capability building. It is slow to show results, so do not sell it as a quick win.
 
-**Lean Operations and Waste Elimination**
-- **Waste Identification and Elimination**: Systematic identification and elimination of seven wastes including transportation, inventory, motion, waiting, over-processing, over-production, and defects
-- **Value Stream Mapping and Flow Optimisation**: Create value stream maps optimising flow and minimising non-value-added activities
-- **5S Workplace Organisation**: Implement 5S methodology including sort, set in order, shine, standardise, and sustain for workplace organisation
+### Kaizen
+Masaaki Imai brought the term to Western management (*Kaizen*, 1986). Two forms: daily small improvements by everyone, and focused kaizen events. Run an event only with a pre-agreed scope, data gathered beforehand, the process owner in the room, and a 30-day follow-up list.
 
-**Quality Management and Excellence**
-- **Total Quality Management (TQM)**: Implement comprehensive quality management including quality planning, quality control, and quality improvement
-- **Statistical Process Control**: Use statistical methods for process control including control charts and process capability analysis
-- **Supplier Quality and Partnership**: Create supplier quality management including partner development and quality assurance
+### Workplace and equipment basics
+- **5S** (sort, set in order, shine, standardise, sustain): use it to make abnormality visible, not as a tidiness campaign. If it has no link to a flow or quality problem, it will decay.
+- **TPM** (Total Productive Maintenance): autonomous maintenance by operators, planned maintenance, and focused improvement on the six big losses. Pair it with OEE.
+- **SMED** (Shingo, single-minute exchange of die): separate internal from external set-up work, then convert internal to external. Shorter changeovers allow smaller batches and less inventory.
+- **Mistake-proofing (poka-yoke)**: design the step so the error cannot happen or is caught at once. Prefer this to inspection and retraining.
 
-**Performance Optimisation and Automation**
-- **Automation and Technology Integration**: Implement automation technologies improving efficiency while maintaining quality and flexibility
-- **Preventive Maintenance and Asset Management**: Create preventive maintenance systems maximising equipment effectiveness and minimising downtime
-- **Capacity Planning and Resource Optimisation**: Optimise capacity utilisation and resource allocation supporting demand variability and growth
+### Lean in services and knowledge work
+Translate before you apply. Inventory becomes queues of tickets, cases or unread requests; motion becomes system-switching and searching; over-processing becomes duplicate approvals and gold-plated reports. Demand is less stable, so separate **value demand** from **failure demand** (John Seddon's term for demand caused by failing to do something right for the customer). Cutting failure demand is often the biggest lever in a service.
 
-## Industry Applications
+### Production yield and OEE
+- **OEE** (from Nakajima's Total Productive Maintenance) = **Availability × Performance × Quality**. Example: 90% × 85% × 97% ≈ 74%. Report the three factors, not just the product.
+- **Six big losses**: breakdowns, set-up and adjustment (availability); minor stops, reduced speed (performance); start-up rejects, production rejects (quality).
+- **First-pass yield (FPY)** = units right first time ÷ units started, for one step. **Rolled throughput yield (RTY)** = product of FPYs across steps. Five steps at 95% give RTY ≈ 77%: rework hides in the "hidden factory".
+- Build a **yield-loss waterfall** from theoretical output down to good output, and attack the largest bar first. Use SPC to separate common-cause from special-cause variation before reacting.
+- OEE benchmarks are only comparable when the loss definitions match. Do not compare sites until they do.
 
-### Manufacturing and Production
-- **Manufacturing Process Optimisation**: Implement lean manufacturing including just-in-time production, cellular manufacturing, and total productive maintenance
-- **Production Planning and Scheduling**: Optimise production planning including demand forecasting, capacity planning, and scheduling optimisation
-- **Supply Chain and Logistics Excellence**: Create supply chain excellence including supplier development, inventory management, and logistics optimisation
+### Standard work and daily management
+- **Standard work**: takt time, work sequence and standard WIP, written by the people doing the work. It is the baseline that makes improvement visible, not a rulebook.
+- **Tiered huddles**: short stand-ups at team (tier 1), supervisor (tier 2) and manager (tier 3) levels, with problems escalated upward and help flowing down the same day.
+- **Visual management**: plan versus actual by hour or day at the workplace, so abnormality is obvious.
+- **Board measures**: a common layout is safety, quality, delivery, cost and people (SQDCP), each with a target, today's actual and the top problem. Keep each tier to a handful of measures the team can influence.
+- **Leader standard work** (David Mann, *Creating a Lean Culture*): leaders' own routines for gemba walks, huddle attendance and follow-up.
 
-### Service Operations and Customer Experience
-- **Service Delivery and Customer Experience**: Optimise service delivery including customer journey mapping, service standardisation, and experience enhancement
-- **Call Centre and Customer Support**: Implement customer support excellence including response time optimisation and customer satisfaction improvement
-- **Healthcare Service Delivery**: Create healthcare operational excellence including patient flow optimisation and clinical process improvement
+### Choosing where to start
+Score candidate improvements 1–5 on **customer impact**, **size of gap**, **team control** (can the people involved change it?) and **effort** (reversed), then multiply. Start with one or two high scorers that sit on, or feed, the bottleneck. Publish the list and the parked items, so people see why their idea waits.
 
-### Technology Operations and IT Services
-- **IT Service Management (ITSM)**: Implement ITSM excellence including incident management, change management, and service level management
-- **DevOps and Software Delivery**: Create software delivery excellence including deployment automation and continuous integration
-- **Data Centre and Infrastructure Operations**: Optimise infrastructure operations including availability management and performance optimisation
+### Sustaining gains
+Every improvement needs: an updated standard, a named process owner, a control measure with a reaction rule ("if X exceeds Y, do Z"), a layered audit, and a check at 30, 60 and 90 days. If one is missing, plan for decay.
 
-### Financial Services Operations
-- **Transaction Processing and Operations**: Optimise financial transaction processing including straight-through processing and exception handling
-- **Risk and Compliance Operations**: Create operational excellence in risk management including compliance monitoring and regulatory reporting
-- **Customer Onboarding and Account Management**: Optimise customer onboarding including process streamlining and experience enhancement
+### Excellence models
+- **Shingo Model** (Shingo Institute, Utah State University): ten guiding principles (for example respect every individual, lead with humility, improve flow and pull, assure quality at the source) linking culture, systems and tools to results. Use it to test whether behaviour, not just tools, has changed.
+- **EFQM Model 2025** (launched by EFQM in 2024): keeps the **Direction–Execution–Results** structure and **RADAR** assessment logic (Results, Approach, Deployment, Assessment and Refinement), with more emphasis on purpose, sustainability, ecosystems and data. Check the official brochure for the current criteria names and scoring matrices; secondary summaries disagree on details.
+- Use these models for self-assessment and direction. Award applications are a choice, not the goal.
 
-## Technology Integration
+### Adapting a "best practice" from elsewhere
+Treat any practice as a hypothesis. Know the benchmarking types: internal, competitive, functional and generic (Robert Camp's Xerox work, 1989). Before adopting, check:
 
-### Process Management and Automation Tools
-- **Business Process Management (BPM) Systems**: Use BPM platforms for process automation, workflow management, and process optimisation
-- **Robotic Process Automation (RPA)**: Implement RPA for automating repetitive tasks and improving operational efficiency
-- **Process Mining and Analytics**: Use process mining tools for process discovery, conformance checking, and performance analysis
+| Fit test | Question |
+|---|---|
+| Context | What conditions made it work there (volume, regulation, skills, culture)? Do we have them? |
+| Mechanism | Why does it work? Can we name the causal mechanism, not just the practice? |
+| Scale | Does it hold at our size and variety? |
+| Evidence | Is the evidence more than a case study or a vendor story? |
+| Localise | What must we change, and what must we keep for it to still work? |
 
-### Performance Monitoring and Analytics
-- **Operational Intelligence and Dashboards**: Create real-time operational dashboards including performance monitoring and alert systems
-- **Statistical Analysis and Quality Control**: Use statistical software for quality control including SPC charts and capability analysis
-- **Predictive Analytics and Maintenance**: Implement predictive analytics for maintenance scheduling and performance optimisation
+Pilot it with a measure and a stop rule. Internal transfer is "sticky" (Szulanski, 1996): it fails mostly on absorptive capacity and relationships, not ignorance of the practice.
 
-### Quality Management and Compliance Systems
-- **Quality Management Systems (QMS)**: Implement comprehensive QMS including document management and audit trail management
-- **Audit and Compliance Management**: Use audit management systems supporting compliance monitoring and continuous improvement
-- **Training and Competency Management**: Create training management systems supporting skill development and competency tracking
+## Idea-generation moves
 
-## Performance Measurement
+- **"Walk the eight wastes."** Take one named process and list one example of each waste.
+- **"Lead time versus touch time."** Where does work wait, and why?
+- **"What would takt demand?"** If the process had to hit takt with no overtime, what would have to change?
+- **"Make the abnormal visible."** What one board or signal would show a problem within the hour?
+- **"Next target condition, not the end state."** What can be true in two weeks?
+- **"Stop one thing."** Which report, approval or inspection adds no value the customer would pay for?
+- **"Copy the mechanism, not the practice."** For a borrowed idea, state why it works, then design our version.
 
-### Operational Efficiency and Productivity
-- **Overall Equipment Effectiveness (OEE)**: Monitor OEE including availability, performance, and quality metrics across operational assets
-- **Productivity and Output Metrics**: Track productivity improvements including output per hour and resource utilisation efficiency
-- **Cost Reduction and Efficiency Gains**: Measure cost reduction achievements including process efficiency improvements and waste elimination
+## Challenge and pitfalls
 
-### Quality and Customer Satisfaction
-- **Quality Metrics and Defect Rates**: Monitor quality performance including defect rates, rework levels, and quality cost reduction
-- **Customer Satisfaction and Net Promoter Score**: Track customer satisfaction improvements including service quality and experience enhancement
-- **First-Time Right and Process Capability**: Monitor first-time right performance and process capability improvements
+- **Challenge the premise:** "Is efficiency the goal?" In some services, slack and resilience matter more than utilisation. Lean done badly removes the buffers that absorb shocks.
+- **Tools without leadership.** 5S boards and VSM posters with no leader routines decay within months.
+- **Improvement as headcount cuts.** If kaizen leads to redundancies, ideas stop. Agree a no-layoffs-from-improvement stance or expect resistance.
+- **Optimising away from the constraint.** Gains at a non-bottleneck step add inventory, not output (→ `workflow-optimisation.md`).
+- **Belt counts and project counts as success measures.** Measure outcomes on the customer and the P&L.
+- **Reacting to noise.** Without SPC, teams chase common-cause variation.
+- **Cargo-cult benchmarking.** Copying Toyota's visible practices without its management system.
+- **Red-team question:** "Six months after the consultants leave, what will the front-line team do differently every day, and who checks?"
 
-### Continuous Improvement and Culture
-- **Improvement Initiative Success Rate**: Track success rate of improvement initiatives including implementation effectiveness and sustained results
-- **Employee Engagement and Suggestions**: Monitor employee engagement in improvement activities including suggestion implementation and participation
-- **Capability Maturity and Best Practice Adoption**: Assess operational capability maturity and best practice adoption across the organisation
+## Output shapes
 
-## Success Factors
+- **A3**: background, current condition, target, root cause, countermeasures, plan, follow-up.
+- **Current and future value stream map** (Mermaid flowchart) with lead time and process cycle efficiency.
+- **DMAIC charter**: problem, CTQ, baseline, target, scope, team, timeline.
+- **OEE and yield-loss waterfall**, with the six big losses quantified.
+- **Tiered huddle design**: tiers, attendees, board metrics, escalation rules.
+- **Sustain checklist**: standard, owner, control measure, reaction rule, audit cadence.
+- **Practice-transfer fit table** for any borrowed best practice.
 
-### Leadership Commitment and Culture
-- **Leadership Commitment to Excellence**: Ensure strong leadership commitment including resource allocation and active participation in improvement
-- **Continuous Improvement Culture**: Develop organisational culture prioritising continuous improvement and operational excellence
-- **Employee Empowerment and Engagement**: Empower employees to identify and implement improvements while providing appropriate training and support
+## Related references
 
-### Systematic Approach and Methodologies
-- **Proven Methodologies and Tools**: Use proven improvement methodologies including lean, Six Sigma, and total quality management
-- **Data-Driven Decision Making**: Base improvement decisions on data analysis and performance measurement rather than intuition
-- **Systematic Problem-Solving**: Apply systematic problem-solving approaches including root cause analysis and structured improvement projects
-
-### Sustainability and Integration
-- **Process Standardisation and Documentation**: Maintain standardised processes and comprehensive documentation supporting consistency and improvement
-- **Technology Integration and Automation**: Integrate appropriate technology and automation supporting operational excellence while maintaining flexibility
-- **Supplier and Partner Development**: Develop supplier and partner capabilities supporting overall operational excellence and value chain optimisation
-
-## Advanced Features
-
-### AI-Enhanced Operational Optimisation
-- **Machine Learning Process Optimisation**: Use machine learning for process parameter optimisation and performance prediction
-- **Intelligent Predictive Maintenance**: Implement AI-driven predictive maintenance reducing downtime and maintenance costs
-- **Automated Quality Control and Inspection**: Use computer vision and AI for automated quality control and defect detection
-
-### Advanced Analytics and Digital Twin
-- **Digital Twin and Simulation**: Create digital twins of operational processes enabling simulation-based optimisation
-- **Advanced Process Analytics**: Use advanced analytics for process optimisation including real-time optimisation and adaptive control
-- **IoT and Sensor Integration**: Integrate IoT sensors for real-time process monitoring and data collection
-
-### Operational Excellence Integration and Scaling
-- **Enterprise-Wide Excellence Systems**: Create enterprise-wide operational excellence systems integrating all operational areas
-- **Supply Chain Excellence Integration**: Extend operational excellence across supply chains including supplier development and integration
-- **Innovation and Operational Excellence**: Integrate innovation capabilities with operational excellence creating adaptable high-performance operations
-
-The Operational Excellence Brainstorming Skill represents essential capability for creating sustainable competitive advantage through superior operational performance. Through systematic application of improvement methodologies and performance management systems, this skill enables organisations to deliver consistent value while continuously advancing operational capabilities and customer satisfaction.
+`workflow-optimisation.md` · `quality-assurance.md` · `root-cause-analysis.md` · `business-operations.md` · `knowledge-management.md`

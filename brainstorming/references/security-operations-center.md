@@ -1,90 +1,97 @@
-# Security Operations Center Brainstorming Skill
+# Security Operations Centre
 
-## Purpose
+> **Load when:** designing, sourcing, measuring or improving a SOC: operating model (in-house, MSSP, MDR, hybrid), log strategy, detection engineering, ATT&CK coverage, metrics, alert fatigue, automation and AI assistants.
+> **Not for:** the IR plan, severity model and regulatory notification (→ `incident-response-strategy.md`); hypothesis-led hunting (→ `cyber-threat-hunting.md`); producing intelligence (→ `threat-intelligence-operations.md`); evidence handling (→ `digital-forensics-analysis.md`); patch and exposure prioritisation (→ `vulnerability-management-strategy.md`).
+> **Boundary:** defensive operations. Monitoring of staff must respect employment and privacy law (e.g. UK GDPR, ICO employment monitoring guidance); be transparent and proportionate.
 
-The Security Operations Center Brainstorming Skill specialises in comprehensive SOC strategy development and cybersecurity operations management. This skill empowers strategic thinking through systematic SOC design, operational efficiency optimization, and comprehensive security operations frameworks for effective 24/7 cybersecurity monitoring and incident response capabilities.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time.
 
-### SOC Architecture and Design Strategy
-- **Strategic SOC Framework Development': Comprehensive SOC design including organizational structure, technology architecture, and operational process integration
-- **Multi-Tier SOC Operations Model': Strategic design of SOC tiers including L1 monitoring, L2 analysis, and L3 specialist response capabilities
-- **SOC Technology Integration Strategy': Systematic integration of SIEM, SOAR, threat intelligence, and security tool orchestration for comprehensive security operations
+1. **What must the SOC protect, and against whom?** Crown-jewel services, top threat scenarios and regulatory drivers. A SOC without priority scenarios defaults to whatever the SIEM vendor ships.
+2. **Build, buy or hybrid?** Current staff, budget, need for 24×7, and appetite to own detection content.
+3. **What can you see?** Log sources (identity, endpoint/EDR, cloud control plane, SaaS, email, network, OT), retention, and gaps. Who pays ingest costs?
+4. **Who responds at 3am, and what may they do?** Authority to isolate a host, disable an account or block an IP without waking an executive.
+5. **How do you know it works today?** Last detection test, false-positive rate, mean time to triage, escaped incidents (found by someone else).
 
-### Security Operations Process Optimization
-- **Incident Detection and Response Workflow': Strategic development of efficient incident detection, triage, analysis, and response processes
-- **Security Alert Management and Triage': Comprehensive alert prioritisation framework including noise reduction and analyst efficiency optimization
-- **Threat Intelligence Integration Operations': Systematic integration of threat intelligence into SOC operations including automated indicator enrichment
+## Frameworks and tools
 
-### SOC Team Development and Management
-- **SOC Analyst Career Development Framework': Strategic SOC personnel development including skills progression, training programs, and career pathway planning
-- **Operational Efficiency and Metrics Management': Comprehensive SOC performance measurement including KPI development and continuous improvement processes
-- **SOC Culture and Team Dynamics': Organizational culture development for effective SOC operations including collaboration and stress management
+### Operating models
 
-## Implementation Framework
+| Model | Fits when | Watch for |
+|---|---|---|
+| In-house | Large, regulated, distinctive environment; wants own detection IP | 24×7 staffing cost, attrition, single points of expertise |
+| MSSP | Need log monitoring and compliance reporting at low cost | Ticket-forwarding without response; generic rules; who owns tuning |
+| MDR | Endpoint- or identity-centred response with vendor-run 24×7 | Coverage limited to the vendor's telemetry; scope of response actions; data residency |
+| Hybrid / co-managed | Own daytime team and detection engineering; provider covers nights and surge | Hand-offs, shared runbooks, clear escalation and authority |
 
-### Phase 1: SOC Strategy and Requirements Development (80 minutes)
-- Develop comprehensive SOC strategy aligned with organisational risk profile and business objectives
-- Establish SOC requirements including technology needs, staffing models, and operational capability definitions
-- Create SOC governance framework including policies, procedures, and performance management systems
+**Staffing arithmetic:** a seat staffed 24×7 is 168 hours a week; one full-time analyst covers about 40 before leave and training, so roughly five to six FTE per continuously staffed seat. Use this to test whether "24×7 in-house" is realistic.
 
-### Phase 2: SOC Architecture and Technology Implementation (95 minutes)
-- Design SOC technology architecture including SIEM deployment, security tool integration, and automation capabilities
-- Implement SOC operational processes including incident response procedures, escalation workflows, and communication protocols
-- Develop SOC analyst training and competency development programs including technical skills and analytical capabilities
+### Reference models
+- **MITRE, *11 Strategies of a World-Class Cybersecurity Operations Center*** (2022): mission, structure, visibility, detection, response, metrics. Use it to structure a design workshop.
+- **SOC-CMM** (SOC Capability Maturity Model): self-assessment across business, people, process, technology and services. Use for a baseline and a target, not as a scorecard to game.
+- **NIST CSF 2.0** Detect (DE.CM, DE.AE) and Respond functions, and **NIST SP 800-61 Rev. 3** for how the SOC fits incident response.
 
-### Phase 3: SOC Operations Optimization and Maturity Development (85 minutes)
-- Establish SOC performance metrics and continuous improvement processes including efficiency measurement and quality assurance
-- Implement advanced SOC capabilities including threat hunting integration, proactive security operations, and predictive analytics
-- Create SOC sustainability framework including budget management, technology refresh, and operational scaling strategies
+### Detection engineering and detection-as-code
+- Treat detections as software: version control, peer review, tests, deployment pipeline, owner and retirement date.
+- Write portable logic in **Sigma** and convert to the SIEM's language; document each with an **Alerting and Detection Strategy** (Palantir ADS: goal, ATT&CK mapping, blind spots, false positives, validation, response).
+- Validate with emulation (Atomic Red Team, MITRE Caldera, purple-team exercises) and keep the evidence.
+- Prioritise the backlog by threat scenario × data availability × expected precision, not by technique count.
 
-## Key Techniques and Methodologies
+### ATT&CK coverage, without coverage theatre
+Map detections to **MITRE ATT&CK** (Enterprise v20, Oct 2026; v19 restructured Defense Evasion, so re-baseline older heatmaps) using ATT&CK Navigator or DeTT&CT for data-source visibility. Caveats to state every time:
+- A technique "covered" by one narrow rule is not covered; techniques have many procedures.
+- Colour heatmaps by **tested** detection, not by rule existence or vendor claims.
+- Weight by your threat profile; 100% coverage is neither possible nor the goal.
+- Coverage says nothing about whether anyone responds well.
 
-### SOC Operational Methodologies
-- **NIST Cybersecurity Framework SOC Integration': Strategic application of NIST framework within SOC operations for comprehensive cybersecurity coverage
-- **SANS SOC Implementation Guidance': Utilisation of industry best practices for SOC development and operational excellence
-- **ISO 27035 Incident Management Integration': Systematic incident management process integration within SOC operational framework
+### Metrics that matter
 
-### SOC Technology and Automation Strategy
-- **SIEM Optimization and Management': Strategic SIEM deployment including log source integration, correlation rule development, and performance optimization
-- **Security Orchestration and Automated Response (SOAR) Implementation': Comprehensive automation strategy for SOC operational efficiency and response capability
-- **Threat Intelligence Platform Integration': Strategic threat intelligence integration including automated indicator processing and contextual enrichment
+| Measure | Why |
+|---|---|
+| Detection outcome mix: true positive, benign true positive, false positive per rule | Drives tuning and retirement |
+| Escaped incidents: found by third party, customer or audit | The honest test of detection |
+| Time to detect, triage, contain (median and 90th percentile, by severity) | MTTD/MTTR averages hide the tail |
+| Tested coverage of priority scenarios | Linked to the threat model, not technique count |
+| Log source health: silent sources, parsing failures, ingest lag | Blind spots appear quietly |
+| Automation share and analyst hours saved, quality-checked | Avoids automating bad decisions |
+| Analyst load, on-call burden, attrition | Burnout is a control failure |
 
-### SOC Performance and Quality Management
-- **SOC Metrics and KPI Framework': Development of comprehensive SOC performance measurement including operational efficiency and effectiveness indicators
-- **Quality Assurance and Continuous Improvement': Systematic quality management for SOC operations including analyst performance and process optimization
-- **SOC Maturity Model Implementation': Strategic SOC capability development using maturity models for progressive improvement planning
+### Automation, SOAR and AI assistants
+- Automate enrichment, deduplication and evidence gathering first; automate containment only for high-confidence, reversible actions with an audit trail.
+- **AI assistant guardrails:** human approval for response actions; treat alert and log content as untrusted input (prompt injection via attacker-controlled fields, see OWASP Top 10 for LLM Applications 2025); log prompts and outputs; check data residency and retention of the vendor; measure accuracy on your own closed cases before trusting summaries.
 
-## Industry Applications
+### Tooling to suggest (choose by context, never list them all)
+Microsoft Sentinel, Splunk, Google SecOps or Elastic (SIEM); CrowdStrike, Microsoft Defender or SentinelOne (EDR/XDR); Tines, Splunk SOAR or Sentinel playbooks (automation); Sigma and pySigma (detection-as-code); ATT&CK Navigator, DeTT&CT (coverage); Atomic Red Team, Caldera (validation); TheHive or the SIEM's case management.
 
-### Enterprise SOC Operations
-- **Financial Services SOC': Specialized SOC operations for banking and financial institutions including fraud detection and regulatory compliance
-- **Healthcare SOC Management': Patient data protection focused SOC operations with HIPAA compliance and medical system monitoring
-- **Critical Infrastructure SOC': SOC operations for critical infrastructure sectors including utility and transportation system protection
+## Idea-generation moves
 
-### Managed Security Service Provider (MSSP) SOC
-- **Multi-Tenant SOC Operations': MSSP SOC management including customer separation, service level management, and scalable operations
-- **SOC-as-a-Service Delivery': Service delivery framework for managed SOC services including customer onboarding and service customization
-- **MSSP SOC Technology Platform': Technology platform management for multi-customer SOC operations including automation and efficiency optimization
+- **"Start from three scenarios."** Pick the three attacks that would hurt most; trace each to required logs, detections, responders and playbooks.
+- **"Kill a rule a week."** Retire or fix the noisiest detection weekly; publish the result.
+- **"Read last quarter's escapes."** Every incident found outside the SOC becomes a detection backlog item.
+- **"Follow the identity."** Most modern intrusions are identity and SaaS abuse; check sign-in, token and OAuth-consent visibility before buying more network sensors.
+- **"Price the log."** For each source: detection value, investigation value, cost. Route low-value logs to cheap storage rather than dropping them.
+- **"Purple, not red."** Run joint exercises whose output is new or improved detections and runbooks.
 
-### Government and Defense SOC Operations
-- **Government SOC Management': Public sector SOC operations including citizen data protection and critical service monitoring
-- **Military SOC Operations': Defense-focused SOC including operational security and mission protection considerations
-- **Intelligence Community SOC': Specialized SOC operations for intelligence agencies with classification and compartmentalization requirements
+## Challenge and pitfalls
 
-## Success Metrics and Validation
+- **Tool-first SOC.** Buying a SIEM before agreeing use cases and log sources.
+- **L1 as ticket routers.** Tiered models that forward everything burn people out; empower triage with context and authority.
+- **Alert fatigue as a staffing problem.** It is usually a detection quality problem.
+- **MSSP contract without response authority or tuning obligations.**
+- **Coverage theatre:** heatmaps full of green that were never tested.
+- **Retention shorter than dwell time:** investigations die when logs roll over.
+- **Red-team question:** "If an attacker used a stolen session token to read the CEO's mailbox for a week, which alert would fire, who would see it, and what could they do at 3am?"
 
-### SOC Operational Effectiveness
-- **Incident Response Time Optimization': Measurable reduction in security incident detection, analysis, and response timeframes
-- **Alert Processing Efficiency': Improved alert triage and analysis efficiency with reduced false positive rates
-- **Threat Detection Capability': Enhanced ability to detect sophisticated threats and advanced persistent threat campaigns
+## Output shapes
 
-### SOC Team and Process Maturity
-- **Analyst Capability Development': Improved SOC analyst skills and career progression with reduced turnover and enhanced job satisfaction
-- **Process Standardization': Effective standardization of SOC processes including documented procedures and quality assurance
-- **Technology Integration Success': Successful integration of SOC technologies with improved automation and operational efficiency
+- **Operating-model decision matrix:** in-house / MSSP / MDR / hybrid × cost, coverage, control, risk.
+- **Log source register:** source × use cases × retention × owner × health.
+- **Detection backlog:** scenario × technique × data source × status × test evidence.
+- **Tested ATT&CK heatmap** with a caveats box.
+- **SOC metrics dashboard** using the table above.
+- **Escalation and authority matrix:** action × who may take it × when approval is needed.
 
-### Business Value and Risk Reduction
-- **Cybersecurity Risk Reduction': Demonstrable reduction in organizational cybersecurity risk through effective SOC operations
-- **Compliance and Regulatory Achievement': Successful meeting of regulatory requirements through comprehensive SOC monitoring and documentation
-- **Business Operations Protection': Effective protection of business operations with minimal SOC-related business disruption and maximum security value
+## Related references
+
+`incident-response-strategy.md` · `cyber-threat-hunting.md` · `threat-intelligence-operations.md` · `digital-forensics-analysis.md` · `vulnerability-management-strategy.md`

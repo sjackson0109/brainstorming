@@ -1,153 +1,94 @@
-﻿# User Experience Design Brainstorming Skill
+# User Experience Design
 
-## Purpose
+> **Load when:** shaping how a product works for its users: UX strategy and success metrics, information architecture, flows and interaction design, content design, a heuristic evaluation, accessibility planning, or checking a design for dark patterns.
+> **Not for:** visual consistency, typography, colour, tokens and contrast (→ `user-interface-design.md`), planning interviews, surveys or usability tests (→ `user-research.md`), end-to-end journeys across channels and staff (→ `customer-experience.md`), the problem-framing workshop process (→ `design-thinking.md`), dark-pattern law in depth (→ `digital-services-act.md`).
+> **Boundary:** legal points here (EAA, ADA, DSA, DMCC, FTC) are orientation, not advice. Flag when a decision needs counsel or an accessibility conformance audit.
 
-The User Experience Design Brainstorming Skill specialises in creating human-centred digital and physical experiences that deliver exceptional usability, accessibility, and user satisfaction. This skill empowers strategic thinking through design research, user-centred methodology, and the creation of comprehensive experience frameworks that meet user needs whilst achieving business objectives and driving meaningful engagement.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time; skip any already answered.
 
-### User Research and Understanding
-- **User Research and Persona Development**: Conduct comprehensive user research including ethnographic studies, user interviews, surveys, and persona creation for deep user understanding
-- **User Journey Mapping and Experience Analysis**: Map complete user experiences including touchpoint identification, journey analysis, and pain point discovery
-- **Behavioural Analysis and User Psychology**: Analyse user behaviour including cognitive psychology application, decision-making patterns, and motivation assessment
+1. **Who is the primary user, and what is the one task they must get done?** Name the segment and the job; "everyone" means no design decision can be tested.
+2. **What evidence do you have?** Analytics, support tickets, research, session recordings, or opinions. This decides whether to design or to go and learn first (→ `user-research.md`).
+3. **What does success look like, and how will you measure it?** Task success, time, errors, adoption, retention, or a business outcome.
+4. **What are the constraints?** Platform, legacy system, regulation, accessibility level, content owners, deadline.
+5. **Where does it hurt today?** Drop-off points, top contact reasons, rage clicks, error rates.
+6. **Is this new, or an improvement to something live?** Live products allow evaluation and A/B tests; new ones need prototypes.
 
-### Design Strategy and Information Architecture
-- **Information Architecture and Content Strategy**: Design information structures including site mapping, content organisation, and navigation design
-- **Interaction Design and User Interface Planning**: Create interaction patterns including interface design, workflow optimisation, and user flow development
-- **Accessibility and Inclusive Design**: Implement inclusive design including accessibility standards, universal design principles, and barrier-free interaction design
+## Frameworks and tools
 
-### Prototyping and Testing Methodology
-- **Prototyping and Design Iteration**: Develop prototypes including wireframes, mockups, interactive prototypes, and design iteration cycles
-- **Usability Testing and Validation**: Conduct usability testing including user testing sessions, A/B testing, and design validation methodologies
-- **Design System and Component Development**: Create design systems including component libraries, style guides, and design pattern documentation
+### Garrett's Elements of User Experience: locate the problem
+Work bottom-up: **strategy** (user needs, business objectives) → **scope** (features, content requirements) → **structure** (IA, interaction design) → **skeleton** (interface, navigation, information design) → **surface** (visual). Ask on which plane the complaint really sits. "The button is ugly" is often a scope or structure problem in disguise.
 
-## Implementation Framework
+### UX metrics: Google HEART with goals–signals–metrics
+For each of **Happiness, Engagement, Adoption, Retention, Task success** (Rodden, Hutchinson and Fu, 2010), fill: goal → signal → metric. Pick two or three dimensions, not all five. Pair one behavioural metric with one attitudinal one (e.g. task completion with SEQ).
 
-### UX Design Development Process
+### Information architecture
+- **Card sorting** (open: users create groups, to learn mental models; closed: users place items in your groups, to test them; hybrid). About 15–30 participants for open sorts gives stable similarity matrices.
+- **Tree testing** (reverse card sort): test the hierarchy without visuals. Write 8–10 tasks, measure success, directness and first click per task. Run before and after a restructure. Tools: Optimal (formerly Optimal Workshop: OptimalSort, Treejack), Lyssna, Maze; check current features.
+- Label with users' words (search logs, support tickets), not the organisation chart.
 
-**Phase 1: Discovery and User Research (120 minutes)**
-- Conduct user research including stakeholder interviews, user surveys, competitive analysis, and market research
-- Develop user personas including user characteristics, goals, behaviours, and pain point identification
-- Create user journey maps including current state mapping, touchpoint analysis, and experience gap identification
-- Establish design requirements including business objectives, user needs, technical constraints, and success criteria
+### Flows and interaction design
+- **Task analysis:** break the main task into steps, decisions and failure points before drawing screens.
+- **User story mapping** (Jeff Patton): backbone of activities left to right, tasks under each, slice horizontally into releases. Good for scoping an MVP flow.
+- **Flow diagram:** entry points → steps → decisions → error and recovery paths → exit. Draw the unhappy paths first; they are where users drop out.
+- **Interaction principles** (Norman, *The Design of Everyday Things*): affordances and signifiers, mapping, feedback, constraints, conceptual models; design for slips and mistakes with undo, confirmation only for destructive actions, and forgiving inputs.
 
-**Phase 2: Design Strategy and Architecture (150 minutes)**
-- Develop information architecture including site structure, content taxonomy, and navigation design
-- Create interaction design including user flows, wireframes, and interface structure planning
-- Implement accessibility considerations including WCAG compliance, assistive technology support, and inclusive design principles
-- Design user interface concepts including visual design, component planning, and design system development
+### Heuristic evaluation: Nielsen's 10 usability heuristics (1994)
+Run as a structured pass, ideally by 3–5 evaluators independently, then merge.
+1. Visibility of system status · 2. Match between system and real world · 3. User control and freedom · 4. Consistency and standards · 5. Error prevention · 6. Recognition rather than recall · 7. Flexibility and efficiency of use · 8. Aesthetic and minimalist design · 9. Help users recognise, diagnose and recover from errors · 10. Help and documentation.
 
-**Phase 3: Prototyping and Validation (90 minutes)**
-- Create interactive prototypes including low-fidelity wireframes, high-fidelity mockups, and interactive prototypes
-- Conduct usability testing including user testing sessions, feedback collection, and design validation
-- Iterate design solutions including feedback incorporation, design refinement, and solution optimisation
-- Deliver design specifications including design documentation, development handoff, and implementation guidelines
+For each issue record: screen, heuristic, description, severity (Nielsen 0–4: 0 not a problem, 1 cosmetic, 2 minor, 3 major, 4 catastrophe), fix. Heuristics find likely problems cheaply; they do not replace testing with users.
 
-### UX Design Categories and Applications
+### Content design
+- Start from user needs, not pages (GDS content design, Sarah Richards). Write the job story: "When…, I want to…, so I can…".
+- Plain language: front-load the key word, one idea per sentence, verbs on buttons ("Pay £24", not "Submit"). Error messages say what happened and how to fix it, next to the field.
+- Content first: design with real content; lorem ipsum hides length, tone and hierarchy problems.
 
-**Digital Product and Platform Design**
-- **Web Application and Website UX**: Web experience design including responsive design, progressive web apps, and cross-platform consistency
-- **Mobile Application Design**: Mobile UX including native apps, mobile-first design, and touch interaction optimisation
-- **Software and Enterprise Application UX**: Enterprise software design including complex workflow design, dashboard design, and business application usability
+### Accessibility as a design input
+- Target **WCAG 2.2 AA** (W3C, Oct 2023; ISO/IEC 40500:2025). Design-stage checks: keyboard path and focus order, headings and landmarks, labels and errors, target size (2.5.8), no drag-only interactions (2.5.7), accessible authentication (3.3.8), redundant entry (3.3.7), consistent help (3.2.6), reduced motion.
+- **EU:** the **European Accessibility Act** (Directive (EU) 2019/882) has applied since **28 June 2025** to many consumer products and services (e-commerce, banking, e-books, transport ticketing, electronic communications). Microenterprises providing services are exempt; existing service contracts have transition periods to 2030. Conformance is presumed via EN 301 549 (which references WCAG). Enforcement is national and was still emerging in 2026; flag the user's member states.
+- **UK:** public sector bodies follow the Public Sector Bodies Accessibility Regulations 2018 (WCAG 2.2 AA monitored by GDS); private organisations have duties under the Equality Act 2010. UK businesses selling into the EU are caught by the EAA.
+- **US:** ADA Title III applies to many private websites through case law, with no technical regulation; the DOJ's 2024 Title II rule sets WCAG 2.1 AA for state and local government, and in April 2026 its compliance dates were extended by a year (to 2027 and 2028 depending on size). Section 508 covers federal agencies.
+- Include disabled people in research and testing; checklists alone miss real barriers.
 
-**Service and Experience Design**
-- **Service Design and Customer Experience**: Service experience design including omnichannel experiences, service blueprints, and customer journey optimisation
-- **Physical and Digital Integration**: Hybrid experience design including phygital interactions, IoT user interfaces, and connected device experiences
-- **Voice and Conversational Interfaces**: Voice UI design including chatbots, voice assistants, and conversational experience design
+### Ethical design and deceptive patterns
+- Screen every flow against known deceptive patterns (Harry Brignull's taxonomy, deceptive.design): confirmshaming, roach motel (easy in, hard out), sneaking into basket, drip pricing, fake urgency or scarcity, disguised ads, preselected consent, nagging, obstruction.
+- **EU:** DSA Article 25 bars online platforms from interface designs that deceive, manipulate or materially distort users' free choices (where the UCPD or GDPR do not already apply); the UCPD and GDPR consent rules cover the rest. The Commission proposed a **Digital Fairness Act** on 11 November 2026 with an explicit dark-pattern ban; it is in the legislative process, so flag that content may change.
+- **UK:** the DMCC Act 2024 gave the CMA direct consumer enforcement powers from 6 April 2025 (fines up to 10% of global turnover); drip pricing, fake reviews and online choice architecture are enforcement priorities. Subscription-contract rules commence later; check the current date.
+- **US:** the FTC's "click-to-cancel" rule was vacated by the Eighth Circuit in July 2025, but Section 5, ROSCA and state auto-renewal laws still apply, and the FTC continues to pursue dark-pattern cases.
+- Test: "Would we be comfortable if a regulator, journalist or our own mother read the screen and our reasons for it?"
 
-**Emerging Technology and Innovation**
-- **Augmented and Virtual Reality UX**: Immersive experience design including AR/VR interfaces, spatial design, and immersive interaction patterns
-- **AI and Machine Learning Integration**: AI-powered UX including intelligent interfaces, personalization, and predictive user experiences
-- **IoT and Connected Device Design**: Internet of Things UX including connected device interfaces, smart home experiences, and ambient computing
+### Measuring emotion: do not use face analysis
+Do not recommend facial-expression or emotion-recognition tools to infer how users feel. The science is contested, emotion recognition in workplaces and education is prohibited under EU AI Act Article 5 (from 2 February 2025), and facial data can be biometric special-category data under GDPR. Ask people, observe behaviour, and use validated questionnaires instead.
 
-## Industry Applications
+## Idea-generation moves
 
-### Technology and Software
-- **Software Application and Platform UX**: Technology product design including SaaS platforms, developer tools, and technical software interfaces
-- **Consumer Technology and Hardware**: Consumer device design including smart devices, wearables, and consumer electronics interfaces
-- **Enterprise Software and Business Tools**: Business application design including CRM systems, productivity tools, and workflow applications
+- **"Delete the step."** For each step in the flow, ask what would happen if it did not exist.
+- **"Design the error first."** Write the failure states and recovery before the happy path.
+- **"Who is excluded?"** Run the flow as a screen-reader user, a one-handed user on a train, someone with low literacy, someone in grief.
+- **Defaults are design.** List every default and ask whom it serves.
+- **Expert mode.** What would the 100th use look like? Shortcuts, bulk actions, saved views.
+- **Analogous inspiration.** How do airlines, banks or games handle the same moment (waiting, failure, commitment)?
 
-### E-commerce and Retail
-- **E-commerce and Online Shopping**: Online retail design including product discovery, shopping cart optimisation, and checkout experience design
-- **Omnichannel Retail Experience**: Retail experience design including in-store digital touchpoints, mobile commerce, and cross-channel consistency
-- **Customer Service and Support**: Support experience design including help desk interfaces, self-service portals, and customer support tools
+## Challenge and pitfalls
 
-### Healthcare and Life Sciences
-- **Healthcare Application and Patient Portals**: Healthcare UX including patient management systems, telemedicine interfaces, and health monitoring applications
-- **Medical Device and Equipment Design**: Medical device interfaces including diagnostic equipment, patient monitoring systems, and clinical workflow tools
-- **Wellness and Health Technology**: Health technology design including fitness apps, wellness platforms, and personal health management tools
+- **Challenge the premise:** is this a UX problem or a policy, pricing or operations problem dressed as one? Would a manual or concierge version answer the question before anything is built?
+- **Designing for stakeholders.** Without user evidence, the highest-paid opinion wins; ask what would change the decision.
+- **Happy-path-only flows.** Most abandonment happens on errors, edge cases and returns.
+- **Accessibility bolted on late.** Retrofitting is far more expensive than designing in; it also blocks EU sales post-EAA.
+- **Optimising a metric into a dark pattern.** Conversion gains from obstruction show up later as churn, complaints and enforcement.
+- **Heuristics as proof.** An expert review is a hypothesis list; validate the big ones with users.
+- **Red-team question:** "Which user would be harmed if this design worked exactly as intended?"
 
-### Financial Services and Fintech
-- **Banking and Financial Application UX**: Financial service design including mobile banking, investment platforms, and financial planning tools
-- **Payment and Transaction Interfaces**: Payment experience design including checkout optimisation, digital wallets, and transaction flow design
-- **Insurance and Risk Management Tools**: Insurance interface design including policy management, claims processing, and risk assessment tools
+## Output shapes
 
-## Technology Integration
+- **Heuristic evaluation table:** #, screen, heuristic, issue, severity 0–4, evidence, fix.
+- **Flow diagram** in Mermaid `flowchart` with happy, error and exit paths.
+- **IA deliverable:** sitemap, card-sort similarity matrix summary, tree-test results per task (success, directness).
+- **HEART table:** dimension × goal × signal × metric × target.
+- **Dark-pattern and accessibility check:** flow step × risk × rule (DSA, DMCC, WCAG criterion) × change.
 
-### UX Design and Prototyping Platforms
-- **Design and Prototyping Tools**: Use comprehensive design platforms including Figma, Sketch, Adobe XD, and InVision for design creation and collaboration
-- **User Research and Testing Tools**: Implement research platforms including UserTesting, Hotjar, Maze, and UsabilityHub for user research and testing
-- **Design System and Component Libraries**: Create design systems using tools including Storybook, Zeplin, and component library platforms
+## Related references
 
-### Analytics and User Behaviour Platforms
-- **User Analytics and Behaviour Tracking**: Use analytics platforms including Google Analytics, Mixpanel, and Amplitude for user behaviour analysis
-- **Heat Mapping and Session Recording**: Implement behaviour analysis tools including Hotjar, FullStory, and LogRocket for user interaction insights
-- **A/B Testing and optimisation**: Use testing platforms including Optimizely, VWO, and Google optimise for design validation and optimisation
-
-### Collaboration and Development Integration
-- **Design-Development Collaboration**: Use collaboration tools including Figma Dev Mode, Zeplin, and Abstract for design-development handoff
-- **Version Control and Design Management**: Implement design management including version control, asset management, and design file organisation
-- **Accessibility and Compliance Tools**: Use accessibility platforms including axe DevTools, WAVE, and Stark for accessibility testing and compliance
-
-## Performance Measurement
-
-### User Experience and Satisfaction Metrics
-- **User Satisfaction and Net Promoter Score**: Track user satisfaction including NPS scores, user satisfaction surveys, and customer satisfaction metrics
-- **Task Completion and Success Rates**: Monitor task success including completion rates, error rates, and user efficiency metrics
-- **User Engagement and Retention**: Measure engagement including session duration, return visitors, and user retention rates
-
-### Usability and Performance Indicators
-- **Usability Metrics and Task Performance**: Track usability including time on task, error rates, and learnability metrics
-- **Accessibility and Inclusion Metrics**: Monitor accessibility including WCAG compliance, accessibility testing results, and inclusive design effectiveness
-- **Design System Adoption and Consistency**: Measure design consistency including component usage, brand consistency, and design system adoption
-
-### Business Impact and ROI Metrics
-- **Conversion Rate and Business Goals**: Track business impact including conversion rate optimisation, goal completion, and revenue attribution
-- **Support Ticket Reduction and Efficiency**: Monitor efficiency including support ticket reduction, self-service adoption, and operational efficiency
-- **Development Efficiency and Time-to-Market**: Assess development impact including design system efficiency, development velocity, and time-to-market improvement
-
-## Success Factors
-
-### User-Centred Design Approach
-- **Deep User Understanding and Empathy**: Develop comprehensive user understanding including regular user research, empathy building, and user advocacy
-- **Continuous User Feedback and Iteration**: Maintain ongoing user feedback including regular testing cycles, feedback integration, and iterative improvement
-- **User Accessibility and Inclusion**: Ensure inclusive design including accessibility compliance, diverse user consideration, and barrier-free experiences
-
-### Collaborative Design Process
-- **Cross-Functional Collaboration**: Foster collaboration including designer-developer partnerships, stakeholder engagement, and team coordination
-- **Design Thinking and Process Excellence**: Implement strong design processes including design thinking methodology, quality assurance, and best practice adoption
-- **Stakeholder Engagement and Communication**: Engage stakeholders effectively including design presentation, rationale communication, and design advocacy
-
-### Strategic Design Integration
-- **Business Objective Alignment**: Align design with business goals including strategic objective support, user need balancing, and value creation
-- **Design System and Consistency**: Maintain design consistency including component standardization, brand coherence, and scalable design solutions
-- **Innovation and Future-Forward Thinking**: Foster design innovation including emerging technology adoption, future trend integration, and innovative solution development
-
-## Advanced Features
-
-### AI-Enhanced UX Design and Personalization
-- **Machine Learning User Personalization**: Use machine learning for personalized experiences including adaptive interfaces, recommendation systems, and dynamic content optimisation
-- **Natural Language Processing for Content**: Implement NLP for content optimisation including readability analysis, content personalization, and automated content generation
-- **Computer Vision User Behaviour Analysis**: Use computer vision for user analysis including facial expression recognition, gesture tracking, and visual attention analysis
-
-### Predictive UX and Intelligent Interfaces
-- **Predictive User Interface Design**: Implement predictive interfaces including anticipatory design, proactive assistance, and intelligent task automation
-- **Adaptive and Context-Aware Experiences**: Create adaptive experiences including context-sensitive interfaces, environment-aware design, and situational optimisation
-- **Voice and Conversational AI Integration**: Integrate conversational interfaces including voice UI optimisation, natural language interaction, and multimodal experience design
-
-### Immersive and Future Interface Technologies
-- **Augmented Reality Experience Design**: Create AR experiences including spatial interface design, gesture interaction, and mixed reality optimisation
-- **Brain-Computer Interface Design**: Explore BCI interfaces including thought-based interaction, neural interface design, and cognitive load optimisation
-- **Haptic and Sensory Experience Design**: Implement haptic design including tactile feedback, sensory integration, and multisensory experience optimisation
-
-The User Experience Design Brainstorming Skill represents fundamental capability for creating meaningful human-computer interactions that drive user satisfaction and business success. Through systematic application of user-centred design methodologies and innovative interface solutions, this skill enables exceptional user experiences whilst building competitive advantage and sustainable user engagement.
+`user-interface-design.md` · `user-research.md` · `customer-experience.md` · `design-thinking.md` · `digital-services-act.md`

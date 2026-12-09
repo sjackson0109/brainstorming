@@ -1,153 +1,105 @@
-﻿# Cybersecurity Brainstorming Skill
+# Cybersecurity Strategy and Programme Design
 
-## Purpose
+> **Load when:** shaping an organisation's overall cyber security strategy or programme, choosing a governing framework (NIST CSF 2.0, ISO/IEC 27001, NCSC CAF, Cyber Essentials), prioritising investment by risk, reporting cyber risk to a board, or working out which specialist security topic a request belongs to.
+> **Not for:** any specialist topic in the routing table below: load that file instead, or alongside this one when the strategy context matters. Enterprise risk methods in general (→ `risk-management-frameworks.md`); board structures in general (→ `governance-frameworks.md`).
+> **Boundary:** a thinking aid, not legal or certification advice. Regulatory deadlines and standard editions change; flag date-sensitive facts and tell the user to confirm with counsel, their regulator or certification body.
 
-The Cybersecurity Brainstorming Skill specialises in comprehensive security strategy development, threat landscape analysis, and resilient security architecture design. This skill empowers strategic thinking through systematic security risk assessment, threat modeling, and the development of robust cybersecurity frameworks that protect organisational assets while enabling business objectives.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time; the first answer often routes to a sibling file.
 
-### Threat Intelligence and Risk Assessment Framework
-- **Advanced Threat Landscape Analysis**: Systematically analyse current and emerging cybersecurity threats including nation-state attacks, cybercrime, and insider threats
-- **Risk-Based Security Strategy**: Develop security strategies that balance risk exposure with business requirements and resource constraints
-- **Vulnerability Assessment and Management**: Create comprehensive vulnerability identification, prioritisation, and remediation frameworks
+1. **What are you trying to do?** Set strategy, meet a specific obligation, test defences, run or improve operations, or respond to an incident. Use the routing table.
+2. **What must not fail?** Crown-jewel services and data, and the impact of losing confidentiality, integrity or availability of each.
+3. **Who would attack you, and why?** Ransomware crews, fraudsters, state actors, insiders, hacktivists, or opportunistic scanning. This sets the bar, not "all threats".
+4. **What are you obliged to do?** Sector and geography: NIS2, DORA, UK NIS / CAF, GDPR, PCI DSS v4.0.1, CMMC, SEC disclosure, customer contracts, cyber insurance terms.
+5. **Where are you now?** Last assessment, recent incidents and near-misses, audit findings, team size and budget.
+6. **Who is the audience?** Board, executive, regulator, customers or the security team itself.
 
-### Security Architecture and Defense Strategy
-- **Zero Trust Security Design**: Implement comprehensive Zero Trust security architectures that assume no implicit trust and verify everything
-- **Defense in Depth Strategy**: Design layered security controls spanning network, endpoint, application, and data protection
-- **Incident Response and Recovery Planning**: Develop comprehensive incident response capabilities including detection, containment, eradication, and recovery
+## Frameworks and tools
 
-### Security Governance and Compliance Framework
-- **Security Policy and Governance**: Create comprehensive security governance frameworks aligned with industry standards and regulatory requirements
-- **Compliance Integration**: Integrate cybersecurity requirements with regulatory compliance including GDPR, CCPA, HIPAA, and industry-specific regulations
-- **Security Awareness and Training**: Design organisation-wide security awareness and training programs building security culture
+### Routing table (load the specialist file)
+| If the request is about… | Load |
+|---|---|
+| Control baseline and prioritised safeguards | `cis-controls.md` |
+| ISO/IEC 27001 and other ISO management systems | `iso-standards-compliance.md` |
+| NIST CSF 2.0 profiles, SP 800-53, SP 800-171, RMF | `nist-cybersecurity-frameworks.md` |
+| US defence supply chain (CMMC, CUI) | `cmmc-cybersecurity.md` |
+| US federal cloud (FedRAMP, GovRAMP) | `fedramp-authorisation.md` |
+| Product evaluation (Common Criteria, EUCC) | `common-criteria.md` |
+| EU financial-sector ICT resilience and TLPT | `dora-resilience.md` |
+| EU NIS2 scope, security measures and incident reporting | `nis2-directive.md` |
+| EU Cyber Resilience Act (making products with digital elements) | `cyber-resilience-act.md` |
+| SOC 2 / SOC 1 attestation reports | `soc2-attestation.md` |
+| Personal data protection duties | `gdpr-compliance-frameworks.md` |
+| US health data (HIPAA) | `hipaa-compliance.md` |
+| Payment card security (PCI DSS) | `pci-dss.md` |
+| AI system obligations under EU law | `eu-ai-act-compliance.md` |
+| Enterprise risk methods, appetite, quantification | `risk-management-frameworks.md` |
+| Governance structures; IT governance; internal control | `governance-frameworks.md` · `cobit-governance.md` · `coso-framework.md` |
+| Compliance technology and regulatory change tooling | `regulatory-technology.md` |
+| Supplier and third-party risk | `vendor-management.md` |
+| Vulnerability and patch prioritisation | `vulnerability-management-strategy.md` |
+| SOC design and operations | `security-operations-center.md` |
+| Incident response planning and playbooks | `incident-response-strategy.md` |
+| Digital forensics and evidence | `digital-forensics-analysis.md` |
+| Threat intelligence | `threat-intelligence-operations.md` |
+| Threat hunting | `cyber-threat-hunting.md` |
+| Red team and threat-led testing | `red-team-operations-planning.md` |
+| Penetration testing: network, web, API, mobile, cloud, wireless | `network-penetration-testing.md` · `web-application-penetration-testing.md` · `api-security-testing.md` · `mobile-application-penetration-testing.md` · `cloud-penetration-testing.md` · `wireless-network-penetration-testing.md` |
+| People and premises testing | `social-engineering-assessment.md` · `physical-security-assessment.md` |
+| Secure software development | `secure-web-development.md` |
+| Business-level crisis handling | `crisis-management.md` |
 
-## Implementation Framework
+### Strategy canvases
+- **NIST CSF 2.0** (February 2024): six functions, **Govern, Identify, Protect, Detect, Respond, Recover**. Govern is new and covers context, risk strategy, roles, policy, oversight and supply-chain risk. Build a **current profile** and **target profile**, and use the four **tiers** (Partial, Risk Informed, Repeatable, Adaptive) to describe rigour, not as a score to maximise.
+- **ISO/IEC 27001:2022** (plus Amendment 1:2024 on climate change): a certifiable ISMS. Clauses 4–10 are the management system; Annex A lists 93 controls in four themes (organisational, people, physical, technological). The transition from the 2013 edition has ended, so 2013 certificates are no longer valid.
+- **NCSC Cyber Assessment Framework v4.0** (August 2025): four objectives, 14 principles, 41 contributing outcomes; used by UK NIS regulators and increasingly beyond. v4.0 strengthened coverage of threat-actor methods, monitoring and threat hunting, and AI-related risk. Record the CAF version and profile used.
+- **Cyber Essentials** (UK, NCSC/IASME): five technical controls (firewalls, secure configuration, security update management, user access control, malware protection). Requirements v3.3 with the "Danzell" question set apply to assessments from late April 2026, with stricter MFA and auto-fail conditions. Cyber Essentials Plus adds independent technical verification. Often the right first step for SMEs and a supply-chain requirement in UK public contracts.
+- **Zero trust:** NIST SP 800-207 tenets and the CISA Zero Trust Maturity Model v2.0 (identity, devices, networks, applications and workloads, data). Treat it as a direction for architecture, not a product.
 
-### Cybersecurity Strategy Development Process
+### Risk-based prioritisation
+1. List crown-jewel services; for each, the top threat scenarios (actor + method + impact).
+2. Score likelihood and impact on the organisation's existing risk scale; quantify the top few with **FAIR** (Open FAIR) where a monetary range will change a decision.
+3. Map current controls to CSF 2.0 categories or CIS Controls v8.1 safeguards; mark gaps that sit on the path of a top scenario.
+4. Prioritise by risk reduction per unit of cost and effort; identity, backups and patching of internet-facing systems usually rank high.
+5. Record accepted risks with an owner and review date.
 
-**Phase 1: Security Assessment and Baseline (90 minutes)**
-- Conduct comprehensive security posture assessment including technical, operational, and governance evaluation
-- Perform threat modeling and risk assessment specific to organisational context and industry threat landscape
-- Evaluate current security controls and capabilities against industry standards and best practices
-- Assess regulatory and compliance requirements affecting cybersecurity strategy
+### Regulatory clocks to check (verify before advising)
+- **NIS2:** early warning within 24 hours, incident notification within 72 hours, final report within one month; national transposition varies.
+- **EU Cyber Resilience Act:** manufacturers' reporting of actively exploited vulnerabilities and severe incidents applies from 11 September 2026; most other obligations from December 2027.
+- **US SEC Form 8-K Item 1.05:** material cybersecurity incidents disclosed within four business days of determining materiality.
+- **UK Cyber Security and Resilience Bill:** still before Parliament at last check (late 2026); check current status and commencement.
 
-**Phase 2: Security Strategy Design and Planning (120 minutes)**
-- Design comprehensive security architecture incorporating prevention, detection, response, and recovery capabilities
-- Develop security control frameworks addressing identified risks and compliance requirements
-- Create security implementation roadmap with phased approach and resource allocation
-- Design security metrics and monitoring frameworks for ongoing security posture management
+### Board reporting
+Use the UK **Cyber Governance Code of Practice** (DSIT/NCSC, April 2025) as the checklist of board responsibilities: risk management, strategy, people, incident planning and response, and assurance and oversight. Report in business terms: crown-jewel exposure, top risks against appetite, trend of a few outcome metrics (e.g. time to patch internet-facing critical vulnerabilities, MFA coverage, backup restore tests passed, time to detect in exercises), major incidents and decisions needed.
 
-**Phase 3: Implementation and Continuous Improvement (90 minutes)**
-- Implement security controls and capabilities according to strategic plan and risk priorities
-- Establish security operations including monitoring, incident response, and threat hunting capabilities
-- Create security awareness and training programmes for building organisational security culture
-- Implement continuous improvement processes based on threat evolution and lessons learned
+## Idea-generation moves
 
-### Cybersecurity Application Domains
+- **"Govern first."** Ask who owns cyber risk, what the appetite is and how the board oversees it before choosing tools.
+- **"Three scenarios, not three hundred controls."** Build the strategy around the few scenarios that would really hurt, then test each control against them.
+- **"Profile the gap."** Current vs target CSF 2.0 profile per function; the largest gaps on critical services become the roadmap.
+- **"Prove recovery."** Ask when a full restore of a critical service was last tested from isolated backups.
+- **"Follow the identities."** Map privileged, service and third-party identities across on-premises, cloud and SaaS; that map usually finds the biggest risks.
+- **"One framework to run, others to map."** Choose a primary framework for operating the programme and map obligations onto it, rather than running several in parallel.
 
-**Network and Infrastructure Security**
-- **Network Segmentation and Protection**: Design network architectures that limit attack propagation and protect critical assets
-- **Cloud Security Strategy**: Implement security frameworks for cloud adoption including public, private, and hybrid cloud environments
-- **Endpoint Security Management**: Deploy comprehensive endpoint protection including endpoint detection and response (EDR) and device management
+## Challenge and pitfalls
 
-**Application and Data Security**
-- **Application Security Integration**: Integrate security into software development lifecycle (DevSecOps) and application architecture
-- **Data Protection and Privacy**: Implement comprehensive data protection including encryption, access control, and privacy compliance
-- **Identity and Access Management**: Design robust identity and access management including multi-factor authentication and privileged access management
+- **Tool-first strategy.** Buying platforms before deciding outcomes and owners leads to unused capability.
+- **Activity metrics.** Counting blocked attacks or training completions says little about risk; prefer outcome and coverage measures.
+- **Compliance as security.** Certification scope can exclude the systems that matter; check what the certificate actually covers.
+- **Ignoring SaaS, identity and suppliers.** Many breaches start with stolen credentials, misconfigured SaaS or a supplier.
+- **Untested recovery.** Backups that have never been restored, or that ransomware can reach, are not a control.
+- **Stale facts.** Standards, question sets and reporting rules change; date every claim in a strategy document.
+- **Red-team question:** "If a capable attacker had our network diagram and our last audit report, which gap would they use first, and would we notice?"
 
-**Security Operations and Incident Management**
-- **Security Operations Centre (SOC)**: Design and operate security operations centres for 24/7 security monitoring and incident response
-- **Threat Hunting and Intelligence**: Implement proactive threat hunting and threat intelligence integration for advanced threat detection
-- **Business Continuity and Disaster Recovery**: Create comprehensive business continuity and disaster recovery capabilities for security incidents
+## Output shapes
 
-## Industry Applications
+- **Strategy on a page:** mission, crown jewels, top threat scenarios, risk appetite, 3–5 strategic objectives, roadmap, metrics.
+- **CSF 2.0 profile table:** function · category · current tier/state · target · gap · owner · initiative.
+- **Risk-ranked roadmap:** initiative · scenario addressed · risk reduction · cost · quarter.
+- **Board report:** top risks vs appetite, key metrics with trend, incidents, regulatory changes, decisions required.
+- **Obligations register:** law or standard · applies? · key duties · deadline or clock · owner · evidence.
 
-### Financial Services
-- **Banking Cybersecurity Strategy**: Implement comprehensive cybersecurity frameworks addressing financial services regulatory requirements and threat landscape
-- **Payment System Security**: Design security for payment processing systems including PCI DSS compliance and fraud prevention
-- **Investment and Trading Security**: Implement security controls for trading systems and investment management platforms
+## Related references
 
-### Healthcare Sector
-- **Healthcare Information Security**: Design security frameworks for electronic health records and healthcare information systems
-- **Medical Device Security**: Implement security controls for connected medical devices and IoT healthcare technology
-- **Research Data Protection**: Create security frameworks for medical research data protection and intellectual property security
-
-### Critical Infrastructure
-- **Industrial Control System Security**: Implement cybersecurity for SCADA systems and operational technology environments
-- **Smart Grid Cybersecurity**: Design security frameworks for modern electrical grid infrastructure and smart energy systems
-- **Transportation Security**: Implement cybersecurity for transportation systems including autonomous vehicles and intelligent transportation
-
-### Technology Sector
-- **Software Development Security**: Integrate security into software development processes and technology product development
-- **Cloud Service Provider Security**: Implement comprehensive security frameworks for cloud service provision and customer data protection
-- **Technology Supply Chain Security**: Design security frameworks addressing technology supply chain risks and vendor security management
-
-## Technology Integration
-
-### Security Technology Stack Integration
-- **Security Information and Event Management (SIEM)**: Implement comprehensive security monitoring and analysis platforms
-- **Extended Detection and Response (XDR)**: Deploy integrated security platforms providing comprehensive threat detection and response
-- **Security Orchestration and Automated Response (SOAR)**: Implement security automation and orchestration for efficient incident response
-
-### Artificial Intelligence and Machine Learning Security
-- **AI-Powered Threat Detection**: Use machine learning for advanced threat detection and anomaly identification
-- **Behavioral Analytics**: Implement user and entity behavioral analytics (UEBA) for detecting insider threats and advanced attacks
-- **Automated Security Analysis**: Use AI for automated security log analysis and incident triage
-
-### Cloud and Infrastructure Security Tools
-- **Cloud Security Posture Management (CSPM)**: Implement tools for monitoring and managing cloud security configurations and compliance
-- **Infrastructure as Code Security**: Integrate security into infrastructure as code practices and development workflows
-- **Container and Kubernetes Security**: Implement security frameworks for containerised applications and orchestration platforms
-
-## Performance Measurement
-
-### Security Posture and Effectiveness Metrics
-- **Security Control Effectiveness**: Measure effectiveness of security controls in preventing, detecting, and responding to threats
-- **Threat Detection and Response Time**: Track mean time to detection (MTTD) and mean time to response (MTTR) for security incidents
-- **Vulnerability Management Efficiency**: Measure effectiveness in identifying, prioritising, and remediating security vulnerabilities
-
-### Compliance and Governance Assessment
-- **Regulatory Compliance Achievement**: Track achievement and maintenance of required regulatory compliance standards
-- **Security Policy Adherence**: Monitor adherence to security policies and procedures across the organisation
-- **Security Awareness and Training Effectiveness**: Measure improvement in security awareness and behaviour change through training programs
-
-### Business Impact and Risk Reduction
-- **Cyber Risk Reduction**: Quantify reduction in cybersecurity risk exposure through implemented security measures
-- **Security Investment Return**: Measure return on investment for cybersecurity spending and security capability development
-- **Business Continuity Success**: Assess maintenance of business operations during cybersecurity incidents and recovery effectiveness
-
-## Success Factors
-
-### Executive Leadership and Governance
-- **Board and Executive Engagement**: Ensure strong board and executive leadership commitment to cybersecurity as business priority
-- **Risk-Based Resource Allocation**: Allocate cybersecurity resources based on risk assessment and business impact analysis
-- **Cross-functional Security Integration**: Integrate cybersecurity considerations into all business processes and strategic decisions
-
-### Security Culture and Awareness
-- **Organisation-wide Security Culture**: Foster culture where cybersecurity is seen as shared responsibility across all employees
-- **Continuous Security Training**: Implement ongoing security training and awareness programmes keeping pace with evolving threats
-- **Security Champion Networks**: Establish security champions across different business functions to support security culture development
-
-### Threat Intelligence and Adaptation
-- **Current Threat Intelligence**: Maintain current awareness of threat landscape evolution and emerging attack techniques
-- **Adaptive Security Strategy**: Regularly update security strategies based on threat intelligence and emerging security technologies
-- **Industry Collaboration**: Participate in industry security collaboration and information sharing for enhanced threat intelligence
-
-## Advanced Features
-
-### Predictive Security Analytics
-- **Threat Prediction and Modeling**: Use predictive analytics for anticipating likely attack vectors and threat scenarios
-- **Risk Scenario Planning**: Create comprehensive security scenario planning for different threat and risk scenarios
-- **Security Investment Optimisation**: Use analytics for optimising security investment allocation based on risk and threat predictions
-
-### Automated Security Operations
-- **Security Process Automation**: Implement comprehensive automation for security monitoring, analysis, and incident response
-- **AI-Driven Security Decision Making**: Use artificial intelligence for automated security decision making and response optimisation
-- **Self-Healing Security Systems**: Create security systems that automatically adapt and respond to threats without human intervention
-
-### Integrated Business-Security Strategy
-- **Business-Aligned Security Strategy**: Ensure cybersecurity strategy directly supports and enables business objectives and growth
-- **Security-Enabled Innovation**: Use security capabilities to enable innovation and competitive advantage rather than constraining business
-- **Customer-Facing Security Value**: Create security capabilities that provide direct value to customers and enhance market positioning
-
-The Cybersecurity Brainstorming Skill represents critical capability for modern organisations, enabling comprehensive protection of digital assets and capabilities while supporting business objectives and stakeholder trust. Through systematic application of security frameworks and advanced threat management, this skill ensures organisational resilience in the face of evolving cybersecurity challenges.
+`cis-controls.md` · `iso-standards-compliance.md` · `risk-management-frameworks.md` · `incident-response-strategy.md` · `security-operations-center.md` · `soc2-attestation.md`

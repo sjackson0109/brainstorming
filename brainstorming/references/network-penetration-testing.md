@@ -1,90 +1,90 @@
-# Network Penetration Testing Brainstorming Skill
+# Network Penetration Testing
 
-## Purpose
+> **Load when:** planning, scoping, running or reviewing an authorised external or internal infrastructure test: perimeter exposure, internal and assumed-breach testing, Active Directory and identity attack paths, segmentation testing (including PCI DSS), or choosing a methodology or UK assurance scheme.
+> **Not for:** Wi-Fi and radio (→ `wireless-network-penetration-testing.md`); cloud control planes and IAM (→ `cloud-penetration-testing.md`); objective-led, intelligence-led adversary emulation (→ `red-team-operations-planning.md`); web apps (→ `web-application-penetration-testing.md`); designing networks (→ `technical-networking.md`); prioritising scanner output (→ `vulnerability-management-strategy.md`).
+> **Boundary:** authorised testing only. Confirm written authorisation, scope and rules of engagement first. Unauthorised access is an offence under the UK Computer Misuse Act 1990 and the US CFAA; hosted, colocated, MSP-managed and cloud assets need the owner's or provider's permission. Stay at technique-class and test-objective level: no exploit code, attack command sequences or evasion recipes.
 
-The Network Penetration Testing Brainstorming Skill specialises in comprehensive offensive security assessment strategy for internal network infrastructures. This skill empowers strategic thinking through systematic network vulnerability discovery, lateral movement analysis, and comprehensive security testing methodologies for complex enterprise network environments.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time and skip any already answered.
 
-### Network Security Assessment Framework
-- **Internal Network Reconnaissance**: Strategic enumeration of network infrastructure including host discovery, service identification, and network topology mapping
-- **Protocol-Level Attack Analysis**: Comprehensive assessment of network protocol vulnerabilities including SMB, LDAP, DNS, and authentication protocol weaknesses
-- **Network Segmentation Testing**: Analysis of network isolation controls, VLAN security, and perimeter defence effectiveness
+1. **Who has authorised it, and what is in scope?** Signed authorisation from the asset owner, IP ranges and domains, third-party-hosted ranges (need their consent), exclusions (fragile OT, medical, telephony), testing windows, deconfliction contact with the SOC/MSSP.
+2. **External, internal or both? What starting position?** Internet-facing perimeter; internal unauthenticated (plugged into a port); assumed breach (standard domain user on a build laptop or VDI); or a specific segment.
+3. **What is the objective?** Broad vulnerability coverage, a crown-jewel goal (domain admin is a means, not an end: e.g. reach payment systems or OT), segmentation validation, or a compliance test.
+4. **What must not break?** Lockout thresholds, legacy or OT hosts sensitive to scanning, production change freezes. Are credential-capture and relay tests allowed?
+5. **Is detection being measured?** If yes, agree how findings on SOC visibility will be reported; if no, tell the SOC so alerts are deconflicted, not suppressed.
+6. **What scheme or regulator applies?** PCI DSS v4.0.1, UK public sector (CHECK), financial sector (CBEST, TIBER, DORA TLPT go to `red-team-operations-planning.md`).
 
-### Active Directory and Domain Security Testing
-- **Domain Controller Assessment**: Systematic analysis of Active Directory security including domain enumeration, privilege escalation, and credential harvesting
-- **Kerberos Security Testing**: Assessment of Kerberoasting, ASP-REP roasting, and Golden/Silver ticket attack vectors
-- **Group Policy and Domain Trust Analysis**: Evaluation of domain trust relationships, group policy misconfigurations, and cross-domain attack vectors
+## Frameworks and tools
 
-### Network Infrastructure Penetration
-- **Lateral Movement Strategy**: Strategic analysis of network pivot opportunities, credential reuse, and privilege escalation paths
-- **Network Service Exploitation**: Comprehensive testing of network services including file shares, database servers, and administrative interfaces
-- **Man-in-the-Middle Attack Assessment**: Analysis of network traffic interception opportunities and protocol downgrade attacks
+### Methodology anchors
+- **PTES** (Penetration Testing Execution Standard): pre-engagement, intelligence gathering, threat modelling, vulnerability analysis, exploitation, post-exploitation, reporting. Use for structure and ROE.
+- **NIST SP 800-115** (2008, still the current edition): planning, discovery, attack, reporting; useful for US public-sector and audit audiences.
+- **OSSTMM** where a client wants its operational-security metrics.
+- **MITRE ATT&CK (Enterprise):** map each demonstrated step so defenders can test detections against it.
 
-## Implementation Framework
+### UK assurance schemes (verify current rules on ncsc.gov.uk and crest-approved.org)
+- **CHECK** (NCSC): approved companies testing public-sector and CNI systems. Since 2025 CHECK Team Leaders need a UK Cyber Security Council professional title (Principal or Chartered, Security Testing); Team Members needed the Practitioner title by 31 March 2026. Non-public-sector buyers do not need CHECK.
+- **CREST:** company accreditation for penetration testing; individual CPSA, CRT and CCT (Infrastructure, Application) qualifications. CREST STAR underpins CBEST.
 
-### Phase 1: Network Discovery and Enumeration (70 minutes)
-- Conduct comprehensive network scanning and host discovery using multiple reconnaissance techniques
-- Perform service enumeration and banner grabbing to identify vulnerable network services and applications
-- Map network topology and trust relationships to understand attack surface and pivot opportunities
+### External versus internal coverage
 
-### Phase 2: Protocol and Service Exploitation (80 minutes)
-- Execute systematic exploitation attempts against discovered network services and protocols
-- Perform credential harvesting and authentication attacks including password spraying and hash cracking
-- Test SMB, RDP, SSH, and other remote access protocols for authentication bypass and exploitation opportunities
+| Position | Test objectives |
+|---|---|
+| External | Asset discovery (forgotten ranges, subdomains, certificate transparency); exposed management (RDP, SSH, VPN and firewall admin portals); edge-device vulnerabilities on CISA KEV; mail and DNS configuration; password-spraying exposure on SSO/VPN within lockout policy |
+| Internal unauthenticated | Name-resolution poisoning exposure (LLMNR, NBT-NS, mDNS, WPAD); IPv6 DHCP/router-advertisement trust; null/guest sessions; default credentials on printers, BMCs (iDRAC, iLO), switches; unpatched services |
+| Assumed breach | AD attack-path analysis; credential exposure in shares and scripts; local admin reuse; privilege escalation on endpoints; lateral movement routes; access to crown-jewel segments |
 
-### Phase 3: Lateral Movement and Persistence Analysis (90 minutes)
-- Develop strategic lateral movement plans using discovered credentials and network access
-- Test privilege escalation opportunities across compromised systems and network segments
-- Analyse persistence mechanisms and assess long-term access maintenance capabilities
+### Active Directory exposure classes (map to ATT&CK)
 
-## Key Techniques and Methodologies
+| Class | What to assess | ATT&CK | Primary fix |
+|---|---|---|---|
+| Kerberoasting | Service accounts with SPNs and crackable passwords | T1558.003 | gMSA, long random passwords, AES-only |
+| AS-REP roasting | Accounts with Kerberos pre-authentication disabled | T1558.004 | Re-enable pre-auth; review exceptions |
+| AD CS misconfiguration (ESC1–ESC16) | Template, CA, enrolment-endpoint and certificate-mapping weaknesses; ESC15 (CVE-2024-49019) and ESC16 (CA-level security extension disabled) mean template-only audits are not enough | T1649 | Template hardening, disable web enrolment over HTTP, strong certificate mapping, patch CAs; treat CAs as Tier 0 |
+| NTLM relay and authentication coercion | SMB/LDAP signing and channel binding, coercible services (print spooler, EFS RPC), relay to AD CS web enrolment | T1557.001, T1187 | Enforce SMB signing and LDAP signing/channel binding; EPA on HTTP; reduce NTLM |
+| Delegation abuse | Unconstrained, constrained and resource-based constrained delegation | T1558 | Remove unconstrained delegation; mark privileged accounts sensitive; Protected Users |
+| ACL and group abuse | Dangerous rights (GenericAll, WriteDACL, AddMember) on privileged objects | T1098 | Attack-path review with BloodHound; tiered administration |
+| Credential exposure | GPP passwords, scripts on SYSVOL, LAPS readers, cached admin credentials | T1552 | Windows LAPS, clean SYSVOL, restrict LAPS read rights |
+| Ticket forgery risk | krbtgt and service key hygiene (Golden/Silver ticket exposure) | T1558.001/.002 | krbtgt rotation, Tier 0 isolation, monitoring |
 
-### Network Reconnaissance Strategies
-- **Passive Network Analysis**: Strategic gathering of network information through DNS enumeration, OSINT, and traffic analysis
-- **Active Network Scanning**: Systematic port scanning, service enumeration, and vulnerability identification across network ranges
-- **Stealth and Evasion Techniques**: Low-profile scanning and enumeration methods to avoid detection by security monitoring systems
+Defaults are shifting: Microsoft states Windows 11 24H2 requires SMB signing by default, Server 2025 enables LDAP channel binding support by default and removes NTLMv1. Mixed estates keep the old exposure; check per host.
 
-### Credential and Authentication Testing
-- **Password Attack Strategies**: Dictionary attacks, brute force attacks, and credential stuffing against network authentication systems
-- **Hash Extraction and Cracking**: Strategic harvesting of password hashes from compromised systems and offline cracking techniques
-- **Kerberos Attack Vectors**: Comprehensive testing of Kerberos authentication including ticket-based attacks and delegation abuse
+### Segmentation testing, including PCI DSS v4.0.1 req. 11.4
+- **11.4.1–11.4.4:** documented methodology (industry-accepted, covering CDE perimeter, critical systems, network and application layers), internal and external tests at least every 12 months and after significant change, remediation and retest.
+- **11.4.5:** where segmentation reduces scope, test segmentation controls at least every 12 months and after changes, covering every segmentation method in use.
+- **11.4.6 (service providers):** segmentation tests at least every six months and after changes.
+- **Method:** from each out-of-scope segment, attempt to reach every CDE host and port (TCP and UDP) and vice versa; record "should be blocked / was blocked". Include cloud security groups, VPN pools, jump hosts and management networks.
 
-### Network Exploitation and Pivoting
-- **SMB and CIFS Exploitation**: Comprehensive testing of Windows file sharing protocols for null sessions, share enumeration, and relay attacks
-- **LDAP Injection and Enumeration**: Strategic analysis of directory services for information disclosure and authentication bypass
-- **Network Protocol Manipulation**: LLMNR/NBT-NS poisoning, ARP spoofing, and other network-level attack techniques
+### Tooling to suggest (choose by context, never list them all)
+Nmap or Masscan (discovery); Nessus, Qualys or OpenVAS (vulnerability scanning); BloodHound CE or PingCastle (AD attack paths and hygiene); Certipy or Certify (AD CS auditing); NetExec and Impacket (authenticated enumeration); Responder (poisoning exposure, only where ROE allows); testssl.sh.
 
-## Industry Applications
+## Idea-generation moves
 
-### Enterprise Network Security Assessment
-- **Corporate Network Penetration**: Comprehensive security testing of enterprise networks including segmented environments and remote access infrastructure
-- **Data Centre Security Assessment**: Testing of server farm security, virtualisation infrastructure, and backend network services
-- **Cloud-Hybrid Network Testing**: Assessment of hybrid cloud environments including VPN connections and cloud integration security
+- **"Graph it, then cut it."** Draw the shortest paths from a standard user to Tier 0 and to crown jewels; each edge is a finding and each cut is a remediation.
+- **"Assume the phish worked."** Start the internal test as a domain user to spend time on paths, not on initial access.
+- **"Who can enrol?"** Review every AD CS template and CA setting as a first-class attack surface.
+- **"Test the segmentation from both sides."** Out-of-scope to CDE, and CDE outbound to the internet and management networks.
+- **"What would the SOC see?"** For each demonstrated step, note whether an alert fired; feed gaps to detection engineering.
+- **"Edge first."** Internet-facing VPNs and firewalls are a leading initial-access route; check versions against KEV before anything clever.
 
-### Critical Infrastructure Testing
-- **Industrial Control System (ICS) Network Testing**: Specialized assessment of operational technology networks with safety-first approaches
-- **Financial Services Network Security**: Testing of high-security financial networks with compliance considerations and minimal disruption
-- **Healthcare Network Assessment**: Patient data protection focused testing with HIPAA compliance and operational continuity requirements
+## Challenge and pitfalls
 
-### Remote and Distributed Network Testing
-- **Multi-Site Network Assessment**: Testing of WAN connections, site-to-site VPNs, and distributed network security controls
-- **Remote Work Infrastructure Testing**: Assessment of VPN security, remote access controls, and endpoint security in distributed environments
-- **Branch Office Security**: Testing of smaller remote locations and their security integration with corporate headquarters
+- **Scan-and-dump reports.** Hundreds of medium findings with no attack path hide the three issues that matter.
+- **Domain admin as the trophy.** Report business impact (payroll, CDE, OT) and the controls that would have stopped the path.
+- **Lockouts and outages.** Spraying beyond policy, aggressive scans against OT, or relay tests breaking services. Agree throttles and exclusions.
+- **Ignoring AD CS and identity hybrids.** Entra Connect sync servers and CAs are Tier 0; tests that skip them miss modern paths.
+- **Credential handling.** Captured hashes and passwords are sensitive data: encrypt, limit, and destroy at close.
+- **Red-team question:** "If a contractor laptop joined the guest VLAN today, how many hops to the system the board worries about most?"
 
-## Success Metrics and Validation
+## Output shapes
 
-### Network Compromise Effectiveness
-- **Network Access Achievement**: Successful demonstration of network penetration from external or simulated insider attack positions
-- **Credential Harvesting Success**: Effective extraction and utilization of network credentials for authorized testing purposes
-- **Lateral Movement Demonstration**: Successful progression through network segments demonstrating security control bypass capabilities
+- **Rules of engagement:** authorisation, ranges, exclusions, start positions, windows, credential-handling and stop conditions, deconfliction contacts.
+- **Attack-path diagram (Mermaid):** start position → steps (with ATT&CK IDs) → objective, with the control that breaks each edge.
+- **Findings table:** ID, title, affected hosts, CVSS v4.0 and business priority, ATT&CK mapping, evidence summary, fix, retest status.
+- **Segmentation matrix:** source segment × destination segment/port → expected versus observed.
+- **AD hardening roadmap:** quick wins (LLMNR off, signing, LAPS), medium (AD CS remediation, delegation clean-up), structural (tiering, PAWs).
 
-### Infrastructure Security Assessment
-- **Network Segmentation Validation**: Testing effectiveness of network isolation controls and access restrictions between network segments
-- **Privilege Escalation Assessment**: Identification of paths from limited network access to administrative privilege levels
-- **Persistence and Stealth Evaluation**: Assessment of long-term access maintenance capabilities while avoiding security monitoring detection
+## Related references
 
-### Business Impact and Remediation
-- **Critical Asset Access**: Demonstration of unauthorized access to high-value network resources and sensitive system components
-- **Business Process Impact Assessment**: Understanding of potential business disruption from identified network security vulnerabilities
-- **Remediation Priority Guidance**: Strategic recommendations for addressing network security vulnerabilities based on business risk and implementation feasibility
+`wireless-network-penetration-testing.md` · `cloud-penetration-testing.md` · `red-team-operations-planning.md` · `vulnerability-management-strategy.md` · `technical-networking.md`

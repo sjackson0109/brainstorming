@@ -1,153 +1,99 @@
-﻿# Scenario Modelling Brainstorming Skill
+# Scenario Modelling
 
-## Purpose
+> **Load when:** building and using scenarios to test a strategy, plan or portfolio: choosing a scenario method, constructing a scenario set, quantifying scenarios into model inputs, climate scenario analysis (NGFS, IFRS S2), robust decision-making, signposts, and scenario-based wargames.
+> **Not for:** horizon scanning, weak signals, trend-or-fad tests, Three Horizons and backcasting (→ `strategic-foresight.md`), point or probabilistic forecasts of a series (→ `forecasting-and-prediction-models.md`), financial stress, reverse stress and covenant tests (→ `financial-modelling-stress-testing.md`), enterprise risk registers (→ `risk-management-frameworks.md`).
+> **Boundary:** climate and sustainability disclosure rules are changing; date every rule cited and tell the user to confirm current requirements with their auditor or regulator.
 
-The Scenario Modelling Brainstorming Skill specialises in systematic development, analysis, and application of alternative future scenarios to support strategic planning, risk assessment, and decision-making under uncertainty. This skill empowers strategic thinking through scenario construction, probabilistic analysis, and the creation of robust planning frameworks that prepare organisations for multiple potential futures whilst enabling adaptive strategy development.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time; skip any already answered.
 
-### Scenario Construction and Development
-- **Scenario Framework Design**: Create comprehensive scenario frameworks including scenario types, development methodologies, and analytical structures
-- **Future State Visualisation**: Develop detailed future state scenarios including narrative development, quantitative projections, and multi-dimensional scenario characterisation
-- **Scenario Logic and Consistency**: Ensure scenario logical consistency including causal relationships, internal coherence, and plausible development pathways
+1. **Which decision or strategy will the scenarios test?** Scenarios without a decision become storytelling.
+2. **Is the uncertainty measurable or deep?** If history and data give usable ranges, forecast or simulate (→ `forecasting-and-prediction-models.md`). If experts disagree about how the system even works, use plausibility-based scenarios.
+3. **What horizon and scope?** A 2-year commercial plan, a 10-year capital investment or a 30-year climate pathway need different methods.
+4. **Does anyone need numbers?** A board, lender or disclosure (IFRS S2, UK SRS S2) may need quantified impacts; a leadership team reframing its thinking may not.
+5. **What is already assumed?** Find the official plan's implicit scenario; it is usually "the present, slightly better".
+6. **Who must believe the scenarios?** Involve them in building them, or they will be dismissed as "not our world".
 
-### Probabilistic Analysis and Quantification
-- **Scenario Probability Assessment**: Assign probability estimates including subjective probability assessment, expert judgment aggregation, and uncertainty quantification
-- **Monte Carlo Simulation and Modelling**: Implement Monte Carlo methods including random variable simulation, outcome distribution analysis, and sensitivity testing
-- **Decision Tree and Pathway Analysis**: Create decision tree models including branching scenario analysis, conditional probability assessment, and outcome optimisation
+## Frameworks and tools
 
-### Strategic Planning and Decision Support
-- **Scenario-Based Strategic Planning**: Integrate scenarios into strategic planning including multi-scenario strategy development, robust strategy design, and adaptive planning frameworks
-- **Risk Assessment and Stress Testing**: Use scenarios for risk assessment including stress testing, worst-case planning, and resilience evaluation
-- **Decision Analysis and Option Evaluation**: Support decision-making including scenario-based option evaluation, real options analysis, and adaptive decision frameworks
+### Scenarios versus forecasts
+| | Forecast | Scenario |
+|---|---|---|
+| Question | What is most likely? | What could plausibly happen, and are we ready? |
+| Uncertainty | Measurable, from data | Deep or structural |
+| Output | Point or interval with probability | Several distinct, internally consistent futures |
+| Judged by | Accuracy | Decision usefulness: did it change or strengthen the strategy? |
+Do not relabel high, base and low cases as "scenarios": they vary one number and share one story.
 
-## Implementation Framework
+### Method chooser
+| Need | Method | How |
+|---|---|---|
+| A few memorable, contrasting worlds for leaders | **Intuitive logics 2x2** (Wack at Shell, 1985; Schwartz, *The Art of the Long View*, 1991) | Focal question → driving forces → rank by impact and uncertainty → two independent critical uncertainties as axes → four narratives → implications → signposts. Full steps in `strategic-foresight.md`. |
+| Reframing a messy, contested situation with many stakeholders | **Oxford Scenario Planning Approach** (Ramírez and Wilkinson, *Strategic Reframing*, 2016) | Built for turbulent, uncertain, novel and ambiguous conditions. Scenarios are a learning device to challenge the current framing; judge by plausibility, not probability. Start from the user's "official future" and build scenarios that unsettle it. |
+| Many uncertain dimensions, need a systematic set | **Morphological analysis** (Zwicky; developed for policy by Ritchey) | List 4–7 dimensions, each with 2–4 states; remove inconsistent combinations with a cross-consistency matrix; choose 3–5 contrasting, consistent configurations. |
+| Events that make each other more or less likely | **Cross-impact analysis** (Gordon and Helmer, 1960s) | Matrix of "if A happens, how does B's likelihood change?"; use it to check the internal consistency of narratives. |
+| Many strategies tested against thousands of futures | **Robust Decision Making** (Lempert and colleagues, RAND; the wider Decision Making under Deep Uncertainty field) | Run the model across a large ensemble of plausible inputs, find the conditions where each strategy fails ("vulnerabilities"), then design adaptive strategies and signposts for those conditions. |
+| Testing against competitor or adversary moves | **Wargaming** | Teams play the firm, competitors, regulators and customers over rounds within a scenario (→ `challenge-red-team.md`, `game-theory-applications.md`). |
 
-### Scenario Modelling Development Process
+### Building a scenario set (any method)
+1. **Focal question and horizon:** "Should we build a second plant in Spain by 2030?"
+2. **Official future:** write down the assumptions the current plan relies on.
+3. **Driving forces:** collect from a scan (→ `strategic-foresight.md`); separate **predetermined elements** (ageing, contracted prices) from **critical uncertainties**.
+4. **Structure:** choose axes, morphological states or model ranges.
+5. **Narratives:** for each scenario, the causal path from today, what the world looks like at the horizon, winners and losers, and a vivid name. Each must be internally consistent.
+6. **Check the set:** distinct from each other, all plausible, at least one that challenges the official future, none a wish.
+7. **Wind-tunnel:** test each strategic option in each scenario: robust, needs a hedge, or fails.
+8. **Signposts:** decide what you will watch to see which world is emerging.
 
-**Phase 1: Scenario Framework and Context Analysis (120 minutes)**
-- Conduct contextual analysis and scope definition including key drivers identification, stakeholder perspectives, and uncertainty mapping
-- Design scenario framework including scenario categories, time horizons, and analytical dimensions
-- Identify driving forces and variables including key uncertainties, critical factors, and influential trends
-- Create scenario development methodology including construction process, validation criteria, and update mechanisms
+### Plausibility, not probability
+In intuitive logics and the Oxford approach, scenarios are deliberately **not** given probabilities: weighting them invites teams to plan for the "likely" one and ignore the rest. If a decision needs expected values (pricing, capital, provisioning), say so explicitly and switch to probabilistic methods: Monte Carlo over quantified drivers, or the probability-weighted scenarios used in IFRS 9 expected credit loss. Do not mix the two in one exercise without explaining why.
 
-**Phase 2: Scenario Construction and Quantitative Analysis (150 minutes)**
-- Develop comprehensive scenario narratives including storyline construction, causal chain development, and detailed scenario descriptions
-- Implement quantitative scenario modelling including variable relationships, mathematical models, and simulation development
-- Conduct probability assessment including expert elicitation, historical analysis, and uncertainty quantification
-- Create scenario analysis tools including sensitivity analysis, robustness testing, and scenario comparison frameworks
+### Quantifying scenarios
+1. Translate each narrative into **driver values over time**: market growth, price, cost inflation, carbon price, FX, rates.
+2. Keep drivers consistent within the scenario (high carbon price goes with faster electrification and higher capex).
+3. Run each through the same model (→ `financial-modelling-stress-testing.md`) and compare outputs side by side.
+4. Show which outputs differ most across scenarios; those are the strategic exposures.
+5. For exploratory modelling, sample widely across ranges (Monte Carlo or Latin hypercube) and look for the regions where the strategy fails, not just the average.
 
-**Phase 3: Application and Strategic Integration (90 minutes)**
-- Integrate scenarios into strategic planning including strategy development, option evaluation, and performance assessment
-- Develop decision support systems including scenario dashboards, decision trees, and recommendation engines
-- Create monitoring and updating systems including indicator tracking, scenario revision, and adaptive scenario management
-- Establish scenario communication including visualisation tools, stakeholder engagement, and scenario storytelling
+### Signposts and early-warning indicators
+For each scenario list 2–4 observable indicators, each with a **source, threshold and review cadence**, the **action** triggered when it is crossed, and an owner. Prefer leading indicators (policy consultations, cost curves, adoption data, competitor capex) over lagging ones. Review them on a fixed cycle, so the scenarios stay live.
 
-### Scenario Modelling Categories and Applications
+### Climate scenario analysis (dated: check current versions)
+- **NGFS scenarios** (Network for Greening the Financial System): long-term **Phase V** published November 2024, with scenarios grouped as orderly, disorderly, hot house world, and too little, too late. NGFS has flagged academic critique of the Phase V GDP damage estimates based on Kotz et al. (2024); other Phase V outputs are unaffected. Phase VI was announced for 2026; check ngfs.net for whether it has been released. NGFS also published short-term (five-year) scenarios in 2025.
+- **Other sets:** IPCC Shared Socioeconomic Pathways (SSPs) for physical and socio-economic context; IEA World Energy Outlook scenarios for energy-system transition.
+- **Disclosure:** **IFRS S2** requires climate-related scenario analysis to assess climate resilience, using an approach commensurate with the entity's circumstances (qualitative is acceptable where proportionate). The ISSB issued targeted amendments to IFRS S2 in December 2025. TCFD was disbanded in 2023, with monitoring passed to the IFRS Foundation. UK SRS S1 and S2 were published in February 2026 and are voluntary unless a regulator mandates them; the FCA has moved to apply them to listed issuers (check the current FCA rules and dates). EU companies in scope of the CSRD use ESRS E1, but scope and timing changed through the 2025–26 Omnibus simplification; confirm current status.
+- **How to run it:** choose at least one orderly (well below 2°C), one disorderly and one hot house scenario; map transition drivers (carbon price, technology, demand, policy) and physical drivers (acute and chronic hazards by site) to the business; quantify over short, medium and long horizons; state the assumptions and limits.
 
-**Economic and Market Scenarios**
-- **Macroeconomic Scenario Modelling**: Economic scenarios including GDP growth, inflation, interest rates, and economic cycle analysis
-- **Market and Industry Scenarios**: Industry scenarios including market growth, competitive dynamics, and sector transformation
-- **Financial Market Scenarios**: Financial scenarios including market volatility, asset price movements, and liquidity conditions
+## Idea-generation moves
 
-**Technology and Innovation Scenarios**
-- **Technology Development Scenarios**: Technology scenarios including innovation trajectories, adoption rates, and disruptive technology emergence
-- **Digital Transformation Scenarios**: Digital scenarios including digitalisation pace, technology integration, and platform evolution
-- **Research and Development Scenarios**: R&D scenarios including breakthrough timelines, research success rates, and innovation ecosystem development
+- **Kill the official future.** "Write the scenario in which our plan's main assumption is false by year three."
+- **The uncomfortable quadrant.** "Which scenario did we want to leave out? Build it properly."
+- **Swap the axes.** Try two other critical uncertainties and see whether the strategic implications change; if not, the first pair was not critical.
+- **Name it to remember it.** A vivid scenario name ("Cheap Electrons, Expensive Water") makes it usable in meetings.
+- **Robust, hedge, option.** For each option, ask what works in all scenarios, what protects against the worst one, and what cheap move keeps a door open.
+- **Play the competitor.** "In this scenario, what does our toughest rival do on day one?"
 
-**Environmental and Sustainability Scenarios**
-- **Climate Change and Environmental**: Climate scenarios including temperature changes, extreme weather events, and environmental degradation
-- **Energy and Resource Scenarios**: Energy scenarios including renewable energy adoption, resource availability, and energy transition pathways
-- **Sustainability and ESG Scenarios**: Sustainability scenarios including regulatory development, stakeholder expectations, and sustainable business models
+## Challenge and pitfalls
 
-## Industry Applications
+- **Challenge the premise:** "Is the uncertainty really deep, or are we avoiding a forecast we could make and be held to?"
+- **Base, upside, downside dressed as scenarios.** One story, three numbers; no reframing.
+- **Probable-future bias.** The team quietly treats one scenario as the plan, and the others as decoration.
+- **Inconsistent narratives.** Rapid growth with collapsing consumer confidence and no explanation; use a consistency matrix.
+- **Axes that are not independent** produce two near-identical quadrants.
+- **No decisions, no signposts.** If the strategy is unchanged and nobody watches indicators, the exercise was entertainment.
+- **Climate scenarios used as forecasts,** or a single orderly scenario used to claim resilience.
+- **Red-team question:** "Which scenario would make our largest investment of the last five years worthless, and what would we see 18 months before it happened?"
 
-### Financial Services and Investment
-- **Investment Strategy and Portfolio Management**: Investment scenarios including market conditions, asset performance, and portfolio optimisation
-- **Credit Risk and Loan Portfolio**: Credit scenarios including default rates, economic conditions, and portfolio stress testing
-- **Insurance and Actuarial Modelling**: Insurance scenarios including catastrophe modelling, mortality trends, and claims projections
+## Output shapes
 
-### Energy and Utilities
-- **Energy Market and Price Forecasting**: Energy scenarios including commodity prices, demand patterns, and market structure evolution
-- **Renewable Energy and Grid Planning**: Renewable scenarios including technology adoption, grid integration, and energy storage development
-- **Resource Exploration and Development**: Resource scenarios including reserve estimates, extraction costs, and exploration success rates
+- **Scenario matrix:** 2x2 or morphological table with named scenarios, key drivers and predetermined elements.
+- **Scenario narrative cards:** name, path from today, end state, winners and losers, key numbers.
+- **Driver table:** scenario × driver values by year, feeding the financial model.
+- **Wind-tunnel table:** strategic options × scenarios → robust, hedge, fail, with the required response.
+- **Signpost dashboard:** indicator, source, threshold, scenario it points to, action, owner, review date.
+- **Climate resilience summary:** scenarios used, horizons, transition and physical impacts, assumptions and limits.
 
-### Healthcare and Life Sciences
-- **Drug Development and Clinical Trials**: Pharmaceutical scenarios including development timelines, clinical success rates, and regulatory approvals
-- **Healthcare System and Policy**: Healthcare scenarios including policy changes, demographic trends, and healthcare delivery evolution
-- **Medical Technology and Innovation**: Medical technology scenarios including device adoption, treatment protocols, and healthcare technology integration
+## Related references
 
-### Technology and Software
-- **Product Development and Market Launch**: Technology scenarios including product success rates, market adoption, and competitive responses
-- **Infrastructure and Scalability Planning**: Infrastructure scenarios including growth patterns, capacity requirements, and technology evolution
-- **Cyber Security and Risk Assessment**: Security scenarios including threat evolution, vulnerability trends, and attack scenarios
-
-## Technology Integration
-
-### Advanced Modelling and Simulation Platforms
-- **Monte Carlo Simulation Software**: Use sophisticated simulation platforms including @RISK, Crystal Ball, and custom Monte Carlo implementations
-- **System Dynamics Modelling**: Implement system dynamics tools including Vensim, Stella, and AnyLogic for complex system modelling
-- **Agent-Based Modelling**: Use agent-based modelling platforms including NetLogo, AnyLogic, and MESA for emergent behaviour analysis
-
-### AI and Machine Learning for Scenario Generation
-- **Machine Learning Scenario Generation**: Use machine learning for scenario creation including pattern recognition, trend extrapolation, and scenario clustering
-- **Natural Language Processing for Narratives**: Implement NLP for scenario narrative analysis including text mining, sentiment analysis, and narrative consistency checking
-- **AI-Powered Probability Assessment**: Use artificial intelligence for probability estimation including expert system integration and automated probability updating
-
-### Data Integration and Analytics Platforms
-- **Big Data and Real-Time Analytics**: Integrate big data platforms for scenario inputs including real-time data feeds, historical analysis, and predictive analytics
-- **Cloud-Based Scenario Platforms**: Implement cloud-based modelling including scalable computing, collaborative modelling, and distributed scenario development
-- **Visualisation and Dashboard Tools**: Create scenario visualisation including interactive dashboards, scenario comparisons, and stakeholder communication tools
-
-## Performance Measurement
-
-### Scenario Quality and Accuracy Metrics
-- **Scenario Plausibility and Consistency**: Assess scenario quality including logical consistency, plausibility evaluation, and expert validation
-- **Predictive Accuracy and Calibration**: Track predictive performance including forecast accuracy, probability calibration, and scenario realisation rates
-- **Scenario Coverage and Completeness**: Measure scenario comprehensiveness including outcome space coverage and uncertainty representation
-
-### Decision-Making and Strategic Value
-- **Decision Quality Improvement**: Track decision improvement including strategy performance, risk reduction, and opportunity identification
-- **Strategic Planning Enhancement**: Measure strategic planning improvement including plan robustness, adaptation effectiveness, and contingency preparedness
-- **Risk Management Effectiveness**: Assess risk management improvement including stress test performance, resilience building, and crisis preparedness
-
-### Stakeholder Engagement and Understanding
-- **Stakeholder Comprehension and Buy-In**: Monitor stakeholder understanding including scenario comprehension, engagement levels, and strategic consensus
-- **Communication Effectiveness**: Track communication success including message clarity, stakeholder feedback, and decision support effectiveness
-- **Organisational Learning and Capabilities**: Measure capability development including scenario thinking skills, uncertainty management, and adaptive capacity
-
-## Success Factors
-
-### Rigorous Scenario Development Process
-- **Systematic Scenario Construction**: Use systematic approaches including structured methodologies, disciplined development processes, and quality control
-- **Multi-Perspective Scenario Development**: Include diverse perspectives including cross-functional input, external expert consultation, and stakeholder engagement
-- **Continuous Scenario Validation**: Continuously validate scenarios including expert review, empirical testing, and scenario updating
-
-### Strong Analytical and Technical Capabilities
-- **Advanced Analytical Skills**: Develop strong analytical capabilities including quantitative modelling, statistical analysis, and systems thinking
-- **Technology Integration and Tools**: Leverage appropriate technology including modelling software, simulation platforms, and analytical tools
-- **Data Quality and Management**: Ensure high-quality data including reliable data sources, quality control processes, and data governance
-
-### Strategic Integration and Application
-- **Strategic Planning Integration**: Integrate scenarios into strategic planning including decision-making processes, strategy development, and performance management
-- **Organisational Learning Culture**: Foster learning culture including uncertainty acceptance, adaptive thinking, and continuous improvement
-- **Effective Communication and Visualisation**: Communicate scenarios effectively including clear visualisation, compelling narratives, and actionable insights
-
-## Advanced Features
-
-### AI-Enhanced Scenario Intelligence and Generation
-- **Machine Learning Scenario Synthesis**: Use machine learning for scenario synthesis including automated scenario generation, pattern-based development, and intelligent scenario clustering
-- **Natural Language Scenario Narratives**: Implement advanced NLP for scenario narratives including automated storytelling, narrative consistency checking, and multi-language scenario development
-- **Computer Vision Environmental Scanning**: Use computer vision for environmental scanning including satellite imagery analysis, visual trend detection, and real-world scenario validation
-
-### Real-Time Adaptive Scenario Systems
-- **Dynamic Scenario Updating**: Create real-time scenario systems including automated updating, live probability adjustment, and adaptive scenario frameworks
-- **Continuous Environmental Monitoring**: Implement continuous monitoring including real-time signal detection, automatic scenario triggering, and dynamic model adjustment
-- **Self-Learning Scenario Models**: Develop self-improving scenarios including machine learning enhancement, automatic calibration, and evolving scenario intelligence
-
-### Integrated Scenario Ecosystems and Networks
-- **Cross-Industry Scenario Networks**: Create scenario sharing networks including industry collaboration, scenario database integration, and cross-sector learning
-- **Global Scenario Coordination**: Develop global scenario capabilities including international coordination, cross-border scenario development, and worldwide scenario monitoring
-- **Collaborative Intelligence Platforms**: Implement collaborative scenario platforms including crowdsourced scenario development, distributed expertise integration, and collective scenario intelligence
-
-The Scenario Modelling Brainstorming Skill represents critical capability for navigating uncertainty and preparing for alternative futures. Through systematic application of scenario development and analysis methodologies, this skill enables robust strategic planning whilst building organisational resilience and adaptive capacity for sustained success across multiple potential futures.
+`strategic-foresight.md` · `financial-modelling-stress-testing.md` · `forecasting-and-prediction-models.md` · `challenge-red-team.md` · `sustainability-frameworks.md`

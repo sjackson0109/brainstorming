@@ -1,153 +1,91 @@
-﻿# Value Chain Analysis Brainstorming Skill
+# Value Chain Analysis
 
-## Purpose
+> **Load when:** working out where a business creates cost and differentiation activity by activity, finding linkages, deciding what to make, buy or partner on, or locating where margin sits in an industry or ecosystem.
+> **Not for:** physical flow, inventory and logistics optimisation (→ `supply-chain-optimisation.md`); process-level waste and lean improvement (→ `operational-excellence.md`); sourcing and supplier contracts (→ `vendor-management.md`); multi-sided platform design (→ `platform-strategy.md`); go-to-market and commercial model (→ `commercial-strategy.md`).
 
-The Value Chain Analysis Brainstorming Skill specialises in systematic examination and optimisation of organisational value-creating activities to identify competitive advantages, cost reduction opportunities, and strategic improvement possibilities. This skill empowers strategic thinking through comprehensive value analysis, activity mapping, and the creation of frameworks that maximise value creation whilst minimising costs and enhancing competitive positioning.
+## Opening questions
 
-## Core Capabilities
+Ask one at a time.
 
-### Value Chain Mapping and Activity Analysis
-- **Primary Activity Analysis and Optimisation**: Analyse primary activities including inbound logistics, operations, outbound logistics, marketing and sales, and service delivery
-- **Support Activity Evaluation and Enhancement**: Examine support activities including procurement, technology development, human resource management, and firm infrastructure
-- **Value Creation and Cost Driver Identification**: Identify value drivers including cost analysis, value creation assessment, and competitive advantage sources
+1. **What is the strategic question?** Cost position, differentiation, outsourcing, entering an adjacent stage, or margin pressure. The analysis should serve one decision.
+2. **Which value configuration are you?** A **chain** (transforms inputs into products, as in manufacturing), a **shop** (solves customer problems, as in consulting, hospitals and engineering), or a **network** (connects customers, as in banks, telecoms and platforms). Stabell & Fjeldstad (1998) showed that Porter's chain fits shops and networks poorly.
+3. **What is the unit of analysis?** One business unit and one product line. A corporate-wide chain blurs everything.
+4. **How do you compete: lower cost, or uniqueness the buyer pays for?** This decides whether you hunt cost drivers or differentiation drivers.
+5. **What cost and activity data exists?** General ledger by cost centre, time data, process maps. This decides how precise the costing can be.
+6. **Who else captures value in the industry?** Suppliers, channels, complementors and customers' own value chains.
 
-### Competitive Analysis and Benchmarking
-- **Competitive Value Chain Comparison**: Compare value chains including competitor analysis, industry benchmarking, and best practice identification
-- **Industry Value System Analysis**: Analyse industry value systems including supplier relationships, customer value chains, and ecosystem integration
-- **Strategic Positioning and Differentiation**: Assess strategic position including differentiation opportunities, cost leadership potential, and competitive advantage sustainability
+## Frameworks and tools
 
-### Value Optimisation and Strategic Enhancement
-- **Value Chain Reconfiguration and Innovation**: Redesign value chains including process reengineering, digital transformation, and value chain innovation
-- **Partnership and Outsourcing Strategy**: Evaluate partnership opportunities including make-or-buy decisions, strategic alliances, and value chain collaboration
-- **Digital Integration and Technology Enhancement**: Integrate technology including digitisation opportunities, automation potential, and technology-driven value creation
+### Porter's value chain (*Competitive Advantage*, 1985), applied properly
+- **Primary activities:** inbound logistics, operations, outbound logistics, marketing and sales, service.
+- **Support activities:** firm infrastructure, human resource management, technology development, procurement.
+- Split activities that are **technologically and economically distinct**, have different cost drivers, are a significant or growing share of cost, or are done differently by competitors. Do not just copy the nine generic boxes.
+- **Value system:** link your chain to supplier, channel and buyer value chains. Differentiation comes from lowering the buyer's cost or raising the buyer's performance in *their* chain.
+- **Margin** is what buyers pay minus the total cost of the activities. The point of the analysis is to explain your margin compared with rivals'.
 
-## Implementation Framework
+### Activity table (the core worksheet)
 
-### Value Chain Analysis Development Process
+| Activity | Cost (£, % of total) | Cost driver | Differentiation contribution to buyer | vs main competitor | Linkages | Action |
+|---|---|---|---|---|---|---|
+| e.g. Field service | £4.2m, 18% | Visit density, first-time-fix rate | Uptime guarantee buyers pay for | Higher cost, better uptime | Product design ↔ service (modular parts) | Keep in-house; redesign for remote diagnostics |
 
-**Phase 1: Value Chain Mapping and Activity Identification (120 minutes)**
-- Conduct comprehensive value chain mapping including activity identification, process documentation, and value flow analysis
-- Identify primary activities including inbound logistics, operations, outbound logistics, marketing and sales, and service components
-- Map support activities including procurement processes, technology development, human resources, and infrastructure elements
-- Establish activity relationships including linkages identification, interdependencies analysis, and value flow documentation
+How to fill it: assign costs and assets to activities. Use **time-driven activity-based costing** (Kaplan & Anderson, 2004) for shared resources: capacity cost rate × time per transaction. This is simpler than surveying staff on percentages. Then rate each activity's effect on what buyers value.
 
-**Phase 2: Cost and Value Analysis (150 minutes)**
-- Implement activity-based costing including cost allocation, cost driver analysis, and activity cost assessment
-- Conduct value creation analysis including value contribution assessment, customer value analysis, and competitive value evaluation
-- Perform competitive benchmarking including competitor analysis, industry comparison, and best practice identification
-- Assess strategic position including differentiation analysis, cost position evaluation, and competitive advantage assessment
+### Cost drivers and differentiation drivers (Porter)
+- **Cost drivers:** scale, learning, capacity utilisation pattern, linkages, interrelationships with other business units, vertical integration, timing, discretionary policies, location, institutional factors.
+- **Uniqueness drivers:** policy choices (features, service levels, inputs), linkages, timing, location, interrelationships, learning, integration, scale, institutional factors.
+- Scoring rule: for each of the top five activities by cost, name the dominant driver and ask whether you control it. Controllable drivers are where options come from.
 
-**Phase 3: Optimisation Strategy and Implementation Planning (90 minutes)**
-- Develop value optimisation strategies including cost reduction opportunities, value enhancement initiatives, and competitive positioning strategies
-- Create implementation roadmap including priority setting, resource allocation, and timeline development
-- Design performance measurement including KPI development, value tracking, and improvement monitoring
-- Establish continuous improvement including regular analysis cycles, value chain evolution, and adaptive optimisation
+### Linkages
+Linkages are where Porter locates sustainable advantage, because they are hard to copy. Hunt for three kinds: **internal** (design ↔ service cost, procurement quality ↔ rework), **vertical** with suppliers (just-in-time, joint design) and **vertical** with channels and buyers. For each linkage ask: "Who optimises this today?" Usually no one does, because it crosses departments.
 
-### Value Chain Analysis Categories and Applications
+### Make, buy or partner by activity
 
-**Manufacturing and Production Value Chains**
-- **Manufacturing Operations and Production**: Production value analysis including manufacturing efficiency, quality optimisation, and production cost management
-- **Supply Chain and Logistics Integration**: Supply chain value analysis including supplier relationships, logistics optimisation, and inventory management
-- **Product Development and Innovation**: Innovation value analysis including R&D effectiveness, product development efficiency, and innovation cost optimisation
+| | Low capability vs best supplier | High capability |
+|---|---|---|
+| **High strategic importance** (source of differentiation, hard to specify, high asset specificity) | Build or acquire the capability; partner short-term | Keep in-house and invest |
+| **Low strategic importance** (commodity, easy to specify, competitive supply market) | Buy / outsource | Outsource or sell the capability as a service |
 
-**Service and Professional Services Value Chains**
-- **Professional Service Delivery**: Service value analysis including service delivery optimisation, client value creation, and service efficiency improvement
-- **Customer Experience and Support**: Customer value analysis including support effectiveness, customer satisfaction optimisation, and service quality enhancement
-- **Knowledge Management and Intellectual Capital**: Knowledge value analysis including intellectual property utilisation, expertise optimisation, and knowledge sharing efficiency
+Base it on transaction cost economics (Williamson): high asset specificity, uncertainty and frequency favour internal or hybrid governance. Also use core competence logic (Prahalad & Hamel, 1990). Check exit costs, supplier lock-in and loss of learning.
 
-**Digital and Technology Value Chains**
-- **Software Development and Technology**: Technology value analysis including development efficiency, technology platform optimisation, and digital value creation
-- **Data and Analytics Value Creation**: Data value analysis including data processing efficiency, analytics value creation, and information system optimisation
-- **Platform and Ecosystem Value**: Platform value analysis including ecosystem development, network effects optimisation, and platform value creation
+### Beyond the chain: value networks and ecosystems
+- Use a **value network** map (roles, value exchanges and intangible flows; Verna Allee) when value comes from relationships rather than sequence.
+- Use **ecosystem** analysis (Adner, *The Wide Lens*, 2012; Jacobides, Cennamo & Gawer, 2018) when your offer needs complementors to succeed. Map **co-innovation risk** (others must innovate too) and **adoption-chain risk** (intermediaries must adopt first).
 
-## Industry Applications
+### Wardley mapping as a complement
+Simon Wardley's maps place the components of a user need on a value chain (vertical, from visible to invisible) against **evolution** (genesis → custom-built → product → commodity/utility). Use them to decide which activities to commoditise, outsource or build. Custom-building components that are already utilities is a common waste. Wardley maps add movement over time, which Porter's static chain lacks.
 
-### Manufacturing and Industrial
-- **Automotive and Transportation**: Automotive value chain analysis including manufacturing optimisation, supply chain integration, and product development efficiency
-- **Aerospace and Defence**: Aerospace value analysis including complex manufacturing, regulatory compliance, and precision engineering optimisation
-- **Consumer Goods and Electronics**: Consumer product value analysis including brand development, distribution optimisation, and market penetration strategies
+### Smile curve
+The smile curve (Stan Shih, Acer, early 1990s) shows that in many industries, value added is high at both ends (R&D, design, brand, after-sales service) and low in the middle (assembly, manufacturing). Use it to ask where margin sits across the industry's stages and whether to move along the curve. Test it against data rather than assuming it: in some sectors (scarce manufacturing such as leading-edge semiconductor fabrication) the middle earns a lot.
 
-### Technology and Software
-- **Software Development and SaaS**: Software value chain analysis including development efficiency, customer acquisition optimisation, and service delivery enhancement
-- **Hardware and Electronics**: Technology hardware analysis including component optimisation, manufacturing efficiency, and product lifecycle management
-- **Platform and Digital Services**: Digital platform analysis including user acquisition, engagement optimisation, and monetization strategy
+## Idea-generation moves
 
-### Financial Services and Banking
-- **Banking and Financial Services**: Financial value chain analysis including operational efficiency, customer service optimisation, and risk management enhancement
-- **Insurance and Risk Management**: Insurance value analysis including underwriting efficiency, claims processing optimisation, and customer experience improvement
-- **Investment and Asset Management**: Investment value analysis including portfolio management efficiency, client service optimisation, and operational excellence
+- **"Delete an activity."** What would the business look like without it? Could the customer or a partner do it more cheaply?
+- **"Move one stage."** Integrate forward or backward one step, or exit a stage; check the smile curve for where margin sits.
+- **"Buyer's chain first."** Map the customer's value chain and find where you could lower their cost or raise their performance.
+- **"Linkage audit."** For each pair of adjacent departments, name one decision that raises cost on the other side.
+- **"Evolution check."** On a Wardley map, flag every component you build that is already a commodity.
+- **"Competitor chain overlay."** Draw a rival's chain next to yours and mark where they spend differently, not just less.
 
-### Healthcare and Life Sciences
-- **Healthcare Delivery and Patient Care**: Healthcare value analysis including patient care optimisation, operational efficiency, and quality improvement
-- **Pharmaceutical and Drug Development**: Pharmaceutical value analysis including R&D efficiency, regulatory compliance optimisation, and commercialization strategy
-- **Medical Technology and Devices**: Medical device value analysis including product development efficiency, regulatory approval optimisation, and market access strategies
+## Challenge and pitfalls
 
-## Technology Integration
+- **Is the value chain the right lens?** For a professional-services firm or a platform, use the value shop or network configuration, or an ecosystem map.
+- **Generic boxes:** listing Porter's nine categories without splitting them into real activities produces no insight.
+- **Cost without value:** cutting an activity that buyers pay a premium for.
+- **Allocated, not driven, costs:** spreading overheads by revenue hides cross-subsidies. Use time-driven ABC for big shared costs.
+- **Static picture:** chains change as components commoditise and technologies shift. Revisit with Wardley-style evolution.
+- **Outsourcing the linkage:** outsourcing an activity can break the cross-functional linkage that was the advantage.
+- **Red-team question:** "Which activity would a new entrant skip entirely, and what would that do to our margin?"
 
-### Value Analysis and Modeling Platforms
-- **Business Process Management (BPM)**: Use BPM platforms including Bizagi, ProcessMaker, and Appian for value chain process modeling and optimisation
-- **Enterprise Resource Planning (ERP)**: Implement ERP systems including SAP, Oracle, and Microsoft Dynamics for integrated value chain management
-- **Activity-Based Costing Systems**: Use ABC platforms including TimeStream, Acorn Systems, and SAS ABC for detailed cost analysis
+## Output shapes
 
-### Analytics and Performance Measurement
-- **Business Intelligence and Analytics**: Use BI platforms including Tableau, PowerBI, and QlikView for value chain performance analysis
-- **Process Mining and Analytics**: Implement process mining tools including Celonis, ProcessGold, and Disco for value chain process analysis
-- **Performance Management Systems**: Use performance platforms including Balanced Scorecard solutions and KPI dashboards for value tracking
+- **Activity table:** activity, cost, driver, buyer value, comparison with competitor, linkages, action.
+- **Value chain diagram** (Porter's layout) annotated with cost % and differentiation sources; Mermaid `flowchart LR` for the value system.
+- **Make/buy/partner matrix** by activity, with rationale and exit risks.
+- **Wardley map** of the main user need, with intended moves.
+- **Industry smile-curve sketch:** stages × margin, marking where you play now and where you are heading.
+- **Value network or ecosystem map** showing roles, flows, co-innovation and adoption risks.
 
-### Collaboration and optimisation Tools
-- **Supply Chain Management Systems**: Use SCM platforms including Oracle SCM, SAP SCM, and Blue Yonder for supply chain value optimisation
-- **Customer Relationship Management**: Implement CRM systems including Salesforce, HubSpot, and Microsoft CRM for customer value chain integration
-- **Project Management and Coordination**: Use project tools including Microsoft Project, Smartsheet, and Monday.com for value chain transformation projects
+## Related references
 
-## Performance Measurement
-
-### Cost and Efficiency Metrics
-- **Activity-Based Cost Analysis**: Track activity costs including cost per activity, cost driver efficiency, and cost reduction achievement
-- **Operational Efficiency Indicators**: Monitor efficiency including productivity metrics, resource utilisation, and operational performance
-- **Process optimisation and Cycle Time**: Measure process improvement including cycle time reduction, throughput improvement, and waste elimination
-
-### Value Creation and Competitive Position
-- **Customer Value and Satisfaction**: Track customer value including value delivery, customer satisfaction, and value perception metrics
-- **Competitive Position and Market Share**: Monitor competitive position including market share, competitive advantage, and position strengthening
-- **Revenue and Profitability Enhancement**: Measure financial impact including revenue growth, profit margin improvement, and return on investment
-
-### Strategic Impact and Innovation
-- **Innovation and Capability Development**: Track innovation including new capability development, innovation impact, and strategic advancement
-- **Partnership and Collaboration Value**: Assess partnership value including alliance benefits, collaboration effectiveness, and ecosystem value creation
-- **Digital Transformation and Technology**: Monitor digital impact including technology adoption, digitization benefits, and digital value creation
-
-## Success Factors
-
-### Comprehensive Analysis and Understanding
-- **Detailed Activity Mapping and Documentation**: Ensure thorough analysis including complete activity identification, process documentation, and relationship mapping
-- **Accurate Cost and Value Assessment**: Implement precise measurement including reliable cost allocation, value quantification, and performance assessment
-- **Cross-Functional Perspective and Integration**: Include multiple perspectives including cross-functional analysis, stakeholder input, and holistic evaluation
-
-### Strategic Focus and Competitive Intelligence
-- **Competitive Benchmarking and Market Intelligence**: Maintain competitive intelligence including market analysis, competitor monitoring, and industry benchmarking
-- **Strategic Alignment and Business Integration**: Ensure strategic alignment including business strategy integration, objective alignment, and strategic coherence
-- **Innovation and Future-Oriented Thinking**: Foster innovation including emerging trend consideration, future scenario planning, and innovative solution development
-
-### Implementation Excellence and Continuous Improvement
-- **Effective Implementation and Change Management**: Execute implementation including change management, stakeholder engagement, and transformation leadership
-- **Performance Monitoring and Measurement**: Establish monitoring including regular assessment, performance tracking, and continuous measurement
-- **Continuous Learning and Adaptation**: Foster learning including regular review cycles, feedback integration, and adaptive improvement
-
-## Advanced Features
-
-### AI-Enhanced Value Chain Intelligence and optimisation
-- **Machine Learning Value optimisation**: Use machine learning for value optimisation including predictive analytics, optimisation algorithms, and intelligent value enhancement
-- **Natural Language Processing for Process Analysis**: Implement NLP for process intelligence including document analysis, process extraction, and automated documentation
-- **Computer Vision Process Monitoring**: Use computer vision for process analysis including visual process monitoring, efficiency assessment, and automated observation
-
-### Predictive Value Chain Analytics and Modeling
-- **Predictive Value Chain Modeling**: Implement predictive modeling including value forecasting, optimisation prediction, and scenario-based value analysis
-- **Real-Time Value Chain Monitoring**: Create real-time monitoring including continuous value tracking, immediate optimisation opportunities, and dynamic value assessment
-- **Autonomous Value Chain optimisation**: Develop autonomous optimisation including self-optimising processes, automatic value enhancement, and intelligent value management
-
-### Integrated Value Ecosystem and Network Analysis
-- **Cross-Industry Value Intelligence**: Create cross-industry value intelligence including pattern recognition, best practice transfer, and innovation diffusion
-- **Global Value Chain Coordination**: Develop global capabilities including international value chain analysis, multi-region optimisation, and worldwide value coordination
-- **Ecosystem Value Network Analysis**: Implement ecosystem analysis including value network mapping, ecosystem optimisation, and collaborative value creation
-
-The Value Chain Analysis Brainstorming Skill represents fundamental capability for achieving operational excellence and competitive advantage through systematic value optimisation. Through comprehensive analysis of value-creating activities and strategic enhancement initiatives, this skill enables cost reduction whilst maximising value creation and building sustainable competitive positioning.
+`supply-chain-optimisation.md` · `operational-excellence.md` · `vendor-management.md` · `platform-strategy.md` · `commercial-strategy.md`
